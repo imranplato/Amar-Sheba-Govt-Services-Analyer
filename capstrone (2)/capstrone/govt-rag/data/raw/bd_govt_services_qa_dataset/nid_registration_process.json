@@ -1,0 +1,119 @@
+[
+  {
+    "question_bn": "'Choose Registration Path' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. আপনার অ্যাকাউন্ট আছে কিনা যাচাই করুন\n2. জাতীয় পরিচয়পত্র (NID) থাকলে 'অ্যাকাউন্ট নিবন্ধন' এ ক্লিক করুন\n3. NID না থাকলে 'নতুন নিবন্ধনের জন্য আবেদন' এ ক্লিক করুন",
+    "question_en": "What do I need to do in the 'Choose Registration Path' step?",
+    "answer_en": "1. Check whether you already have an account\n2. If you already have an NID, click 'Register Account'\n3. If you do not have an NID, click 'Apply for New Registration'",
+    "level": "detail",
+    "category": "nid_registration_process",
+    "source": "BD_NID_Registration_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Account Registration - Identity' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. পুরো নাম (ইংরেজিতে) লিখুন\n2. জন্ম তারিখ লিখুন (দিন/মাস/বছর)\n3. অ্যাকাউন্ট নিবন্ধন বাটনে ক্লিক করুন",
+    "question_en": "What do I need to do in the 'Account Registration - Identity' step?",
+    "answer_en": "1. Enter your full name (in English)\n2. Enter your date of birth (day/month/year)\n3. Click the 'Register Account' button",
+    "level": "detail",
+    "category": "nid_registration_process",
+    "source": "BD_NID_Registration_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Account Registration - Contact Verification' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. ইমেইল অথবা মোবাইল নম্বর প্রদান করুন — Must be a valid, working email/number\n2. প্রদত্ত ইমেইল/মোবাইলে পাঠানো ছয় সংখ্যার যাচাইকরণ কোড লিখুন\n3. ইউজারনেম নির্বাচন করুন\n4. পাসওয়ার্ড লিখুন\n5. পাসওয়ার্ড পুনরায় লিখুন",
+    "question_en": "What do I need to do in the 'Account Registration - Contact Verification' step?",
+    "answer_en": "1. Enter your email address or mobile number\n2. Enter the six-digit verification code sent to the provided email/mobile\n3. Choose a username\n4. Enter a password\n5. Re-enter the password to confirm",
+    "level": "detail",
+    "category": "nid_registration_process",
+    "source": "BD_NID_Registration_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Account Dashboard' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. প্রোফাইল দেখুন/পরিবর্তন করুন\n2. পাসওয়ার্ড পরিবর্তন করুন\n3. অ্যাপয়েন্টমেন্ট তৈরি করুন",
+    "question_en": "What do I need to do in the 'Account Dashboard' step?",
+    "answer_en": "1. View or edit your profile\n2. Change your account password\n3. Create a biometric enrolment appointment",
+    "level": "detail",
+    "category": "nid_registration_process",
+    "source": "BD_NID_Registration_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Profile - Basic Personal Information' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. নাম (বাংলা) লিখুন\n2. নাম (ইংরেজি) লিখুন\n3. লিঙ্গ নির্বাচন করুন\n4. রক্তের গ্রুপ নির্বাচন করুন\n5. জন্ম নিবন্ধন নম্বর লিখুন\n6. জন্ম তারিখ লিখুন\n7. জন্মস্থান লিখুন\n8. জাতীয়তা নির্বাচন করুন — Default: Bangladeshi",
+    "question_en": "What do I need to do in the 'Profile - Basic Personal Information' step?",
+    "answer_en": "1. Enter name (in Bangla)\n2. Enter name (in English)\n3. Select gender\n4. Select blood group\n5. Enter birth registration number\n6. Enter date of birth\n7. Enter place of birth\n8. Select nationality",
+    "level": "detail",
+    "category": "nid_registration_process",
+    "source": "BD_NID_Registration_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Profile - Father's Information' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. পিতার নাম (বাংলা) লিখুন\n2. পিতার নাম (ইংরেজি) লিখুন\n3. পিতার এনআইডি নম্বর লিখুন\n4. পিতার ভোটার নম্বর লিখুন (প্রযোজ্য ক্ষেত্রে) — Optional\n5. পিতার মৃত্যুর সন লিখুন (প্রযোজ্য ক্ষেত্রে) — Optional",
+    "question_en": "What do I need to do in the 'Profile - Father's Information' step?",
+    "answer_en": "1. Enter father's name (in Bangla)\n2. Enter father's name (in English)\n3. Enter father's NID number\n4. Enter father's voter number (if applicable)\n5. Enter father's year of death (if applicable)",
+    "level": "detail",
+    "category": "nid_registration_process",
+    "source": "BD_NID_Registration_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Profile - Mother's Information' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. মাতার নাম (বাংলা) লিখুন\n2. মাতার নাম (ইংরেজি) লিখুন\n3. মাতার এনআইডি নম্বর লিখুন\n4. মাতার ভোটার নম্বর লিখুন (প্রযোজ্য ক্ষেত্রে) — Optional\n5. মাতার মৃত্যুর সন লিখুন (প্রযোজ্য ক্ষেত্রে) — Optional",
+    "question_en": "What do I need to do in the 'Profile - Mother's Information' step?",
+    "answer_en": "1. Enter mother's name (in Bangla)\n2. Enter mother's name (in English)\n3. Enter mother's NID number\n4. Enter mother's voter number (if applicable)\n5. Enter mother's year of death (if applicable)",
+    "level": "detail",
+    "category": "nid_registration_process",
+    "source": "BD_NID_Registration_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Profile - Sibling Information' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. ভাই/বোনের নাম (বাংলা) লিখুন — Optional\n2. ভাই/বোনের এনআইডি নম্বর লিখুন — Optional",
+    "question_en": "What do I need to do in the 'Profile - Sibling Information' step?",
+    "answer_en": "1. Enter sibling's name (in Bangla)\n2. Enter sibling's NID number",
+    "level": "detail",
+    "category": "nid_registration_process",
+    "source": "BD_NID_Registration_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Profile - Spouse Information' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. বৈবাহিক অবস্থা নির্বাচন করুন\n2. প্রথম স্বামী/স্ত্রীর নাম (বাংলা) ও এনআইডি লিখুন — Applicable if married\n3. প্রথম স্বামী/স্ত্রীর মৃত্যুর সন লিখুন (প্রযোজ্য ক্ষেত্রে) — Optional\n4. দ্বিতীয় স্বামী/স্ত্রীর নাম, এনআইডি ও মৃত্যুর সন লিখুন (প্রযোজ্য ক্ষেত্রে) — Optional\n5. তৃতীয় স্বামী/স্ত্রীর নাম, এনআইডি ও মৃত্যুর সন লিখুন (প্রযোজ্য ক্ষেত্রে) — Optional\n6. চতুর্থ স্বামী/স্ত্রীর নাম, এনআইডি ও মৃত্যুর সন লিখুন (প্রযোজ্য ক্ষেত্রে) — Optional",
+    "question_en": "What do I need to do in the 'Profile - Spouse Information' step?",
+    "answer_en": "1. Select marital status\n2. Enter first spouse's name (Bangla) and NID number\n3. Enter first spouse's year of death (if applicable)\n4. Enter second spouse's name, NID number, and year of death (if applicable)\n5. Enter third spouse's name, NID number, and year of death (if applicable)\n6. Enter fourth spouse's name, NID number, and year of death (if applicable)",
+    "level": "detail",
+    "category": "nid_registration_process",
+    "source": "BD_NID_Registration_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Profile - Additional Personal Details' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. শিক্ষাগত যোগ্যতা (বাংলা) লিখুন\n2. পেশা লিখুন\n3. অসমর্থতা উল্লেখ করুন (যদি থাকে) — Optional\n4. সনাক্তকরণ চিহ্ন (বাংলা) লিখুন\n5. টিন নম্বর লিখুন (প্রযোজ্য ক্ষেত্রে) — Optional\n6. ড্রাইভিং লাইসেন্স নম্বর লিখুন (প্রযোজ্য ক্ষেত্রে) — Optional\n7. পাসপোর্ট নম্বর লিখুন (প্রযোজ্য ক্ষেত্রে) — Optional\n8. ধর্ম নির্বাচন করুন\n9. টেলিফোন নম্বর লিখুন (যদি থাকে) — Optional\n10. মোবাইল নম্বর লিখুন\n11. ইমেইল ঠিকানা লিখুন",
+    "question_en": "What do I need to do in the 'Profile - Additional Personal Details' step?",
+    "answer_en": "1. Enter educational qualification (in Bangla)\n2. Enter occupation\n3. Mention any disability (if applicable)\n4. Enter identification mark (in Bangla)\n5. Enter TIN number (if applicable)\n6. Enter driving license number (if applicable)\n7. Enter passport number (if applicable)\n8. Select religion\n9. Enter telephone number (if any)\n10. Enter mobile number\n11. Enter email address",
+    "level": "detail",
+    "category": "nid_registration_process",
+    "source": "BD_NID_Registration_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Present Address' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. বিভাগ নির্বাচন করুন\n2. জেলা নির্বাচন করুন\n3. উপজেলা নির্বাচন করুন\n4. আর.এম.ও (RMO) নির্বাচন করুন\n5. সিটি কর্পোরেশন অথবা পৌরসভা নির্বাচন করুন\n6. ইউনিয়ন নির্বাচন করুন\n7. মৌজা/মহল্লা লিখুন\n8. ইউনিয়নের ওয়ার্ড নম্বর নির্বাচন করুন\n9. গ্রাম/রাস্তা লিখুন\n10. বাসা/হোল্ডিং নম্বর (বাংলা) লিখুন\n11. পোস্ট অফিস (বাংলা) লিখুন\n12. পোস্ট কোড লিখুন",
+    "question_en": "What do I need to do in the 'Present Address' step?",
+    "answer_en": "1. Select division\n2. Select district\n3. Select upazila\n4. Select RMO (Rural/Municipal Office)\n5. Select City Corporation or Paurashava (if applicable)\n6. Select union\n7. Enter mouza/mohalla\n8. Select union ward number\n9. Enter village/road\n10. Enter house/holding number (in Bangla)\n11. Enter post office (in Bangla)\n12. Enter post code",
+    "level": "detail",
+    "category": "nid_registration_process",
+    "source": "BD_NID_Registration_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Permanent Address' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. বিভাগ নির্বাচন করুন\n2. জেলা নির্বাচন করুন\n3. উপজেলা নির্বাচন করুন\n4. আর.এম.ও (RMO) নির্বাচন করুন\n5. সিটি কর্পোরেশন অথবা পৌরসভা নির্বাচন করুন\n6. ইউনিয়ন নির্বাচন করুন\n7. মৌজা/মহল্লা লিখুন\n8. ইউনিয়নের ওয়ার্ড নম্বর নির্বাচন করুন\n9. গ্রাম/রাস্তা লিখুন\n10. বাসা/হোল্ডিং নম্বর (বাংলা) লিখুন\n11. পোস্ট অফিস (বাংলা) লিখুন\n12. পোস্ট কোড লিখুন",
+    "question_en": "What do I need to do in the 'Permanent Address' step?",
+    "answer_en": "1. Select division\n2. Select district\n3. Select upazila\n4. Select RMO (Rural/Municipal Office)\n5. Select City Corporation or Paurashava (if applicable)\n6. Select union\n7. Enter mouza/mohalla\n8. Select union ward number\n9. Enter village/road\n10. Enter house/holding number (in Bangla)\n11. Enter post office (in Bangla)\n12. Enter post code",
+    "level": "detail",
+    "category": "nid_registration_process",
+    "source": "BD_NID_Registration_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Post-Application: Biometric Enrolment & Card Collection' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. অনলাইন আবেদন সম্পন্ন করার পর বায়োমেট্রিক অ্যাপয়েন্টমেন্ট বুক করার জন্য পুনরায় লগইন করুন\n2. নির্ধারিত নির্বাচন কমিশন অফিসে (বিদেশে থাকলে দূতাবাস/কনস্যুলেটে) সশরীরে উপস্থিত হয়ে বায়োমেট্রিক এনরোলমেন্টে অংশ নিন — Bring printed application form, a copy of the 17-digit Birth Certificate, and all supporting documents\n3. ফিঙ্গারপ্রিন্ট, ছবি ও আইরিশ স্ক্যানের পর স্বাক্ষরিত ভোটার নিবন্ধন/এনরোলমেন্ট স্লিপ সংগ্রহ করুন — Keep the slip safe; required for all future NID updates and card collection\n4. স্থানীয় উপজেলা/থানা নির্বাচন অফিস কর্তৃক তথ্য ও নথি যাচাইয়ের জন্য অপেক্ষা করুন\n5. অনুমোদনের পর এসএমএস অথবা ইমেইলের মাধ্যমে নোটিফিকেশন পাবেন\n6. প্রধান নির্বাচন কমিশন পোর্টাল থেকে ডিজিটাল এনআইডি (e-NID) ডাউনলোড করুন\n7. স্মার্ট এনআইডি কার্ড প্রস্তুত হলে নোটিফিকেশন পাওয়ার পর এনরোলমেন্ট স্লিপ দেখিয়ে স্থানীয় নির্বাচন অফিস/কনস্যুলেট থেকে সংগ্রহ করুন",
+    "question_en": "What do I need to do in the 'Post-Application: Biometric Enrolment & Card Collection' step?",
+    "answer_en": "1. After completing the online application, log back in to book a biometric enrolment appointment\n2. Attend biometric enrolment in person at the designated Election Commission office (or Bangladeshi Embassy/Consulate if living abroad)\n3. After fingerprint, photo, and iris capture, collect the signed voter registration/enrolment slip from the official\n4. Wait for your local Upazila/Thana Election Office to verify the submitted information and documents\n5. Once approved, you will be notified via SMS or email\n6. Download your digital NID (e-NID) from the main Election Commission portal\n7. When your physical Smart NID card is printed and ready, you will be notified to collect it from your local election office or consulate by presenting your enrolment slip",
+    "level": "detail",
+    "category": "nid_registration_process",
+    "source": "BD_NID_Registration_Process_Dataset__1_.xlsx"
+  }
+]

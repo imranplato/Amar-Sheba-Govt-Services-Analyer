@@ -1,0 +1,47 @@
+[
+  {
+    "question_bn": "সংস্থা (প্রতিষ্ঠান) হিসেবে ভূমি উন্নয়ন কর সিস্টেমে কীভাবে লগইন করব?",
+    "answer_bn": "সংস্থার প্রতিনিধি ব্রাউজার খুলে https://land.gov.bd/ এ প্রদত্ত লিংক দিয়ে এলএসজি পোর্টালে প্রবেশ করবেন। 'লগইন' এ ক্লিক করলে সংস্থার লগইন ফর্ম আসবে; সংস্থার নিবন্ধিত মোবাইল নম্বর/ইমেইল এবং পাসওয়ার্ড দিয়ে লগইন করা যাবে।",
+    "question_en": "How does an organization log in to the Land Development Tax system?",
+    "answer_en": "The organization's representative opens a browser, goes to https://land.gov.bd/, and clicks 'Login' — this brings up the organization login form. Log in using the organization's registered mobile number/email and password.",
+    "level": "detail",
+    "category": "ldtax_organization_manual",
+    "source": "ভূমি উন্নয়ন কর ব্যবস্থাপনা সিস্টেম - সংস্থা ব্যবহারকারী নির্দেশিকা"
+  },
+  {
+    "question_bn": "সংস্থার জন্য কর অব্যাহতির (Tax Exemption) আবেদন কীভাবে করব?",
+    "answer_bn": "সরকার নির্ধারিত ভূমি উন্নয়ন কর-২০২৩ অনুযায়ী সরকারি সংস্থার ক্ষেত্রে কর অব্যাহতির আবেদন করা যায়। হোল্ডিংয়ের বিস্তারিত বাটনে ক্লিক করে 'কর অব্যাহতির আবেদন' অপশন থেকে ফর্ম যথাযথভাবে পূরণ করে আবেদন সম্পন্ন করতে হবে। আবেদনের স্ট্যাটাস 'কর অব্যাহতির আবেদন' অপশনের স্ট্যাটাস কলাম থেকে দেখা যাবে।",
+    "question_en": "How does an organization apply for tax exemption?",
+    "answer_en": "According to the government-specified Land Development Tax-2023 rules, government organizations can apply for tax exemption. Click the holding's Details button, go to 'Tax Exemption Application', fill in the form correctly and submit. You can check the application status in the Status column of the 'Tax Exemption Application' option.",
+    "level": "detail",
+    "category": "ldtax_organization_manual",
+    "source": "ভূমি উন্নয়ন কর ব্যবস্থাপনা সিস্টেম - সংস্থা ব্যবহারকারী নির্দেশিকা"
+  },
+  {
+    "question_bn": "একটি সংস্থা কীভাবে তার প্যারেন্ট (মূল) প্রতিষ্ঠানের সাথে অন্তর্ভুক্ত হবে?",
+    "answer_bn": "নিবন্ধিত সংস্থা তার প্যারেন্ট প্রতিষ্ঠানের সাথে অন্তর্ভুক্ত হতে চাইলে 'প্যারেন্ট সংস্থা' অপশনে প্রবেশ করে প্যারেন্ট সংস্থার ইউজারনেম দিয়ে সার্চ করে অনুরোধ পাঠাতে পারবে। প্যারেন্ট সংস্থা অনুরোধ অনুমোদন করলে আবেদনকারী সংস্থা প্যারেন্ট প্রতিষ্ঠানের অন্তর্ভুক্ত সংস্থা হিসেবে দেখা যাবে।",
+    "question_en": "How does an organization become a subsidiary of its parent organization in the system?",
+    "answer_en": "A registered organization that wants to be linked to its parent organization goes to the 'Parent Organization' option, searches using the parent organization's username, and sends a request. Once the parent organization approves the request, the applicant organization will appear as a subsidiary organization under the parent.",
+    "level": "detail",
+    "category": "ldtax_organization_manual",
+    "source": "ভূমি উন্নয়ন কর ব্যবস্থাপনা সিস্টেম - সংস্থা ব্যবহারকারী নির্দেশিকা"
+  },
+  {
+    "question_bn": "প্যারেন্ট সংস্থা কীভাবে তার অন্তর্ভুক্ত (আঞ্চলিক) সংস্থার হোল্ডিং/খাজনার তথ্য দেখবে?",
+    "answer_bn": "প্যারেন্ট সংস্থা 'হোল্ডিং' অপশনে ক্লিক করে তার অন্তর্ভুক্ত সকল সংস্থার হোল্ডিংয়ের তথ্য দেখতে পারবে, এবং প্রয়োজনে অন্তর্ভুক্ত সংস্থার পক্ষে খাজনা/কর পরিশোধ করতে পারবে।",
+    "question_en": "How does a parent organization view its subsidiary organizations' holding/tax information?",
+    "answer_en": "The parent organization can click on 'Holding' to view holding information for all its subsidiary organizations, and can pay the tax (khajna) on behalf of a subsidiary organization when needed.",
+    "level": "detail",
+    "category": "ldtax_organization_manual",
+    "source": "ভূমি উন্নয়ন কর ব্যবস্থাপনা সিস্টেম - সংস্থা ব্যবহারকারী নির্দেশিকা"
+  },
+  {
+    "question_bn": "সংস্থার সকল হোল্ডিংয়ের পেমেন্টের বিস্তারিত তথ্য একসাথে কোথায় দেখব?",
+    "answer_bn": "'পেমেন্টের বিবরণ' এ ক্লিক করলে সংস্থার সকল হোল্ডিংয়ের পেমেন্টের বিস্তারিত তথ্য একসাথে দেখা যাবে।",
+    "question_en": "Where can I see combined payment details for all of an organization's holdings?",
+    "answer_en": "Click 'Payment Details' to see combined payment details for all of the organization's holdings at once.",
+    "level": "detail",
+    "category": "ldtax_organization_manual",
+    "source": "ভূমি উন্নয়ন কর ব্যবস্থাপনা সিস্টেম - সংস্থা ব্যবহারকারী নির্দেশিকা"
+  }
+]

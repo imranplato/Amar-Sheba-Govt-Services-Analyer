@@ -1,0 +1,627 @@
+[
+  {
+    "query": "How do I apply for a driving license?",
+    "detected_language": "en",
+    "likely_services": [
+      "driving_license"
+    ],
+    "intent": "overview",
+    "num_candidates_retrieved": 15,
+    "num_usable_after_policy": 15,
+    "top_evidence": [
+      {
+        "chunk_id": "qa_f4eb97742fd9",
+        "source_title": "BD_Driving_License_Process_Dataset__1_.xlsx",
+        "service_id": "driving_license",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      },
+      {
+        "chunk_id": "qa_1f43936a54e9",
+        "source_title": "BD_Driving_License_Process_Dataset__1_.xlsx",
+        "service_id": "driving_license",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      },
+      {
+        "chunk_id": "qa_15706024a259",
+        "source_title": "BD_Driving_License_Process_Dataset__1_.xlsx",
+        "service_id": "driving_license",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      },
+      {
+        "chunk_id": "qa_7a866c9db66b",
+        "source_title": "BD_Driving_License_Process_Dataset__1_.xlsx",
+        "service_id": "driving_license",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      },
+      {
+        "chunk_id": "qa_d3a51ce33977",
+        "source_title": "BD_Driving_License_Process_Dataset__1_.xlsx",
+        "service_id": "driving_license",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      }
+    ],
+    "retrieved_ids": [
+      "qa_f4eb97742fd9",
+      "qa_1f43936a54e9",
+      "qa_15706024a259",
+      "qa_7a866c9db66b",
+      "qa_d3a51ce33977"
+    ],
+    "answer": "[E1] [PROVIDER_ASSERTED] Service: driving_license | Topic: faq [E1] [E2] [PROVIDER_ASSERTED] Service: driving_license | Topic: faq [E2] [E3] [PROVIDER_ASSERTED] Service: driving_license | Topic: faq [E3]",
+    "confidence": 0.29,
+    "grounded": true,
+    "abstained": false,
+    "citation_validation": {
+      "ok": true,
+      "cited_markers": [
+        "[E1]",
+        "[E2]",
+        "[E3]"
+      ],
+      "fabricated_markers": [],
+      "unused_evidence": [
+        "[E4]",
+        "[E5]"
+      ],
+      "has_any_citation": true
+    }
+  },
+  {
+    "query": "What is the fee for a smart card driving license?",
+    "detected_language": "en",
+    "likely_services": [
+      "driving_license"
+    ],
+    "intent": "fees",
+    "num_candidates_retrieved": 15,
+    "num_usable_after_policy": 15,
+    "top_evidence": [
+      {
+        "chunk_id": "qa_9ebb7501fd0e",
+        "source_title": "BD_Driving_License_Process_Dataset__1_.xlsx",
+        "service_id": "driving_license",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      },
+      {
+        "chunk_id": "qa_154561919275",
+        "source_title": "BD_Driving_License_Process_Dataset__1_.xlsx",
+        "service_id": "driving_license",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      },
+      {
+        "chunk_id": "qa_3797a9a3539d",
+        "source_title": "BD_Driving_License_Process_Dataset__1_.xlsx",
+        "service_id": "driving_license",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      },
+      {
+        "chunk_id": "qa_d63a8e25f5bf",
+        "source_title": "BD_Driving_License_Process_Dataset__1_.xlsx",
+        "service_id": "driving_license",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      },
+      {
+        "chunk_id": "qa_0e9eca1b8a45",
+        "source_title": "BD_Driving_License_Process_Dataset__1_.xlsx",
+        "service_id": "driving_license",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      }
+    ],
+    "retrieved_ids": [
+      "qa_9ebb7501fd0e",
+      "qa_154561919275",
+      "qa_3797a9a3539d",
+      "qa_d63a8e25f5bf",
+      "qa_0e9eca1b8a45"
+    ],
+    "answer": "[E1] [PROVIDER_ASSERTED] Service: driving_license | Topic: faq [E1] [E2] [PROVIDER_ASSERTED] Service: driving_license | Topic: faq [E2] [E3] [PROVIDER_ASSERTED] Service: driving_license | Topic: faq [E3]",
+    "confidence": 0.29,
+    "grounded": true,
+    "abstained": false,
+    "citation_validation": {
+      "ok": true,
+      "cited_markers": [
+        "[E1]",
+        "[E2]",
+        "[E3]"
+      ],
+      "fabricated_markers": [],
+      "unused_evidence": [
+        "[E4]",
+        "[E5]"
+      ],
+      "has_any_citation": true
+    }
+  },
+  {
+    "query": "What is the current e-Passport fee for a 48-page 5-year passport?",
+    "detected_language": "en",
+    "likely_services": [
+      "epassport"
+    ],
+    "intent": "fees",
+    "num_candidates_retrieved": 15,
+    "num_usable_after_policy": 14,
+    "top_evidence": [
+      {
+        "chunk_id": "qa_fce76ad2cced",
+        "source_title": "BD_ePassport_Process_Dataset__1_.xlsx",
+        "service_id": "epassport",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      },
+      {
+        "chunk_id": "qa_22eeb1e33e3b",
+        "source_title": "BD_ePassport_Process_Dataset__1_.xlsx",
+        "service_id": "epassport",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      },
+      {
+        "chunk_id": "qa_5c6ae8fd261c",
+        "source_title": "BD_ePassport_Process_Dataset__1_.xlsx",
+        "service_id": "epassport",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      },
+      {
+        "chunk_id": "epassport_fee_page_2020_8d5f2f6e75",
+        "source_title": "ই-পাসপোর্ট ফি (e-Passport fee page, 'Last updated: 19 জানুয়ারী 2020')",
+        "service_id": "epassport",
+        "authority_level": 7,
+        "verification_status": "unverified",
+        "trust_score": 10.0,
+        "policy_reasons": [
+          "unverified source -- deprioritized, not excluded",
+          "flagged stale with no known replacement on file",
+          "stale AND fee-topic with no known replacement -- requires hedged answer"
+        ]
+      },
+      {
+        "chunk_id": "qa_f86d0a35b750",
+        "source_title": "BD_ePassport_Process_Dataset__1_.xlsx",
+        "service_id": "epassport",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      }
+    ],
+    "retrieved_ids": [
+      "qa_fce76ad2cced",
+      "qa_22eeb1e33e3b",
+      "qa_5c6ae8fd261c",
+      "epassport_fee_page_2020_8d5f2f6e75",
+      "qa_f86d0a35b750"
+    ],
+    "answer": "[E1] [PROVIDER_ASSERTED] Service: epassport | Topic: procedure [E1] [E2] [PROVIDER_ASSERTED] Service: epassport | Topic: procedure [E2] [E3] [PROVIDER_ASSERTED] Service: epassport | Topic: procedure [E3]\n\n⚠️ Note: this information could not be independently verified against an official government source (website/gazette/circular). Fees, dates, or rules may have changed since -- please confirm with the official website or office directly before relying on this.",
+    "confidence": 0.29,
+    "grounded": true,
+    "abstained": false,
+    "citation_validation": {
+      "ok": true,
+      "cited_markers": [
+        "[E1]",
+        "[E2]",
+        "[E3]"
+      ],
+      "fabricated_markers": [],
+      "unused_evidence": [
+        "[E4]",
+        "[E5]"
+      ],
+      "has_any_citation": true
+    }
+  },
+  {
+    "query": "What documents do I need for a duplicate education certificate?",
+    "detected_language": "en",
+    "likely_services": [],
+    "intent": null,
+    "num_candidates_retrieved": 15,
+    "num_usable_after_policy": 15,
+    "top_evidence": [
+      {
+        "chunk_id": "dhaka_board_doc_withdrawal_e1e352926e",
+        "source_title": "সকল প্রকার ডকুমেন্ট উত্তোলন এপ্লিকেশন -- Board of Intermediate and Secondary Education, Dhaka, Online Application & e-Filing System",
+        "service_id": "education_certificate_correction",
+        "authority_level": 4,
+        "verification_status": "needs_review",
+        "trust_score": 56.0,
+        "policy_reasons": []
+      },
+      {
+        "chunk_id": "qa_f4eb97742fd9",
+        "source_title": "BD_Driving_License_Process_Dataset__1_.xlsx",
+        "service_id": "driving_license",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      },
+      {
+        "chunk_id": "qa_74551a3f16e0",
+        "source_title": "BD_Driving_License_Process_Dataset__1_.xlsx",
+        "service_id": "driving_license",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      },
+      {
+        "chunk_id": "qa_32194fd35e0f",
+        "source_title": "BD_eReturn_FAQ_Dataset__1_.xlsx",
+        "service_id": "ereturn",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      },
+      {
+        "chunk_id": "qa_79f64649b482",
+        "source_title": "BD_NID_Correction_Process_Dataset__1_.xlsx",
+        "service_id": "nid_correction",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      }
+    ],
+    "retrieved_ids": [
+      "dhaka_board_doc_withdrawal_e1e352926e",
+      "qa_f4eb97742fd9",
+      "qa_74551a3f16e0",
+      "qa_32194fd35e0f",
+      "qa_79f64649b482"
+    ],
+    "answer": "[E1] [NEEDS_REVIEW] Service: education_certificate_correction | Topic: documents [E1] [E2] [PROVIDER_ASSERTED] Service: driving_license | Topic: faq [E2] [E3] [PROVIDER_ASSERTED] Service: driving_license | Topic: faq [E3]\n\n⚠️ Note: this information could not be independently verified against an official government source (website/gazette/circular). Fees, dates, or rules may have changed since -- please confirm with the official website or office directly before relying on this.",
+    "confidence": 0.65,
+    "grounded": true,
+    "abstained": false,
+    "citation_validation": {
+      "ok": true,
+      "cited_markers": [
+        "[E1]",
+        "[E2]",
+        "[E3]"
+      ],
+      "fabricated_markers": [],
+      "unused_evidence": [
+        "[E4]",
+        "[E5]"
+      ],
+      "has_any_citation": true
+    }
+  },
+  {
+    "query": "কীভাবে ভূমি উন্নয়ন কর পরিশোধ করব?",
+    "detected_language": "bn",
+    "likely_services": [
+      "land_development_tax"
+    ],
+    "intent": null,
+    "num_candidates_retrieved": 15,
+    "num_usable_after_policy": 15,
+    "top_evidence": [
+      {
+        "chunk_id": "qa_2d08e4870f9a",
+        "source_title": "ভূমি উন্নয়ন কর ব্যবস্থাপনা সিস্টেম - নাগরিক ব্যবহারকারী নির্দেশিকা",
+        "service_id": "land_development_tax",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      },
+      {
+        "chunk_id": "qa_7273899c188a",
+        "source_title": "ভূমি উন্নয়ন কর ব্যবস্থাপনা সিস্টেম - নাগরিক ব্যবহারকারী নির্দেশিকা",
+        "service_id": "land_development_tax",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      },
+      {
+        "chunk_id": "qa_b1fa9cc2d015",
+        "source_title": "ভূমি উন্নয়ন কর ব্যবস্থাপনা সিস্টেম - সংস্থা ব্যবহারকারী নির্দেশিকা",
+        "service_id": "land_development_tax",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      },
+      {
+        "chunk_id": "qa_6b13f54bde5c",
+        "source_title": "ভূমি উন্নয়ন কর ব্যবস্থাপনা সিস্টেম - নাগরিক ব্যবহারকারী নির্দেশিকা",
+        "service_id": "land_development_tax",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      },
+      {
+        "chunk_id": "qa_669658cc2a01",
+        "source_title": "ভূমি উন্নয়ন কর ব্যবস্থাপনা সিস্টেম - নাগরিক ব্যবহারকারী নির্দেশিকা",
+        "service_id": "land_development_tax",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      }
+    ],
+    "retrieved_ids": [
+      "qa_2d08e4870f9a",
+      "qa_7273899c188a",
+      "qa_b1fa9cc2d015",
+      "qa_6b13f54bde5c",
+      "qa_669658cc2a01"
+    ],
+    "answer": "[E1] [PROVIDER_ASSERTED] Service: land_development_tax | Topic: procedure [E1] [E2] [PROVIDER_ASSERTED] Service: land_development_tax | Topic: procedure [E2] [E3] [PROVIDER_ASSERTED] Service: land_development_tax | Topic: procedure [E3]",
+    "confidence": 0.29,
+    "grounded": true,
+    "abstained": false,
+    "citation_validation": {
+      "ok": true,
+      "cited_markers": [
+        "[E1]",
+        "[E2]",
+        "[E3]"
+      ],
+      "fabricated_markers": [],
+      "unused_evidence": [
+        "[E4]",
+        "[E5]"
+      ],
+      "has_any_citation": true
+    }
+  },
+  {
+    "query": "driving license er fee koto?",
+    "detected_language": "banglish",
+    "likely_services": [
+      "driving_license"
+    ],
+    "intent": "fees",
+    "num_candidates_retrieved": 15,
+    "num_usable_after_policy": 15,
+    "top_evidence": [
+      {
+        "chunk_id": "brta_fee_sheet_45e15a5096",
+        "source_title": "ড্রাইভিং দক্ষতা যাচাই পরীক্ষার পূর্বে/পরে ফি (Driving Licence Fee Notice), BRTA সদর কার্যালয়, লাইসেন্স শাখা",
+        "service_id": "driving_license",
+        "authority_level": 4,
+        "verification_status": "needs_review",
+        "trust_score": 56.0,
+        "policy_reasons": []
+      },
+      {
+        "chunk_id": "qa_0f2bf4884bfa",
+        "source_title": "BD_Driving_License_Process_Dataset__1_.xlsx",
+        "service_id": "driving_license",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      },
+      {
+        "chunk_id": "qa_d63a8e25f5bf",
+        "source_title": "BD_Driving_License_Process_Dataset__1_.xlsx",
+        "service_id": "driving_license",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      },
+      {
+        "chunk_id": "qa_5e65ffaa388c",
+        "source_title": "BD_Driving_License_Process_Dataset__1_.xlsx",
+        "service_id": "driving_license",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      },
+      {
+        "chunk_id": "qa_7c94eab1a52a",
+        "source_title": "BD_Driving_License_Process_Dataset__1_.xlsx",
+        "service_id": "driving_license",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      }
+    ],
+    "retrieved_ids": [
+      "brta_fee_sheet_45e15a5096",
+      "qa_0f2bf4884bfa",
+      "qa_d63a8e25f5bf",
+      "qa_5e65ffaa388c",
+      "qa_7c94eab1a52a"
+    ],
+    "answer": "[E1] [NEEDS_REVIEW] Service: driving_license | Topic: fees [E1] [E2] [PROVIDER_ASSERTED] Service: driving_license | Topic: procedure [E2] [E3] [PROVIDER_ASSERTED] Service: driving_license | Topic: faq [E3]\n\n⚠️ Note: this information could not be independently verified against an official government source (website/gazette/circular). Fees, dates, or rules may have changed since -- please confirm with the official website or office directly before relying on this.",
+    "confidence": 0.7,
+    "grounded": true,
+    "abstained": false,
+    "citation_validation": {
+      "ok": true,
+      "cited_markers": [
+        "[E1]",
+        "[E2]",
+        "[E3]"
+      ],
+      "fabricated_markers": [],
+      "unused_evidence": [
+        "[E4]",
+        "[E5]"
+      ],
+      "has_any_citation": true
+    }
+  },
+  {
+    "query": "How do I get a Bangladeshi visa to Germany?",
+    "detected_language": "en",
+    "likely_services": [],
+    "intent": "overview",
+    "num_candidates_retrieved": 15,
+    "num_usable_after_policy": 15,
+    "top_evidence": [
+      {
+        "chunk_id": "qa_de07ebebd568",
+        "source_title": "BD_ePassport_Process_Dataset__1_.xlsx",
+        "service_id": "epassport",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      },
+      {
+        "chunk_id": "qa_f579de91613e",
+        "source_title": "LSG_Registration_Manual.pdf (Citizen Panel)",
+        "service_id": "land_development_tax",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      },
+      {
+        "chunk_id": "qa_0f2bf4884bfa",
+        "source_title": "BD_Driving_License_Process_Dataset__1_.xlsx",
+        "service_id": "driving_license",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      },
+      {
+        "chunk_id": "qa_9c7d27e95e1f",
+        "source_title": "Q&A Ld tax.txt",
+        "service_id": "land_development_tax",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      },
+      {
+        "chunk_id": "qa_467ac677d1ed",
+        "source_title": "BD_Driving_License_Process_Dataset__1_.xlsx",
+        "service_id": "driving_license",
+        "authority_level": 6,
+        "verification_status": "provider_asserted",
+        "trust_score": 23.0,
+        "policy_reasons": [
+          "never independently verified (no last_verified date)"
+        ]
+      }
+    ],
+    "retrieved_ids": [
+      "qa_de07ebebd568",
+      "qa_f579de91613e",
+      "qa_0f2bf4884bfa",
+      "qa_9c7d27e95e1f",
+      "qa_467ac677d1ed"
+    ],
+    "answer": "I don't have reliable enough information to answer that confidently. Retrieved chunks have near-zero keyword/semantic overlap with the query -- this looks like an out-of-scope question, not a real match. I'd recommend checking directly with the relevant office.",
+    "confidence": 0.05,
+    "grounded": false,
+    "abstained": true,
+    "citation_validation": null
+  }
+]

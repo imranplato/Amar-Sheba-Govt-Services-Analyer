@@ -1,0 +1,406 @@
+{
+ "description": "Income Tax answers supplied by the project owner, English and Bangla, verbatim.",
+ "num_answers": 100,
+ "answers": {
+  "1": {
+   "en": "An income tax return is the prescribed form through which a taxpayer reports their annual income, expenses and assets to the income tax authority. For an individual, it contains a statement of all income, all assets and liabilities in and outside Bangladesh, and, where applicable, a statement of all living expenses. It must be filed in the form set by the National Board of Revenue (NBR).",
+   "bn": "আয়কর রিটার্ন হলো নির্ধারিত ফরম, যার মাধ্যমে একজন করদাতা তার বার্ষিক আয়, ব্যয় ও সম্পদের তথ্য আয়কর কর্তৃপক্ষের কাছে উপস্থাপন করেন। একজন স্বাভাবিক ব্যক্তির রিটার্নে সকল প্রকার আয়ের বিবরণী, বাংলাদেশে ও বাংলাদেশের বাইরে অবস্থিত সকল পরিসম্পদ ও দায়ের বিবরণী এবং ক্ষেত্রমত জীবনযাপন সংশ্লিষ্ট সকল ব্যয়ের বিবরণী থাকে। জাতীয় রাজস্ব বোর্ড (এনবিআর) নির্ধারিত ফরমে রিটার্ন দাখিল করতে হয়।"
+  },
+  "2": {
+   "en": "Two groups must file: (a) people whose income is taxable, i.e. above the tax-free threshold, and (b) people who are required to file mandatorily for other reasons, such as holding certain positions, taking certain services or applying for certain licences.",
+   "bn": "দুই ধরনের ব্যক্তিকে রিটার্ন দাখিল করতে হয়: (ক) যাদের করযোগ্য আয় আছে, অর্থাৎ আয় করমুক্ত সীমার বেশি; এবং (খ) যাদের অন্য কারণে বাধ্যতামূলকভাবে রিটার্ন দাখিল করতে হয়, যেমন নির্দিষ্ট পদে থাকা, নির্দিষ্ট সেবা গ্রহণ বা নির্দিষ্ট লাইসেন্সের আবেদন করা।"
+  },
+  "3": {
+   "en": "An individual must file if annual income exceeds 3,50,000 Taka. The limit is 4,00,000 Taka for women and taxpayers aged 65 or above; 4,75,000 Taka for third-gender taxpayers and persons with disabilities; and 5,00,000 Taka for gazetted war-wounded freedom fighters.",
+   "bn": "বার্ষিক আয় ৩,৫০,০০০ টাকার বেশি হলে রিটার্ন দাখিল করতে হবে। মহিলা ও ৬৫ বছর বা তদূর্ধ্ব বয়সের করদাতার জন্য এই সীমা ৪,০০,০০০ টাকা; তৃতীয় লিঙ্গের করদাতা ও প্রতিবন্ধী ব্যক্তির জন্য ৪,৭৫,০০০ টাকা; এবং গেজেটভুক্ত যুদ্ধাহত মুক্তিযোদ্ধার জন্য ৫,০০,০০০ টাকা।"
+  },
+  "4": {
+   "en": "Mandatory filers include: anyone whose income exceeds the tax-free limit; anyone assessed or with taxable income in any of the previous three years; company shareholder directors or shareholder employees; firms, partners and associations of persons; salaried employees in executive or management positions; public servants (government employees); non-residents with a permanent establishment in Bangladesh; and anyone with tax-exempt or reduced-rate income.",
+   "bn": "বাধ্যতামূলক রিটার্ন দাখিলকারীদের মধ্যে রয়েছেন: যাদের আয় করমুক্ত সীমা অতিক্রম করে; পূর্ববর্তী তিন বছরের যেকোনো বছরে যাদের কর নির্ধারণ হয়েছে বা আয় করযোগ্য ছিল; কোম্পানির শেয়ারহোল্ডার পরিচালক বা শেয়ারহোল্ডার কর্মচারী; ফার্ম, অংশীদার ও ব্যক্তিসংঘ; নির্বাহী বা ব্যবস্থাপনা পদে বেতনভোগী কর্মী; গণকর্মচারী (সরকারি কর্মচারী); বাংলাদেশে স্থায়ী স্থাপনা থাকা অনিবাসী; এবং যাদের কর অব্যাহতিপ্রাপ্ত বা হ্রাসকৃত হারে করযোগ্য আয় আছে।"
+  },
+  "5": {
+   "en": "Yes. Even without taxable income, a return is mandatory when taking a loan of more than 20 lakh Taka.",
+   "bn": "হ্যাঁ। করযোগ্য আয় না থাকলেও ২০ লক্ষ টাকার বেশি ঋণ গ্রহণের ক্ষেত্রে রিটার্ন দাখিল বাধ্যতামূলক।"
+  },
+  "6": {
+   "en": "Yes. A return is mandatory to open and maintain a term deposit of more than 10 lakh Taka, and to buy savings certificates (Sanchayapatra) of more than 10 lakh Taka.",
+   "bn": "হ্যাঁ। ১০ লক্ষ টাকার বেশি মেয়াদি আমানত খোলা ও বহাল রাখতে এবং ১০ লক্ষ টাকার বেশি সঞ্চয়পত্র কিনতে রিটার্ন দাখিল বাধ্যতামূলক।"
+  },
+  "7": {
+   "en": "Yes. A return is mandatory to register the sale, lease, transfer, baynanama (sale agreement) or power of attorney of land, buildings or apartments in City Corporation, Pourashava (municipality) and Cantonment Board areas.",
+   "bn": "হ্যাঁ। সিটি কর্পোরেশন, পৌরসভা ও ক্যান্টনমেন্ট বোর্ড এলাকায় জমি, বিল্ডিং বা অ্যাপার্টমেন্ট বিক্রয়, লিজ, হস্তান্তর, বায়নানামা বা আমমোক্তারনামা নিবন্ধন করতে রিটার্ন দাখিল বাধ্যতামূলক।"
+  },
+  "8": {
+   "en": "Yes. A return is mandatory to admit a child or ward to an English-medium school located in a City Corporation, district headquarters or Pourashava.",
+   "bn": "হ্যাঁ। সিটি কর্পোরেশন, জেলা সদর বা পৌরসভায় অবস্থিত ইংরেজি মাধ্যম স্কুলে শিশু বা পোষ্য ভর্তি করাতে রিটার্ন দাখিল বাধ্যতামূলক।"
+  },
+  "9": {
+   "en": "Examples include: renewing a trade licence in City Corporation or Pourashava areas; getting or renewing import/export registration certificates; drug, fire, environment clearance, BSTI, bonded warehouse, customs agent and freight forwarding licences; a firearms licence; commercial/industrial gas connections and residential gas connections in City Corporation areas; and electricity connections in City Corporation or Cantonment Board areas.",
+   "bn": "উদাহরণ: সিটি কর্পোরেশন বা পৌরসভা এলাকায় ট্রেড লাইসেন্স নবায়ন; আমদানি/রপ্তানি নিবন্ধন সনদ প্রাপ্তি ও নবায়ন; ড্রাগ, ফায়ার, পরিবেশ ছাড়পত্র, বিএসটিআই, বন্ডেড ওয়্যারহাউস, কাস্টমস এজেন্ট ও ফ্রেইট ফরওয়ার্ডিং লাইসেন্স; আগ্নেয়াস্ত্রের লাইসেন্স; বাণিজ্যিক ও শিল্প গ্যাস সংযোগ এবং সিটি কর্পোরেশন এলাকায় আবাসিক গ্যাস সংযোগ; এবং সিটি কর্পোরেশন বা ক্যান্টনমেন্ট বোর্ড এলাকায় বিদ্যুৎ সংযোগ।"
+  },
+  "10": {
+   "en": "Return forms are available free of charge all year round at every income tax office, and can be downloaded from the NBR website (nbr.gov.bd). A photocopy of the return form is acceptable.",
+   "bn": "সকল আয়কর অফিসে সারা বছর বিনামূল্যে রিটার্ন ফরম পাওয়া যায়। এছাড়া জাতীয় রাজস্ব বোর্ডের ওয়েবসাইট (nbr.gov.bd) থেকে ডাউনলোড করা যায়। রিটার্নের ফটোকপিও গ্রহণযোগ্য।"
+  },
+  "11": {
+   "en": "For individuals and Hindu undivided families, the deadline is the 30th day of November following the end of the income year. For tax year 2025-2026, that is 30 November 2025.",
+   "bn": "স্বাভাবিক ব্যক্তি ও হিন্দু অবিভক্ত পরিবারের ক্ষেত্রে আয়বর্ষ সমাপ্তির পরবর্তী নভেম্বর মাসের ৩০তম দিন। ২০২৫-২০২৬ করবর্ষের জন্য এটি ৩০ নভেম্বর ২০২৫।"
+  },
+  "12": {
+   "en": "For an individual who has never filed a return before, the deadline is 30 June following the end of the income year.",
+   "bn": "যে স্বাভাবিক ব্যক্তি আগে কখনো রিটার্ন দাখিল করেননি, তার ক্ষেত্রে আয়বর্ষ শেষ হওয়ার পরবর্তী ৩০ জুন তারিখ।"
+  },
+  "13": {
+   "en": "For an individual staying abroad on leave for higher education, on deputation or lien for a job, or with a valid visa and permit to earn money, the deadline is the 90th day from the date of returning to Bangladesh.",
+   "bn": "উচ্চশিক্ষার জন্য ছুটিতে, চাকরির জন্য প্রেষণে বা লিয়েনে, অথবা অর্থ উপার্জনের উদ্দেশ্যে বৈধ ভিসা ও পারমিট নিয়ে বিদেশে অবস্থানরত ব্যক্তির ক্ষেত্রে বাংলাদেশে প্রত্যাবর্তনের দিন থেকে ৯০তম দিন।"
+  },
+  "14": {
+   "en": "Yes. If an individual applies in writing before the deadline, the Tax Commissioner may extend the deadline by up to 90 days for unavoidable reasons. Also, if the deadline falls on a public holiday, the next working day becomes the deadline.",
+   "bn": "হ্যাঁ। নির্দিষ্ট তারিখের আগে লিখিত আবেদন করলে অনিবার্য কারণ বিবেচনায় কর কমিশনার নির্দিষ্ট তারিখ থেকে সর্বোচ্চ ৯০ দিন পর্যন্ত সময় বাড়াতে পারেন। এছাড়া নির্দিষ্ট তারিখ সরকারি ছুটির দিন হলে তার পরবর্তী কর্মদিবসই শেষ তারিখ হবে।"
+  },
+  "15": {
+   "en": "Yes. A return can be filed after the deadline, but tax must then be paid under section 174 of the Income Tax Act, which adds extra tax, and investment rebate and many exemptions are lost.",
+   "bn": "হ্যাঁ। নির্দিষ্ট তারিখের পরেও রিটার্ন দাখিল করা যায়, তবে তখন আয়কর আইনের ধারা ১৭৪ অনুযায়ী কর পরিশোধ করতে হয়, যাতে অতিরিক্ত কর যোগ হয় এবং বিনিয়োগজনিত কর রেয়াত ও অনেক কর অব্যাহতির সুবিধা পাওয়া যায় না।"
+  },
+  "16": {
+   "en": "File according to the jurisdiction or circle shown on your TIN certificate. If you are abroad, you can file at a Bangladesh embassy. You can also file online at https://etaxnbr.gov.bd.",
+   "bn": "টিআইএন সনদে উল্লিখিত অধিক্ষেত্র বা সার্কেল অনুযায়ী রিটার্ন দাখিল করতে হবে। বিদেশে থাকলে বিদেশে অবস্থিত বাংলাদেশ দূতাবাসেও দাখিল করা যায়। এছাড়া https://etaxnbr.gov.bd ওয়েবসাইটে অনলাইনেও দাখিল করা যায়।"
+  },
+  "17": {
+   "en": "You may face: a penalty under section 266; reduced tax exemptions under section 174; additional tax at 2% per month; disconnection of utility services; and complications in receiving salary and allowances.",
+   "bn": "এর ফলে হতে পারে: ধারা ২৬৬ অনুযায়ী জরিমানা; ধারা ১৭৪ অনুযায়ী কর অব্যাহতির ক্ষেত্র সংকোচন; মাসিক ২% হারে অতিরিক্ত কর পরিশোধ; ইউটিলিটি সার্ভিসের সংযোগ বিচ্ছিন্ন হওয়া; এবং বেতন-ভাতাদি প্রাপ্তিতে জটিলতা।"
+  },
+  "18": {
+   "en": "There are two methods: universal self-assessment and the normal method. Any return filed between 1 July and 30 June of the tax year must be filed under self-assessment. After 30 June, i.e. from the next 1 July, the return must be filed under the normal method, and self-assessment is no longer available.",
+   "bn": "দুটি পদ্ধতি: সার্বজনীন স্বনির্ধারণী পদ্ধতি ও সাধারণ পদ্ধতি। সংশ্লিষ্ট করবর্ষের ১ জুলাই থেকে ৩০ জুনের মধ্যে যখনই রিটার্ন দাখিল করা হোক না কেন, স্বনির্ধারণী পদ্ধতিতে দাখিল করতে হবে। ৩০ জুনের পর অর্থাৎ পরবর্তী ১ জুলাই থেকে সাধারণ পদ্ধতিতে রিটার্ন দাখিল করতে হবে; তখন স্বনির্ধারণী পদ্ধতির সুযোগ থাকে না।"
+  },
+  "19": {
+   "en": "First 3,50,000 Taka: 0%; next 1,00,000: 5%; next 4,00,000: 10%; next 5,00,000: 15%; next 5,00,000: 20%; next 20,00,000: 25%; remaining income: 30%.",
+   "bn": "প্রথম ৩,৫০,০০০ টাকা পর্যন্ত: শূন্য; পরবর্তী ১,০০,০০০ টাকা: ৫%; পরবর্তী ৪,০০,০০০ টাকা: ১০%; পরবর্তী ৫,০০,০০০ টাকা: ১৫%; পরবর্তী ৫,০০,০০০ টাকা: ২০%; পরবর্তী ২০,০০,০০০ টাকা: ২৫%; অবশিষ্ট আয়ের উপর: ৩০%।"
+  },
+  "20": {
+   "en": "For female taxpayers and taxpayers aged 65 or above, the tax-free income limit is 4,00,000 Taka.",
+   "bn": "মহিলা করদাতা এবং ৬৫ বছর বা তদূর্ধ্ব বয়সের করদাতার করমুক্ত আয়ের সীমা ৪,০০,০০০ টাকা।"
+  },
+  "21": {
+   "en": "For third-gender taxpayers and persons with disabilities, the tax-free income limit is 4,75,000 Taka.",
+   "bn": "তৃতীয় লিঙ্গের করদাতা এবং প্রতিবন্ধী স্বাভাবিক ব্যক্তি করদাতার করমুক্ত আয়ের সীমা ৪,৭৫,০০০ টাকা।"
+  },
+  "22": {
+   "en": "For gazetted war-wounded freedom fighters, the tax-free income limit is 5,00,000 Taka.",
+   "bn": "গেজেটভুক্ত যুদ্ধাহত মুক্তিযোদ্ধা করদাতার করমুক্ত আয়ের সীমা ৫,০০,০০০ টাকা।"
+  },
+  "23": {
+   "en": "Yes. A parent or legal guardian of a person with a disability gets an extra 50,000 Taka on the tax-free limit for each such child or dependant. If both parents are taxpayers, only one of them can take this benefit.",
+   "bn": "হ্যাঁ। প্রতিবন্ধী ব্যক্তির পিতামাতা বা আইনানুগ অভিভাবকের প্রত্যেক প্রতিবন্ধী সন্তান বা পোষ্যের জন্য করমুক্ত আয়ের সীমা ৫০,০০০ টাকা বেশি হবে। পিতা ও মাতা উভয়েই করদাতা হলে যেকোনো একজন এই সুবিধা পাবেন।"
+  },
+  "24": {
+   "en": "10,65,000 Taka: 0 on the first 3,50,000; 5,000 on the next 1,00,000; 40,000 on the next 4,00,000; 75,000 on the next 5,00,000; 1,00,000 on the next 5,00,000; 5,00,000 on the next 20,00,000; and 3,45,000 on the remaining 11,50,000 at 30%.",
+   "bn": "১০,৬৫,০০০ টাকা: প্রথম ৩,৫০,০০০ টাকায় শূন্য; পরবর্তী ১,০০,০০০ টাকায় ৫,০০০; পরবর্তী ৪,০০,০০০ টাকায় ৪০,০০০; পরবর্তী ৫,০০,০০০ টাকায় ৭৫,০০০; পরবর্তী ৫,০০,০০০ টাকায় ১,০০,০০০; পরবর্তী ২০,০০,০০০ টাকায় ৫,০০,০০০; এবং অবশিষ্ট ১১,৫০,০০০ টাকায় ৩০% হারে ৩,৪৫,০০০।"
+  },
+  "25": {
+   "en": "10,50,000 Taka, because the first 4,00,000 Taka is tax-free. The remaining slabs are the same, and the last 11,00,000 Taka is taxed at 30% (3,30,000 Taka).",
+   "bn": "১০,৫০,০০০ টাকা, কারণ প্রথম ৪,০০,০০০ টাকা করমুক্ত। বাকি ধাপগুলো একই, এবং শেষ ১১,০০,০০০ টাকায় ৩০% হারে ৩,৩০,০০০ টাকা কর হয়।"
+  },
+  "26": {
+   "en": "First determine total income by adding income from all heads. Then apply the tax slabs to find the gross tax. Subtract the investment tax rebate from the gross tax to get the net tax payable. The payable tax is the higher of this net tax and the minimum tax. Then add any surcharge, environmental surcharge and penalties.",
+   "bn": "প্রথমে সব খাতের আয় যোগ করে মোট আয় নির্ধারণ করতে হয়। এরপর করহারের ধাপ প্রয়োগ করে মোট করদায় বের করতে হয়। মোট করদায় থেকে বিনিয়োগজনিত কর রেয়াত বাদ দিয়ে নিট প্রদেয় কর নির্ধারণ করতে হয়। এই নিট কর ও ন্যূনতম করের মধ্যে যেটি বেশি, সেটি প্রদেয় কর। এরপর প্রযোজ্য সারচার্জ, পরিবেশ সারচার্জ ও জরিমানা যোগ করতে হয়।"
+  },
+  "27": {
+   "en": "Two returns: IT-GHA (2023), a one-page return, and IT-11GA (2023). Taxpayers may also file using the older forms under the Income Tax Rules 1984 with necessary amendments, such as IT-11GA or IT-11GA 2016.",
+   "bn": "দুটি রিটার্ন: আইটি-ঘ (২০২৩), যা এক পাতার রিটার্ন, এবং আইটি-১১গ (২০২৩)। এছাড়া আয়কর বিধিমালা ১৯৮৪-এর অধীন প্রচলিত রিটার্নে (যেমন আইটি-১১গ বা আইটি-১১গ ২০১৬) প্রয়োজনীয় সংশোধনী এনে রিটার্ন দাখিল করা যায়।"
+  },
+  "28": {
+   "en": "A taxpayer who meets all of these conditions: taxable income not over 5,00,000 Taka; total assets not over 50,00,000 Taka; does not own a motor vehicle; does not own a house or apartment in a City Corporation area; owns no assets outside Bangladesh; and is not a shareholder director of any company.",
+   "bn": "যে করদাতা নিচের সকল শর্ত পূরণ করেন: করযোগ্য আয় ৫,০০,০০০ টাকার বেশি নয়; মোট পরিসম্পদ ৫০,০০,০০০ টাকার বেশি নয়; কোনো মোটরযানের মালিক নন; সিটি কর্পোরেশন এলাকায় কোনো গৃহ-সম্পত্তি বা অ্যাপার্টমেন্টের মালিক নন; বাংলাদেশের বাইরে কোনো পরিসম্পদের মালিক নন; এবং কোনো কোম্পানির শেয়ারহোল্ডার পরিচালক নন।"
+  },
+  "29": {
+   "en": "Only: source of income, total assets, total income, tax on income, tax rebate, tax payable, tax deducted at source, tax paid with the return, and living expenses.",
+   "bn": "শুধু: আয়ের উৎস, মোট পরিসম্পদ, মোট আয়, আরোপযোগ্য কর, কর রেয়াত, প্রদেয় কর, উৎসে পরিশোধিত কর, রিটার্নের সাথে পরিশোধিত কর এবং জীবনযাপন সংশ্লিষ্ট ব্যয়।"
+  },
+  "30": {
+   "en": "IT-11GA (2023) is for individual taxpayers only. When it is filed, the tax assessment is considered automatically completed. It shows income by head and total income, the tax and refund calculation, all living expenses, and full details of all assets in and outside Bangladesh.",
+   "bn": "আইটি-১১গ (২০২৩) শুধুমাত্র স্বাভাবিক ব্যক্তি করদাতাদের জন্য। এটি দাখিল করলে কর নির্ধারণ স্বয়ংক্রিয়ভাবে সম্পন্ন হয়েছে বলে গণ্য হয়। এতে খাতভিত্তিক আয় ও মোট আয়, আয়কর ও প্রত্যর্পণ নির্ধারণ, জীবনযাপন সংক্রান্ত সকল ব্যয় এবং বাংলাদেশে ও বাংলাদেশের বাইরে অবস্থিত সকল পরিসম্পদের বিস্তারিত বিবরণ থাকে।"
+  },
+  "31": {
+   "en": "It is a part of the IT-11GA return where the taxpayer lists annual living expenses by head: personal and family maintenance, housing, personal transport, utilities (electricity, gas, water, phone, mobile, internet), education, travel and holidays at own cost, festivals and special expenses, tax deducted at source and tax paid in the previous year, and interest paid on personal loans. If another family member bears part of an expense, it can be noted in the remarks column.",
+   "bn": "এটি আইটি-১১গ রিটার্নের একটি অংশ, যেখানে করদাতা খাতভিত্তিক বার্ষিক ব্যয় উল্লেখ করেন: ব্যক্তিগত ও পরিবারের ভরণপোষণ, আবাসন, ব্যক্তিগত যানবাহন, ইউটিলিটি (বিদ্যুৎ, গ্যাস, পানি, টেলিফোন, মোবাইল, ইন্টারনেট), শিক্ষা, নিজ খরচে দেশ-বিদেশ ভ্রমণ ও অবকাশ, উৎসব ও বিশেষ ব্যয়, উৎসে কর্তিত কর ও বিগত বছরে প্রদত্ত কর, এবং ব্যক্তিগত ঋণের সুদ পরিশোধ। ব্যয়ের কোনো অংশ পরিবারের অন্য কেউ বহন করলে মন্তব্যের কলামে তা উল্লেখ করা যায়।"
+  },
+  "32": {
+   "en": "It is mandatory if: (a) the taxpayer is a public servant; (b) total assets in and outside Bangladesh exceed 50,00,000 Taka; or (c) total assets are below 50,00,000 Taka but during the income year the taxpayer owned a motor vehicle, invested in a house or apartment in a City Corporation area, owned assets abroad, or was a shareholder director of a company.",
+   "bn": "যাদের জন্য বাধ্যতামূলক: (ক) করদাতা গণকর্মচারী হলে; (খ) দেশে ও বিদেশে অবস্থিত মোট পরিসম্পদের মূল্য ৫০,০০,০০০ টাকার বেশি হলে; অথবা (গ) মোট পরিসম্পদ ৫০,০০,০০০ টাকার কম হলেও আয়বর্ষের কোনো সময় মোটরযানের মালিক থাকলে, সিটি কর্পোরেশন এলাকায় গৃহ-সম্পত্তি বা অ্যাপার্টমেন্টে বিনিয়োগ করলে, বিদেশে কোনো পরিসম্পদের মালিক হলে, অথবা কোনো কোম্পানির শেয়ারহোল্ডার পরিচালক হলে।"
+  },
+  "33": {
+   "en": "Your salary statement; a bank statement or bank certificate if you have a bank account or bank interest income; and proof supporting any investment rebate claim, such as proof of life insurance premium payment.",
+   "bn": "বেতন বিবরণী; ব্যাংক হিসাব বা ব্যাংক সুদ আয় থাকলে ব্যাংক বিবরণী বা ব্যাংক সার্টিফিকেট; এবং বিনিয়োগ রেয়াত দাবি করলে তার সমর্থনে প্রমাণ, যেমন জীবন বীমার প্রিমিয়াম পরিশোধের প্রমাণ।"
+  },
+  "34": {
+   "en": "Rental agreement or copies of rent receipts, monthly rent details and the bank statement where the rent was deposited; receipts for municipal tax, City Corporation tax and land revenue; bank statement and certificate for interest on a house loan; insurance premium receipts if the property is insured; electricity bills if claiming vacancy allowance; and documents supporting other rental receipts and expenses.",
+   "bn": "ভাড়ার চুক্তিনামা বা ভাড়ার রশিদের কপি, মাসভিত্তিক ভাড়া প্রাপ্তির বিবরণ ও ভাড়া জমার ব্যাংক বিবরণী; পৌর কর, সিটি কর্পোরেশন কর ও ভূমি রাজস্বের রশিদ; গৃহঋণের সুদের জন্য ব্যাংক বিবরণী ও সার্টিফিকেট; গৃহ-সম্পত্তি বীমাকৃত হলে প্রিমিয়ামের রশিদ; শূন্যতা ভাতা দাবি করলে বিদ্যুৎ বিলের কপি; এবং অন্যান্য ভাড়ার প্রাপ্তি ও ব্যয়ের সমর্থনে দলিল।"
+  },
+  "35": {
+   "en": "There are seven heads: (a) income from employment, (b) income from rent, (c) income from agriculture, (d) income from business, (e) capital gains, (f) income from financial assets, and (g) income from other sources.",
+   "bn": "সাতটি খাত: (ক) চাকরি হইতে আয়, (খ) ভাড়া হইতে আয়, (গ) কৃষি হইতে আয়, (ঘ) ব্যবসা হইতে আয়, (ঙ) মূলধনি আয়, (চ) আর্থিক পরিসম্পদ হইতে আয় এবং (ছ) অন্যান্য উৎস হইতে আয়।"
+  },
+  "36": {
+   "en": "It includes bank interest or profit, dividends, interest on savings certificates (Sanchayapatra) and income from securities.",
+   "bn": "এর মধ্যে আছে ব্যাংক সুদ বা মুনাফা, লভ্যাংশ, সঞ্চয়পত্রের মুনাফা এবং সিকিউরিটিজ থেকে আয়।"
+  },
+  "37": {
+   "en": "If your spouse or minor child has income but no separate tax file, their income is included in your return under section 31(1), provided they depend on you, you have reasonable control over that income, or you choose to combine it. This does not apply if they are assessed separately.",
+   "bn": "স্বামী/স্ত্রী বা অপ্রাপ্তবয়স্ক সন্তানের আয় থাকলে কিন্তু তাদের পৃথক আয়কর নথি না থাকলে, ধারা ৩১(১) অনুযায়ী তাদের আয় আপনার রিটার্নে অন্তর্ভুক্ত হবে, যদি তারা আপনার উপর নির্ভরশীল হন, ওই আয়ের উপর আপনার যুক্তিসঙ্গত নিয়ন্ত্রণ থাকে, অথবা আপনি একত্রীকরণে ইচ্ছুক হন। তাদের পৃথক কর নির্ধারণ হলে এই বিধান প্রযোজ্য হবে না।"
+  },
+  "38": {
+   "en": "Any monetary receipt, salary and benefits received or receivable from employment; income from an employee share scheme; untaxed arrear salary; and any amount or benefit received from a past or future employer. Salary includes wages, allowances, leave encashment, bonus, fees, commission, overtime, advance salary, gratuity, annuity, pension and perquisites.",
+   "bn": "চাকরি থেকে প্রাপ্ত বা প্রাপ্য যেকোনো আর্থিক প্রাপ্তি, বেতন ও সুযোগ-সুবিধা; কর্মচারী শেয়ার স্কিম থেকে অর্জিত আয়; কর অনারোপিত বকেয়া বেতন; এবং অতীত বা ভবিষ্যতের কোনো নিয়োগকর্তা থেকে প্রাপ্ত যেকোনো অঙ্ক বা সুবিধা। বেতনের মধ্যে আছে মজুরি, ভাতা, ছুটি নগদায়ন, বোনাস, ফি, কমিশন, ওভারটাইম, অগ্রিম বেতন, আনুতোষিক, অ্যানুইটি, পেনশন ও পারকুইজিট।"
+  },
+  "39": {
+   "en": "One-third of income from employment or 5 lakh Taka, whichever is lower, is excluded from total income.",
+   "bn": "চাকরি হইতে আয়ের এক-তৃতীয়াংশ অথবা ৫ লক্ষ টাকা, যেটি কম, তা মোট আয় থেকে বাদ যাবে।"
+  },
+  "40": {
+   "en": "These are not salary income: medical expenses an employer pays for an employee (not a shareholder director) for heart, kidney, eye, liver or brain operations, artificial organ transplants or cancer treatment; conveyance, travel and daily allowances received and spent wholly for official duties; and group insurance premiums the company pays on the employee's behalf. Any unspent part of the duty allowances is taxed as salary.",
+   "bn": "যা চাকরির আয় নয়: শেয়ারহোল্ডার পরিচালক নন এমন কর্মচারীর হৃদযন্ত্র, বৃক্ক, চক্ষু, যকৃত ও মস্তিষ্ক সংক্রান্ত অপারেশন, কৃত্রিম অঙ্গ প্রতিস্থাপন ও ক্যান্সার চিকিৎসার জন্য নিয়োগকর্তার দেওয়া অর্থ; শুধুমাত্র চাকরির দায়িত্ব পালনে প্রাপ্ত ও ব্যয়িত যাতায়াত, ভ্রমণ ও দৈনিক ভাতা; এবং কোম্পানি কর্তৃক কর্মচারীর পক্ষে পরিশোধিত গোষ্ঠী বীমার প্রিমিয়াম। দায়িত্ব পালনের ভাতার অব্যয়িত অংশ চাকরির আয় হিসেবে গণ্য হবে।"
+  },
+  "41": {
+   "en": "The monthly taxable value is: up to 1500 cc: 15,000 Taka; above 1500 cc up to 2000 cc: 20,000 Taka; above 2000 cc up to 2500 cc: 30,000 Taka; above 2500 cc: 50,000 Taka.",
+   "bn": "মাসিক করযোগ্য মূল্য: ১৫০০ সিসি পর্যন্ত: ১৫,০০০ টাকা; ১৫০০ সিসির বেশি কিন্তু ২০০০ সিসি পর্যন্ত: ২০,০০০ টাকা; ২০০০ সিসির বেশি কিন্তু ২৫০০ সিসি পর্যন্ত: ৩০,০০০ টাকা; ২৫০০ সিসির বেশি: ৫০,০০০ টাকা।"
+  },
+  "42": {
+   "en": "Under SRO No. 225-Law/Income Tax-07/2023 (13 July 2023), for employees under the government pay scale, the basic salary, festival allowance and bonus (by whatever name) paid by the government are treated as taxable income.",
+   "bn": "এস.আর.ও. নং ২২৫-আইন/আয়কর-০৭/২০২৩ (১৩ জুলাই ২০২৩) অনুযায়ী সরকারি বেতন আদেশভুক্ত কর্মচারীর সরকার প্রদত্ত মূল বেতন, উৎসব ভাতা ও বোনাস (যে নামেই অভিহিত হোক) করযোগ্য আয় হিসেবে বিবেচিত হবে।"
+  },
+  "43": {
+   "en": "Rental income = total rental value − allowable deductions. For a house, total rental value = annual value + any salami, premium or non-refundable amount received + any service, repair or maintenance charges paid by the tenant − vacancy allowance (allowed only if proven with electricity bills).",
+   "bn": "ভাড়া হইতে আয় = মোট ভাড়ামূল্য − অনুমোদনযোগ্য খরচ। গৃহসম্পত্তির ক্ষেত্রে মোট ভাড়ামূল্য = বার্ষিক মূল্য + প্রাপ্ত সেলামি, প্রিমিয়াম বা অফেরতযোগ্য অঙ্ক + ভাড়াটিয়া কর্তৃক পরিশোধিত সার্ভিস চার্জ, মেরামত ও রক্ষণাবেক্ষণ চার্জ − শূন্যতা ভাতা (কেবল বিদ্যুৎ বিল দিয়ে প্রমাণিত হলে অনুমোদনযোগ্য)।"
+  },
+  "44": {
+   "en": "Allowable deductions include: insurance premium against damage to the house; interest on a loan from a bank or finance company to buy, build, renovate or rebuild the house; non-capital taxes, fees or annual charges on the house; pre-letting interest spread equally over three years; and a fixed allowance for rent collection, utilities, repair and maintenance of 30% of rental value for commercial property and 25% for non-commercial property.",
+   "bn": "অনুমোদনযোগ্য খরচ: গৃহসম্পত্তির ক্ষতির বিপরীতে বীমার প্রিমিয়াম; গৃহ অর্জন, নির্মাণ, সংস্কার বা পুনর্নির্মাণে ব্যাংক বা ফাইন্যান্স কোম্পানির ঋণের সুদ; গৃহসম্পত্তির উপর মূলধনি প্রকৃতির নয় এমন কর, ফি বা বার্ষিক চার্জ; ভাড়াপূর্ব সময়ের সুদ তিন বছরে সমকিস্তিতে; এবং ভাড়া সংগ্রহ, ইউটিলিটি, মেরামত ও রক্ষণাবেক্ষণের জন্য নির্দিষ্ট হারে খরচ — বাণিজ্যিক সম্পত্তিতে ভাড়ামূল্যের ৩০% এবং অবাণিজ্যিক সম্পত্তিতে ২৫%।"
+  },
+  "45": {
+   "en": "Yes. If total monthly rent from one or more tenants exceeds 25,000 Taka, the owner must deposit the rent in a bank account. Otherwise, a penalty of 50% of the tax payable on the house property income or 5,000 Taka, whichever is higher, may be imposed.",
+   "bn": "হ্যাঁ। এক বা একাধিক ভাড়াটিয়ার কাছ থেকে মাসিক মোট ভাড়া ২৫,০০০ টাকার বেশি হলে বাড়ির মালিককে ভাড়া ব্যাংক হিসাবে জমা করতে হবে। অন্যথায় গৃহসম্পত্তি থেকে আয়ের উপর প্রদেয় করের ৫০% অথবা ৫,০০০ টাকা, যেটি বেশি, জরিমানা আরোপ হতে পারে।"
+  },
+  "46": {
+   "en": "Income from agricultural activities, including horticulture, livestock and bird rearing, natural use of land, poultry and fish farming, reptile farming, nurseries, cultivation on land or in water, egg and milk production, timber, grass and shrub production, fruit, flower and honey production, and seed production.",
+   "bn": "কৃষি সম্পর্কিত কার্যাবলি থেকে অর্জিত আয়, যার মধ্যে আছে উদ্যান পালন, পশু-পাখি পালন, ভূমির প্রাকৃতিক ব্যবহার, হাঁস-মুরগি ও মাছের খামার, সরীসৃপ জাতীয় প্রাণীর খামার, নার্সারি, ভূমিতে বা জলে চাষাবাদ, ডিম-দুধ উৎপাদন, কাঠ, তৃণ ও গুল্ম উৎপাদন, ফল, ফুল ও মধু উৎপাদন এবং বীজ উৎপাদন।"
+  },
+  "47": {
+   "en": "An individual's agricultural income up to 5 lakh Taka is tax-free, provided the person has no income other than agricultural income and income from financial assets.",
+   "bn": "কোনো ব্যক্তির কৃষি হইতে আয় ৫ লক্ষ টাকা পর্যন্ত করমুক্ত, যদি তার কৃষি আয় ও আর্থিক পরিসম্পদ থেকে আয় ছাড়া অন্য কোনো আয় না থাকে।"
+  },
+  "48": {
+   "en": "A tax rebate is a kind of tax relief: a legal reduction against a taxpayer's gross tax. It is only available if the taxpayer has a tax liability; with no tax liability, no rebate is given. If the rebate claimed is more than the tax, the minimum tax must still be paid.",
+   "bn": "কর রেয়াত এক ধরনের কর অব্যাহতি — করদাতার মোট করদায়ের বিপরীতে আইনানুযায়ী ছাড়। করদায় থাকলেই কেবল রেয়াত পাওয়া যায়; কোনো করদায় না থাকলে রেয়াত পাওয়া যাবে না। দাবিকৃত রেয়াত করদায়ের চেয়ে বেশি হলে ন্যূনতম কর পরিশোধ করতেই হবে।"
+  },
+  "49": {
+   "en": "Under section 78, the rebate is the lowest of: (a) 3% of total income (excluding tax-exempt income, reduced-rate income, share income from a firm or AOP, and final-tax income); (b) 15% of total eligible investment; or (c) 10 lakh Taka.",
+   "bn": "ধারা ৭৮ অনুযায়ী রেয়াত হবে নিচের তিনটির মধ্যে যেটি কম: (ক) মোট আয়ের ৩% (কর অব্যাহতিপ্রাপ্ত আয়, হ্রাসকৃত করহারের আয়, অংশীদারি ফার্ম বা ব্যক্তিসংঘ থেকে প্রাপ্ত শেয়ার আয় এবং চূড়ান্ত করদায়ের আয় বাদ দিয়ে); (খ) মোট অনুমোদনযোগ্য বিনিয়োগের ১৫%; অথবা (গ) ১০ লক্ষ টাকা।"
+  },
+  "50": {
+   "en": "Eligible investments include: life insurance premium or deferred annuity; contributions to provident funds (under the Provident Fund Act 1925 and recognised funds); approved superannuation fund contributions; up to 5 lakh Taka in government securities; up to 5 lakh Taka in unit certificates, mutual funds or ETFs; deposit pension or monthly savings schemes up to 1,20,000 Taka a year; any amount in the Universal Pension Scheme; new investment in listed securities; and contributions to welfare or group insurance funds.",
+   "bn": "রেয়াতযোগ্য বিনিয়োগ: জীবন বীমার প্রিমিয়াম বা ডেফার্ড অ্যানুইটি; ভবিষ্য তহবিলে চাঁদা (ভবিষ্য তহবিল আইন ১৯২৫ প্রযোজ্য ও স্বীকৃত তহবিল); অনুমোদিত বার্ধক্য তহবিলে চাঁদা; সরকারি সিকিউরিটিজে সর্বোচ্চ ৫ লক্ষ টাকা; ইউনিট সার্টিফিকেট, মিউচুয়াল ফান্ড বা ইটিএফ-এ সর্বোচ্চ ৫ লক্ষ টাকা; ডিপোজিট পেনশন বা মাসিক সঞ্চয় স্কিমে বছরে সর্বোচ্চ ১,২০,০০০ টাকা; সর্বজনীন পেনশন স্কিমে যেকোনো পরিমাণ চাঁদা; তালিকাভুক্ত সিকিউরিটিজে নতুন বিনিয়োগ; এবং কল্যাণ তহবিল বা গোষ্ঠী বীমা তহবিলে চাঁদা।"
+  },
+  "51": {
+   "en": "Contributions to a deposit pension or monthly savings scheme at a scheduled bank or financial institution qualify up to 1,20,000 Taka per year. Anything above that is not counted.",
+   "bn": "তফসিলি ব্যাংক বা আর্থিক প্রতিষ্ঠানের ডিপোজিট পেনশন বা মাসিক সঞ্চয় স্কিমে বছরে সর্বোচ্চ ১,২০,০০০ টাকা পর্যন্ত রেয়াতযোগ্য। এর বেশি অংশ বিবেচিত হবে না।"
+  },
+  "52": {
+   "en": "Yes. Eligible donations include: to approved charitable hospitals outside City Corporation areas; to Zakat funds; to organisations for the welfare of persons with disabilities; to the Liberation War Museum, icddr,b and CRP Savar; to government-approved public welfare or educational institutions; to listed foundations such as Bangladesh Thalassemia Foundation, SOS Children's Villages, Ahsania Mission and Gonoshasthaya Kendra; and to national institutions preserving the memory of the Liberation War.",
+   "bn": "হ্যাঁ। রেয়াতযোগ্য দানের মধ্যে আছে: সিটি কর্পোরেশনের বাইরে অনুমোদিত দাতব্য হাসপাতালে দান; যাকাত তহবিলে দান; প্রতিবন্ধীদের কল্যাণে প্রতিষ্ঠানে দান; মুক্তিযুদ্ধ জাদুঘর, আইসিডিডিআর,বি ও সিআরপি সাভারে দান; সরকার অনুমোদিত জনকল্যাণমূলক বা শিক্ষা প্রতিষ্ঠানে দান; বাংলাদেশ থ্যালাসেমিয়া ফাউন্ডেশন, এসওএস চিলড্রেনস ভিলেজ, আহ্ছানিয়া মিশন ও গণস্বাস্থ্য কেন্দ্রের মতো তালিকাভুক্ত প্রতিষ্ঠানে দান; এবং মুক্তিযুদ্ধের স্মৃতি রক্ষার্থে জাতীয় পর্যায়ের প্রতিষ্ঠানে অনুদান।"
+  },
+  "53": {
+   "en": "No. Buying a laptop is not an eligible investment for tax rebate. The guide's example excludes a 1,00,000 Taka laptop purchase from the eligible investment amount.",
+   "bn": "না। ল্যাপটপ ক্রয় কর রেয়াতের জন্য অনুমোদনযোগ্য বিনিয়োগ নয়। নির্দেশিকার উদাহরণে ১,০০,০০০ টাকার ল্যাপটপ ক্রয় অনুমোদনযোগ্য বিনিয়োগ থেকে বাদ দেওয়া হয়েছে।"
+  },
+  "54": {
+   "en": "The rebate is the lowest of: 3% of 17,00,000 = 51,000; 15% of 4,30,000 = 64,500; or 10,00,000. So the rebate is 51,000 Taka. With gross tax of 1,90,000 Taka, the net tax payable is 1,39,000 Taka.",
+   "bn": "রেয়াত হবে এগুলোর মধ্যে সবচেয়ে কম: ১৭,০০,০০০ টাকার ৩% = ৫১,০০০; ৪,৩০,০০০ টাকার ১৫% = ৬৪,৫০০; অথবা ১০,০০,০০০। তাই রেয়াত ৫১,০০০ টাকা। মোট করদায় ১,৯০,০০০ টাকা হলে নিট প্রদেয় কর ১,৩৯,০০০ টাকা।"
+  },
+  "55": {
+   "en": "Yes. A taxpayer who has filed returns before but fails to file the 2025-2026 return by 30 November 2025 loses the investment tax rebate. Tax is then calculated on total income without deducting any rebate.",
+   "bn": "হ্যাঁ। যে করদাতা আগে রিটার্ন দাখিল করেছেন, তিনি ৩০ নভেম্বর ২০২৫-এর মধ্যে ২০২৫-২০২৬ করবর্ষের রিটার্ন দাখিল করতে ব্যর্থ হলে বিনিয়োগজনিত কর রেয়াত পাবেন না। তখন কোনো রেয়াত বাদ না দিয়ে মোট আয়ের উপর কর পরিগণনা করতে হবে।"
+  },
+  "56": {
+   "en": "For taxpayers with income above the tax-free limit: 5,000 Taka in Dhaka North, Dhaka South and Chattogram City Corporation areas; 4,000 Taka in other City Corporation areas; and 3,000 Taka in areas outside City Corporations.",
+   "bn": "করমুক্ত সীমার বেশি আয় থাকা করদাতাদের জন্য: ঢাকা উত্তর, ঢাকা দক্ষিণ ও চট্টগ্রাম সিটি কর্পোরেশন এলাকায় ৫,০০০ টাকা; অন্যান্য সিটি কর্পোরেশন এলাকায় ৪,০০০ টাকা; এবং সিটি কর্পোরেশনের বাইরের এলাকায় ৩,০০০ টাকা।"
+  },
+  "57": {
+   "en": "Yes. If your income is above the tax-free limit and your tax, before or after the investment rebate, is below the minimum tax, zero or negative, you must still pay the minimum tax for your area.",
+   "bn": "হ্যাঁ। আয় করমুক্ত সীমার বেশি হলে এবং রেয়াতের আগে বা পরে প্রদেয় কর ন্যূনতম করের চেয়ে কম, শূন্য বা ঋণাত্মক হলেও এলাকার জন্য প্রযোজ্য ন্যূনতম কর পরিশোধ করতে হবে।"
+  },
+  "58": {
+   "en": "It is based on where you live, not where you earn. If you lived in more than one place in the year, the place where you stayed longest applies. For business income, the main place of business applies. For a salaried person who worked in several places, the place where they worked longest applies. For a non-resident, the address used in Bangladesh applies.",
+   "bn": "আয় যেখানেই অর্জিত হোক, আপনি যেখানে অবস্থান করেন তার ভিত্তিতে নির্ধারিত হয়। একই বছরে একাধিক স্থানে থাকলে যেখানে সবচেয়ে বেশি সময় থেকেছেন সেটি প্রযোজ্য। ব্যবসা আয়ের ক্ষেত্রে ব্যবসার মুখ্য স্থান প্রযোজ্য। চাকরিজীবী একাধিক স্থানে কর্মরত থাকলে যেখানে বেশি সময় কর্মরত ছিলেন সেটি প্রযোজ্য। অনিবাসীর ক্ষেত্রে বাংলাদেশে ব্যবহৃত ঠিকানা প্রযোজ্য।"
+  },
+  "59": {
+   "en": "Select Dhaka North City Corporation, because that is where you worked longer.",
+   "bn": "ঢাকা উত্তর সিটি কর্পোরেশন সিলেক্ট করবেন, কারণ সেখানে বেশি সময় কর্মরত ছিলেন।"
+  },
+  "60": {
+   "en": "Final tax applies to: tax deducted from savings certificate (Sanchayapatra) interest (section 105); compensation for property acquisition (section 111); cash export subsidy (section 112); and tax collected on property transfer (section 125).",
+   "bn": "চূড়ান্ত কর প্রযোজ্য: সঞ্চয়পত্রের মুনাফা থেকে কর্তিত কর (ধারা ১০৫); সম্পত্তি অধিগ্রহণের ক্ষতিপূরণ (ধারা ১১১); নগদ রপ্তানি ভর্তুকি (ধারা ১১২); এবং সম্পত্তি হস্তান্তর থেকে সংগৃহীত কর (ধারা ১২৫)।"
+  },
+  "61": {
+   "en": "The extra amount paid because minimum tax was higher can be adjusted in a later year when regular tax is higher than minimum tax. Any part not fully adjusted can be carried forward to following years.",
+   "bn": "ন্যূনতম কর বেশি হওয়ার কারণে যে অতিরিক্ত কর দেওয়া হয়েছে, তা পরবর্তী যে বছরে নিয়মিত কর ন্যূনতম করের চেয়ে বেশি হবে সে বছরে সমন্বয় করা যাবে। সম্পূর্ণ সমন্বয় না হলে অসমন্বিত অংশ পরবর্তী বছরগুলোতে জের টানা যাবে।"
+  },
+  "62": {
+   "en": "Surcharge is charged on tax payable (excluding environmental surcharge) based on net assets: up to 4 crore Taka: nil; above 4 crore up to 10 crore, or owning more than one car in own name, or house property totalling over 8,000 sq ft: 10%; above 10 crore up to 20 crore: 20%; above 20 crore up to 50 crore: 30%; above 50 crore: 35%.",
+   "bn": "নিট পরিসম্পদের ভিত্তিতে প্রদেয় করের উপর (পরিবেশ সারচার্জ ছাড়া) সারচার্জ: ৪ কোটি টাকা পর্যন্ত: শূন্য; ৪ কোটির বেশি কিন্তু ১০ কোটি পর্যন্ত, অথবা নিজ নামে একাধিক মোটর গাড়ি, অথবা মোট ৮,০০০ বর্গফুটের বেশি গৃহ-সম্পত্তি: ১০%; ১০ কোটির বেশি কিন্তু ২০ কোটি পর্যন্ত: ২০%; ২০ কোটির বেশি কিন্তু ৫০ কোটি পর্যন্ত: ৩০%; ৫০ কোটির বেশি: ৩৫%।"
+  },
+  "63": {
+   "en": "Yes. Owning more than one motor car in your own name triggers a 10% surcharge even if net assets are below 4 crore Taka. Example: net assets 1.3 crore, two cars, tax 30,000 Taka → surcharge 3,000 Taka.",
+   "bn": "হ্যাঁ। নিজ নামে একাধিক মোটর গাড়ি থাকলে নিট সম্পদ ৪ কোটি টাকার কম হলেও ১০% সারচার্জ প্রযোজ্য। উদাহরণ: নিট সম্পদ ১.৩ কোটি, দুটি গাড়ি, কর ৩০,০০০ টাকা → সারচার্জ ৩,০০০ টাকা।"
+  },
+  "64": {
+   "en": "No. Surcharge does not apply in this case. Motorcycles are not counted as 'motor cars' for surcharge, so you own only one car.",
+   "bn": "না, এক্ষেত্রে সারচার্জ প্রযোজ্য নয়। সারচার্জের ক্ষেত্রে মোটরসাইকেল ‘মোটর গাড়ি’ হিসেবে গণ্য হয় না, তাই আপনার গাড়ি একটিই।"
+  },
+  "65": {
+   "en": "Per vehicle: up to 1500 cc (75 kW): 25,000 Taka; above 1500 up to 2000 cc: 50,000; above 2000 up to 2500 cc: 75,000; above 2500 up to 3000 cc: 1,25,000; above 3000 up to 3500 cc: 1,50,000; above 3500 cc: 2,00,000; microbus: 30,000. For every vehicle beyond the first, the rate is 50% higher.",
+   "bn": "প্রতিটি গাড়ির জন্য: ১৫০০ সিসি (৭৫ কিলোওয়াট) পর্যন্ত: ২৫,০০০ টাকা; ১৫০০-এর বেশি ২০০০ সিসি পর্যন্ত: ৫০,০০০; ২০০০-এর বেশি ২৫০০ সিসি পর্যন্ত: ৭৫,০০০; ২৫০০-এর বেশি ৩০০০ সিসি পর্যন্ত: ১,২৫,০০০; ৩০০০-এর বেশি ৩৫০০ সিসি পর্যন্ত: ১,৫০,০০০; ৩৫০০ সিসির বেশি: ২,০০,০০০; মাইক্রোবাস: ৩০,০০০। প্রথমটির পর প্রতিটি অতিরিক্ত গাড়ির জন্য ৫০% বেশি হারে কর দিতে হবে।"
+  },
+  "66": {
+   "en": "An individual with more than one car pays environmental surcharge for each car except the one with the lowest rate: up to 1500 cc: 25,000 Taka; above 1500 up to 2000 cc: 50,000; above 2000 up to 2500 cc: 75,000; above 2500 up to 3000 cc: 1,50,000; above 3000 up to 3500 cc: 2,00,000; above 3500 cc: 3,50,000.",
+   "bn": "একাধিক গাড়ির মালিক ব্যক্তিকে সর্বনিম্ন হারের গাড়িটি বাদে প্রতিটি গাড়ির জন্য পরিবেশ সারচার্জ দিতে হয়: ১৫০০ সিসি পর্যন্ত: ২৫,০০০ টাকা; ১৫০০-এর বেশি ২০০০ সিসি পর্যন্ত: ৫০,০০০; ২০০০-এর বেশি ২৫০০ সিসি পর্যন্ত: ৭৫,০০০; ২৫০০-এর বেশি ৩০০০ সিসি পর্যন্ত: ১,৫০,০০০; ৩০০০-এর বেশি ৩৫০০ সিসি পর্যন্ত: ২,০০,০০০; ৩৫০০ সিসির বেশি: ৩,৫০,০০০।"
+  },
+  "67": {
+   "en": "No. From 1 July 2025, environmental surcharge does not apply to electric cars for tax year 2026-2027.",
+   "bn": "না। ১ জুলাই ২০২৫ থেকে ২০২৬-২০২৭ করবর্ষের জন্য ইলেকট্রিক গাড়ির উপর পরিবেশ সারচার্জ প্রযোজ্য হবে না।"
+  },
+  "68": {
+   "en": "No. If the advance tax paid on a car is more than the tax payable at regular rates, no further tax is due, but the excess advance tax is not refundable.",
+   "bn": "না। গাড়ির জন্য পরিশোধিত অগ্রিম কর নিয়মিত হারে প্রদেয় করের চেয়ে বেশি হলে আর কোনো কর দিতে হয় না, তবে অতিরিক্ত অগ্রিম কর ফেরতযোগ্য নয়।"
+  },
+  "69": {
+   "en": "Under section 174: A = B + (B − C) × D × 0.02, where A is total tax payable; B is the tax that would have been payable without most exemptions and rebates; C is advance tax plus tax deducted at source; and D is the number of months after the deadline (maximum 24, with part of a month counted as a full month).",
+   "bn": "ধারা ১৭৪ অনুযায়ী: ক = খ + (খ − গ) × ঘ × ০.০২, যেখানে ক = মোট প্রদেয় কর; খ = অধিকাংশ কর অব্যাহতি ও রেয়াত ছাড়া যে কর হতো; গ = অগ্রিম কর ও উৎসে করের সমষ্টি; ঘ = নির্দিষ্ট তারিখ অতিক্রান্ত হওয়ার পর মাসের সংখ্যা (সর্বোচ্চ ২৪; মাসের ভগ্নাংশও পূর্ণ মাস হিসেবে গণ্য)।"
+  },
+  "70": {
+   "en": "These remain tax-free: government pension; gratuity from a government gratuity fund up to 2.5 crore Taka; contributions to and income from recognised provident, superannuation, pension and approved gratuity funds; income from provident funds under the Provident Fund Act 1925; voluntary retirement money under government-approved schemes; foreign income brought in through legal remittance channels; gifts from a spouse, parent or child shown in both returns; and exemptions in calculating salary income.",
+   "bn": "যা করমুক্ত থাকবে: সরকারি পেনশন; সরকারি আনুতোষিক তহবিল থেকে সর্বোচ্চ ২ কোটি ৫০ লক্ষ টাকা আনুতোষিক; স্বীকৃত ভবিষ্য তহবিল, বার্ধক্য তহবিল, পেনশন তহবিল ও অনুমোদিত আনুতোষিক তহবিলের চাঁদা ও আয়; ভবিষ্য তহবিল আইন ১৯২৫ প্রযোজ্য তহবিলের আয়; সরকার অনুমোদিত পরিকল্প অনুযায়ী স্বেচ্ছায় অবসরের অর্থ; বৈধ পথে আনা বিদেশে উপার্জিত আয়; উভয়ের রিটার্নে প্রদর্শিত স্বামী-স্ত্রী, মাতা-পিতা বা সন্তানের কাছ থেকে প্রাপ্ত দান; এবং চাকরির আয় পরিগণনায় কর অব্যাহতি।"
+  },
+  "71": {
+   "en": "If the tax a taxpayer paid in a tax year is more than the tax payable, they can claim the excess back from the government. This is called a tax refund. The Deputy Commissioner of Taxes finalises it after processing the return, and it is either paid back or, at the taxpayer's request, adjusted against next year's tax.",
+   "bn": "কোনো করবর্ষে করদাতার পরিশোধিত কর প্রদেয় করের চেয়ে বেশি হলে তিনি অতিরিক্ত কর রাষ্ট্রের কাছ থেকে ফেরত দাবি করতে পারেন। একে কর প্রত্যর্পণ বলে। উপ কর কমিশনার রিটার্ন প্রসেস করে তা চূড়ান্ত করেন, এবং তা করদাতাকে ফেরত দেওয়া হয় অথবা করদাতার চাহিদা অনুযায়ী পরবর্তী করবর্ষের করের সাথে সমন্বয় করা হয়।"
+  },
+  "72": {
+   "en": "Pay through the automated challan (A-Challan) or e-payment, using the code set for the tax zone you belong to. Tax deducted at source also counts where applicable. The balance tax shown in the return (after deducting tax at source and advance tax) must be paid by A-Challan, and a copy attached to the return.",
+   "bn": "অটোমেটেড চালান (এ-চালান) বা ই-পেমেন্টের মাধ্যমে কর পরিশোধ করতে হয়, আপনার কর অঞ্চলের জন্য নির্ধারিত কোড ব্যবহার করে। প্রযোজ্য ক্ষেত্রে উৎসে কর্তিত করও গণ্য হয়। রিটার্নে প্রদর্শিত অবশিষ্ট কর (উৎসে কর ও অগ্রিম কর বাদ দিয়ে) এ-চালানে পরিশোধ করে তার কপি রিটার্নের সাথে জমা দিতে হয়।"
+  },
+  "73": {
+   "en": "Show the tax deducted at source in your return and submit the certificate from the deducting or collecting authority with it. The deducting authority must give each taxpayer an e-payment challan or A-Challan along with a certificate.",
+   "bn": "উৎসে কর্তিত কর রিটার্নে প্রদর্শন করুন এবং কর কর্তনকারী বা সংগ্রহকারী কর্তৃপক্ষের সার্টিফিকেট রিটার্নের সাথে দাখিল করুন। কর কর্তনকারী কর্তৃপক্ষ প্রত্যেক করদাতাকে ই-পেমেন্ট চালান বা এ-চালানসহ প্রত্যয়নপত্র দেবেন।"
+  },
+  "74": {
+   "en": "Yes. After filing a self-assessed return, if you find that tax was not calculated or paid correctly, or some information was wrong (income shown, exemption or credit claimed, or any other reason), you can file a revised return with a written statement of the reasons.",
+   "bn": "হ্যাঁ। স্বনির্ধারণী রিটার্ন দাখিলের পর যদি দেখেন প্রদেয় কর সঠিকভাবে পরিগণিত বা পরিশোধিত হয়নি, অথবা কোনো তথ্য সঠিক ছিল না (প্রদর্শিত আয়, দাবিকৃত কর অব্যাহতি বা ক্রেডিট, বা অন্য কোনো কারণে), তাহলে লিখিত বিবৃতিতে কারণ উল্লেখ করে সংশোধিত রিটার্ন দাখিল করতে পারবেন।"
+  },
+  "75": {
+   "en": "A revised return cannot be filed: (a) after 180 days from the date of filing the original return; (b) after a revised return has already been filed once; or (c) after the original return has been selected for audit under section 182.",
+   "bn": "সংশোধিত রিটার্ন দাখিল করা যাবে না: (ক) মূল রিটার্ন দাখিলের তারিখ থেকে ১৮০ দিন পার হওয়ার পর; (খ) একবার সংশোধিত রিটার্ন দাখিলের পর; অথবা (গ) মূল রিটার্ন ধারা ১৮২-এর অধীনে অডিটের জন্য নির্বাচিত হওয়ার পর।"
+  },
+  "76": {
+   "en": "Tax-exempt or reduced-rate income shown for the first time in a revised return is treated as 'income from other sources' and taxed. This does not apply to government pension, gratuity up to 2.5 crore Taka, provident fund income, voluntary retirement money, legal foreign remittance, gifts from close relatives shown in both returns, or salary exemptions.",
+   "bn": "সংশোধিত রিটার্নে প্রথমবার প্রদর্শিত কর অব্যাহতিপ্রাপ্ত বা হ্রাসকৃত করহারের আয় ‘অন্যান্য উৎস হইতে আয়’ হিসেবে করযোগ্য হবে। তবে সরকারি পেনশন, সর্বোচ্চ ২ কোটি ৫০ লক্ষ টাকা আনুতোষিক, ভবিষ্য তহবিলের আয়, স্বেচ্ছায় অবসরের অর্থ, বৈধ ফরেন রেমিট্যান্স, উভয়ের রিটার্নে প্রদর্শিত নিকটাত্মীয়ের দান এবং চাকরির আয়ের অব্যাহতির ক্ষেত্রে এ বিধান প্রযোজ্য নয়।"
+  },
+  "77": {
+   "en": "No. Pension received from a government pension fund, including arrear pension, is tax-exempt.",
+   "bn": "না। সরকারি পেনশন তহবিল থেকে প্রাপ্ত পেনশন বা বকেয়া পেনশন করমুক্ত।"
+  },
+  "78": {
+   "en": "Gratuity received from a government gratuity fund, or from an approved gratuity fund, is tax-free up to 2 crore 50 lakh Taka.",
+   "bn": "সরকারি আনুতোষিক তহবিল বা অনুমোদিত আনুতোষিক তহবিল থেকে প্রাপ্ত সর্বোচ্চ ২ কোটি ৫০ লক্ষ টাকা পর্যন্ত আনুতোষিক করমুক্ত।"
+  },
+  "79": {
+   "en": "No. Income earned abroad by a Bangladeshi individual and brought into Bangladesh under the foreign remittance laws is tax-exempt.",
+   "bn": "না। বাংলাদেশি কোনো ব্যক্তি বিদেশে উপার্জিত আয় বৈদেশিক রেমিট্যান্স সম্পর্কিত বিদ্যমান আইন অনুসারে বাংলাদেশে আনলে তা করমুক্ত।"
+  },
+  "80": {
+   "en": "Yes, if the total investment in Pensioners' Savings Certificates at the end of the income year is not more than 5 lakh Taka.",
+   "bn": "হ্যাঁ, যদি আয়বর্ষের শেষে পেনশনার সঞ্চয়পত্রে মোট বিনিয়োগ ৫ লক্ষ টাকার বেশি না হয়।"
+  },
+  "81": {
+   "en": "Yes. Income from Wage Earners' Development Bonds, US Dollar Premium Bonds, US Dollar Investment Bonds, Euro Premium and Investment Bonds, and Pound Sterling Premium and Investment Bonds is tax-free.",
+   "bn": "হ্যাঁ। ওয়েজ আর্নার্স ডেভেলপমেন্ট বন্ড, ইউএস ডলার প্রিমিয়াম বন্ড, ইউএস ডলার ইনভেস্টমেন্ট বন্ড, ইউরো প্রিমিয়াম ও ইনভেস্টমেন্ট বন্ড এবং পাউন্ড স্টার্লিং প্রিমিয়াম ও ইনভেস্টমেন্ট বন্ড থেকে আয় করমুক্ত।"
+  },
+  "82": {
+   "en": "Yes. From 1 July 2024 to 30 June 2027, income of resident individuals and non-resident Bangladeshis from listed IT businesses is tax-free, provided all income is received entirely through bank transfer. These include IT freelancing, software development and customisation, SaaS, mobile app development, AI and blockchain solutions, cyber security, data analytics, web development, digital graphics design, digital animation, data entry, e-learning and e-publication, call centres and digital archiving.",
+   "bn": "হ্যাঁ। ১ জুলাই ২০২৪ থেকে ৩০ জুন ২০২৭ পর্যন্ত নিবাসী ব্যক্তি ও অনিবাসী বাংলাদেশির তালিকাভুক্ত আইটি ব্যবসার আয় করমুক্ত, যদি সকল আয় শতভাগ ব্যাংক ট্রান্সফারের মাধ্যমে আসে। এর মধ্যে আছে আইটি ফ্রিল্যান্সিং, সফটওয়্যার ডেভেলপমেন্ট ও কাস্টমাইজেশন, সফটওয়্যার অ্যাজ এ সার্ভিস, মোবাইল অ্যাপ ডেভেলপমেন্ট, এআই ও ব্লকচেইন সলিউশন, সাইবার সিকিউরিটি, ডেটা অ্যানালিটিক্স, ওয়েব ডেভেলপমেন্ট, ডিজিটাল গ্রাফিক্স ডিজাইন, ডিজিটাল অ্যানিমেশন, ডেটা এন্ট্রি, ই-লার্নিং ও ই-পাবলিকেশন, কল সেন্টার ও ডিজিটাল আর্কাইভিং।"
+  },
+  "83": {
+   "en": "Yes. Income from a small or medium manufacturing industry is tax-free if annual turnover is not more than 70 lakh Taka for a woman-owned industry, or 50 lakh Taka in other cases.",
+   "bn": "হ্যাঁ। পণ্য উৎপাদনে জড়িত ক্ষুদ্র বা মাঝারি শিল্পের আয় করমুক্ত, যদি বার্ষিক টার্নওভার নারী মালিকানাধীন শিল্পের ক্ষেত্রে ৭০ লক্ষ টাকা এবং অন্যান্য ক্ষেত্রে ৫০ লক্ষ টাকার বেশি না হয়।"
+  },
+  "84": {
+   "en": "Yes. Online filing is mandatory for all individual taxpayers in 2025-2026, except: senior taxpayers aged 65 or above; taxpayers with physical disabilities or special needs (with supporting documents); Bangladeshi taxpayers living abroad; legal representatives of deceased taxpayers; and foreign nationals working in Bangladesh. These people may still file online if they wish.",
+   "bn": "হ্যাঁ। ২০২৫-২০২৬ করবর্ষে সকল ব্যক্তি করদাতার জন্য অনলাইনে রিটার্ন দাখিল বাধ্যতামূলক, তবে এর আওতামুক্ত: ৬৫ বছর বা তদূর্ধ্ব বয়সের প্রবীণ করদাতা; শারীরিকভাবে অসমর্থ বা বিশেষ চাহিদাসম্পন্ন করদাতা (সনদপত্র দাখিল সাপেক্ষে); বিদেশে অবস্থানরত বাংলাদেশি করদাতা; মৃত করদাতার পক্ষে আইনগত প্রতিনিধি; এবং বাংলাদেশে কর্মরত বিদেশি নাগরিক। তারা চাইলে অনলাইনে রিটার্ন দাখিল করতে পারবেন।"
+  },
+  "85": {
+   "en": "If you cannot file online because of registration problems on the e-Return system, apply with reasons to your Deputy Commissioner of Taxes by 31 October 2025. With approval from the Additional or Joint Commissioner of Taxes, you can then file a paper return.",
+   "bn": "ই-রিটার্ন সিস্টেমে নিবন্ধন সংক্রান্ত সমস্যার কারণে অনলাইনে দাখিল করতে না পারলে ৩১ অক্টোবর ২০২৫-এর মধ্যে যৌক্তিক কারণসহ সংশ্লিষ্ট উপ কর কমিশনারের কাছে আবেদন করুন। অতিরিক্ত বা যুগ্ম কর কমিশনারের অনুমোদনক্রমে পেপার রিটার্ন দাখিল করতে পারবেন।"
+  },
+  "86": {
+   "en": "A TIN and a mobile phone number registered biometrically in your own name using your National ID (NID). To check whether a mobile number is registered in your name, dial *16001# and enter the last 4 digits of your NID.",
+   "bn": "একটি টিআইএন এবং জাতীয় পরিচয়পত্র (এনআইডি) ব্যবহার করে বায়োমেট্রিক পদ্ধতিতে নিজের নামে নিবন্ধিত মোবাইল ফোন নম্বর। মোবাইল নম্বরটি আপনার নামে নিবন্ধিত কিনা জানতে *১৬০০১# ডায়াল করে এনআইডি নম্বরের শেষ ৪ ডিজিট দিন।"
+  },
+  "87": {
+   "en": "Go to www.etaxnbr.gov.bd and click 'I am not registered yet'. Enter your TIN and mobile number and click Verify. A 6-digit OTP will be sent to your mobile; enter it, set a password and click Register to finish.",
+   "bn": "www.etaxnbr.gov.bd ওয়েবসাইটে গিয়ে 'I am not registered yet' বাটনে ক্লিক করুন। টিআইএন ও মোবাইল নম্বর দিয়ে Verify বাটনে ক্লিক করুন। মোবাইলে ৬ ডিজিটের একটি ওটিপি আসবে; সেটি দিয়ে পাসওয়ার্ড সেট করে Register বাটনে ক্লিক করলে নিবন্ধন সম্পন্ন হবে।"
+  },
+  "88": {
+   "en": "Yes. The number used when opening the TIN does not matter. You can register with any mobile number biometrically registered in your name with your NID, and you can change the mobile number after registering.",
+   "bn": "হ্যাঁ। টিআইএন খোলার সময় কোন নম্বর ব্যবহার করেছিলেন তা গুরুত্বপূর্ণ নয়। এনআইডি দিয়ে বায়োমেট্রিক পদ্ধতিতে নিজের নামে নিবন্ধিত যেকোনো মোবাইল নম্বর দিয়ে নিবন্ধন করা যায়, এবং নিবন্ধনের পর মোবাইল নম্বর পরিবর্তনের সুবিধাও আছে।"
+  },
+  "89": {
+   "en": "The password must be at least 8 characters, with at least one lowercase letter, one uppercase letter, one digit (0-9) and one special character (such as @, #, $, %, *, &, !). If you forget it, click 'Forget password' and an OTP will be sent to your mobile so you can reset it.",
+   "bn": "পাসওয়ার্ড কমপক্ষে ৮ অক্ষরের হতে হবে, এবং এতে অন্তত একটি ছোট হাতের অক্ষর, একটি বড় হাতের অক্ষর, একটি সংখ্যা (০-৯) ও একটি বিশেষ চিহ্ন (যেমন @, #, $, %, *, &, !) থাকতে হবে। ভুলে গেলে 'Forget password'-এ ক্লিক করুন; মোবাইলে একটি ওটিপি আসবে, যা দিয়ে পাসওয়ার্ড রিসেট করা যাবে।"
+  },
+  "90": {
+   "en": "There are 7 steps: (1) Assessment: assessment year, income year, heads of income, additional information and IT-10B requirements; (2) Income: details for each head of income; (3) Rebate: eligible investments like life insurance, DPS, savings certificates and GPF; (4) Expenditure: annual expenses; (5) Assets & liabilities; (6) Tax & payment: tax calculation, source tax, advance tax and payment; (7) Return view: review, save and submit.",
+   "bn": "৭টি ধাপ: (১) Assessment: করবর্ষ, আয়বর্ষ, আয়ের খাত, অতিরিক্ত তথ্য ও আইটি-১০বি সংক্রান্ত তথ্য; (২) Income: প্রতিটি খাতের আয়ের বিবরণ; (৩) Rebate: জীবন বীমা, ডিপিএস, সঞ্চয়পত্র, জিপিএফ-এর মতো রেয়াতযোগ্য বিনিয়োগ; (৪) Expenditure: বার্ষিক ব্যয়; (৫) Asset & liabilities: সম্পদ ও দায়; (৬) Tax & payment: কর পরিগণনা, উৎসে কর, অগ্রিম কর ও পরিশোধ; (৭) Return view: পর্যালোচনা, সেভ ও সাবমিট।"
+  },
+  "91": {
+   "en": "No. This year, no documents need to be uploaded with an online return. Keep your documents with you and enter the information correctly in the required fields. Your assessment is completed on submission, and you get an acknowledgement slip and tax certificate immediately.",
+   "bn": "না। এ বছর অনলাইন রিটার্নের সাথে কোনো ডকুমেন্ট আপলোড করতে হবে না। কাগজপত্র সাথে রেখে প্রয়োজনীয় ঘরে নির্ভুলভাবে তথ্য এন্ট্রি দিন। সাবমিট করার সাথে সাথে কর নির্ধারণ সম্পন্ন হয় এবং তাৎক্ষণিকভাবে প্রাপ্তি স্বীকারপত্র ও ট্যাক্স সার্টিফিকেট পাওয়া যায়।"
+  },
+  "92": {
+   "en": "You can file from home without visiting the tax office; print or download your TIN certificate, return and tax certificate; download the acknowledgement slip as proof of filing; download and print payment challans; and print records of returns filed in previous years through the system.",
+   "bn": "ঘরে বসে আয়কর অফিসে না গিয়ে রিটার্ন দাখিল করা যায়; টিআইএন সার্টিফিকেট, রিটার্ন ও ট্যাক্স সার্টিফিকেট প্রিন্ট/ডাউনলোড করা যায়; দাখিলের প্রমাণ হিসেবে প্রাপ্তি স্বীকারপত্র ডাউনলোড করা যায়; পরিশোধিত করের চালান ডাউনলোড ও প্রিন্ট করা যায়; এবং এই সিস্টেমে আগের বছরগুলোতে দাখিলকৃত রিটার্নের রেকর্ড প্রিন্ট করা যায়।"
+  },
+  "93": {
+   "en": "In the Tax & Payment section you can pay the tax due through A-Challan or the Sonali Bank gateway, using mobile banking (bKash, Rocket, Nagad, etc.), internet banking, or debit and credit cards.",
+   "bn": "Tax & Payment সেকশন থেকে এ-চালান বা সোনালী ব্যাংক গেটওয়ে ব্যবহার করে মোবাইল ব্যাংকিং (বিকাশ, রকেট, নগদ ইত্যাদি), ইন্টারনেট ব্যাংকিং অথবা ডেবিট ও ক্রেডিট কার্ডের মাধ্যমে প্রদেয় কর পরিশোধ করা যায়।"
+  },
+  "94": {
+   "en": "In Tax & Payment, click 'Update Tax Payment Status' under Total Amount Payable to open the e-Return Ledger. Use Claim source tax for TDS, Claim AIT for advance tax, Tax paid with return for tax paid with the return, and Adjustment of tax refund for excess tax paid in previous years. Enter the challan or certificate number, date, bank and branch, the total amount and the amount claimed for yourself.",
+   "bn": "Tax & Payment সেকশনে Total Amount Payable-এর নিচে 'Update Tax Payment Status' বাটনে ক্লিক করে e-Return Ledger খুলুন। উৎসে করের জন্য Claim source tax, অগ্রিম করের জন্য Claim AIT, রিটার্নের সাথে পরিশোধিত করের জন্য Tax paid with return, এবং আগের বছরের অতিরিক্ত পরিশোধিত করের জন্য Adjustment of tax refund ব্যবহার করুন। চালান বা সার্টিফিকেট নম্বর, তারিখ, ব্যাংক ও শাখার নাম, মোট অঙ্ক এবং নিজের জন্য দাবিকৃত অঙ্ক এন্ট্রি দিন।"
+  },
+  "95": {
+   "en": "Use the transaction ID from the bank slip for car tax paid between 01-07-2024 and 30-06-2025. Tax paid before 01-07-2024 or after 30-06-2025 will not be adjusted in this year's return. If the problem continues, contact the call centre.",
+   "bn": "০১-০৭-২০২৪ থেকে ৩০-০৬-২০২৫ সময়ের মধ্যে পরিশোধিত গাড়ির করের ব্যাংক স্লিপে উল্লিখিত ট্রানজেকশন আইডি ব্যবহার করুন। ০১-০৭-২০২৪-এর আগে বা ৩০-০৬-২০২৫-এর পরে পরিশোধিত কর এ বছরের রিটার্নে সমন্বয় হবে না। সমস্যা থাকলে কল সেন্টারের সহায়তা নিন।"
+  },
+  "96": {
+   "en": "This happens because Gender was mistakenly set to Male during TIN registration. Change it using the Edit/Correct/Update option in the TIN system, then click 'Sync with TIN' under Profile in the e-Return system. Contact the call centre if needed.",
+   "bn": "টিআইএন নিবন্ধনের সময় Gender ভুলবশত Male সিলেক্ট হওয়ায় এই সমস্যা হচ্ছে। টিআইএন সিস্টেমের Edit/Correct/Update অপশন থেকে এটি পরিবর্তন করে ই-রিটার্ন সিস্টেমের Profile থেকে 'Sync with TIN' অপশনে ক্লিক করে আপডেট করুন। প্রয়োজনে কল সেন্টারের সহায়তা নিন।"
+  },
+  "97": {
+   "en": "No. Click the Autofill option in the assets and liabilities section and last year's information will appear; then edit, delete, add or update as needed. Show all assets except those that were cashed or transferred during the year.",
+   "bn": "না। সম্পদ-দায় অংশে Autofill অপশনে ক্লিক করলে আগের বছরের তথ্য চলে আসবে; প্রয়োজনমতো এডিট, ডিলিট, অ্যাড বা আপডেট করুন। বছরের মধ্যে নগদায়ন বা হস্তান্তর হওয়া সম্পদ বাদে বাকি সকল সম্পদ প্রদর্শন করতে হবে।"
+  },
+  "98": {
+   "en": "No. Show them at the value shown in the previous year's return. For newly acquired assets, show the actual purchase price.",
+   "bn": "না। আগের বছরের রিটার্নে প্রদর্শিত মূল্যে দেখাতে হবে। নতুন কেনা সম্পদের ক্ষেত্রে প্রকৃত ক্রয়মূল্য দেখাতে হবে।"
+  },
+  "99": {
+   "en": "As business income. Regular income goes under Regular Business Income. If tax was deducted at source from receipts, enter it under Business Subject to Minimum Tax >> Profession/Consultancy/Other Services.",
+   "bn": "ব্যবসা আয় হিসেবে। নিয়মিত আয় Regular Business Income-এ দেখাতে হবে। প্রাপ্তি থেকে উৎসে কর কর্তন করা হলে Business Subject to Minimum Tax >> Profession/Consultancy/Other Services-এ আয়ের তথ্য দিতে হবে।"
+  },
+  "100": {
+   "en": "Call the NBR call centre at 09643 717171 from 9:00 am to 5:00 pm, except on holidays, where tax officials answer e-Return questions. You can also email through the eTax service centre portal, and every tax zone provides e-Return help at tax service centres.",
+   "bn": "জাতীয় রাজস্ব বোর্ডের কল সেন্টারে ০৯৬৪৩ ৭১৭১৭১ নম্বরে ছুটির দিন ছাড়া সকাল ৯টা থেকে বিকাল ৫টা পর্যন্ত ফোন করলে আয়কর কর্মকর্তারা ই-রিটার্ন সংক্রান্ত প্রশ্নের উত্তর দেন। Etax service center পোর্টালে ইমেইল করেও সহায়তা চাওয়া যায়, এবং প্রতিটি কর অঞ্চল কর সেবা কেন্দ্রে ই-রিটার্ন সংক্রান্ত সহায়তা দিচ্ছে।"
+  }
+ }
+}

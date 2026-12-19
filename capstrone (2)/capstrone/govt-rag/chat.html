@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Govt-RAG Test Chat</title>
+<style>
+  body { font-family: sans-serif; max-width: 700px; margin: 40px auto; padding: 0 16px; }
+  #chat { border: 1px solid #ccc; border-radius: 8px; padding: 16px; min-height: 300px; margin-bottom: 16px; }
+  .msg { margin-bottom: 16px; }
+  .msg.bot { line-height: 1.6; }
+  .user { color: #0645AD; font-weight: bold; }
+  .meta { color: #888; font-size: 12px; margin-top: 4px; }
+  #q { width: 80%; padding: 8px; }
+  #send { padding: 8px 16px; }
+  #status { color: #c00; margin-top: 8px; }
+</style>
+</head>
+<body>
+  <h2>Govt-RAG Test Chat</h2>
+  <div id="chat"></div>
+  <input type="text" id="q" placeholder="Type your question (any language)..." />
+  <button id="send">Send</button>
+  <div id="status"></div>
+
+<script>
+const chat = document.getElementById('chat');
+const input = document.getElementById('q');
+const sendBtn = document.getElementById('send');
+const statusEl = document.getElementById('status');
+let busy = false;
+
+function esc(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+// **bold** -> <b>, numbered lines (English or Bangla digits) -> <ol>, other lines -> separate rows
+function formatAnswer(text) {
+  const lines = esc(text).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').split('\n');
+  let html = '', inList = false;
+  for (const line of lines) {
+    const m = line.match(/^\s*[0-9\u09E6-\u09EF]+[.)]\s+(.*)$/);
+    if (m) {
+      if (!inList) { html += '<ol style="margin:4px 0 4px 20px;padding:0;">'; inList = true; }
+      html += `<li style="margin-bottom:4px;">${m[1]}</li>`;
+    } else {
+      if (inList) { html += '</ol>'; inList = false; }
+      html += line.trim() === '' ? '<br>' : `<div>${line}</div>`;
+    }
+  }
+  if (inList) html += '</ol>';
+  return html;
+}
+
+async function sendQuestion() {
+  if (busy) return;
+  const question = input.value.trim();
+  if (!question) return;
+  input.value = '';
+  busy = true; sendBtn.disabled = true;
+  chat.innerHTML += `<div class="msg user">You: ${esc(question)}</div>`;
+
+  const t0 = Date.now();
+  const timer = setInterval(() => {
+    statusEl.textContent = `Working... ${Math.round((Date.now() - t0) / 1000)}s (CPU generation can take a few minutes)`;
+  }, 1000);
+
+  try {
+    const res = await fetch('http://127.0.0.1:8000/ask', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ question })
+    });
+    if (!res.ok) throw new Error(`Server error ${res.status}. Check the uvicorn terminal, then try again.`);
+    const data = await res.json();
+    const raw = data.answer || '(No answer returned - the citation check rejected the model output. Try again.)';
+    chat.innerHTML += `<div class="msg bot"><b>Bot:</b><br>${formatAnswer(raw)}</div>`;
+    if (data.sources && data.sources.length > 0) {
+      const items = data.sources.map(s => {
+        const title = esc(s.source_title || 'Unknown source');
+        const link = s.source_url ? `<a href="${esc(s.source_url)}" target="_blank">${title}</a>` : title;
+        return `<div>${esc(s.marker)} ${link}${s.published_date ? ' (' + esc(s.published_date) + ')' : ''}</div>`;
+      }).join('');
+      chat.innerHTML += `<div class="meta"><b>Sources:</b>${items}</div>`;
+    }
+    chat.innerHTML += `<div class="meta">language=${data.language} | service=${data.service || 'none'} | confidence=${data.confidence} | abstained=${data.abstained} | ${Math.round((Date.now() - t0) / 1000)}s</div>`;
+  } catch (err) {
+    chat.innerHTML += `<div class="msg bot" style="color:#c00">&#9888; ${esc(err.message)}</div>`;
+  } finally {
+    clearInterval(timer);
+    statusEl.textContent = '';
+    busy = false; sendBtn.disabled = false;
+    chat.scrollTop = chat.scrollHeight;
+  }
+}
+
+sendBtn.onclick = sendQuestion;
+input.addEventListener('keydown', e => { if (e.key === 'Enter') sendQuestion(); });
+</script>
+</body>
+</html>

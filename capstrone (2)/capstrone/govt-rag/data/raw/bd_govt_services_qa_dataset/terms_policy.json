@@ -1,0 +1,38 @@
+[
+  {
+    "question_bn": "অটোমেটেড ভূমি সেবা প্ল্যাটফর্মের উদ্দেশ্য কী?",
+    "answer_bn": "এই প্ল্যাটফর্মটি অনলাইনে সেবার আবেদন গ্রহণ, আবেদনের সর্বশেষ অবস্থা জানানো এবং সর্বোপরি জনভোগান্তি হ্রাসের উদ্দেশ্যে তৈরি করা হয়েছে। নাগরিক, ব্যবসায়ী, সরকারি ও বেসরকারি প্রতিষ্ঠান এবং সরকারি কর্মকর্তা-কর্মচারীগণ এই প্ল্যাটফর্মের সুবিধা গ্রহণ করতে পারবেন।",
+    "question_en": "What is the purpose of the Automated Land Service Platform?",
+    "answer_en": "This platform was created to accept online service applications, show the latest status of applications, and above all to reduce public suffering/hassle. Citizens, businesses, government and private organizations, and government officials/employees can all use this platform.",
+    "level": "detail",
+    "category": "terms_policy",
+    "source": "নীতিমালা.txt"
+  },
+  {
+    "question_bn": "লিংককৃত অন্যান্য ওয়েবসাইটের তথ্যের জন্য তথ্য ও যোগাযোগ প্রযুক্তি বিভাগ কি দায়ী?",
+    "answer_bn": "না। তথ্য ও যোগাযোগ প্রযুক্তি বিভাগ প্ল্যাটফর্মে লিংককৃত অন্য কোনো সাইটের তথ্যের জন্য কোনো ধরনের আর্থিক সহায়তা প্রদান করে না, এবং এই ওয়েবসাইট বা লিংককৃত ওয়েবসাইটের তথ্য ব্যবহারের ফলে প্রত্যক্ষ বা পরোক্ষভাবে কোনো ক্ষতি হলে তার দায়ও এই কার্যালয় গ্রহণ করবে না।",
+    "question_en": "Is the ICT Division responsible for the content of other linked websites?",
+    "answer_en": "No. The ICT Division does not provide any financial support related to information on other sites linked from this platform, and this office does not accept liability for any direct or indirect loss resulting from the use of information on this website or any linked website.",
+    "level": "detail",
+    "category": "terms_policy",
+    "source": "নীতিমালা.txt"
+  },
+  {
+    "question_bn": "এই ওয়েবসাইটের তথ্য কি প্রিন্ট করা যাবে?",
+    "answer_bn": "হ্যাঁ, এই প্ল্যাটফর্মের সকল ব্যবহারকারী ওয়েবসাইটে প্রদর্শিত তথ্য কোনোরকম পরিবর্তন বা সংশোধন ছাড়াই প্রিন্ট করতে পারবেন। তবে বাংলাদেশ সরকারের নয় এবং অন্য কোনো সংস্থার কপিরাইটযুক্ত এমন তথ্যের ক্ষেত্রে সেই সংস্থার অনুমতি নিতে হবে।",
+    "question_en": "Can the information on this website be printed?",
+    "answer_en": "Yes, all users of this platform can print information displayed on the website without any modification or alteration. However, for content that is not owned by the Government of Bangladesh and is copyrighted by another organization, permission from that organization is required.",
+    "level": "detail",
+    "category": "terms_policy",
+    "source": "নীতিমালা.txt"
+  },
+  {
+    "question_bn": "এই প্ল্যাটফর্মে প্রবেশাধিকারের ক্ষেত্রে কি কোনো বিধিনিষেধ থাকতে পারে?",
+    "answer_bn": "হ্যাঁ। কোনো বিশেষ ব্যক্তি বা ইন্টারনেট থেকে ব্রাউজকৃত কোনো বিশেষ ঠিকানার ক্ষেত্রে কোনো কারণ না দেখিয়েই কর্তৃপক্ষ এই প্ল্যাটফর্মে প্রবেশাধিকারের ক্ষেত্রে নিয়ন্ত্রণ আরোপ করতে পারে।",
+    "question_en": "Can access to this platform be restricted?",
+    "answer_en": "Yes. The authority may, at its discretion and without stating any reason, impose restrictions on access to this platform for a particular individual or a particular internet address.",
+    "level": "detail",
+    "category": "terms_policy",
+    "source": "নীতিমালা.txt"
+  }
+]

@@ -1,0 +1,119 @@
+[
+  {
+    "question_bn": "'Install NID Wallet App' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. প্লে স্টোর থেকে \"NID Wallet\" অ্যাপ সার্চ করে ইনস্টল করুন\n2. অ্যাপটি এখনই খোলার প্রয়োজন নেই; পরবর্তী ধাপে এটি ব্যবহার করা হবে",
+    "question_en": "What do I need to do in the 'Install NID Wallet App' step?",
+    "answer_en": "1. Search for the \"NID Wallet\" app on the Play Store and install it\n2. No need to open the app yet; it will be used in a later step",
+    "level": "detail",
+    "category": "nid_correction_process",
+    "source": "BD_NID_Correction_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Start Correction Application (Registration)' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. ব্রাউজারে services.nidw.gov.bd ওয়েবসাইটে প্রবেশ করুন\n2. \"একাউন্ট নেই, রেজিস্টার করুন\" বাটনে ক্লিক করুন\n3. জাতীয় পরিচয়পত্র নম্বর বা ফরম নম্বর লিখুন\n4. জন্ম তারিখ লিখুন\n5. ছবিতে প্রদর্শিত ক্যাপচা কোডটি লিখুন\n6. সাবমিট বাটনে ক্লিক করুন",
+    "question_en": "What do I need to do in the 'Start Correction Application (Registration)' step?",
+    "answer_en": "1. Open a browser and go to the services.nidw.gov.bd website\n2. Click the \"Don't have an account? Register\" button\n3. Enter your NID number or form number\n4. Enter your date of birth\n5. Enter the captcha code shown in the image\n6. Click the Submit button",
+    "level": "detail",
+    "category": "nid_correction_process",
+    "source": "BD_NID_Correction_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Address Confirmation' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. এনআইডি কার্ড অনুযায়ী বর্তমান ঠিকানা লিখুন\n2. এনআইডি কার্ড অনুযায়ী স্থায়ী ঠিকানা লিখুন\n3. পরবর্তী বাটনে ক্লিক করুন",
+    "question_en": "What do I need to do in the 'Address Confirmation' step?",
+    "answer_en": "1. Enter your present address exactly as shown on your NID card\n2. Enter your permanent address exactly as shown on your NID card\n3. Click the Next button",
+    "level": "detail",
+    "category": "nid_correction_process",
+    "source": "BD_NID_Correction_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Mobile Number Verification' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. প্রদর্শিত মোবাইল নম্বরটি সঠিক থাকলে যাচাইকরণ কোড পাঠান\n2. বর্তমান নম্বরটি ব্যবহার করা সম্ভব না হলে \"মোবাইল পরিবর্তন করুন\" এ ক্লিক করে নতুন নম্বর দিন — Optional, for updating contact number\n3. \"বার্তা\" (Send) বাটনে ক্লিক করে কোড পাঠান\n4. মোবাইলে প্রাপ্ত ছয় সংখ্যার কোডটি লিখুন\n5. \"বহাল\" (Confirm) বাটনে ক্লিক করুন",
+    "question_en": "What do I need to do in the 'Mobile Number Verification' step?",
+    "answer_en": "1. If the displayed mobile number is correct, proceed to send the verification code\n2. If you no longer have access to the listed number, click \"Change Mobile Number\" and enter a new one\n3. Click the \"Send\" button to receive the verification code\n4. Enter the six-digit verification code received on your mobile\n5. Click the \"Confirm\" button",
+    "level": "detail",
+    "category": "nid_correction_process",
+    "source": "BD_NID_Correction_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'NID Wallet Face Verification' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. এসএমএস যাচাই শেষে \"Tap to open NID Wallet\" এ ক্লিক করুন\n2. \"Start Face Scan\" বাটনে ক্লিক করুন\n3. নির্দেশনা অনুযায়ী মুখ বিভিন্ন কোণে ঘুরিয়ে স্ক্যান সম্পন্ন করুন — Used to confirm the applicant's identity\n4. স্ক্যান সম্পন্ন হলে \"OK\" বাটনে ক্লিক করুন\n5. চাইলে অ্যাকাউন্টের জন্য পাসওয়ার্ড সেট করুন, অথবা এড়িয়ে যান — Optional",
+    "question_en": "What do I need to do in the 'NID Wallet Face Verification' step?",
+    "answer_en": "1. After SMS verification, tap \"Tap to open NID Wallet\"\n2. Click the \"Start Face Scan\" button\n3. Follow the on-screen prompts and turn your face at different angles to complete the scan\n4. Click \"OK\" once the scan is complete\n5. Optionally set a password for the account, or skip this step",
+    "level": "detail",
+    "category": "nid_correction_process",
+    "source": "BD_NID_Correction_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Access Profile for Editing' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. ড্যাশবোর্ড থেকে \"প্রোফাইল দেখুন বা পরিবর্তন করুন\" এ ক্লিক করুন\n2. উপরের দিকে থাকা \"এডিট\" বাটনে ক্লিক করুন\n3. নিচে স্ক্রল করে \"বহাল\" বাটনে ক্লিক করে এডিট মোড চালু করুন",
+    "question_en": "What do I need to do in the 'Access Profile for Editing' step?",
+    "answer_en": "1. From the dashboard, click \"View or Edit Profile\"\n2. Click the \"Edit\" button at the top\n3. Scroll down and click the \"Confirm\" button to activate edit mode",
+    "level": "detail",
+    "category": "nid_correction_process",
+    "source": "BD_NID_Correction_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Correct Information Fields' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. যে তথ্য সংশোধন করতে চান (নাম, জন্ম তারিখ, পিতা-মাতার নাম, রক্তের গ্রুপ, ঠিকানা ইত্যাদি) তার পাশের চেকবক্সে টিক দিন — One system handles all correction types\n2. সঠিক বা নতুন তথ্যটি লিখুন\n3. প্রয়োজনীয় সব ক্ষেত্র সংশোধনের পর \"পরবর্তী\" বাটনে ক্লিক করুন",
+    "question_en": "What do I need to do in the 'Correct Information Fields' step?",
+    "answer_en": "1. Select the checkbox next to the field you want to correct (name, date of birth, parents' names, blood group, address, etc.)\n2. Enter the correct or updated information\n3. After correcting all necessary fields, click the \"Next\" button",
+    "level": "detail",
+    "category": "nid_correction_process",
+    "source": "BD_NID_Correction_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Fee Deposit via Mobile Banking' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. প্রদর্শিত ডিপোজিট পরিমাণ ৳০ হলেও সংশোধন ফি জমা দেওয়ার প্রয়োজন রয়েছে তা লক্ষ্য করুন\n2. মোবাইল ব্যাংকিং অ্যাপে (যেমন বিকাশ) গিয়ে \"পে বিল\" অপশনে ক্লিক করুন — Fee can also be deposited by visiting a mobile banking agent\n3. \"এনআইডি সার্ভিস, সরকারি ফি\" অপশনটি নির্বাচন করুন\n4. আবেদনের ধরন হিসেবে \"এনআইডি ইনফো কারেকশন\" নির্বাচন করুন\n5. এনআইডি কার্ডের নম্বর লিখুন\n6. \"পে বিল করতে এগিয়ে যান\" এ ক্লিক করুন\n7. প্রদর্শিত ফি নিশ্চিত করে পরবর্তী ধাপে যান — Fee amount depends on the type of correction requested\n8. বিকাশ পিন নম্বর লিখুন\n9. পেমেন্ট নিশ্চিত করতে বাটনটি চেপে ধরে রাখুন",
+    "question_en": "What do I need to do in the 'Fee Deposit via Mobile Banking' step?",
+    "answer_en": "1. Note that even if the displayed deposit amount is ৳0, the correction fee still needs to be paid\n2. Open your mobile banking app (e.g. bKash) and select the \"Pay Bill\" option\n3. Select the \"NID Service, Government Fee\" option\n4. Choose \"NID Info Correction\" as the application type\n5. Enter your NID card number\n6. Click \"Proceed to Pay Bill\"\n7. Confirm the displayed fee and proceed to the next step\n8. Enter your bKash PIN\n9. Press and hold the confirmation button to complete the payment",
+    "level": "detail",
+    "category": "nid_correction_process",
+    "source": "BD_NID_Correction_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Resume Application After Payment' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. এনআইডি পোর্টালে ফিরে গিয়ে স্ক্রিন উপর থেকে টেনে রিফ্রেশ করুন — Confirms that the deposited fee has been reflected\n2. প্রদর্শিত ড্রাফট আবেদনে \"এডিট\" বাটনে ক্লিক করুন\n3. \"বহাল\" বাটনে ক্লিক করে পুনরায় এডিট মোডে প্রবেশ করুন\n4. পূর্বে নির্বাচিত সংশোধনযোগ্য ক্ষেত্রে আবার টিক চিহ্ন দিন\n5. \"পরবর্তী\" বাটনে ক্লিক করুন",
+    "question_en": "What do I need to do in the 'Resume Application After Payment' step?",
+    "answer_en": "1. Return to the NID portal and pull down to refresh the screen\n2. Click the \"Edit\" button on the displayed draft application\n3. Click \"Confirm\" to re-enter edit mode\n4. Re-select the checkbox for the field(s) you previously chose to correct\n5. Click the \"Next\" button",
+    "level": "detail",
+    "category": "nid_correction_process",
+    "source": "BD_NID_Correction_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Select Card Type' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. আবেদনের ধরন থেকে \"রেগুলার\" অথবা \"স্মার্ট কার্ড\" নির্বাচন করুন — Regular applies to laminated cards\n2. নির্বাচন শেষে \"পরবর্তী\" বাটনে ক্লিক করুন",
+    "question_en": "What do I need to do in the 'Select Card Type' step?",
+    "answer_en": "1. Select \"Regular\" or \"Smart Card\" as the application type, based on your current card\n2. Click \"Next\" after making your selection",
+    "level": "detail",
+    "category": "nid_correction_process",
+    "source": "BD_NID_Correction_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Upload Supporting Documents' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. প্রয়োজনীয় ডকুমেন্টের ধরন নির্বাচন করুন (যেমন এসএসসি সার্টিফিকেট, এফিডেভিট, চেয়ারম্যান প্রত্যায়ন পত্র)\n2. আপলোড বাটনে ক্লিক করে ফাইল ম্যানেজার থেকে স্ক্যান করা কাগজ বা ছবি নির্বাচন করুন — Documents should be photographed/scanned and renamed beforehand for easy identification\n3. প্রতিটি সংশোধনের জন্য প্রয়োজনীয় সব কাগজপত্র একইভাবে যুক্ত করুন — Attaching documents that match exactly what is being corrected prevents application rejection",
+    "question_en": "What do I need to do in the 'Upload Supporting Documents' step?",
+    "answer_en": "1. Select the required document type (e.g. SSC certificate, affidavit, chairman's certification letter)\n2. Click \"Upload\" and select the scanned document or photo from the file manager\n3. Repeat this process to attach all documents required for each correction",
+    "level": "detail",
+    "category": "nid_correction_process",
+    "source": "BD_NID_Correction_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Submit Application' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. সংশোধিত তথ্য ও আপলোডকৃত ডকুমেন্ট পর্যালোচনা করুন\n2. সাবমিট বাটনে ক্লিক করুন\n3. \"ডাউনলোড\" বাটনে ক্লিক করে আবেদনপত্রের পিডিএফ কপি সংরক্ষণ করুন\n4. আবেদনপত্রটি প্রিন্ট করে রাখুন, পরবর্তীতে প্রয়োজন হবে",
+    "question_en": "What do I need to do in the 'Submit Application' step?",
+    "answer_en": "1. Review the corrected information and uploaded documents\n2. Click the \"Submit\" button\n3. Click \"Download\" to save a PDF copy of the application form\n4. Print the application form, as it will be needed later",
+    "level": "detail",
+    "category": "nid_correction_process",
+    "source": "BD_NID_Correction_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Application Review & Card Collection' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. নির্বাচন অফিসের কর্মকর্তারা তথ্য ও কাগজপত্র যাচাই না করা পর্যন্ত আবেদনটি \"পেন্ডিং\" অবস্থায় থাকবে\n2. যাচাই সঠিক প্রমাণিত হলে তথ্য সংশোধন করে এসএমএসের মাধ্যমে জানানো হবে\n3. এসএমএসে উল্লেখিত তারিখে পুরাতন এনআইডি কার্ড ও প্রিন্ট করা আবেদনপত্র সহ নির্বাচন অফিসে যান\n4. সংশোধিত নতুন এনআইডি কার্ড সংগ্রহ করুন",
+    "question_en": "What do I need to do in the 'Application Review & Card Collection' step?",
+    "answer_en": "1. The application will remain in \"Pending\" status until Election Office officials verify the information and documents\n2. If verification is successful, the information will be corrected and you will be notified by SMS\n3. On the date mentioned in the SMS, visit the Election Office with your old NID card and printed application form\n4. Collect your corrected new NID card",
+    "level": "detail",
+    "category": "nid_correction_process",
+    "source": "BD_NID_Correction_Process_Dataset__1_.xlsx"
+  }
+]

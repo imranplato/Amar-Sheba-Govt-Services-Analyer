@@ -1,0 +1,635 @@
+@@@ SSC
+**How can I correct my date of birth on my SSC certificate?**
+
+Correcting the date of birth on an SSC certificate requires submitting an application to the relevant Education Board with valid supporting documents. The process generally involves two main stages.
+
+### Stage 1 — Application for date-of-birth correction
+
+**Important:** The application must be submitted through the student's own educational institution. Students should first contact their school.
+
+1. Contact the school from which you appeared for the SSC examination.
+2. Explain the date-of-birth error and request assistance with the correction application.
+3. Collect the necessary documents, such as:
+   - SSC certificate and marksheet (if available).
+   - SSC registration card and admit card.
+   - Birth registration certificate showing the correct date of birth.
+   - School admission register or relevant admission records.
+   - Parents' NID cards, if required.
+   - JSC/other previous academic certificates and records, if available.
+   - Affidavit or other supporting documents, if required by the Education Board.
+4. Visit the relevant Education Board's official website.
+5. Open the **On-line Application** section.
+6. Select the **Name and Age Correction** option.
+7. The educational institution will log in using its EIIN and password.
+8. Enter the applicant's SSC examination year, roll number and registration number.
+9. Search for and verify the student's information.
+10. Select the date-of-birth correction option.
+11. Enter the correct date of birth according to the supporting documents.
+12. Provide the applicant's mobile number and upload the required photograph and supporting documents in PDF format.
+13. Clearly state the reason for requesting the correction.
+14. Review all information and uploaded documents carefully.
+15. Submit the application through the educational institution.
+16. Print and keep a copy of the submitted application.
+17. Pay the prescribed application fee using the payment method specified by the Education Board.
+18. Keep the Application ID and Password received through SMS to check the application status.
+
+### Stage 2 — Board verification and correction decision
+
+1. The Education Board will review the application and supporting documents.
+2. The board may refer the application to its Age Correction Committee for examination.
+3. The applicant may be required to appear before the committee for an interview or verification.
+4. Attend the interview if instructed and bring the original supporting documents.
+5. The committee will examine the evidence and decide whether the date of birth can be corrected.
+6. Check the application status using the Application ID and Password.
+7. If the application is approved, follow the board's instructions for applying for corrected documents.
+
+### Stage 3 — Collecting the corrected certificate and documents
+
+After the correction is approved:
+
+1. Visit the Education Board's official website.
+2. Open the **On-line Application** section.
+3. Log in using the Application ID and Password, if required by the board's system.
+4. Select the application option for collecting corrected documents.
+5. Provide the required SSC examination information, including roll number, registration number and examination year.
+6. Select the documents you need, such as the corrected SSC certificate, academic transcript/marksheet or admit card.
+7. Provide the required contact information and upload any requested supporting documents.
+8. Review the application and submit it.
+9. Print the application form and payment slip, if applicable.
+10. Pay the prescribed document collection fee using the payment method specified by the board.
+11. Check the application status and follow the board's instructions to collect the corrected documents.
+
+**Important notes:**
+
+- The correct date of birth must be supported by reliable documentary evidence.
+- If the birth registration certificate itself contains an incorrect date of birth, contact the relevant birth registration authority to correct it first.
+- Date-of-birth correction is strictly scrutinized. Approval is not guaranteed.
+- The Education Board may request additional documents or call the applicant for verification.
+- Required documents, fees, deadlines and procedures may vary by Education Board. Always check the latest official instructions.
+- Do not provide false information or attempt to change the date of birth for personal advantage.
+
+**First step:** Contact your SSC school and ask it to initiate the date-of-birth correction application through the relevant Education Board.
+---BN---
+**আমার SSC সার্টিফিকেটে জন্মতারিখ কীভাবে সংশোধন করব?**
+
+SSC সার্টিফিকেটে জন্মতারিখ ভুল থাকলে সঠিক জন্মতারিখের প্রমাণপত্রসহ সংশ্লিষ্ট শিক্ষা বোর্ডে আবেদন করতে হয়। সাধারণত এই প্রক্রিয়াটি কয়েকটি ধাপে সম্পন্ন হয়।
+
+### ধাপ ১ — জন্মতারিখ সংশোধনের আবেদন
+
+**গুরুত্বপূর্ণ:** আবেদনটি শিক্ষার্থীর নিজ শিক্ষাপ্রতিষ্ঠানের মাধ্যমে জমা দিতে হয়। তাই প্রথমে যে স্কুল থেকে SSC পরীক্ষা দিয়েছেন, সেই স্কুলে যোগাযোগ করুন।
+
+১. আপনার SSC স্কুলে যোগাযোগ করুন এবং সার্টিফিকেটে জন্মতারিখের ভুল সম্পর্কে জানান।
+
+২. জন্মতারিখ সংশোধনের জন্য প্রয়োজনীয় কাগজপত্র সংগ্রহ করুন। যেমন:
+- SSC সার্টিফিকেট ও মার্কশিট (যদি থাকে)।
+- SSC রেজিস্ট্রেশন কার্ড ও প্রবেশপত্র।
+- সঠিক জন্মতারিখ উল্লেখ থাকা জন্মনিবন্ধন সনদ।
+- স্কুলের ভর্তি রেজিস্টার বা ভর্তি-সংক্রান্ত রেকর্ড।
+- বাবা-মায়ের NID কার্ড (প্রয়োজন হলে)।
+- JSC বা পূর্ববর্তী শিক্ষাগত সনদ ও রেকর্ড (যদি থাকে)।
+- শিক্ষা বোর্ডের নির্দেশনা অনুযায়ী হলফনামা বা অন্যান্য প্রয়োজনীয় প্রমাণপত্র।
+
+৩. সংশ্লিষ্ট শিক্ষা বোর্ডের অফিসিয়াল ওয়েবসাইটে প্রবেশ করুন।
+
+৪. **On-line Application** অপশনে ক্লিক করুন।
+
+৫. **Name and Age Correction** অপশন নির্বাচন করুন।
+
+৬. শিক্ষাপ্রতিষ্ঠান তাদের EIIN ও Password দিয়ে লগইন করবে।
+
+৭. শিক্ষার্থীর SSC পরীক্ষার সাল, রোল নম্বর ও রেজিস্ট্রেশন নম্বর প্রদান করবে।
+
+৮. Search করে শিক্ষার্থীর তথ্য যাচাই করবে।
+
+৯. জন্মতারিখ সংশোধনের অপশন নির্বাচন করবে।
+
+১০. প্রমাণপত্র অনুযায়ী সঠিক জন্মতারিখ লিখবে।
+
+১১. শিক্ষার্থীর মোবাইল নম্বর, ছবি এবং প্রয়োজনীয় কাগজপত্র PDF আকারে আপলোড করবে।
+
+১২. জন্মতারিখ সংশোধনের যথাযথ কারণ উল্লেখ করবে।
+
+১৩. সব তথ্য ও আপলোড করা কাগজপত্র ভালোভাবে যাচাই করবে।
+
+১৪. শিক্ষাপ্রতিষ্ঠানের মাধ্যমে আবেদনটি Submit করবে।
+
+১৫. আবেদনপত্রের একটি কপি Print করে সংরক্ষণ করবে।
+
+১৬. শিক্ষা বোর্ডের নির্ধারিত পদ্ধতিতে আবেদন ফি জমা দেবে।
+
+১৭. SMS-এর মাধ্যমে পাওয়া Application ID ও Password সংরক্ষণ করবে। এগুলো দিয়ে পরবর্তীতে আবেদনের সর্বশেষ অবস্থা দেখা যাবে।
+
+### ধাপ ২ — শিক্ষা বোর্ডের যাচাই ও সিদ্ধান্ত
+
+১. শিক্ষা বোর্ড আবেদন এবং জমা দেওয়া কাগজপত্র যাচাই করবে।
+
+২. প্রয়োজনে আবেদনটি বয়স সংশোধন কমিটির কাছে পাঠানো হবে।
+
+৩. কমিটি আবেদনকারীকে সাক্ষাৎকার বা সরাসরি যাচাইয়ের জন্য ডাকতে পারে।
+
+৪. ডাকা হলে মূল কাগজপত্রসহ নির্ধারিত সময়ে উপস্থিত হতে হবে।
+
+৫. কমিটি প্রমাণপত্র যাচাই করে জন্মতারিখ সংশোধনের বিষয়ে সিদ্ধান্ত নেবে।
+
+৬. Application ID ও Password ব্যবহার করে আবেদনের সর্বশেষ অবস্থা দেখতে পারবেন।
+
+৭. আবেদন অনুমোদিত হলে সংশোধিত সনদ ও অন্যান্য ডকুমেন্ট উত্তোলনের জন্য বোর্ডের নির্দেশনা অনুসরণ করতে হবে।
+
+### ধাপ ৩ — সংশোধিত সার্টিফিকেট ও ডকুমেন্ট সংগ্রহ
+
+সংশোধনের আবেদন অনুমোদিত হওয়ার পর:
+
+১. শিক্ষা বোর্ডের অফিসিয়াল ওয়েবসাইটে প্রবেশ করুন।
+
+২. **On-line Application** অপশনে ক্লিক করুন।
+
+৩. প্রয়োজন হলে Application ID ও Password দিয়ে লগইন করুন।
+
+৪. সংশোধিত ডকুমেন্ট উত্তোলনের আবেদন নির্বাচন করুন।
+
+৫. SSC পরীক্ষার সাল, রোল নম্বর ও রেজিস্ট্রেশন নম্বরসহ প্রয়োজনীয় তথ্য প্রদান করুন।
+
+৬. যে ডকুমেন্টগুলো উত্তোলন করতে চান, সেগুলো নির্বাচন করুন। যেমন:
+- সংশোধিত SSC সার্টিফিকেট।
+- একাডেমিক ট্রান্সক্রিপ্ট বা মার্কশিট।
+- প্রবেশপত্র।
+
+৭. প্রয়োজনীয় যোগাযোগের তথ্য এবং চাওয়া হলে supporting documents আপলোড করুন।
+
+৮. সব তথ্য যাচাই করে আবেদন Submit করুন।
+
+৯. আবেদনপত্র ও পেমেন্ট স্লিপ Print করুন (যদি প্রযোজ্য হয়)।
+
+১০. শিক্ষা বোর্ডের নির্ধারিত পদ্ধতিতে ডকুমেন্ট উত্তোলনের ফি জমা দিন।
+
+১১. আবেদনের Status চেক করুন এবং বোর্ডের নির্দেশনা অনুযায়ী সংশোধিত ডকুমেন্ট সংগ্রহ করুন।
+
+**গুরুত্বপূর্ণ বিষয়:**
+
+- জন্মতারিখ সংশোধনের জন্য নির্ভরযোগ্য প্রমাণপত্র থাকতে হবে।
+- জন্মনিবন্ধন সনদেও জন্মতারিখ ভুল থাকলে প্রথমে সংশ্লিষ্ট জন্মনিবন্ধন কর্তৃপক্ষের মাধ্যমে সেটি সংশোধন করতে হবে।
+- জন্মতারিখ সংশোধনের আবেদন কঠোরভাবে যাচাই করা হয়। আবেদন করলেই অনুমোদন নিশ্চিত নয়।
+- বোর্ড অতিরিক্ত কাগজপত্র চাইতে পারে অথবা আবেদনকারীকে সরাসরি উপস্থিত হতে বলতে পারে।
+- প্রয়োজনীয় কাগজপত্র, ফি, সময়সীমা ও নিয়ম শিক্ষা বোর্ড অনুযায়ী ভিন্ন হতে পারে। তাই সর্বশেষ নিয়ম সংশ্লিষ্ট বোর্ডের অফিসিয়াল ওয়েবসাইট থেকে যাচাই করুন।
+- ভুল বা অসত্য তথ্য দিয়ে জন্মতারিখ পরিবর্তনের চেষ্টা করবেন না।
+
+**প্রথম করণীয়:** আপনার SSC স্কুলে যোগাযোগ করে শিক্ষা বোর্ডের মাধ্যমে জন্মতারিখ সংশোধনের আবেদন শুরু করুন।
+@@@ PSC
+**How can I correct my date of birth on my PSC certificate?**
+
+If your date of birth is incorrect on your PSC (Primary Education Completion) certificate, you need to apply to the responsible primary education authority. Unlike SSC, JSC and HSC certificates, PSC certificate correction is generally handled through the relevant Upazila/Thana Education Office, not the Secondary and Higher Secondary Education Board.
+
+### Stage 1 — Application for date-of-birth correction
+
+1. Contact the primary school from which you appeared for the PSC examination.
+2. Inform the school about the incorrect date of birth.
+3. Collect the necessary documents, such as:
+   - Original PSC certificate or a photocopy.
+   - PSC examination year and roll number.
+   - Birth registration certificate showing the correct date of birth.
+   - School admission register or admission-related records.
+   - Parents' NID cards, if required.
+   - Other previous academic records, if available.
+4. Ask the school to verify your examination and admission records.
+5. Contact the relevant Upazila/Thana Education Office.
+6. Submit a written application addressed to the Upazila/Thana Education Officer requesting correction of your date of birth.
+7. Attach the required supporting documents and the school's recommendation or verification, if requested.
+8. Submit the application to the responsible office and keep a copy of the application and receipt.
+9. The authority may verify the documents or request additional evidence.
+10. Follow up with the Upazila/Thana Education Office to know the application status.
+
+### Stage 2 — Verification and correction decision
+
+1. The responsible education authority will examine the application and supporting documents.
+2. The authority may contact the school to verify the original admission and examination records.
+3. Additional documents or clarification may be requested.
+4. After verification, the competent authority will decide whether the correction can be approved.
+5. Follow the instructions provided by the authority.
+
+### Stage 3 — Collecting the corrected PSC certificate
+
+1. After approval, contact the Upazila/Thana Education Office.
+2. Ask about the process for issuing the corrected PSC certificate.
+3. Submit any additional documents or prescribed fee, if required.
+4. Collect the corrected certificate according to the authority's instructions.
+5. Check that the corrected date of birth is accurate.
+
+**Important notes:**
+
+- PSC certificate correction is not the same as SSC/HSC Education Board correction.
+- The correction authority may depend on the examination year and the authority that issued the certificate.
+- The relevant Upazila/Thana Education Officer has been identified as the competent authority for correction of PSC certificates under a Primary Education Directorate instruction.
+- Required documents, fees and processing time should be confirmed with the relevant education office.
+- Approval is not guaranteed; the authority will examine the supporting evidence.
+
+**First step:** Contact your primary school and the relevant Upazila/Thana Education Office to start the correction process.
+---BN---
+**আমার PSC সার্টিফিকেটে জন্মতারিখ কীভাবে সংশোধন করব?**
+
+PSC (Primary Education Completion) সার্টিফিকেটে জন্মতারিখ ভুল থাকলে সংশ্লিষ্ট প্রাথমিক শিক্ষা কর্তৃপক্ষের কাছে আবেদন করতে হয়। SSC, JSC ও HSC-এর মতো শিক্ষা বোর্ডের মাধ্যমে PSC সংশোধন করা হয় না। সাধারণত সংশ্লিষ্ট উপজেলা/থানা শিক্ষা অফিসের মাধ্যমে এই প্রক্রিয়া সম্পন্ন হয়।
+
+### ধাপ ১ — জন্মতারিখ সংশোধনের আবেদন
+
+১. যে প্রাথমিক বিদ্যালয় থেকে PSC পরীক্ষা দিয়েছেন, সেই বিদ্যালয়ে যোগাযোগ করুন।
+
+২. সার্টিফিকেটে জন্মতারিখের ভুল সম্পর্কে বিদ্যালয়কে জানান।
+
+৩. প্রয়োজনীয় কাগজপত্র সংগ্রহ করুন। যেমন:
+- মূল PSC সার্টিফিকেট অথবা ফটোকপি।
+- PSC পরীক্ষার সাল ও রোল নম্বর।
+- সঠিক জন্মতারিখ উল্লেখ থাকা জন্মনিবন্ধন সনদ।
+- বিদ্যালয়ের ভর্তি রেজিস্টার বা ভর্তি-সংক্রান্ত রেকর্ড।
+- বাবা-মায়ের NID কার্ড (প্রয়োজন হলে)।
+- অন্যান্য পূর্ববর্তী শিক্ষাগত রেকর্ড (যদি থাকে)।
+
+৪. বিদ্যালয় থেকে আপনার ভর্তি ও পরীক্ষার তথ্য যাচাই করিয়ে নিন।
+
+৫. সংশ্লিষ্ট উপজেলা/থানা শিক্ষা অফিসে যোগাযোগ করুন।
+
+৬. জন্মতারিখ সংশোধনের জন্য উপজেলা/থানা শিক্ষা অফিসারের বরাবর একটি লিখিত আবেদন তৈরি করুন।
+
+৭. আবেদনের সঙ্গে প্রয়োজনীয় কাগজপত্র এবং চাওয়া হলে বিদ্যালয়ের সুপারিশ বা যাচাই প্রতিবেদন সংযুক্ত করুন।
+
+৮. সংশ্লিষ্ট অফিসে আবেদন জমা দিন এবং আবেদনপত্র ও জমার রসিদের কপি সংরক্ষণ করুন।
+
+৯. কর্তৃপক্ষ প্রয়োজন অনুযায়ী কাগজপত্র যাচাই করতে পারে অথবা অতিরিক্ত প্রমাণপত্র চাইতে পারে।
+
+১০. উপজেলা/থানা শিক্ষা অফিসে যোগাযোগ করে আবেদনের সর্বশেষ অবস্থা জেনে নিন।
+
+### ধাপ ২ — তথ্য যাচাই ও সিদ্ধান্ত
+
+১. সংশ্লিষ্ট শিক্ষা কর্তৃপক্ষ আবেদন ও জমা দেওয়া কাগজপত্র যাচাই করবে।
+
+২. প্রয়োজনে বিদ্যালয়ের সঙ্গে যোগাযোগ করে ভর্তি ও পরীক্ষার মূল রেকর্ড যাচাই করা হবে।
+
+৩. অতিরিক্ত কাগজপত্র বা ব্যাখ্যা চাওয়া হতে পারে।
+
+৪. যাচাই শেষে সংশ্লিষ্ট কর্তৃপক্ষ জন্মতারিখ সংশোধনের বিষয়ে সিদ্ধান্ত নেবে।
+
+৫. কর্তৃপক্ষের দেওয়া পরবর্তী নির্দেশনা অনুসরণ করুন।
+
+### ধাপ ৩ — সংশোধিত PSC সার্টিফিকেট সংগ্রহ
+
+১. আবেদন অনুমোদিত হলে উপজেলা/থানা শিক্ষা অফিসে যোগাযোগ করুন।
+
+২. সংশোধিত PSC সার্টিফিকেট কীভাবে সংগ্রহ করতে হবে, তা জেনে নিন।
+
+৩. প্রয়োজন হলে অতিরিক্ত কাগজপত্র বা নির্ধারিত ফি জমা দিন।
+
+৪. কর্তৃপক্ষের নির্দেশনা অনুযায়ী সংশোধিত সার্টিফিকেট সংগ্রহ করুন।
+
+৫. সার্টিফিকেটে সংশোধিত জন্মতারিখ সঠিক আছে কি না যাচাই করুন।
+
+**গুরুত্বপূর্ণ বিষয়:**
+
+- PSC সার্টিফিকেট সংশোধনের প্রক্রিয়া SSC/HSC শিক্ষা বোর্ডের সংশোধন প্রক্রিয়া থেকে আলাদা।
+- পরীক্ষার সাল এবং সার্টিফিকেট প্রদানকারী কর্তৃপক্ষ অনুযায়ী দায়িত্বপ্রাপ্ত অফিস ভিন্ন হতে পারে।
+- প্রাথমিক শিক্ষা অধিদপ্তরের নির্দেশনা অনুযায়ী PSC সার্টিফিকেট সংশোধনের ক্ষেত্রে সংশ্লিষ্ট উপজেলা/থানা শিক্ষা অফিসারের এখতিয়ার রয়েছে।
+- প্রয়োজনীয় কাগজপত্র, ফি ও সময়সীমা সংশ্লিষ্ট শিক্ষা অফিস থেকে নিশ্চিত করুন।
+- প্রমাণপত্র যাচাই করে কর্তৃপক্ষ সংশোধনের অনুমোদন দেবে। আবেদন করলেই অনুমোদন নিশ্চিত নয়।
+
+**প্রথম করণীয়:** আপনার প্রাথমিক বিদ্যালয় এবং সংশ্লিষ্ট উপজেলা/থানা শিক্ষা অফিসে যোগাযোগ করে সংশোধনের প্রক্রিয়া শুরু করুন।
+@@@ JSC
+**How can I correct my date of birth on my JSC certificate?**
+
+If your date of birth is incorrect on your JSC (Junior School Certificate) certificate, you need to apply to the relevant Education Board with valid supporting documents. The process generally involves an application through your educational institution, board verification and collection of corrected documents.
+
+### Stage 1 — Application for date-of-birth correction
+
+**Important:** The application should be submitted through the educational institution using its EIIN login, according to the relevant Education Board's procedure.
+
+1. Contact the school from which you appeared for the JSC examination.
+2. Explain the date-of-birth error and request assistance with the correction application.
+3. Collect the necessary documents, such as:
+   - JSC certificate and marksheet, if available.
+   - JSC registration card and admit card.
+   - Birth registration certificate showing the correct date of birth.
+   - School admission register or relevant admission records.
+   - Parents' NID cards, if required.
+   - Previous academic records, such as PSC documents, if available.
+   - Affidavit or other supporting documents, if required by the board.
+4. Visit the relevant Education Board's official website.
+5. Open the **On-line Application** section.
+6. Select the **Name and Age Correction** option.
+7. The school will log in using its EIIN and password.
+8. Enter the applicant's JSC examination year, roll number and registration number.
+9. Search for and verify the student's information.
+10. Select the date-of-birth correction option.
+11. Enter the correct date of birth according to the supporting documents.
+12. Provide the required mobile number and upload the photograph and supporting documents in PDF format.
+13. State the reason for requesting the correction.
+14. Review all information and documents carefully.
+15. Submit the application through the institution.
+16. Print and keep a copy of the application.
+17. Pay the prescribed application fee using the board's specified payment method.
+18. Keep the Application ID and Password received through SMS to check the application status.
+
+### Stage 2 — Board verification and correction decision
+
+1. The Education Board will review the application and supporting documents.
+2. The application may be referred to the relevant Age Correction Committee.
+3. The board may request additional documents or call the applicant for an interview.
+4. If called, attend the interview with the original supporting documents.
+5. The committee will examine the evidence and decide whether the correction can be approved.
+6. Check the application status using the Application ID and Password.
+7. If approved, follow the board's instructions for collecting corrected documents.
+
+### Stage 3 — Collecting the corrected JSC certificate and documents
+
+1. Visit the relevant Education Board's official website.
+2. Open the **On-line Application** section.
+3. Log in using the Application ID and Password, if required.
+4. Select the document collection application option.
+5. Enter the required JSC examination information, including year, roll and registration number.
+6. Select the documents you need, such as the corrected JSC certificate, transcript/marksheet or registration-related documents.
+7. Provide the required contact information and upload any requested documents.
+8. Review and submit the application.
+9. Print the application form and payment slip, if applicable.
+10. Pay the prescribed document collection fee using the board's specified payment method.
+11. Check the application status and collect the corrected documents according to the board's instructions.
+
+**Important notes:**
+
+- JSC certificates are handled by the relevant Education Board.
+- JSC examinations have been discontinued, but correction requests for previously issued JSC certificates may still need to be handled by the board that issued them.
+- Required documents, fees and procedures may vary by board.
+- Date-of-birth correction is strictly scrutinized, and approval is not guaranteed.
+- Always verify the latest instructions from the relevant Education Board.
+
+**First step:** Contact your JSC school and ask it to initiate the correction application through the relevant Education Board.
+---BN---
+**আমার JSC সার্টিফিকেটে জন্মতারিখ কীভাবে সংশোধন করব?**
+
+JSC (Junior School Certificate) সার্টিফিকেটে জন্মতারিখ ভুল থাকলে সঠিক জন্মতারিখের প্রমাণপত্রসহ সংশ্লিষ্ট শিক্ষা বোর্ডে আবেদন করতে হয়। সাধারণত শিক্ষাপ্রতিষ্ঠানের মাধ্যমে আবেদন, বোর্ডের যাচাই এবং সংশোধিত ডকুমেন্ট সংগ্রহের মাধ্যমে এই প্রক্রিয়া সম্পন্ন হয়।
+
+### ধাপ ১ — জন্মতারিখ সংশোধনের আবেদন
+
+**গুরুত্বপূর্ণ:** সংশ্লিষ্ট শিক্ষা বোর্ডের নিয়ম অনুযায়ী শিক্ষাপ্রতিষ্ঠানের EIIN লগইনের মাধ্যমে আবেদন জমা দিতে হয়।
+
+১. যে স্কুল থেকে JSC পরীক্ষা দিয়েছেন, সেই স্কুলে যোগাযোগ করুন।
+
+২. সার্টিফিকেটে জন্মতারিখের ভুল সম্পর্কে জানান এবং সংশোধনের আবেদনের জন্য সহায়তা চান।
+
+৩. প্রয়োজনীয় কাগজপত্র সংগ্রহ করুন। যেমন:
+- JSC সার্টিফিকেট ও মার্কশিট (যদি থাকে)।
+- JSC রেজিস্ট্রেশন কার্ড ও প্রবেশপত্র।
+- সঠিক জন্মতারিখ উল্লেখ থাকা জন্মনিবন্ধন সনদ।
+- স্কুলের ভর্তি রেজিস্টার বা ভর্তি-সংক্রান্ত রেকর্ড।
+- বাবা-মায়ের NID কার্ড (প্রয়োজন হলে)।
+- PSC-এর মতো পূর্ববর্তী শিক্ষাগত রেকর্ড (যদি থাকে)।
+- শিক্ষা বোর্ডের নির্দেশনা অনুযায়ী হলফনামা বা অন্যান্য প্রমাণপত্র।
+
+৪. সংশ্লিষ্ট শিক্ষা বোর্ডের অফিসিয়াল ওয়েবসাইটে প্রবেশ করুন।
+
+৫. **On-line Application** অপশনে ক্লিক করুন।
+
+৬. **Name and Age Correction** অপশন নির্বাচন করুন।
+
+৭. স্কুল তাদের EIIN ও Password দিয়ে লগইন করবে।
+
+৮. শিক্ষার্থীর JSC পরীক্ষার সাল, রোল নম্বর ও রেজিস্ট্রেশন নম্বর প্রদান করবে।
+
+৯. Search করে শিক্ষার্থীর তথ্য যাচাই করবে।
+
+১০. জন্মতারিখ সংশোধনের অপশন নির্বাচন করবে।
+
+১১. প্রমাণপত্র অনুযায়ী সঠিক জন্মতারিখ লিখবে।
+
+১২. প্রয়োজনীয় মোবাইল নম্বর, ছবি এবং supporting documents PDF আকারে আপলোড করবে।
+
+১৩. জন্মতারিখ সংশোধনের কারণ উল্লেখ করবে।
+
+১৪. সব তথ্য ও কাগজপত্র ভালোভাবে যাচাই করবে।
+
+১৫. শিক্ষাপ্রতিষ্ঠানের মাধ্যমে আবেদন Submit করবে।
+
+১৬. আবেদনপত্রের একটি কপি Print করে সংরক্ষণ করবে।
+
+১৭. শিক্ষা বোর্ডের নির্ধারিত পদ্ধতিতে আবেদন ফি জমা দেবে।
+
+১৮. SMS-এর মাধ্যমে পাওয়া Application ID ও Password দিয়ে আবেদনের Status চেক করবে।
+
+### ধাপ ২ — শিক্ষা বোর্ডের যাচাই ও সিদ্ধান্ত
+
+১. শিক্ষা বোর্ড আবেদন ও জমা দেওয়া কাগজপত্র যাচাই করবে।
+
+২. প্রয়োজনে আবেদনটি বয়স সংশোধন কমিটির কাছে পাঠানো হতে পারে।
+
+৩. বোর্ড অতিরিক্ত কাগজপত্র চাইতে পারে অথবা আবেদনকারীকে সাক্ষাৎকারের জন্য ডাকতে পারে।
+
+৪. ডাকা হলে মূল কাগজপত্রসহ নির্ধারিত সময়ে উপস্থিত হতে হবে।
+
+৫. কমিটি প্রমাণপত্র যাচাই করে জন্মতারিখ সংশোধনের বিষয়ে সিদ্ধান্ত নেবে।
+
+৬. Application ID ও Password দিয়ে আবেদনের সর্বশেষ অবস্থা দেখতে পারবেন।
+
+৭. আবেদন অনুমোদিত হলে সংশোধিত ডকুমেন্ট সংগ্রহের জন্য বোর্ডের নির্দেশনা অনুসরণ করুন।
+
+### ধাপ ৩ — সংশোধিত JSC সার্টিফিকেট ও ডকুমেন্ট সংগ্রহ
+
+১. সংশ্লিষ্ট শিক্ষা বোর্ডের অফিসিয়াল ওয়েবসাইটে প্রবেশ করুন।
+
+২. **On-line Application** অপশনে ক্লিক করুন।
+
+৩. প্রয়োজন হলে Application ID ও Password দিয়ে লগইন করুন।
+
+৪. ডকুমেন্ট উত্তোলনের আবেদন নির্বাচন করুন।
+
+৫. JSC পরীক্ষার সাল, রোল নম্বর ও রেজিস্ট্রেশন নম্বরসহ প্রয়োজনীয় তথ্য দিন।
+
+৬. যে ডকুমেন্টগুলো প্রয়োজন, সেগুলো নির্বাচন করুন। যেমন:
+- সংশোধিত JSC সার্টিফিকেট।
+- ট্রান্সক্রিপ্ট বা মার্কশিট।
+- রেজিস্ট্রেশন-সংক্রান্ত ডকুমেন্ট।
+
+৭. প্রয়োজনীয় যোগাযোগের তথ্য ও চাওয়া হলে supporting documents আপলোড করুন।
+
+৮. সব তথ্য যাচাই করে আবেদন Submit করুন।
+
+৯. আবেদনপত্র ও পেমেন্ট স্লিপ Print করুন (যদি প্রযোজ্য হয়)।
+
+১০. বোর্ডের নির্ধারিত পদ্ধতিতে ডকুমেন্ট উত্তোলনের ফি জমা দিন।
+
+১১. আবেদনের Status চেক করুন এবং বোর্ডের নির্দেশনা অনুযায়ী সংশোধিত ডকুমেন্ট সংগ্রহ করুন।
+
+**গুরুত্বপূর্ণ বিষয়:**
+
+- JSC সার্টিফিকেট সংশ্লিষ্ট শিক্ষা বোর্ডের মাধ্যমে সংশোধন করতে হয়।
+- JSC পরীক্ষা বর্তমানে বন্ধ থাকলেও আগের বছরগুলোর JSC সার্টিফিকেট সংশোধনের জন্য সংশ্লিষ্ট বোর্ডে যোগাযোগ করা যায়।
+- প্রয়োজনীয় কাগজপত্র, ফি ও পদ্ধতি শিক্ষা বোর্ড অনুযায়ী ভিন্ন হতে পারে।
+- জন্মতারিখ সংশোধনের আবেদন কঠোরভাবে যাচাই করা হয়। আবেদন করলেই অনুমোদন নিশ্চিত নয়।
+- সর্বশেষ নিয়ম সংশ্লিষ্ট শিক্ষা বোর্ডের অফিসিয়াল ওয়েবসাইট থেকে যাচাই করুন।
+
+**প্রথম করণীয়:** আপনার JSC স্কুলে যোগাযোগ করে সংশ্লিষ্ট শিক্ষা বোর্ডের মাধ্যমে জন্মতারিখ সংশোধনের আবেদন শুরু করুন।
+@@@ HSC
+**How can I correct my date of birth on my HSC certificate?**
+
+If your date of birth is incorrect on your HSC certificate, you need to apply to the relevant Education Board with valid supporting documents. The process generally involves an application through your college, board verification and collection of corrected documents.
+
+### Stage 1 — Application for date-of-birth correction
+
+**Important:** The application must be submitted through the educational institution according to the relevant Education Board's procedure.
+
+1. Contact the college from which you appeared for the HSC examination.
+2. Explain the date-of-birth error and request assistance with the correction application.
+3. Collect the necessary documents, such as:
+   - HSC certificate and academic transcript/marksheet, if available.
+   - HSC registration card and admit card.
+   - Birth registration certificate showing the correct date of birth.
+   - College admission records.
+   - SSC certificate and registration-related documents.
+   - Parents' NID cards, if required.
+   - Affidavit or other supporting documents, if required by the board.
+4. Visit the relevant Education Board's official website.
+5. Open the **On-line Application** section.
+6. Select the **Name and Age Correction** option.
+7. The college will log in using its EIIN and password.
+8. Enter the applicant's HSC examination year, roll number and registration number.
+9. Search for and verify the student's information.
+10. Select the date-of-birth correction option.
+11. Enter the correct date of birth according to the supporting documents.
+12. Provide the required mobile number and upload the photograph and supporting documents in PDF format.
+13. State the reason for requesting the correction.
+14. Review all information and uploaded documents carefully.
+15. Submit the application through the college.
+16. Print and keep a copy of the application.
+17. Pay the prescribed application fee using the board's specified payment method.
+18. Keep the Application ID and Password received through SMS to check the application status.
+
+### Stage 2 — Board verification and correction decision
+
+1. The Education Board will review the application and supporting documents.
+2. The application may be referred to the relevant Age Correction Committee.
+3. The board may request additional documents or call the applicant for an interview.
+4. If called, attend the interview with the original supporting documents.
+5. The committee will examine the evidence and decide whether the correction can be approved.
+6. Check the application status using the Application ID and Password.
+7. If approved, follow the board's instructions for collecting corrected documents.
+
+### Stage 3 — Collecting the corrected HSC certificate and documents
+
+1. Visit the relevant Education Board's official website.
+2. Open the **On-line Application** section.
+3. Log in using the Application ID and Password, if required.
+4. Select the document collection application option.
+5. Enter the required HSC examination information, including year, roll and registration number.
+6. Select the documents you need, such as the corrected HSC certificate, academic transcript/marksheet or admit card.
+7. Provide the required contact information and upload any requested documents.
+8. Review and submit the application.
+9. Print the application form and payment slip, if applicable.
+10. Pay the prescribed document collection fee using the board's specified payment method.
+11. Check the application status and collect the corrected documents according to the board's instructions.
+
+**Important notes:**
+
+- HSC certificate correction is handled by the relevant Education Board.
+- If your SSC certificate also contains an incorrect date of birth, ask the board whether separate correction applications are required for the SSC and HSC records.
+- Required documents, fees and procedures may vary by board.
+- Date-of-birth correction is strictly scrutinized, and approval is not guaranteed.
+- Always verify the latest instructions from the relevant Education Board.
+
+**First step:** Contact your HSC college and ask it to initiate the date-of-birth correction application through the relevant Education Board.
+---BN---
+**আমার HSC সার্টিফিকেটে জন্মতারিখ কীভাবে সংশোধন করব?**
+
+HSC সার্টিফিকেটে জন্মতারিখ ভুল থাকলে সঠিক জন্মতারিখের প্রমাণপত্রসহ সংশ্লিষ্ট শিক্ষা বোর্ডে আবেদন করতে হয়। সাধারণত কলেজের মাধ্যমে আবেদন, শিক্ষা বোর্ডের যাচাই এবং সংশোধিত ডকুমেন্ট সংগ্রহের মাধ্যমে এই প্রক্রিয়া সম্পন্ন হয়।
+
+### ধাপ ১ — জন্মতারিখ সংশোধনের আবেদন
+
+**গুরুত্বপূর্ণ:** সংশ্লিষ্ট শিক্ষা বোর্ডের নিয়ম অনুযায়ী শিক্ষাপ্রতিষ্ঠানের মাধ্যমে আবেদন জমা দিতে হয়।
+
+১. যে কলেজ থেকে HSC পরীক্ষা দিয়েছেন, সেই কলেজে যোগাযোগ করুন।
+
+২. সার্টিফিকেটে জন্মতারিখের ভুল সম্পর্কে জানান এবং সংশোধনের আবেদনের জন্য সহায়তা চান।
+
+৩. প্রয়োজনীয় কাগজপত্র সংগ্রহ করুন। যেমন:
+- HSC সার্টিফিকেট ও একাডেমিক ট্রান্সক্রিপ্ট/মার্কশিট (যদি থাকে)।
+- HSC রেজিস্ট্রেশন কার্ড ও প্রবেশপত্র।
+- সঠিক জন্মতারিখ উল্লেখ থাকা জন্মনিবন্ধন সনদ।
+- কলেজের ভর্তি-সংক্রান্ত রেকর্ড।
+- SSC সার্টিফিকেট ও রেজিস্ট্রেশন-সংক্রান্ত কাগজপত্র।
+- বাবা-মায়ের NID কার্ড (প্রয়োজন হলে)।
+- শিক্ষা বোর্ডের নির্দেশনা অনুযায়ী হলফনামা বা অন্যান্য প্রমাণপত্র।
+
+৪. সংশ্লিষ্ট শিক্ষা বোর্ডের অফিসিয়াল ওয়েবসাইটে প্রবেশ করুন।
+
+৫. **On-line Application** অপশনে ক্লিক করুন।
+
+৬. **Name and Age Correction** অপশন নির্বাচন করুন।
+
+৭. কলেজ তাদের EIIN ও Password দিয়ে লগইন করবে।
+
+৮. শিক্ষার্থীর HSC পরীক্ষার সাল, রোল নম্বর ও রেজিস্ট্রেশন নম্বর প্রদান করবে।
+
+৯. Search করে শিক্ষার্থীর তথ্য যাচাই করবে।
+
+১০. জন্মতারিখ সংশোধনের অপশন নির্বাচন করবে।
+
+১১. প্রমাণপত্র অনুযায়ী সঠিক জন্মতারিখ লিখবে।
+
+১২. প্রয়োজনীয় মোবাইল নম্বর, ছবি এবং supporting documents PDF আকারে আপলোড করবে।
+
+১৩. জন্মতারিখ সংশোধনের কারণ উল্লেখ করবে।
+
+১৪. সব তথ্য ও কাগজপত্র ভালোভাবে যাচাই করবে।
+
+১৫. কলেজের মাধ্যমে আবেদন Submit করবে।
+
+১৬. আবেদনপত্রের একটি কপি Print করে সংরক্ষণ করবে।
+
+১৭. শিক্ষা বোর্ডের নির্ধারিত পদ্ধতিতে আবেদন ফি জমা দেবে।
+
+১৮. SMS-এর মাধ্যমে পাওয়া Application ID ও Password দিয়ে আবেদনের Status চেক করবে।
+
+### ধাপ ২ — শিক্ষা বোর্ডের যাচাই ও সিদ্ধান্ত
+
+১. শিক্ষা বোর্ড আবেদন ও জমা দেওয়া কাগজপত্র যাচাই করবে।
+
+২. প্রয়োজনে আবেদনটি বয়স সংশোধন কমিটির কাছে পাঠানো হতে পারে।
+
+৩. বোর্ড অতিরিক্ত কাগজপত্র চাইতে পারে অথবা আবেদনকারীকে সাক্ষাৎকারের জন্য ডাকতে পারে।
+
+৪. ডাকা হলে মূল কাগজপত্রসহ নির্ধারিত সময়ে উপস্থিত হতে হবে।
+
+৫. কমিটি প্রমাণপত্র যাচাই করে জন্মতারিখ সংশোধনের বিষয়ে সিদ্ধান্ত নেবে।
+
+৬. Application ID ও Password দিয়ে আবেদনের সর্বশেষ অবস্থা দেখতে পারবেন।
+
+৭. আবেদন অনুমোদিত হলে সংশোধিত ডকুমেন্ট সংগ্রহের জন্য বোর্ডের নির্দেশনা অনুসরণ করুন।
+
+### ধাপ ৩ — সংশোধিত HSC সার্টিফিকেট ও ডকুমেন্ট সংগ্রহ
+
+১. সংশ্লিষ্ট শিক্ষা বোর্ডের অফিসিয়াল ওয়েবসাইটে প্রবেশ করুন।
+
+২. **On-line Application** অপশনে ক্লিক করুন।
+
+৩. প্রয়োজন হলে Application ID ও Password দিয়ে লগইন করুন।
+
+৪. ডকুমেন্ট উত্তোলনের আবেদন নির্বাচন করুন।
+
+৫. HSC পরীক্ষার সাল, রোল নম্বর ও রেজিস্ট্রেশন নম্বরসহ প্রয়োজনীয় তথ্য দিন।
+
+৬. যে ডকুমেন্টগুলো প্রয়োজন, সেগুলো নির্বাচন করুন। যেমন:
+- সংশোধিত HSC সার্টিফিকেট।
+- একাডেমিক ট্রান্সক্রিপ্ট বা মার্কশিট।
+- প্রবেশপত্র।
+
+৭. প্রয়োজনীয় যোগাযোগের তথ্য ও চাওয়া হলে supporting documents আপলোড করুন।
+
+৮. সব তথ্য যাচাই করে আবেদন Submit করুন।
+
+৯. আবেদনপত্র ও পেমেন্ট স্লিপ Print করুন (যদি প্রযোজ্য হয়)।
+
+১০. বোর্ডের নির্ধারিত পদ্ধতিতে ডকুমেন্ট উত্তোলনের ফি জমা দিন।
+
+১১. আবেদনের Status চেক করুন এবং বোর্ডের নির্দেশনা অনুযায়ী সংশোধিত ডকুমেন্ট সংগ্রহ করুন।
+
+**গুরুত্বপূর্ণ বিষয়:**
+
+- HSC সার্টিফিকেট সংশ্লিষ্ট শিক্ষা বোর্ডের মাধ্যমে সংশোধন করতে হয়।
+- SSC সার্টিফিকেটেও জন্মতারিখ ভুল থাকলে SSC ও HSC-এর রেকর্ড সংশোধনের জন্য আলাদা আবেদন লাগবে কি না, তা বোর্ডের কাছে নিশ্চিত করুন।
+- প্রয়োজনীয় কাগজপত্র, ফি ও পদ্ধতি শিক্ষা বোর্ড অনুযায়ী ভিন্ন হতে পারে।
+- জন্মতারিখ সংশোধনের আবেদন কঠোরভাবে যাচাই করা হয়। আবেদন করলেই অনুমোদন নিশ্চিত নয়।
+- সর্বশেষ নিয়ম সংশ্লিষ্ট শিক্ষা বোর্ডের অফিসিয়াল ওয়েবসাইট থেকে যাচাই করুন।
+
+**প্রথম করণীয়:** আপনার HSC কলেজে যোগাযোগ করে শিক্ষা বোর্ডের মাধ্যমে জন্মতারিখ সংশোধনের আবেদন শুরু করুন।

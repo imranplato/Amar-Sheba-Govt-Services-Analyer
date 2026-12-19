@@ -1,0 +1,4532 @@
+{
+ "version": 1,
+ "description": "100 Passport FAQ questions with the owner's answers and intent-matching specs. Built by scripts/build_passport_faq_dataset.py; concepts in app/retrieval/passport_lexicon.py.",
+ "categories": [
+  {
+   "code": "1",
+   "title_en": "Segment 1: Application basics and online account (Q001–Q011)",
+   "title_bn": "সেগমেন্ট 1: আবেদনের প্রাথমিক বিষয় ও অনলাইন অ্যাকাউন্ট (Q001–Q011)",
+   "question_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "code": "2",
+   "title_en": "Segment 2: Passport type, personal information and address (Q012–Q020)",
+   "title_bn": "সেগমেন্ট 2: পাসপোর্টের ধরন, ব্যক্তিগত তথ্য ও ঠিকানা (Q012–Q020)",
+   "question_ids": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "code": "3",
+   "title_en": "Segment 3: ID documents, family information and emergency contact (Q021–Q032)",
+   "title_bn": "সেগমেন্ট 3: আইডি ডকুমেন্ট, পারিবারিক তথ্য ও জরুরি যোগাযোগ (Q021–Q032)",
+   "question_ids": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+   ]
+  },
+  {
+   "code": "4",
+   "title_en": "Segment 4: Page count, validity and delivery time (Q033–Q040)",
+   "title_bn": "সেগমেন্ট 4: পৃষ্ঠা সংখ্যা, মেয়াদ ও ডেলিভারির সময় (Q033–Q040)",
+   "question_ids": [
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+   ]
+  },
+  {
+   "code": "5",
+   "title_en": "Segment 5: Fees and payment (Q041–Q052)",
+   "title_bn": "সেগমেন্ট 5: ফি ও পরিশোধ (Q041–Q052)",
+   "question_ids": [
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52
+   ]
+  },
+  {
+   "code": "6",
+   "title_en": "Segment 6: Super urgent service and police clearance (Q053–Q058)",
+   "title_bn": "সেগমেন্ট 6: অতীব জরুরী সেবা ও পুলিশ ক্লিয়ারেন্স (Q053–Q058)",
+   "question_ids": [
+    53,
+    54,
+    55,
+    56,
+    57,
+    58
+   ]
+  },
+  {
+   "code": "7",
+   "title_en": "Segment 7: Required documents and photos (Q059–Q070)",
+   "title_bn": "সেগমেন্ট 7: প্রয়োজনীয় কাগজপত্র ও ছবি (Q059–Q070)",
+   "question_ids": [
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70
+   ]
+  },
+  {
+   "code": "8",
+   "title_en": "Segment 8: Re-issue, lost passport and application status (Q071–Q076)",
+   "title_bn": "সেগমেন্ট 8: রি-ইস্যু, হারানো পাসপোর্ট ও আবেদনের অবস্থা (Q071–Q076)",
+   "question_ids": [
+    71,
+    72,
+    73,
+    74,
+    75,
+    76
+   ]
+  },
+  {
+   "code": "9",
+   "title_en": "Segment 9: Passport correction rules and undertaking (Ongikarnama) (Q077–Q086)",
+   "title_bn": "সেগমেন্ট 9: পাসপোর্ট সংশোধনের নিয়ম ও অঙ্গীকারনামা (Q077–Q086)",
+   "question_ids": [
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86
+   ]
+  },
+  {
+   "code": "10",
+   "title_en": "Segment 10: Passport correction documents (Q087–Q091)",
+   "title_bn": "সেগমেন্ট 10: পাসপোর্ট সংশোধনের কাগজপত্র (Q087–Q091)",
+   "question_ids": [
+    87,
+    88,
+    89,
+    90,
+    91
+   ]
+  },
+  {
+   "code": "11",
+   "title_en": "Segment 11: Passport correction fee, payment and submission (Q092–Q100)",
+   "title_bn": "সেগমেন্ট 11: পাসপোর্ট সংশোধনের ফি, পরিশোধ ও জমাদান (Q092–Q100)",
+   "question_ids": [
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "id": 1,
+   "category": "1",
+   "category_en": "Segment 1: Application basics and online account (Q001–Q011)",
+   "category_bn": "সেগমেন্ট 1: আবেদনের প্রাথমিক বিষয় ও অনলাইন অ্যাকাউন্ট (Q001–Q011)",
+   "intent": "application_steps",
+   "question_en": "What are the five main steps to apply for a Bangladesh e-Passport?",
+   "question_bn": "বাংলাদেশের ই-পাসপোর্ট আবেদনের প্রধান পাঁচটি ধাপ কী কী?",
+   "answer_en": "**What are the five main steps to apply for a Bangladesh e-Passport?**\n\nThe five main steps are:\n1) check whether e-Passport service is available in your current area of residence\n2) fill out the online e-Passport application form\n3) pay the passport fee\n4) visit the passport office for photo and fingerprint capture\n5) collect the e-Passport from the passport office.",
+   "answer_bn": "**বাংলাদেশের ই-পাসপোর্ট আবেদনের প্রধান পাঁচটি ধাপ কী কী?**\n\nপ্রধান পাঁচটি ধাপ হলো:\n1) বর্তমান বসবাসরত এলাকায় ই-পাসপোর্ট কার্যক্রম চালু আছে কিনা যাচাই করা\n2) অনলাইনে ই-পাসপোর্ট আবেদন ফরম পূরণ করা\n3) পাসপোর্ট ফি পরিশোধ করা\n4) ছবি ও ফিঙ্গারপ্রিন্টের জন্য পাসপোর্ট অফিসে যাওয়া\n5) পাসপোর্ট অফিস থেকে ই-পাসপোর্ট সংগ্রহ করা।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "STEPS",
+      "HOW",
+      "MAKE",
+      "APPLY",
+      "NEW"
+     ]
+    ],
+    "optional": [
+     "BANGLADESH",
+     "FIVE",
+     "FORM",
+     "ONLINE",
+     "PASSPORT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What is the process of applying for an e-Passport?",
+     "How do I get a new passport?"
+    ],
+    "bn": [
+     "নতুন পাসপোর্ট করার নিয়ম কী?",
+     "পাসপোর্ট কীভাবে করতে হয়?"
+    ],
+    "banglish": [
+     "notun passport kivabe korbo?",
+     "passport korar niyom ki?"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "category": "1",
+   "category_en": "Segment 1: Application basics and online account (Q001–Q011)",
+   "category_bn": "সেগমেন্ট 1: আবেদনের প্রাথমিক বিষয় ও অনলাইন অ্যাকাউন্ট (Q001–Q011)",
+   "intent": "paper_form",
+   "question_en": "Can I fill out the e-Passport application form on paper?",
+   "question_bn": "ই-পাসপোর্টের আবেদন ফরম কি কাগজে পূরণ করা যায়?",
+   "answer_en": "**Can I fill out the e-Passport application form on paper?**\n\nNo. The e-Passport application form can only be filled out online.",
+   "answer_bn": "**ই-পাসপোর্টের আবেদন ফরম কি কাগজে পূরণ করা যায়?**\n\nনা। ই-পাসপোর্টের আবেদনপত্র শুধুমাত্র অনলাইনে পূরণ করা যায়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "PAPER"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "CAN",
+     "FORM",
+     "ONLINE",
+     "PASSPORT",
+     "WRITE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is there a paper application form for e-Passport?"
+    ],
+    "bn": [
+     "ই-পাসপোর্ট ফরম কি হাতে লিখে পূরণ করা যায়?"
+    ],
+    "banglish": [
+     "passport form ki kagoje puron kora jay?"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "category": "1",
+   "category_en": "Segment 1: Application basics and online account (Q001–Q011)",
+   "category_bn": "সেগমেন্ট 1: আবেদনের প্রাথমিক বিষয় ও অনলাইন অ্যাকাউন্ট (Q001–Q011)",
+   "intent": "first_step_online",
+   "question_en": "What is the first thing I do when starting an e-Passport application online?",
+   "question_bn": "অনলাইনে ই-পাসপোর্ট আবেদন শুরু করার সময় প্রথমে কী করতে হয়?",
+   "answer_en": "**What is the first thing I do when starting an e-Passport application online?**\n\nFirst you check e-Passport service availability: select whether you are applying from Bangladesh (Yes/No), then select the district and the nearest police station (thana) of your current address. The system then shows the Regional Passport Office assigned to you, where you must register.",
+   "answer_bn": "**অনলাইনে ই-পাসপোর্ট আবেদন শুরু করার সময় প্রথমে কী করতে হয়?**\n\nপ্রথমে ই-পাসপোর্ট সেবা প্রাপ্যতা যাচাই করতে হয়: আপনি বাংলাদেশ থেকে আবেদন করছেন কিনা (হ্যাঁ/না) নির্বাচন করুন, তারপর বর্তমান ঠিকানার জেলা ও নিকটস্থ থানা নির্বাচন করুন। এরপর আপনার জন্য নির্ধারিত আঞ্চলিক পাসপোর্ট অফিস দেখানো হবে, সেখানেই নিবন্ধন করতে হবে।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "FIRST_STEP"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "FORM",
+     "ONLINE",
+     "PASSPORT",
+     "WHAT_DO"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I start an online e-Passport application?"
+    ],
+    "bn": [
+     "ই-পাসপোর্ট আবেদন কোথা থেকে শুরু করব?"
+    ],
+    "banglish": [
+     "online e passport abedon kivabe shuru korbo?"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "category": "1",
+   "category_en": "Segment 1: Application basics and online account (Q001–Q011)",
+   "category_bn": "সেগমেন্ট 1: আবেদনের প্রাথমিক বিষয় ও অনলাইন অ্যাকাউন্ট (Q001–Q011)",
+   "intent": "why_from_bangladesh",
+   "question_en": "Why does the e-Passport portal ask whether I am applying from Bangladesh?",
+   "question_bn": "ই-পাসপোর্ট পোর্টালে কেন জিজ্ঞাসা করা হয় আমি বাংলাদেশ থেকে আবেদন করছি কিনা?",
+   "answer_en": "**Why does the e-Passport portal ask whether I am applying from Bangladesh?**\n\nYour Yes/No answer decides whether the application follows the domestic flow (a passport office in Bangladesh) or the overseas flow (a Bangladesh mission abroad).",
+   "answer_bn": "**ই-পাসপোর্ট পোর্টালে কেন জিজ্ঞাসা করা হয় আমি বাংলাদেশ থেকে আবেদন করছি কিনা?**\n\nএই হ্যাঁ/না উত্তরের মাধ্যমে নির্ধারিত হয় আবেদনটি দেশের অভ্যন্তরের পাসপোর্ট অফিসের প্রক্রিয়ায় যাবে নাকি বিদেশস্থ বাংলাদেশ মিশনের প্রক্রিয়ায় যাবে।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "FROM_BD"
+     ]
+    ],
+    "optional": [
+     "ABROAD",
+     "APPLY",
+     "FORM",
+     "INSIDE_BD",
+     "ONLINE",
+     "PASSPORT",
+     "WHY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Why is there a question about applying from Bangladesh?"
+    ],
+    "bn": [
+     "বাংলাদেশ থেকে আবেদন করছি কিনা কেন জানতে চায়?"
+    ],
+    "banglish": [
+     "bangladesh theke apply korchi kina keno jiggesh kore?"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "category": "1",
+   "category_en": "Segment 1: Application basics and online account (Q001–Q011)",
+   "category_bn": "সেগমেন্ট 1: আবেদনের প্রাথমিক বিষয় ও অনলাইন অ্যাকাউন্ট (Q001–Q011)",
+   "intent": "regional_office_decided",
+   "question_en": "How is my Regional Passport Office decided for an e-Passport application?",
+   "question_bn": "ই-পাসপোর্ট আবেদনে আমার আঞ্চলিক পাসপোর্ট অফিস কীভাবে নির্ধারিত হয়?",
+   "answer_en": "**How is my Regional Passport Office decided for an e-Passport application?**\n\nThe Regional Passport Office is determined by the district and police station (thana) of your current address that you select at the start of the application.",
+   "answer_bn": "**ই-পাসপোর্ট আবেদনে আমার আঞ্চলিক পাসপোর্ট অফিস কীভাবে নির্ধারিত হয়?**\n\nআবেদনের শুরুতে আপনি বর্তমান ঠিকানার যে জেলা ও থানা নির্বাচন করেন, তার ভিত্তিতেই আঞ্চলিক পাসপোর্ট অফিস নির্ধারিত হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "REGIONAL_OFFICE",
+      "OFFICE"
+     ],
+     [
+      "DECIDE"
+     ]
+    ],
+    "optional": [
+     "ADDRESS",
+     "APPLY",
+     "DISTRICT",
+     "FORM",
+     "HOW",
+     "ONLINE",
+     "PASSPORT",
+     "PRESENT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How is the passport office chosen for my application?"
+    ],
+    "bn": [
+     "আমার পাসপোর্ট অফিস কীভাবে ঠিক হয়?"
+    ],
+    "banglish": [
+     "amar passport office kivabe nirdharon hoy?"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "category": "1",
+   "category_en": "Segment 1: Application basics and online account (Q001–Q011)",
+   "category_bn": "সেগমেন্ট 1: আবেদনের প্রাথমিক বিষয় ও অনলাইন অ্যাকাউন্ট (Q001–Q011)",
+   "intent": "why_email",
+   "question_en": "Why do I need to give an email address for the e-Passport application?",
+   "question_bn": "ই-পাসপোর্ট আবেদনে ইমেইল ঠিকানা কেন দিতে হয়?",
+   "answer_en": "**Why do I need to give an email address for the e-Passport application?**\n\nThe email address is used to create and activate your e-Passport account. An activation link is sent to it.",
+   "answer_bn": "**ই-পাসপোর্ট আবেদনে ইমেইল ঠিকানা কেন দিতে হয়?**\n\nইমেইল ঠিকানাটি ই-পাসপোর্ট অ্যাকাউন্ট তৈরি ও সক্রিয় করতে ব্যবহৃত হয়। এই ইমেইলেই অ্যাক্টিভেশন লিংক পাঠানো হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "EMAIL"
+     ]
+    ],
+    "optional": [
+     "ACCOUNT",
+     "APPLY",
+     "FORM",
+     "NEED",
+     "ONLINE",
+     "PASSPORT",
+     "WHY"
+    ],
+    "forbid": [
+     "ACTIVATION",
+     "NOT_RECEIVED",
+     "LOGIN"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Is email needed for passport application?"
+    ],
+    "bn": [
+     "পাসপোর্ট আবেদনে ইমেইল লাগে কেন?"
+    ],
+    "banglish": [
+     "passport abedon e email keno lage?"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "category": "1",
+   "category_en": "Segment 1: Application basics and online account (Q001–Q011)",
+   "category_bn": "সেগমেন্ট 1: আবেদনের প্রাথমিক বিষয় ও অনলাইন অ্যাকাউন্ট (Q001–Q011)",
+   "intent": "account_creation_info",
+   "question_en": "What information is needed to create an e-Passport account?",
+   "question_bn": "ই-পাসপোর্ট অ্যাকাউন্ট তৈরি করতে কী কী তথ্য লাগে?",
+   "answer_en": "**What information is needed to create an e-Passport account?**\n\nYou confirm your email address, set and re-enter a password, and enter your full name (as per NID/BRC), given name (optional), surname, country code and mobile number.",
+   "answer_bn": "**ই-পাসপোর্ট অ্যাকাউন্ট তৈরি করতে কী কী তথ্য লাগে?**\n\nইমেইল ঠিকানা নিশ্চিত করতে হয়, পাসওয়ার্ড সেট করে পুনরায় লিখতে হয় এবং পূর্ণ নাম (NID/BRC অনুযায়ী), প্রদত্ত নাম (ঐচ্ছিক), পদবি (Surname), দেশ কোড ও মোবাইল নম্বর দিতে হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ACCOUNT"
+     ],
+     [
+      "INFO",
+      "DOCUMENTS",
+      "MAKE",
+      "NEED",
+      "HOW",
+      "WHICH"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "EMAIL",
+     "FORM",
+     "NAME",
+     "ONLINE",
+     "PASSPORT",
+     "PASSWORD"
+    ],
+    "forbid": [
+     "ACTIVATION",
+     "LOGIN"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I create an e-Passport account?"
+    ],
+    "bn": [
+     "ই-পাসপোর্ট অ্যাকাউন্ট খুলতে কী লাগে?"
+    ],
+    "banglish": [
+     "e passport account khulte ki lage?"
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "category": "1",
+   "category_en": "Segment 1: Application basics and online account (Q001–Q011)",
+   "category_bn": "সেগমেন্ট 1: আবেদনের প্রাথমিক বিষয় ও অনলাইন অ্যাকাউন্ট (Q001–Q011)",
+   "intent": "password_rules",
+   "question_en": "What are the password rules for an e-Passport account?",
+   "question_bn": "ই-পাসপোর্ট অ্যাকাউন্টের পাসওয়ার্ডের নিয়ম কী?",
+   "answer_en": "**What are the password rules for an e-Passport account?**\n\nThe password must be at least 6 characters long and contain at least one lowercase letter, one uppercase letter and one number.",
+   "answer_bn": "**ই-পাসপোর্ট অ্যাকাউন্টের পাসওয়ার্ডের নিয়ম কী?**\n\nপাসওয়ার্ড কমপক্ষে ৬ অক্ষরের হতে হবে এবং এতে অন্তত একটি ছোট হাতের অক্ষর, একটি বড় হাতের অক্ষর ও একটি সংখ্যা থাকতে হবে।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "PASSWORD"
+     ]
+    ],
+    "optional": [
+     "ACCOUNT",
+     "APPLY",
+     "FORM",
+     "INFO",
+     "ONLINE",
+     "PASSPORT",
+     "STEPS"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What kind of password do I need for the e-Passport account?"
+    ],
+    "bn": [
+     "পাসওয়ার্ড কেমন হতে হবে?"
+    ],
+    "banglish": [
+     "passport account er password kemon hobe?"
+    ]
+   }
+  },
+  {
+   "id": 9,
+   "category": "1",
+   "category_en": "Segment 1: Application basics and online account (Q001–Q011)",
+   "category_bn": "সেগমেন্ট 1: আবেদনের প্রাথমিক বিষয় ও অনলাইন অ্যাকাউন্ট (Q001–Q011)",
+   "intent": "activate_account",
+   "question_en": "How do I activate my e-Passport account?",
+   "question_bn": "আমার ই-পাসপোর্ট অ্যাকাউন্ট কীভাবে সক্রিয় করব?",
+   "answer_en": "**How do I activate my e-Passport account?**\n\nAfter you create the account, an activation email is sent to your email address. Click the activation link in that email to activate the account.",
+   "answer_bn": "**আমার ই-পাসপোর্ট অ্যাকাউন্ট কীভাবে সক্রিয় করব?**\n\nঅ্যাকাউন্ট তৈরি করার পর আপনার ইমেইলে একটি অ্যাক্টিভেশন ইমেইল পাঠানো হবে। সেই ইমেইলের অ্যাক্টিভেশন লিংকে ক্লিক করে অ্যাকাউন্ট সক্রিয় করুন।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ACTIVATION"
+     ]
+    ],
+    "optional": [
+     "ACCOUNT",
+     "APPLY",
+     "EMAIL",
+     "FORM",
+     "HOW",
+     "ONLINE",
+     "PASSPORT"
+    ],
+    "forbid": [
+     "NOT_RECEIVED"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "How to verify my e-Passport account?"
+    ],
+    "bn": [
+     "অ্যাকাউন্ট সক্রিয় করার নিয়ম কী?"
+    ],
+    "banglish": [
+     "account active korbo kivabe?"
+    ]
+   }
+  },
+  {
+   "id": 10,
+   "category": "1",
+   "category_en": "Segment 1: Application basics and online account (Q001–Q011)",
+   "category_bn": "সেগমেন্ট 1: আবেদনের প্রাথমিক বিষয় ও অনলাইন অ্যাকাউন্ট (Q001–Q011)",
+   "intent": "activation_email_not_received",
+   "question_en": "What should I do if I don't receive the e-Passport activation email?",
+   "question_bn": "ই-পাসপোর্টের অ্যাক্টিভেশন ইমেইল না পেলে কী করব?",
+   "answer_en": "**What should I do if I don't receive the e-Passport activation email?**\n\nCheck your spam folder. If it is not there, use the option to resend the activation email.",
+   "answer_bn": "**ই-পাসপোর্টের অ্যাক্টিভেশন ইমেইল না পেলে কী করব?**\n\nস্প্যাম ফোল্ডার দেখুন। সেখানেও না থাকলে অ্যাক্টিভেশন ইমেইল পুনরায় পাঠানোর অপশনে ক্লিক করুন।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ACTIVATION",
+      "EMAIL"
+     ],
+     [
+      "NOT_RECEIVED"
+     ]
+    ],
+    "optional": [
+     "ACCOUNT",
+     "APPLY",
+     "FORM",
+     "ONLINE",
+     "PASSPORT",
+     "WHAT_DO"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I did not get the activation email"
+    ],
+    "bn": [
+     "অ্যাক্টিভেশন মেইল আসেনি, কী করব?"
+    ],
+    "banglish": [
+     "activation email ashe nai ki korbo?"
+    ]
+   }
+  },
+  {
+   "id": 11,
+   "category": "1",
+   "category_en": "Segment 1: Application basics and online account (Q001–Q011)",
+   "category_bn": "সেগমেন্ট 1: আবেদনের প্রাথমিক বিষয় ও অনলাইন অ্যাকাউন্ট (Q001–Q011)",
+   "intent": "login_portal",
+   "question_en": "How do I log in to the e-Passport online registration portal?",
+   "question_bn": "ই-পাসপোর্ট অনলাইন রেজিস্ট্রেশন পোর্টালে কীভাবে লগইন করব?",
+   "answer_en": "**How do I log in to the e-Passport online registration portal?**\n\nEnter your email address and password, then click the 'Sign In' button.",
+   "answer_bn": "**ই-পাসপোর্ট অনলাইন রেজিস্ট্রেশন পোর্টালে কীভাবে লগইন করব?**\n\nইমেইল ঠিকানা ও পাসওয়ার্ড লিখে 'Sign In' বাটনে ক্লিক করুন।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "LOGIN"
+     ]
+    ],
+    "optional": [
+     "ACCOUNT",
+     "APPLY",
+     "EMAIL",
+     "FORM",
+     "HOW",
+     "ONLINE",
+     "PASSPORT",
+     "PASSWORD"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How to sign in to the e-Passport website?"
+    ],
+    "bn": [
+     "ই-পাসপোর্ট পোর্টালে লগইন করব কীভাবে?"
+    ],
+    "banglish": [
+     "e passport portal e login korbo kivabe?"
+    ]
+   }
+  },
+  {
+   "id": 12,
+   "category": "2",
+   "category_en": "Segment 2: Passport type, personal information and address (Q012–Q020)",
+   "category_bn": "সেগমেন্ট 2: পাসপোর্টের ধরন, ব্যক্তিগত তথ্য ও ঠিকানা (Q012–Q020)",
+   "intent": "passport_types",
+   "question_en": "What passport types can I choose in the e-Passport application?",
+   "question_bn": "ই-পাসপোর্ট আবেদনে কোন কোন ধরনের পাসপোর্ট নির্বাচন করা যায়?",
+   "answer_en": "**What passport types can I choose in the e-Passport application?**\n\nYou can choose an Ordinary Passport or an Official Passport.",
+   "answer_bn": "**ই-পাসপোর্ট আবেদনে কোন কোন ধরনের পাসপোর্ট নির্বাচন করা যায়?**\n\nসাধারণ (Ordinary) পাসপোর্ট অথবা অফিসিয়াল (Official) পাসপোর্ট নির্বাচন করা যায়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "TYPES_PP",
+      "ORDINARY_OFFICIAL"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "FORM",
+     "ONLINE",
+     "PASSPORT",
+     "WHICH"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Which passport types are available?"
+    ],
+    "bn": [
+     "কোন ধরনের পাসপোর্ট নেওয়া যায়?"
+    ],
+    "banglish": [
+     "kon kon dhoroner passport ache?"
+    ]
+   }
+  },
+  {
+   "id": 13,
+   "category": "2",
+   "category_en": "Segment 2: Passport type, personal information and address (Q012–Q020)",
+   "category_bn": "সেগমেন্ট 2: পাসপোর্টের ধরন, ব্যক্তিগত তথ্য ও ঠিকানা (Q012–Q020)",
+   "intent": "diplomatic_passport",
+   "question_en": "Where do I apply for a diplomatic passport?",
+   "question_bn": "কূটনৈতিক পাসপোর্টের আবেদন কোথায় করতে হয়?",
+   "answer_en": "**Where do I apply for a diplomatic passport?**\n\nDiplomatic passport applications must be submitted to the Consular and Welfare Wing of the Ministry of Foreign Affairs or to the Head Office of the Department of Immigration and Passports (DIP).",
+   "answer_bn": "**কূটনৈতিক পাসপোর্টের আবেদন কোথায় করতে হয়?**\n\nকূটনৈতিক পাসপোর্টের আবেদন পররাষ্ট্র মন্ত্রণালয়ের কনস্যুলার ও ওয়েলফেয়ার উইং অথবা ইমিগ্রেশন ও পাসপোর্ট অধিদপ্তরের প্রধান কার্যালয়ে দাখিল করতে হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "DIPLOMATIC"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "FORM",
+     "ONLINE",
+     "PASSPORT",
+     "WHERE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I get a diplomatic passport?"
+    ],
+    "bn": [
+     "কূটনৈতিক পাসপোর্ট কোথায় আবেদন করব?"
+    ],
+    "banglish": [
+     "kutnoitik passport kothay apply korbo?"
+    ]
+   }
+  },
+  {
+   "id": 14,
+   "category": "2",
+   "category_en": "Segment 2: Passport type, personal information and address (Q012–Q020)",
+   "category_bn": "সেগমেন্ট 2: পাসপোর্টের ধরন, ব্যক্তিগত তথ্য ও ঠিকানা (Q012–Q020)",
+   "intent": "personal_information",
+   "question_en": "What personal information is asked in the e-Passport form?",
+   "question_bn": "ই-পাসপোর্ট ফরমে ব্যক্তিগত তথ্য হিসেবে কী কী চাওয়া হয়?",
+   "answer_en": "**What personal information is asked in the e-Passport form?**\n\nYou confirm whether you are applying for yourself, then give gender, full name, given name and surname (as per previous passport or NID/BRC), profession, religion, country code, mobile number, country of birth, district of birth, date of birth and type of citizenship (e.g., By Birth). Then click 'Save and continue'.",
+   "answer_bn": "**ই-পাসপোর্ট ফরমে ব্যক্তিগত তথ্য হিসেবে কী কী চাওয়া হয়?**\n\nনিজের জন্য আবেদন করছেন কিনা নিশ্চিত করে লিঙ্গ, পূর্ণ নাম, প্রদত্ত নাম ও পদবি (পূর্ববর্তী পাসপোর্ট বা NID/BRC অনুযায়ী), পেশা, ধর্ম, দেশ কোড, মোবাইল নম্বর, জন্মস্থানের দেশ, জন্মস্থানের জেলা, জন্মতারিখ এবং নাগরিকত্বের ধরন (যেমন: জন্মসূত্রে) দিতে হয়। তারপর 'Save and continue' বাটনে ক্লিক করতে হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "PERSONAL_INFO"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "FORM",
+     "INFO",
+     "ONLINE",
+     "PASSPORT",
+     "WHICH"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What personal details does the passport form ask for?"
+    ],
+    "bn": [
+     "পাসপোর্ট ফরমে ব্যক্তিগত তথ্য কী কী দিতে হয়?"
+    ],
+    "banglish": [
+     "passport form e bektigoto tottho ki ki dite hoy?"
+    ]
+   }
+  },
+  {
+   "id": 15,
+   "category": "2",
+   "category_en": "Segment 2: Passport type, personal information and address (Q012–Q020)",
+   "category_bn": "সেগমেন্ট 2: পাসপোর্টের ধরন, ব্যক্তিগত তথ্য ও ঠিকানা (Q012–Q020)",
+   "intent": "address_details",
+   "question_en": "What address details are needed in the e-Passport application?",
+   "question_bn": "ই-পাসপোর্ট আবেদনে ঠিকানার কী কী তথ্য লাগে?",
+   "answer_en": "**What address details are needed in the e-Passport application?**\n\nFor the permanent address: district, City/Village/House, Road/Block/Sector (optional), post office, postal code and police station. Then you say whether the present address is the same; if not, give country, district, City/Village/House, Road/Block/Sector (optional), post office, postal code and police station for the present address.",
+   "answer_bn": "**ই-পাসপোর্ট আবেদনে ঠিকানার কী কী তথ্য লাগে?**\n\nস্থায়ী ঠিকানার জন্য: জেলা, City/Village/House, Road/Block/Sector (ঐচ্ছিক), পোস্ট অফিস, পোস্টাল কোড ও থানা। এরপর বর্তমান ঠিকানা স্থায়ী ঠিকানার মতোই কিনা নির্বাচন করতে হয়; ভিন্ন হলে বর্তমান ঠিকানার দেশ, জেলা, City/Village/House, Road/Block/Sector (ঐচ্ছিক), পোস্ট অফিস, পোস্টাল কোড ও থানা দিতে হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ADDRESS"
+     ],
+     [
+      "INFO",
+      "WHICH",
+      "NEED",
+      "DOCUMENTS",
+      "WRITE"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "DISTRICT",
+     "FORM",
+     "ONLINE",
+     "PASSPORT",
+     "PERMANENT",
+     "PRESENT"
+    ],
+    "forbid": [
+     "ABROAD"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "What address do I need to give in the passport form?"
+    ],
+    "bn": [
+     "পাসপোর্ট ফরমে কোন কোন ঠিকানা দিতে হয়?"
+    ],
+    "banglish": [
+     "passport e thikana ki ki dite hoy?"
+    ]
+   }
+  },
+  {
+   "id": 16,
+   "category": "2",
+   "category_en": "Segment 2: Passport type, personal information and address (Q012–Q020)",
+   "category_bn": "সেগমেন্ট 2: পাসপোর্টের ধরন, ব্যক্তিগত তথ্য ও ঠিকানা (Q012–Q020)",
+   "intent": "change_permanent_district",
+   "question_en": "Can I change my permanent address district in the e-Passport application?",
+   "question_bn": "ই-পাসপোর্ট আবেদনে কি স্থায়ী ঠিকানার জেলা পরিবর্তন করা যায়?",
+   "answer_en": "**Can I change my permanent address district in the e-Passport application?**\n\nYes, but a change of permanent address district is subject to SB (Special Branch) Police clearance/verification.",
+   "answer_bn": "**ই-পাসপোর্ট আবেদনে কি স্থায়ী ঠিকানার জেলা পরিবর্তন করা যায়?**\n\nহ্যাঁ, তবে স্থায়ী ঠিকানার জেলা পরিবর্তন এসবি (স্পেশাল ব্রাঞ্চ) পুলিশ ক্লিয়ারেন্স/ভেরিফিকেশন সাপেক্ষে হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ADDRESS",
+      "DISTRICT",
+      "PERMANENT"
+     ],
+     [
+      "CHANGE",
+      "CORRECTION"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "CAN",
+     "FORM",
+     "ONLINE",
+     "PASSPORT",
+     "POLICE_CLEARANCE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I change my permanent district in the passport application?"
+    ],
+    "bn": [
+     "পাসপোর্টে স্থায়ী ঠিকানার জেলা বদলানো যাবে?"
+    ],
+    "banglish": [
+     "passport e sthayi thikanar jela change kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 17,
+   "category": "2",
+   "category_en": "Segment 2: Passport type, personal information and address (Q012–Q020)",
+   "category_bn": "সেগমেন্ট 2: পাসপোর্টের ধরন, ব্যক্তিগত তথ্য ও ঠিকানা (Q012–Q020)",
+   "intent": "address_jurisdiction_mismatch",
+   "question_en": "What happens if my address does not match the passport office's jurisdiction?",
+   "question_bn": "আমার ঠিকানা পাসপোর্ট অফিসের এখতিয়ারের সাথে না মিললে কী হবে?",
+   "answer_en": "**What happens if my address does not match the passport office's jurisdiction?**\n\nThe Regional Passport Office rejects the application if the address does not match its jurisdiction. Giving incorrect information may also cause you to lose your payment, which is non-refundable.",
+   "answer_bn": "**আমার ঠিকানা পাসপোর্ট অফিসের এখতিয়ারের সাথে না মিললে কী হবে?**\n\nঠিকানা এখতিয়ারের সাথে না মিললে আঞ্চলিক পাসপোর্ট অফিস আবেদনটি বাতিল করে দেয়। ভুল তথ্য দিলে পরিশোধিত ফি-ও নষ্ট হতে পারে, যা ফেরতযোগ্য নয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "JURISDICTION"
+     ]
+    ],
+    "optional": [
+     "ADDRESS",
+     "APPLY",
+     "FORM",
+     "OFFICE",
+     "ONLINE",
+     "PASSPORT",
+     "PRESENT",
+     "REFUND",
+     "REGIONAL_OFFICE",
+     "WHAT_DO"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My address is outside the passport office area"
+    ],
+    "bn": [
+     "ঠিকানা অফিসের এখতিয়ারের বাইরে হলে কী হবে?"
+    ],
+    "banglish": [
+     "amar thikana office er ekhtiyar e na mille ki hobe?"
+    ]
+   }
+  },
+  {
+   "id": 18,
+   "category": "2",
+   "category_en": "Segment 2: Passport type, personal information and address (Q012–Q020)",
+   "category_bn": "সেগমেন্ট 2: পাসপোর্টের ধরন, ব্যক্তিগত তথ্য ও ঠিকানা (Q012–Q020)",
+   "intent": "enrol_different_office",
+   "question_en": "Can I enrol my e-Passport application at a different passport office from the one shown?",
+   "question_bn": "যে পাসপোর্ট অফিস দেখানো হয়েছে, তার বদলে অন্য অফিসে কি এনরোলমেন্ট করা যায়?",
+   "answer_en": "**Can I enrol my e-Passport application at a different passport office from the one shown?**\n\nNo. After the address step, the applicable Regional Passport Office or Bangladesh Mission is displayed, and the application cannot be enrolled or cancelled from a different office.",
+   "answer_bn": "**যে পাসপোর্ট অফিস দেখানো হয়েছে, তার বদলে অন্য অফিসে কি এনরোলমেন্ট করা যায়?**\n\nনা। ঠিকানার ধাপের পর প্রযোজ্য আঞ্চলিক পাসপোর্ট অফিস বা বাংলাদেশ মিশন দেখানো হয়, এবং অন্য কোনো অফিস থেকে আবেদনটি এনরোল বা বাতিল করা যায় না।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "DIFFERENT_OFFICE"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "CAN",
+     "CHANGE",
+     "ENROL",
+     "FORM",
+     "OFFICE",
+     "ONLINE",
+     "PASSPORT",
+     "REGIONAL_OFFICE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I go to another passport office for enrolment?"
+    ],
+    "bn": [
+     "অন্য পাসপোর্ট অফিসে কি এনরোলমেন্ট করা যাবে?"
+    ],
+    "banglish": [
+     "onno passport office e ki enrol kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 19,
+   "category": "2",
+   "category_en": "Segment 2: Passport type, personal information and address (Q012–Q020)",
+   "category_bn": "সেগমেন্ট 2: পাসপোর্টের ধরন, ব্যক্তিগত তথ্য ও ঠিকানা (Q012–Q020)",
+   "intent": "which_office_submit",
+   "question_en": "Which passport office should I submit my e-Passport application to?",
+   "question_bn": "ই-পাসপোর্টের আবেদন কোন পাসপোর্ট অফিসে জমা দিতে হবে?",
+   "answer_en": "**Which passport office should I submit my e-Passport application to?**\n\nYou must submit the application to the divisional/regional passport office, or the foreign mission, that covers your current (present) address.",
+   "answer_bn": "**ই-পাসপোর্টের আবেদন কোন পাসপোর্ট অফিসে জমা দিতে হবে?**\n\nআপনার বর্তমান ঠিকানা সংশ্লিষ্ট বিভাগীয়/আঞ্চলিক পাসপোর্ট অফিস অথবা বিদেশস্থ মিশনে আবেদন দাখিল করতে হবে।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "OFFICE",
+      "REGIONAL_OFFICE"
+     ],
+     [
+      "WHICH",
+      "WHERE",
+      "SUBMIT"
+     ]
+    ],
+    "optional": [
+     "ABROAD",
+     "ADDRESS",
+     "APPLY",
+     "FORM",
+     "ONLINE",
+     "PASSPORT",
+     "PRESENT"
+    ],
+    "forbid": [
+     "DECIDE",
+     "DIFFERENT_OFFICE"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Where should I submit my passport application?"
+    ],
+    "bn": [
+     "পাসপোর্টের আবেদন কোন অফিসে জমা দেব?"
+    ],
+    "banglish": [
+     "passport er abedon kon office e joma dibo?"
+    ]
+   }
+  },
+  {
+   "id": 20,
+   "category": "2",
+   "category_en": "Segment 2: Passport type, personal information and address (Q012–Q020)",
+   "category_bn": "সেগমেন্ট 2: পাসপোর্টের ধরন, ব্যক্তিগত তথ্য ও ঠিকানা (Q012–Q020)",
+   "intent": "abroad_permanent_address",
+   "question_en": "What do I write in the permanent address field if I apply from a foreign mission?",
+   "question_bn": "বিদেশস্থ মিশন থেকে আবেদন করলে স্থায়ী ঠিকানার ঘরে কী লিখব?",
+   "answer_en": "**What do I write in the permanent address field if I apply from a foreign mission?**\n\nIf you apply from a Bangladesh mission abroad, you must give a contact address in Bangladesh in the permanent address column.",
+   "answer_bn": "**বিদেশস্থ মিশন থেকে আবেদন করলে স্থায়ী ঠিকানার ঘরে কী লিখব?**\n\nবিদেশস্থ বাংলাদেশ মিশন থেকে আবেদনের ক্ষেত্রে স্থায়ী ঠিকানার কলামে বাংলাদেশের একটি যোগাযোগের ঠিকানা উল্লেখ করতে হবে।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ABROAD"
+     ],
+     [
+      "ADDRESS"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "FORM",
+     "ONLINE",
+     "PASSPORT",
+     "PERMANENT",
+     "WRITE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Which permanent address to give when applying from abroad?"
+    ],
+    "bn": [
+     "বিদেশ থেকে আবেদন করলে স্থায়ী ঠিকানা কী দেব?"
+    ],
+    "banglish": [
+     "bidesh theke apply korle sthayi thikana ki dibo?"
+    ]
+   }
+  },
+  {
+   "id": 21,
+   "category": "3",
+   "category_en": "Segment 3: ID documents, family information and emergency contact (Q021–Q032)",
+   "category_bn": "সেগমেন্ট 3: আইডি ডকুমেন্ট, পারিবারিক তথ্য ও জরুরি যোগাযোগ (Q021–Q032)",
+   "intent": "id_documents_section",
+   "question_en": "What is asked in the ID Documents section of the e-Passport form?",
+   "question_bn": "ই-পাসপোর্ট ফরমের আইডি ডকুমেন্ট অংশে কী কী চাওয়া হয়?",
+   "answer_en": "**What is asked in the ID Documents section of the e-Passport form?**\n\nYou enter your NID number (it is checked against the NID system), select your previous passport status (MRP, ePP or none), review the Data Comparison table, indicate whether you hold a passport of another country, and click 'Save and continue'.",
+   "answer_bn": "**ই-পাসপোর্ট ফরমের আইডি ডকুমেন্ট অংশে কী কী চাওয়া হয়?**\n\nজাতীয় পরিচয়পত্র (NID) নম্বর দিতে হয় (যা NID সিস্টেমে যাচাই করা হয়), পূর্ববর্তী পাসপোর্টের অবস্থা (MRP, ePP বা নেই) নির্বাচন করতে হয়, Data Comparison টেবিল যাচাই করতে হয়, অন্য দেশের পাসপোর্ট আছে কিনা জানাতে হয় এবং 'Save and continue' ক্লিক করতে হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ID_SECTION"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "FORM",
+     "ID_DOC",
+     "INFO",
+     "NID",
+     "ONLINE",
+     "PASSPORT",
+     "PREVIOUS_PASSPORT",
+     "WHICH"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What goes in the ID documents part of the form?"
+    ],
+    "bn": [
+     "আইডি ডকুমেন্ট অংশে কী দিতে হয়?"
+    ],
+    "banglish": [
+     "id document section e ki dite hoy?"
+    ]
+   }
+  },
+  {
+   "id": 22,
+   "category": "3",
+   "category_en": "Segment 3: ID documents, family information and emergency contact (Q021–Q032)",
+   "category_bn": "সেগমেন্ট 3: আইডি ডকুমেন্ট, পারিবারিক তথ্য ও জরুরি যোগাযোগ (Q021–Q032)",
+   "intent": "nid_data_not_found",
+   "question_en": "What does 'Data not found in NID System' mean in the e-Passport application?",
+   "question_bn": "ই-পাসপোর্ট আবেদনে 'Data not found in NID System' মানে কী?",
+   "answer_en": "**What does 'Data not found in NID System' mean in the e-Passport application?**\n\nWhen you enter your NID number, the information is checked against the NID system. This message means the system could not find matching data for the NID entered.",
+   "answer_bn": "**ই-পাসপোর্ট আবেদনে 'Data not found in NID System' মানে কী?**\n\nNID নম্বর দেওয়ার পর তথ্যটি NID সিস্টেমে যাচাই করা হয়। এই বার্তার অর্থ হলো দেওয়া NID নম্বরের সাথে মিলে এমন তথ্য সিস্টেমে পাওয়া যায়নি।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "NID_NOT_FOUND"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "DEFINITION",
+     "FORM",
+     "NID",
+     "ONLINE",
+     "PASSPORT",
+     "WHAT_DO"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My NID is not found in the passport application"
+    ],
+    "bn": [
+     "NID সিস্টেমে তথ্য পাওয়া যায়নি মানে কী?"
+    ],
+    "banglish": [
+     "data not found in nid system mane ki?"
+    ]
+   }
+  },
+  {
+   "id": 23,
+   "category": "3",
+   "category_en": "Segment 3: ID documents, family information and emergency contact (Q021–Q032)",
+   "category_bn": "সেগমেন্ট 3: আইডি ডকুমেন্ট, পারিবারিক তথ্য ও জরুরি যোগাযোগ (Q021–Q032)",
+   "intent": "hide_previous_passport",
+   "question_en": "What happens if I hide my previous passport when applying for an e-Passport?",
+   "question_bn": "ই-পাসপোর্ট আবেদনের সময় পূর্ববর্তী পাসপোর্টের তথ্য গোপন করলে কী হবে?",
+   "answer_en": "**What happens if I hide my previous passport when applying for an e-Passport?**\n\nIf you hide a previous passport (MRP or ePP), the application is rejected and the fee is lost; the fee is non-refundable.",
+   "answer_bn": "**ই-পাসপোর্ট আবেদনের সময় পূর্ববর্তী পাসপোর্টের তথ্য গোপন করলে কী হবে?**\n\nপূর্ববর্তী পাসপোর্ট (MRP বা ePP) গোপন করলে আবেদন বাতিল হয়ে যাবে এবং ফি নষ্ট হবে; এই ফি ফেরতযোগ্য নয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "PREVIOUS_PASSPORT",
+      "OLD"
+     ],
+     [
+      "HIDE"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "FORM",
+     "ONLINE",
+     "PASSPORT",
+     "REFUND",
+     "WHAT_DO"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What if I don't disclose my old passport?"
+    ],
+    "bn": [
+     "আগের পাসপোর্টের তথ্য গোপন করলে কী হয়?"
+    ],
+    "banglish": [
+     "ager passport er tottho gopon korle ki hobe?"
+    ]
+   }
+  },
+  {
+   "id": 24,
+   "category": "3",
+   "category_en": "Segment 3: ID documents, family information and emergency contact (Q021–Q032)",
+   "category_bn": "সেগমেন্ট 3: আইডি ডকুমেন্ট, পারিবারিক তথ্য ও জরুরি যোগাযোগ (Q021–Q032)",
+   "intent": "data_comparison_table",
+   "question_en": "What is the Data Comparison table in the e-Passport application?",
+   "question_bn": "ই-পাসপোর্ট আবেদনের Data Comparison টেবিল কী?",
+   "answer_en": "**What is the Data Comparison table in the e-Passport application?**\n\nIt shows your entered data side by side with your NID/BRC data and your previous ePP/MRP data so you can check for mismatches. You may continue even if there are mismatches, but you must show authentic documents at enrolment.",
+   "answer_bn": "**ই-পাসপোর্ট আবেদনের Data Comparison টেবিল কী?**\n\nএই টেবিলে আপনার দেওয়া তথ্য, NID/BRC-এর তথ্য এবং পূর্ববর্তী ePP/MRP-এর তথ্য পাশাপাশি দেখানো হয়, যাতে অমিল যাচাই করা যায়। অমিল থাকলেও আবেদন চালিয়ে যাওয়া যায়, তবে এনরোলমেন্টের সময় সঠিক প্রমাণপত্র দেখাতে হবে।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "DATA_COMPARISON"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "BRC",
+     "DEFINITION",
+     "FORM",
+     "JURISDICTION",
+     "NID",
+     "ONLINE",
+     "PASSPORT",
+     "PREVIOUS_PASSPORT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What is the data comparison in the e-Passport form?"
+    ],
+    "bn": [
+     "ডাটা কম্পারিজন টেবিল কী?"
+    ],
+    "banglish": [
+     "data comparison table ki?"
+    ]
+   }
+  },
+  {
+   "id": 25,
+   "category": "3",
+   "category_en": "Segment 3: ID documents, family information and emergency contact (Q021–Q032)",
+   "category_bn": "সেগমেন্ট 3: আইডি ডকুমেন্ট, পারিবারিক তথ্য ও জরুরি যোগাযোগ (Q021–Q032)",
+   "intent": "parents_information",
+   "question_en": "What parental information is needed in the e-Passport form?",
+   "question_bn": "ই-পাসপোর্ট ফরমে পিতা-মাতার কী কী তথ্য লাগে?",
+   "answer_en": "**What parental information is needed in the e-Passport form?**\n\nFor both father and mother: whether the information is unknown, the name (as per NID/BRC), profession, nationality and NID number (optional). You also state whether a legal guardian applies.",
+   "answer_bn": "**ই-পাসপোর্ট ফরমে পিতা-মাতার কী কী তথ্য লাগে?**\n\nপিতা ও মাতা উভয়ের জন্য: তথ্য অজানা কিনা, নাম (NID/BRC অনুযায়ী), পেশা, জাতীয়তা এবং NID নম্বর (ঐচ্ছিক)। এছাড়া আইনি অভিভাবক প্রযোজ্য কিনা তাও জানাতে হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "PARENTS"
+     ],
+     [
+      "INFO",
+      "WHICH",
+      "NEED",
+      "DOCUMENTS"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "FORM",
+     "NAME",
+     "ONLINE",
+     "PASSPORT"
+    ],
+    "forbid": [
+     "UNKNOWN",
+     "CORRECTION",
+     "NID"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "What details of parents are needed in the passport form?"
+    ],
+    "bn": [
+     "পাসপোর্ট ফরমে বাবা-মার কী তথ্য দিতে হয়?"
+    ],
+    "banglish": [
+     "passport form e baba mar ki tottho lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 26,
+   "category": "3",
+   "category_en": "Segment 3: ID documents, family information and emergency contact (Q021–Q032)",
+   "category_bn": "সেগমেন্ট 3: আইডি ডকুমেন্ট, পারিবারিক তথ্য ও জরুরি যোগাযোগ (Q021–Q032)",
+   "intent": "parents_nid_mandatory",
+   "question_en": "Is my father's or mother's NID number mandatory in the e-Passport form?",
+   "question_bn": "ই-পাসপোর্ট ফরমে পিতা বা মাতার NID নম্বর কি বাধ্যতামূলক?",
+   "answer_en": "**Is my father's or mother's NID number mandatory in the e-Passport form?**\n\nIn the parental information section, the father's and mother's NID numbers are optional. However, if the applicant is a minor (under 18) without an NID, the father's or mother's NID number must be provided.",
+   "answer_bn": "**ই-পাসপোর্ট ফরমে পিতা বা মাতার NID নম্বর কি বাধ্যতামূলক?**\n\nপিতা-মাতার তথ্য অংশে পিতা ও মাতার NID নম্বর ঐচ্ছিক। তবে আবেদনকারী অপ্রাপ্তবয়স্ক (১৮ বছরের কম) হলে এবং তার NID না থাকলে পিতা বা মাতার NID নম্বর অবশ্যই দিতে হবে।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "PARENTS"
+     ],
+     [
+      "NID"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "FORM",
+     "MANDATORY",
+     "NEED",
+     "NO_NID",
+     "ONLINE",
+     "PASSPORT",
+     "UNDER_18"
+    ],
+    "forbid": [
+     "CORRECTION",
+     "NAME"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Do I need my father's NID for passport?"
+    ],
+    "bn": [
+     "বাবা-মায়ের এনআইডি নম্বর কি দিতে হবে?"
+    ],
+    "banglish": [
+     "baba mar nid number ki dite hobe?"
+    ]
+   }
+  },
+  {
+   "id": 27,
+   "category": "3",
+   "category_en": "Segment 3: ID documents, family information and emergency contact (Q021–Q032)",
+   "category_bn": "সেগমেন্ট 3: আইডি ডকুমেন্ট, পারিবারিক তথ্য ও জরুরি যোগাযোগ (Q021–Q032)",
+   "intent": "parents_unknown",
+   "question_en": "Can I apply for an e-Passport if my father's or mother's information is unknown?",
+   "question_bn": "পিতা বা মাতার তথ্য অজানা হলে কি ই-পাসপোর্টের আবেদন করা যায়?",
+   "answer_en": "**Can I apply for an e-Passport if my father's or mother's information is unknown?**\n\nYes. The form has an option to mark the father's or the mother's information as 'Unknown'.",
+   "answer_bn": "**পিতা বা মাতার তথ্য অজানা হলে কি ই-পাসপোর্টের আবেদন করা যায়?**\n\nহ্যাঁ। ফরমে পিতা বা মাতার তথ্য 'অজানা (Unknown)' হিসেবে চিহ্নিত করার অপশন আছে।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "PARENTS"
+     ],
+     [
+      "UNKNOWN"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "CAN",
+     "FORM",
+     "ONLINE",
+     "PASSPORT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I apply if I don't know my father's details?"
+    ],
+    "bn": [
+     "বাবার তথ্য জানা না থাকলে কি পাসপোর্ট করা যাবে?"
+    ],
+    "banglish": [
+     "babar tottho jana nai, passport korte parbo?"
+    ]
+   }
+  },
+  {
+   "id": 28,
+   "category": "3",
+   "category_en": "Segment 3: ID documents, family information and emergency contact (Q021–Q032)",
+   "category_bn": "সেগমেন্ট 3: আইডি ডকুমেন্ট, পারিবারিক তথ্য ও জরুরি যোগাযোগ (Q021–Q032)",
+   "intent": "legal_guardian_when",
+   "question_en": "When can I add a legal guardian in the e-Passport application?",
+   "question_bn": "ই-পাসপোর্ট আবেদনে কখন আইনি অভিভাবক যুক্ত করা যায়?",
+   "answer_en": "**When can I add a legal guardian in the e-Passport application?**\n\nA legal guardian is applicable only if you have a Legal Guardianship Certificate from the Ministry of Home Affairs. You then enter the guardian's name, profession, nationality and the Ministry of Home Affairs order number.",
+   "answer_bn": "**ই-পাসপোর্ট আবেদনে কখন আইনি অভিভাবক যুক্ত করা যায়?**\n\nস্বরাষ্ট্র মন্ত্রণালয় থেকে আইনি অভিভাবকত্ব সনদ থাকলেই কেবল আইনি অভিভাবক প্রযোজ্য। তখন অভিভাবকের নাম, পেশা, জাতীয়তা ও স্বরাষ্ট্র মন্ত্রণালয়ের আদেশ নম্বর লিখতে হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "GUARDIAN"
+     ]
+    ],
+    "optional": [
+     "ADD",
+     "APPLY",
+     "CAN",
+     "FORM",
+     "ONLINE",
+     "PASSPORT",
+     "WHEN"
+    ],
+    "forbid": [
+     "DOCUMENTS",
+     "ADOPTION"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "When is a legal guardian added in the passport form?"
+    ],
+    "bn": [
+     "পাসপোর্টে আইনি অভিভাবক কখন যোগ করা যায়?"
+    ],
+    "banglish": [
+     "passport e legal guardian kokhon add kora jay?"
+    ]
+   }
+  },
+  {
+   "id": 29,
+   "category": "3",
+   "category_en": "Segment 3: ID documents, family information and emergency contact (Q021–Q032)",
+   "category_bn": "সেগমেন্ট 3: আইডি ডকুমেন্ট, পারিবারিক তথ্য ও জরুরি যোগাযোগ (Q021–Q032)",
+   "intent": "adoption_guardianship_document",
+   "question_en": "What document is needed for adoption or guardianship cases in an e-Passport application?",
+   "question_bn": "ই-পাসপোর্ট আবেদনে দত্তক বা অভিভাবকত্বের ক্ষেত্রে কোন কাগজ লাগে?",
+   "answer_en": "**What document is needed for adoption or guardianship cases in an e-Passport application?**\n\nYou must submit the order issued by the Security Services Division of the Ministry of Home Affairs.",
+   "answer_bn": "**ই-পাসপোর্ট আবেদনে দত্তক বা অভিভাবকত্বের ক্ষেত্রে কোন কাগজ লাগে?**\n\nস্বরাষ্ট্র মন্ত্রণালয়ের সুরক্ষা সেবা বিভাগ থেকে জারিকৃত আদেশ দাখিল করতে হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ADOPTION",
+      "GUARDIAN"
+     ],
+     [
+      "DOCUMENTS",
+      "NEED"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "FORM",
+     "ONLINE",
+     "PASSPORT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What paper do I need for an adopted child's passport?"
+    ],
+    "bn": [
+     "দত্তক সন্তানের পাসপোর্টে কী কাগজ লাগে?"
+    ],
+    "banglish": [
+     "dottok sontaner passport e ki kagoj lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 30,
+   "category": "3",
+   "category_en": "Segment 3: ID documents, family information and emergency contact (Q021–Q032)",
+   "category_bn": "সেগমেন্ট 3: আইডি ডকুমেন্ট, পারিবারিক তথ্য ও জরুরি যোগাযোগ (Q021–Q032)",
+   "intent": "spouse_information",
+   "question_en": "What is asked in the spouse information section of the e-Passport form?",
+   "question_bn": "ই-পাসপোর্ট ফরমের স্বামী/স্ত্রীর তথ্য অংশে কী চাওয়া হয়?",
+   "answer_en": "**What is asked in the spouse information section of the e-Passport form?**\n\nYou select your marital status. Adding or changing spouse information requires a marriage certificate, divorce letter or other relevant documents.",
+   "answer_bn": "**ই-পাসপোর্ট ফরমের স্বামী/স্ত্রীর তথ্য অংশে কী চাওয়া হয়?**\n\nবৈবাহিক অবস্থা নির্বাচন করতে হয়। স্বামী/স্ত্রীর তথ্য যোগ বা পরিবর্তন করতে বিবাহ সনদ, তালাকনামা বা প্রাসঙ্গিক কাগজপত্র লাগে।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "SPOUSE"
+     ],
+     [
+      "INFO",
+      "WHICH",
+      "NEED"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "FORM",
+     "MARITAL",
+     "MARRIAGE_CERT",
+     "ONLINE",
+     "PASSPORT"
+    ],
+    "forbid": [
+     "CORRECTION"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "What spouse details are needed in the passport form?"
+    ],
+    "bn": [
+     "ফরমে স্বামী/স্ত্রীর কী তথ্য দিতে হয়?"
+    ],
+    "banglish": [
+     "passport form e bou er ki tottho dite hoy?"
+    ]
+   }
+  },
+  {
+   "id": 31,
+   "category": "3",
+   "category_en": "Segment 3: ID documents, family information and emergency contact (Q021–Q032)",
+   "category_bn": "সেগমেন্ট 3: আইডি ডকুমেন্ট, পারিবারিক তথ্য ও জরুরি যোগাযোগ (Q021–Q032)",
+   "intent": "emergency_contact_details",
+   "question_en": "What emergency contact details are needed for an e-Passport?",
+   "question_bn": "ই-পাসপোর্টের জন্য জরুরি যোগাযোগের কী কী তথ্য লাগে?",
+   "answer_en": "**What emergency contact details are needed for an e-Passport?**\n\nThe emergency contact's relationship to you, name (as per NID/BRC), country, district, City/Village/House, Road/Block/Sector (optional), post office, postal code, police station, email (optional), and country code with contact number.",
+   "answer_bn": "**ই-পাসপোর্টের জন্য জরুরি যোগাযোগের কী কী তথ্য লাগে?**\n\nজরুরি যোগাযোগকারীর সাথে সম্পর্ক, নাম (NID/BRC অনুযায়ী), দেশ, জেলা, City/Village/House, Road/Block/Sector (ঐচ্ছিক), পোস্ট অফিস, পোস্টাল কোড, থানা, ইমেইল (ঐচ্ছিক) এবং দেশ কোডসহ যোগাযোগ নম্বর।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "EMERGENCY"
+     ],
+     [
+      "INFO",
+      "WHICH",
+      "NEED",
+      "DOCUMENTS"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "FORM",
+     "ONLINE",
+     "PASSPORT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What emergency contact information is required?"
+    ],
+    "bn": [
+     "জরুরি যোগাযোগের জন্য কী তথ্য লাগে?"
+    ],
+    "banglish": [
+     "joruri jogajog er ki tottho lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 32,
+   "category": "3",
+   "category_en": "Segment 3: ID documents, family information and emergency contact (Q021–Q032)",
+   "category_bn": "সেগমেন্ট 3: আইডি ডকুমেন্ট, পারিবারিক তথ্য ও জরুরি যোগাযোগ (Q021–Q032)",
+   "intent": "emergency_contact_location",
+   "question_en": "Where does the emergency contact information appear on the e-Passport?",
+   "question_bn": "জরুরি যোগাযোগের তথ্য ই-পাসপোর্টের কোথায় থাকে?",
+   "answer_en": "**Where does the emergency contact information appear on the e-Passport?**\n\nThe emergency contact information is printed on an additional page of the passport booklet.",
+   "answer_bn": "**জরুরি যোগাযোগের তথ্য ই-পাসপোর্টের কোথায় থাকে?**\n\nজরুরি যোগাযোগের তথ্য পাসপোর্ট বইয়ের একটি অতিরিক্ত পৃষ্ঠায় মুদ্রিত হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "EMERGENCY"
+     ],
+     [
+      "PRINT_PLACE",
+      "WHERE"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "FORM",
+     "ONLINE",
+     "PAGES",
+     "PASSPORT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "On which page is the emergency contact printed?"
+    ],
+    "bn": [
+     "জরুরি যোগাযোগের তথ্য পাসপোর্টে কোথায় ছাপা হয়?"
+    ],
+    "banglish": [
+     "emergency contact passport er kothay thake?"
+    ]
+   }
+  },
+  {
+   "id": 33,
+   "category": "4",
+   "category_en": "Segment 4: Page count, validity and delivery time (Q033–Q040)",
+   "category_bn": "সেগমেন্ট 4: পৃষ্ঠা সংখ্যা, মেয়াদ ও ডেলিভারির সময় (Q033–Q040)",
+   "intent": "page_options",
+   "question_en": "How many pages can a Bangladesh e-Passport have?",
+   "question_bn": "বাংলাদেশের ই-পাসপোর্ট কত পৃষ্ঠার হতে পারে?",
+   "answer_en": "**How many pages can a Bangladesh e-Passport have?**\n\nYou can choose either 48 pages or 64 pages.",
+   "answer_bn": "**বাংলাদেশের ই-পাসপোর্ট কত পৃষ্ঠার হতে পারে?**\n\n৪৮ পৃষ্ঠা অথবা ৬৪ পৃষ্ঠা — যেকোনো একটি নির্বাচন করা যায়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "PAGES"
+     ]
+    ],
+    "optional": [
+     "BANGLADESH",
+     "CAN",
+     "HOW_MANY",
+     "P48",
+     "P64",
+     "PASSPORT",
+     "WHICH"
+    ],
+    "forbid": [
+     "FEE",
+     "UNDER_18"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "How many pages does an e-Passport have?"
+    ],
+    "bn": [
+     "পাসপোর্ট কত পাতার হয়?"
+    ],
+    "banglish": [
+     "passport koto page er hoy?"
+    ]
+   }
+  },
+  {
+   "id": 34,
+   "category": "4",
+   "category_en": "Segment 4: Page count, validity and delivery time (Q033–Q040)",
+   "category_bn": "সেগমেন্ট 4: পৃষ্ঠা সংখ্যা, মেয়াদ ও ডেলিভারির সময় (Q033–Q040)",
+   "intent": "validity_options",
+   "question_en": "What validity periods are available for a Bangladesh e-Passport?",
+   "question_bn": "বাংলাদেশের ই-পাসপোর্টের মেয়াদ কত বছর হতে পারে?",
+   "answer_en": "**What validity periods are available for a Bangladesh e-Passport?**\n\nThe e-Passport can be valid for 5 years or 10 years.",
+   "answer_bn": "**বাংলাদেশের ই-পাসপোর্টের মেয়াদ কত বছর হতে পারে?**\n\nই-পাসপোর্টের মেয়াদ ৫ বছর অথবা ১০ বছর হতে পারে।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "VALIDITY",
+      "Y5",
+      "Y10"
+     ]
+    ],
+    "optional": [
+     "BANGLADESH",
+     "HOW_MANY",
+     "PASSPORT",
+     "WHICH"
+    ],
+    "forbid": [
+     "FEE",
+     "UNDER_18",
+     "REISSUE",
+     "CHILD"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "How many years is an e-Passport valid?"
+    ],
+    "bn": [
+     "পাসপোর্টের মেয়াদ কত বছর?"
+    ],
+    "banglish": [
+     "passport er meyad koto bochor?"
+    ]
+   }
+  },
+  {
+   "id": 35,
+   "category": "4",
+   "category_en": "Segment 4: Page count, validity and delivery time (Q033–Q040)",
+   "category_bn": "সেগমেন্ট 4: পৃষ্ঠা সংখ্যা, মেয়াদ ও ডেলিভারির সময় (Q033–Q040)",
+   "intent": "under_18_pages_validity",
+   "question_en": "What page count and validity will an e-Passport have for an applicant under 18?",
+   "question_bn": "১৮ বছরের কম বয়সী আবেদনকারীর ই-পাসপোর্ট কত পৃষ্ঠার ও কত বছর মেয়াদের হবে?",
+   "answer_en": "**What page count and validity will an e-Passport have for an applicant under 18?**\n\nFor all applicants under 18, the e-Passport has a 5-year validity and 48 pages.",
+   "answer_bn": "**১৮ বছরের কম বয়সী আবেদনকারীর ই-পাসপোর্ট কত পৃষ্ঠার ও কত বছর মেয়াদের হবে?**\n\n১৮ বছরের নিচে সকল আবেদনকারীর ই-পাসপোর্টের মেয়াদ ৫ বছর এবং ৪৮ পৃষ্ঠার হবে।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "UNDER_18",
+      "AGE",
+      "CHILD"
+     ],
+     [
+      "PAGES",
+      "VALIDITY",
+      "Y5",
+      "Y10",
+      "P48",
+      "P64"
+     ]
+    ],
+    "optional": [
+     "HOW_MANY",
+     "PASSPORT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Passport validity for a minor"
+    ],
+    "bn": [
+     "শিশুর পাসপোর্টের মেয়াদ কত বছর?"
+    ],
+    "banglish": [
+     "18 bochorer kom boyoshi der passport koto bochorer?"
+    ]
+   }
+  },
+  {
+   "id": 36,
+   "category": "4",
+   "category_en": "Segment 4: Page count, validity and delivery time (Q033–Q040)",
+   "category_bn": "সেগমেন্ট 4: পৃষ্ঠা সংখ্যা, মেয়াদ ও ডেলিভারির সময় (Q033–Q040)",
+   "intent": "correct_after_online_submit",
+   "question_en": "Can I correct my e-Passport application online after submitting it?",
+   "question_bn": "অনলাইনে জমা দেওয়ার পর কি ই-পাসপোর্ট আবেদনের তথ্য অনলাইনে সংশোধন করা যায়?",
+   "answer_en": "**Can I correct my e-Passport application online after submitting it?**\n\nNo. Once the application is submitted online, the data cannot be corrected online. Corrections require a written letter to the enrolment officer at the passport office.",
+   "answer_bn": "**অনলাইনে জমা দেওয়ার পর কি ই-পাসপোর্ট আবেদনের তথ্য অনলাইনে সংশোধন করা যায়?**\n\nনা। অনলাইনে জমা দেওয়ার পর তথ্য আর অনলাইনে সংশোধন করা যায় না। সংশোধনের জন্য পাসপোর্ট অফিসের এনরোলমেন্ট অফিসারের কাছে লিখিত আবেদন করতে হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "AFTER_SUBMIT"
+     ],
+     [
+      "CORRECTION",
+      "MISTAKE",
+      "CHANGE"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "CAN",
+     "FORM",
+     "ONLINE",
+     "PASSPORT",
+     "WHAT_DO"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I made a mistake after submitting the e-Passport form"
+    ],
+    "bn": [
+     "অনলাইনে জমা দেওয়ার পর ভুল ধরা পড়লে কী করব?"
+    ],
+    "banglish": [
+     "passport er application submit korar por vul dhorte perechi"
+    ]
+   }
+  },
+  {
+   "id": 37,
+   "category": "4",
+   "category_en": "Segment 4: Page count, validity and delivery time (Q033–Q040)",
+   "category_bn": "সেগমেন্ট 4: পৃষ্ঠা সংখ্যা, মেয়াদ ও ডেলিভারির সময় (Q033–Q040)",
+   "intent": "delivery_types",
+   "question_en": "What delivery types are available for a Bangladesh e-Passport?",
+   "question_bn": "বাংলাদেশের ই-পাসপোর্টে কোন কোন ডেলিভারির ধরন আছে?",
+   "answer_en": "**What delivery types are available for a Bangladesh e-Passport?**\n\nRegular delivery, Express (urgent) delivery and Super Express (super urgent) delivery. The final price including VAT is shown after you choose.",
+   "answer_bn": "**বাংলাদেশের ই-পাসপোর্টে কোন কোন ডেলিভারির ধরন আছে?**\n\nনিয়মিত (Regular), জরুরী (Express) এবং অতীব জরুরী (Super Express) ডেলিভারি। ধরন নির্বাচন করার পর ভ্যাটসহ চূড়ান্ত মূল্য দেখানো হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "DELIVERY",
+      "REGULAR",
+      "URGENT",
+      "SUPER_URGENT"
+     ],
+     [
+      "WHICH",
+      "TYPES_PP",
+      "HOW_MANY"
+     ]
+    ],
+    "optional": [
+     "PASSPORT",
+     "VAT"
+    ],
+    "forbid": [
+     "TIME",
+     "FEE"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "What are the passport delivery options?"
+    ],
+    "bn": [
+     "পাসপোর্ট ডেলিভারির কয় ধরনের অপশন আছে?"
+    ],
+    "banglish": [
+     "passport delivery koto dhoroner?"
+    ]
+   }
+  },
+  {
+   "id": 38,
+   "category": "4",
+   "category_en": "Segment 4: Page count, validity and delivery time (Q033–Q040)",
+   "category_bn": "সেগমেন্ট 4: পৃষ্ঠা সংখ্যা, মেয়াদ ও ডেলিভারির সময় (Q033–Q040)",
+   "intent": "regular_delivery_time",
+   "question_en": "How long does regular e-Passport delivery take?",
+   "question_bn": "নিয়মিত ই-পাসপোর্ট ডেলিভারিতে কত দিন লাগে?",
+   "answer_en": "**How long does regular e-Passport delivery take?**\n\nRegular delivery is within 15 working days (21 days) of biometric enrolment.",
+   "answer_bn": "**নিয়মিত ই-পাসপোর্ট ডেলিভারিতে কত দিন লাগে?**\n\nনিয়মিত বিতরণ বায়োমেট্রিক এনরোলমেন্টের ১৫ কর্মদিবস (২১ দিন)-এর মধ্যে হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "REGULAR"
+     ],
+     [
+      "TIME"
+     ]
+    ],
+    "optional": [
+     "BANGLADESH",
+     "DELIVERY",
+     "ENROL",
+     "FEE",
+     "INSIDE_BD",
+     "NEW",
+     "PAGES",
+     "PASSPORT",
+     "SUPER_URGENT",
+     "URGENT",
+     "VALIDITY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How many days for normal passport delivery?"
+    ],
+    "bn": [
+     "নিয়মিত পাসপোর্ট পেতে কত দিন লাগে?"
+    ],
+    "banglish": [
+     "regular passport koto dine pabo?"
+    ]
+   }
+  },
+  {
+   "id": 39,
+   "category": "4",
+   "category_en": "Segment 4: Page count, validity and delivery time (Q033–Q040)",
+   "category_bn": "সেগমেন্ট 4: পৃষ্ঠা সংখ্যা, মেয়াদ ও ডেলিভারির সময় (Q033–Q040)",
+   "intent": "urgent_delivery_time",
+   "question_en": "How long does urgent e-Passport delivery take?",
+   "question_bn": "জরুরী ই-পাসপোর্ট ডেলিভারিতে কত দিন লাগে?",
+   "answer_en": "**How long does urgent e-Passport delivery take?**\n\nUrgent delivery is within 7 working days (10 days) of biometric enrolment.",
+   "answer_bn": "**জরুরী ই-পাসপোর্ট ডেলিভারিতে কত দিন লাগে?**\n\nজরুরী বিতরণ বায়োমেট্রিক এনরোলমেন্টের ৭ কর্মদিবস (১০ দিন)-এর মধ্যে হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "URGENT"
+     ],
+     [
+      "TIME"
+     ]
+    ],
+    "optional": [
+     "BANGLADESH",
+     "DELIVERY",
+     "ENROL",
+     "FEE",
+     "INSIDE_BD",
+     "NEW",
+     "PAGES",
+     "PASSPORT",
+     "REGULAR",
+     "SUPER_URGENT",
+     "VALIDITY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How fast is express passport delivery?"
+    ],
+    "bn": [
+     "জরুরি পাসপোর্ট কত দিনে পাওয়া যায়?"
+    ],
+    "banglish": [
+     "joruri passport koto dine pabo?"
+    ]
+   }
+  },
+  {
+   "id": 40,
+   "category": "4",
+   "category_en": "Segment 4: Page count, validity and delivery time (Q033–Q040)",
+   "category_bn": "সেগমেন্ট 4: পৃষ্ঠা সংখ্যা, মেয়াদ ও ডেলিভারির সময় (Q033–Q040)",
+   "intent": "super_urgent_delivery_time",
+   "question_en": "How long does super urgent e-Passport delivery take?",
+   "question_bn": "অতীব জরুরী ই-পাসপোর্ট ডেলিভারিতে কত দিন লাগে?",
+   "answer_en": "**How long does super urgent e-Passport delivery take?**\n\nSuper urgent delivery is within 2 working days of biometric enrolment.",
+   "answer_bn": "**অতীব জরুরী ই-পাসপোর্ট ডেলিভারিতে কত দিন লাগে?**\n\nঅতীব জরুরী বিতরণ বায়োমেট্রিক এনরোলমেন্টের ২ কর্মদিবসের মধ্যে হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "SUPER_URGENT"
+     ],
+     [
+      "TIME"
+     ]
+    ],
+    "optional": [
+     "BANGLADESH",
+     "DELIVERY",
+     "ENROL",
+     "FEE",
+     "INSIDE_BD",
+     "NEW",
+     "PAGES",
+     "PASSPORT",
+     "REGULAR",
+     "URGENT",
+     "VALIDITY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Super express passport delivery time"
+    ],
+    "bn": [
+     "অতি জরুরি পাসপোর্ট কত দিনে পাব?"
+    ],
+    "banglish": [
+     "atibo joruri passport koto dine pabo?"
+    ]
+   }
+  },
+  {
+   "id": 41,
+   "category": "5",
+   "category_en": "Segment 5: Fees and payment (Q041–Q052)",
+   "category_bn": "সেগমেন্ট 5: ফি ও পরিশোধ (Q041–Q052)",
+   "intent": "fee_48_5",
+   "question_en": "What is the fee for a 48-page, 5-year e-Passport in Bangladesh?",
+   "question_bn": "বাংলাদেশে ৪৮ পৃষ্ঠা ও ৫ বছর মেয়াদি ই-পাসপোর্টের ফি কত?",
+   "answer_en": "**What is the fee for a 48-page, 5-year e-Passport in Bangladesh?**\n\nInside Bangladesh, including 15% VAT: Regular 4,025 BDT, Urgent 6,325 BDT and Super Urgent 8,625 BDT.",
+   "answer_bn": "**বাংলাদেশে ৪৮ পৃষ্ঠা ও ৫ বছর মেয়াদি ই-পাসপোর্টের ফি কত?**\n\nদেশের অভ্যন্তরে, ১৫% ভ্যাটসহ: নিয়মিত ৪,০২৫ টাকা, জরুরী ৬,৩২৫ টাকা এবং অতীব জরুরী ৮,৬২৫ টাকা।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "FEE"
+     ],
+     [
+      "P48"
+     ],
+     [
+      "Y5"
+     ]
+    ],
+    "optional": [
+     "BANGLADESH",
+     "DELIVERY",
+     "INSIDE_BD",
+     "NEW",
+     "PAGES",
+     "PASSPORT",
+     "REGULAR",
+     "SUPER_URGENT",
+     "URGENT",
+     "VALIDITY"
+    ],
+    "forbid": [
+     "ABROAD",
+     "WORKER_STUDENT"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "48 page 5 year passport price"
+    ],
+    "bn": [
+     "৪৮ পৃষ্ঠা ৫ বছরের পাসপোর্টের দাম কত?"
+    ],
+    "banglish": [
+     "48 page 5 bochorer passport er fee koto?"
+    ]
+   }
+  },
+  {
+   "id": 42,
+   "category": "5",
+   "category_en": "Segment 5: Fees and payment (Q041–Q052)",
+   "category_bn": "সেগমেন্ট 5: ফি ও পরিশোধ (Q041–Q052)",
+   "intent": "fee_48_10",
+   "question_en": "What is the fee for a 48-page, 10-year e-Passport in Bangladesh?",
+   "question_bn": "বাংলাদেশে ৪৮ পৃষ্ঠা ও ১০ বছর মেয়াদি ই-পাসপোর্টের ফি কত?",
+   "answer_en": "**What is the fee for a 48-page, 10-year e-Passport in Bangladesh?**\n\nInside Bangladesh, including 15% VAT: Regular 5,750 BDT, Urgent 8,050 BDT and Super Urgent 10,350 BDT.",
+   "answer_bn": "**বাংলাদেশে ৪৮ পৃষ্ঠা ও ১০ বছর মেয়াদি ই-পাসপোর্টের ফি কত?**\n\nদেশের অভ্যন্তরে, ১৫% ভ্যাটসহ: নিয়মিত ৫,৭৫০ টাকা, জরুরী ৮,০৫০ টাকা এবং অতীব জরুরী ১০,৩৫০ টাকা।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "FEE"
+     ],
+     [
+      "P48"
+     ],
+     [
+      "Y10"
+     ]
+    ],
+    "optional": [
+     "BANGLADESH",
+     "DELIVERY",
+     "INSIDE_BD",
+     "NEW",
+     "PAGES",
+     "PASSPORT",
+     "REGULAR",
+     "SUPER_URGENT",
+     "URGENT",
+     "VALIDITY"
+    ],
+    "forbid": [
+     "ABROAD",
+     "WORKER_STUDENT"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "48 page 10 year passport price"
+    ],
+    "bn": [
+     "৪৮ পৃষ্ঠা ১০ বছরের পাসপোর্টের দাম কত?"
+    ],
+    "banglish": [
+     "48 page 10 bochorer passport er fee koto?"
+    ]
+   }
+  },
+  {
+   "id": 43,
+   "category": "5",
+   "category_en": "Segment 5: Fees and payment (Q041–Q052)",
+   "category_bn": "সেগমেন্ট 5: ফি ও পরিশোধ (Q041–Q052)",
+   "intent": "fee_64_5",
+   "question_en": "What is the fee for a 64-page, 5-year e-Passport in Bangladesh?",
+   "question_bn": "বাংলাদেশে ৬৪ পৃষ্ঠা ও ৫ বছর মেয়াদি ই-পাসপোর্টের ফি কত?",
+   "answer_en": "**What is the fee for a 64-page, 5-year e-Passport in Bangladesh?**\n\nInside Bangladesh, including 15% VAT: Regular 6,325 BDT, Urgent 8,625 BDT and Super Urgent 12,075 BDT.",
+   "answer_bn": "**বাংলাদেশে ৬৪ পৃষ্ঠা ও ৫ বছর মেয়াদি ই-পাসপোর্টের ফি কত?**\n\nদেশের অভ্যন্তরে, ১৫% ভ্যাটসহ: নিয়মিত ৬,৩২৫ টাকা, জরুরী ৮,৬২৫ টাকা এবং অতীব জরুরী ১২,০৭৫ টাকা।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "FEE"
+     ],
+     [
+      "P64"
+     ],
+     [
+      "Y5"
+     ]
+    ],
+    "optional": [
+     "BANGLADESH",
+     "DELIVERY",
+     "INSIDE_BD",
+     "NEW",
+     "PAGES",
+     "PASSPORT",
+     "REGULAR",
+     "SUPER_URGENT",
+     "URGENT",
+     "VALIDITY"
+    ],
+    "forbid": [
+     "ABROAD",
+     "WORKER_STUDENT"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "64 page 5 year passport price"
+    ],
+    "bn": [
+     "৬৪ পৃষ্ঠা ৫ বছরের পাসপোর্টের দাম কত?"
+    ],
+    "banglish": [
+     "64 page 5 bochorer passport er fee koto?"
+    ]
+   }
+  },
+  {
+   "id": 44,
+   "category": "5",
+   "category_en": "Segment 5: Fees and payment (Q041–Q052)",
+   "category_bn": "সেগমেন্ট 5: ফি ও পরিশোধ (Q041–Q052)",
+   "intent": "fee_64_10",
+   "question_en": "What is the fee for a 64-page, 10-year e-Passport in Bangladesh?",
+   "question_bn": "বাংলাদেশে ৬৪ পৃষ্ঠা ও ১০ বছর মেয়াদি ই-পাসপোর্টের ফি কত?",
+   "answer_en": "**What is the fee for a 64-page, 10-year e-Passport in Bangladesh?**\n\nInside Bangladesh, including 15% VAT: Regular 8,050 BDT, Urgent 10,350 BDT and Super Urgent 13,800 BDT.",
+   "answer_bn": "**বাংলাদেশে ৬৪ পৃষ্ঠা ও ১০ বছর মেয়াদি ই-পাসপোর্টের ফি কত?**\n\nদেশের অভ্যন্তরে, ১৫% ভ্যাটসহ: নিয়মিত ৮,০৫০ টাকা, জরুরী ১০,৩৫০ টাকা এবং অতীব জরুরী ১৩,৮০০ টাকা।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "FEE"
+     ],
+     [
+      "P64"
+     ],
+     [
+      "Y10"
+     ]
+    ],
+    "optional": [
+     "BANGLADESH",
+     "DELIVERY",
+     "INSIDE_BD",
+     "NEW",
+     "PAGES",
+     "PASSPORT",
+     "REGULAR",
+     "SUPER_URGENT",
+     "URGENT",
+     "VALIDITY"
+    ],
+    "forbid": [
+     "ABROAD",
+     "WORKER_STUDENT"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "64 page 10 year passport price"
+    ],
+    "bn": [
+     "৬৪ পৃষ্ঠা ১০ বছরের পাসপোর্টের দাম কত?"
+    ],
+    "banglish": [
+     "64 page 10 bochorer passport er dam koto?"
+    ]
+   }
+  },
+  {
+   "id": 45,
+   "category": "5",
+   "category_en": "Segment 5: Fees and payment (Q041–Q052)",
+   "category_bn": "সেগমেন্ট 5: ফি ও পরিশোধ (Q041–Q052)",
+   "intent": "fee_vat",
+   "question_en": "Is VAT included in the Bangladesh e-Passport fee?",
+   "question_bn": "বাংলাদেশের ই-পাসপোর্ট ফি-তে কি ভ্যাট অন্তর্ভুক্ত?",
+   "answer_en": "**Is VAT included in the Bangladesh e-Passport fee?**\n\nThe fees shown in the application and in the domestic fee schedule include 15% VAT. Applicable VAT and other charges, if any, are payable on top of the base fee.",
+   "answer_bn": "**বাংলাদেশের ই-পাসপোর্ট ফি-তে কি ভ্যাট অন্তর্ভুক্ত?**\n\nআবেদনে ও দেশের অভ্যন্তরের ফি তালিকায় যে ফি দেখানো হয় তাতে ১৫% ভ্যাট অন্তর্ভুক্ত। মূল ফি'র উপর নির্ধারিত হারে ভ্যাট ও অন্যান্য চার্জ (যদি থাকে) অতিরিক্ত প্রদেয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "VAT"
+     ]
+    ],
+    "optional": [
+     "ADD",
+     "FEE",
+     "INCLUDE",
+     "PASSPORT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Does the passport fee include VAT?"
+    ],
+    "bn": [
+     "পাসপোর্ট ফির সাথে কি ভ্যাট আছে?"
+    ],
+    "banglish": [
+     "passport fee te vat ache?"
+    ]
+   }
+  },
+  {
+   "id": 46,
+   "category": "5",
+   "category_en": "Segment 5: Fees and payment (Q041–Q052)",
+   "category_bn": "সেগমেন্ট 5: ফি ও পরিশোধ (Q041–Q052)",
+   "intent": "mission_fee_general_48",
+   "question_en": "What is the e-Passport fee at a Bangladesh mission abroad for a general applicant with 48 pages?",
+   "question_bn": "বিদেশস্থ বাংলাদেশ মিশনে সাধারণ আবেদনকারীর ৪৮ পৃষ্ঠার ই-পাসপোর্টের ফি কত?",
+   "answer_en": "**What is the e-Passport fee at a Bangladesh mission abroad for a general applicant with 48 pages?**\n\nFor a general applicant, 48 pages: 5-year Regular 100 USD or Urgent 150 USD; 10-year Regular 125 USD or Urgent 175 USD.",
+   "answer_bn": "**বিদেশস্থ বাংলাদেশ মিশনে সাধারণ আবেদনকারীর ৪৮ পৃষ্ঠার ই-পাসপোর্টের ফি কত?**\n\nসাধারণ আবেদনকারী, ৪৮ পৃষ্ঠা: ৫ বছর নিয়মিত ১০০ ডলার বা জরুরী ১৫০ ডলার; ১০ বছর নিয়মিত ১২৫ ডলার বা জরুরী ১৭৫ ডলার।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "FEE"
+     ],
+     [
+      "ABROAD"
+     ],
+     [
+      "P48"
+     ]
+    ],
+    "optional": [
+     "BANGLADESH",
+     "DELIVERY",
+     "GENERAL",
+     "INSIDE_BD",
+     "NEW",
+     "PAGES",
+     "PASSPORT",
+     "REGULAR",
+     "SUPER_URGENT",
+     "URGENT",
+     "VALIDITY",
+     "Y10",
+     "Y5"
+    ],
+    "forbid": [
+     "WORKER_STUDENT"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "48 page passport fee at embassy"
+    ],
+    "bn": [
+     "দূতাবাসে ৪৮ পৃষ্ঠার পাসপোর্টের ফি কত?"
+    ],
+    "banglish": [
+     "bidesh theke 48 page passport er fee koto?"
+    ]
+   }
+  },
+  {
+   "id": 47,
+   "category": "5",
+   "category_en": "Segment 5: Fees and payment (Q041–Q052)",
+   "category_bn": "সেগমেন্ট 5: ফি ও পরিশোধ (Q041–Q052)",
+   "intent": "mission_fee_general_64",
+   "question_en": "What is the e-Passport fee at a Bangladesh mission abroad for a general applicant with 64 pages?",
+   "question_bn": "বিদেশস্থ বাংলাদেশ মিশনে সাধারণ আবেদনকারীর ৬৪ পৃষ্ঠার ই-পাসপোর্টের ফি কত?",
+   "answer_en": "**What is the e-Passport fee at a Bangladesh mission abroad for a general applicant with 64 pages?**\n\nFor a general applicant, 64 pages: 5-year Regular 150 USD or Urgent 200 USD; 10-year Regular 175 USD or Urgent 225 USD.",
+   "answer_bn": "**বিদেশস্থ বাংলাদেশ মিশনে সাধারণ আবেদনকারীর ৬৪ পৃষ্ঠার ই-পাসপোর্টের ফি কত?**\n\nসাধারণ আবেদনকারী, ৬৪ পৃষ্ঠা: ৫ বছর নিয়মিত ১৫০ ডলার বা জরুরী ২০০ ডলার; ১০ বছর নিয়মিত ১৭৫ ডলার বা জরুরী ২২৫ ডলার।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "FEE"
+     ],
+     [
+      "ABROAD"
+     ],
+     [
+      "P64"
+     ]
+    ],
+    "optional": [
+     "BANGLADESH",
+     "DELIVERY",
+     "GENERAL",
+     "INSIDE_BD",
+     "NEW",
+     "PAGES",
+     "PASSPORT",
+     "REGULAR",
+     "SUPER_URGENT",
+     "URGENT",
+     "VALIDITY",
+     "Y10",
+     "Y5"
+    ],
+    "forbid": [
+     "WORKER_STUDENT"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "64 page passport fee at embassy"
+    ],
+    "bn": [
+     "দূতাবাসে ৬৪ পৃষ্ঠার পাসপোর্টের ফি কত?"
+    ],
+    "banglish": [
+     "bidesh theke 64 page passport er fee koto?"
+    ]
+   }
+  },
+  {
+   "id": 48,
+   "category": "5",
+   "category_en": "Segment 5: Fees and payment (Q041–Q052)",
+   "category_bn": "সেগমেন্ট 5: ফি ও পরিশোধ (Q041–Q052)",
+   "intent": "mission_fee_worker_48",
+   "question_en": "What is the e-Passport fee at a Bangladesh mission abroad for workers and students (48 pages)?",
+   "question_bn": "বিদেশস্থ মিশনে শ্রমিক ও ছাত্রদের ৪৮ পৃষ্ঠার ই-পাসপোর্টের ফি কত?",
+   "answer_en": "**What is the e-Passport fee at a Bangladesh mission abroad for workers and students (48 pages)?**\n\nFor workers and students, 48 pages: 5-year Regular 30 USD or Urgent 45 USD; 10-year Regular 50 USD or Urgent 75 USD.",
+   "answer_bn": "**বিদেশস্থ মিশনে শ্রমিক ও ছাত্রদের ৪৮ পৃষ্ঠার ই-পাসপোর্টের ফি কত?**\n\nশ্রমিক ও ছাত্র, ৪৮ পৃষ্ঠা: ৫ বছর নিয়মিত ৩০ ডলার বা জরুরী ৪৫ ডলার; ১০ বছর নিয়মিত ৫০ ডলার বা জরুরী ৭৫ ডলার।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "FEE"
+     ],
+     [
+      "WORKER_STUDENT"
+     ],
+     [
+      "P48"
+     ]
+    ],
+    "optional": [
+     "ABROAD",
+     "BANGLADESH",
+     "DELIVERY",
+     "INSIDE_BD",
+     "NEW",
+     "PAGES",
+     "PASSPORT",
+     "REGULAR",
+     "SUPER_URGENT",
+     "URGENT",
+     "VALIDITY",
+     "Y10",
+     "Y5"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Passport fee for migrant workers 48 pages"
+    ],
+    "bn": [
+     "প্রবাসী শ্রমিকদের ৪৮ পৃষ্ঠার পাসপোর্টের ফি কত?"
+    ],
+    "banglish": [
+     "probashi sromik der 48 page passport er fee koto?"
+    ]
+   }
+  },
+  {
+   "id": 49,
+   "category": "5",
+   "category_en": "Segment 5: Fees and payment (Q041–Q052)",
+   "category_bn": "সেগমেন্ট 5: ফি ও পরিশোধ (Q041–Q052)",
+   "intent": "mission_fee_worker_64",
+   "question_en": "What is the e-Passport fee at a Bangladesh mission abroad for workers and students (64 pages)?",
+   "question_bn": "বিদেশস্থ মিশনে শ্রমিক ও ছাত্রদের ৬৪ পৃষ্ঠার ই-পাসপোর্টের ফি কত?",
+   "answer_en": "**What is the e-Passport fee at a Bangladesh mission abroad for workers and students (64 pages)?**\n\nFor workers and students, 64 pages: 5-year Regular 150 USD or Urgent 200 USD; 10-year Regular 175 USD or Urgent 225 USD.",
+   "answer_bn": "**বিদেশস্থ মিশনে শ্রমিক ও ছাত্রদের ৬৪ পৃষ্ঠার ই-পাসপোর্টের ফি কত?**\n\nশ্রমিক ও ছাত্র, ৬৪ পৃষ্ঠা: ৫ বছর নিয়মিত ১৫০ ডলার বা জরুরী ২০০ ডলার; ১০ বছর নিয়মিত ১৭৫ ডলার বা জরুরী ২২৫ ডলার।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "FEE"
+     ],
+     [
+      "WORKER_STUDENT"
+     ],
+     [
+      "P64"
+     ]
+    ],
+    "optional": [
+     "ABROAD",
+     "BANGLADESH",
+     "DELIVERY",
+     "INSIDE_BD",
+     "NEW",
+     "PAGES",
+     "PASSPORT",
+     "REGULAR",
+     "SUPER_URGENT",
+     "URGENT",
+     "VALIDITY",
+     "Y10",
+     "Y5"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Passport fee for students abroad 64 pages"
+    ],
+    "bn": [
+     "বিদেশে ছাত্রদের ৬৪ পৃষ্ঠার পাসপোর্টের ফি কত?"
+    ],
+    "banglish": [
+     "bidesh e chatro der 64 page passport er fee koto?"
+    ]
+   }
+  },
+  {
+   "id": 50,
+   "category": "5",
+   "category_en": "Segment 5: Fees and payment (Q041–Q052)",
+   "category_bn": "সেগমেন্ট 5: ফি ও পরিশোধ (Q041–Q052)",
+   "intent": "pay_fee_online",
+   "question_en": "How can I pay the e-Passport fee online?",
+   "question_bn": "অনলাইনে ই-পাসপোর্টের ফি কীভাবে পরিশোধ করা যায়?",
+   "answer_en": "**How can I pay the e-Passport fee online?**\n\nYou can pay online through A-Challan, DGePay or ShurjoPay. These support VISA, MasterCard, Amex, bKash, Nagad, Rocket, Upay, Dmoney, OK Wallet and various bank options.",
+   "answer_bn": "**অনলাইনে ই-পাসপোর্টের ফি কীভাবে পরিশোধ করা যায়?**\n\nঅনলাইনে A-Challan, DGePay অথবা ShurjoPay-এর মাধ্যমে ফি পরিশোধ করা যায়। এগুলোতে VISA, MasterCard, Amex, বিকাশ, নগদ, রকেট, উপায়, ডিমানি, ওকে ওয়ালেট ও বিভিন্ন ব্যাংকের অপশন আছে।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ONLINE_PAY",
+      "PAY",
+      "FEE"
+     ],
+     [
+      "ONLINE",
+      "ONLINE_PAY"
+     ]
+    ],
+    "optional": [
+     "A_CHALLAN",
+     "EPAY",
+     "HOW",
+     "PASSPORT"
+    ],
+    "forbid": [
+     "CORRECTION",
+     "BANK",
+     "HOME"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I pay the passport fee with bKash?",
+     "How to pay passport fee online?"
+    ],
+    "bn": [
+     "বিকাশে কি পাসপোর্টের ফি দেওয়া যায়?"
+    ],
+    "banglish": [
+     "passport fee online e kivabe dibo?",
+     "bkash diye passport fee dewa jay?"
+    ]
+   }
+  },
+  {
+   "id": 51,
+   "category": "5",
+   "category_en": "Segment 5: Fees and payment (Q041–Q052)",
+   "category_bn": "সেগমেন্ট 5: ফি ও পরিশোধ (Q041–Q052)",
+   "intent": "pay_fee_bank",
+   "question_en": "Can I pay the e-Passport fee at a bank?",
+   "question_bn": "ব্যাংকে গিয়ে কি ই-পাসপোর্টের ফি দেওয়া যায়?",
+   "answer_en": "**Can I pay the e-Passport fee at a bank?**\n\nYes. You can pay offline through A-Challan at any government or private bank.",
+   "answer_bn": "**ব্যাংকে গিয়ে কি ই-পাসপোর্টের ফি দেওয়া যায়?**\n\nহ্যাঁ। এ-চালানের মাধ্যমে যেকোনো সরকারি বা বেসরকারি ব্যাংকে অফলাইনে ফি পরিশোধ করা যায়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "BANK"
+     ]
+    ],
+    "optional": [
+     "A_CHALLAN",
+     "CAN",
+     "FEE",
+     "PASSPORT",
+     "PAY"
+    ],
+    "forbid": [
+     "CORRECTION"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I pay passport fee at a bank branch?"
+    ],
+    "bn": [
+     "ব্যাংকে পাসপোর্টের ফি জমা দেওয়া যায়?"
+    ],
+    "banglish": [
+     "bank e giye passport fee dewa jay?"
+    ]
+   }
+  },
+  {
+   "id": 52,
+   "category": "5",
+   "category_en": "Segment 5: Fees and payment (Q041–Q052)",
+   "category_bn": "সেগমেন্ট 5: ফি ও পরিশোধ (Q041–Q052)",
+   "intent": "govt_employee_delivery_benefit",
+   "question_en": "Do government employees get any benefit on e-Passport delivery?",
+   "question_bn": "সরকারি চাকরিজীবীরা কি ই-পাসপোর্ট ডেলিভারিতে কোনো সুবিধা পান?",
+   "answer_en": "**Do government employees get any benefit on e-Passport delivery?**\n\nYes. Government employees with an NOC or PRL order get urgent-tier service at the regular fee, and super-urgent-tier service at the urgent fee.",
+   "answer_bn": "**সরকারি চাকরিজীবীরা কি ই-পাসপোর্ট ডেলিভারিতে কোনো সুবিধা পান?**\n\nহ্যাঁ। NOC বা PRL আদেশসহ সরকারি চাকরিজীবীরা নিয়মিত ফি'তে জরুরী সেবা এবং জরুরী ফি'তে অতীব জরুরী সেবা পান।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "GOVT_EMPLOYEE"
+     ],
+     [
+      "BENEFIT",
+      "DELIVERY",
+      "URGENT",
+      "SUPER_URGENT",
+      "FEE",
+      "REGULAR"
+     ]
+    ],
+    "optional": [
+     "PASSPORT"
+    ],
+    "forbid": [
+     "DOCUMENTS"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Do government officers get faster passport delivery?"
+    ],
+    "bn": [
+     "সরকারি চাকরিজীবীরা পাসপোর্টে কী সুবিধা পান?"
+    ],
+    "banglish": [
+     "sorkari chakrijibi der passport e ki subidha?"
+    ]
+   }
+  },
+  {
+   "id": 53,
+   "category": "6",
+   "category_en": "Segment 6: Super urgent service and police clearance (Q053–Q058)",
+   "category_bn": "সেগমেন্ট 6: অতীব জরুরী সেবা ও পুলিশ ক্লিয়ারেন্স (Q053–Q058)",
+   "intent": "what_is_super_urgent",
+   "question_en": "What is the super urgent (atibo joruri) passport service?",
+   "question_bn": "অতীব জরুরী পাসপোর্ট সেবা কী?",
+   "answer_en": "**What is the super urgent (atibo joruri) passport service?**\n\nIt is a service that delivers the passport within 2 working days, subject to specific conditions and an additional fee.",
+   "answer_bn": "**অতীব জরুরী পাসপোর্ট সেবা কী?**\n\nএটি এমন একটি সেবা যেখানে নির্দিষ্ট শর্ত ও অতিরিক্ত ফি সাপেক্ষে ২ কর্মদিবসের মধ্যে পাসপোর্ট প্রদান করা হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "SUPER_URGENT"
+     ]
+    ],
+    "optional": [
+     "DEFINITION",
+     "DELIVERY",
+     "PASSPORT"
+    ],
+    "forbid": [
+     "WHO",
+     "WHERE",
+     "ABROAD",
+     "AGARGAON",
+     "TIME",
+     "FEE"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Explain super urgent passport"
+    ],
+    "bn": [
+     "অতি জরুরি পাসপোর্ট সেবা কী?"
+    ],
+    "banglish": [
+     "atibo joruri passport ki?"
+    ]
+   }
+  },
+  {
+   "id": 54,
+   "category": "6",
+   "category_en": "Segment 6: Super urgent service and police clearance (Q053–Q058)",
+   "category_bn": "সেগমেন্ট 6: অতীব জরুরী সেবা ও পুলিশ ক্লিয়ারেন্স (Q053–Q058)",
+   "intent": "who_super_urgent",
+   "question_en": "Who can apply for the super urgent passport service?",
+   "question_bn": "অতীব জরুরী পাসপোর্ট সেবার জন্য কে আবেদন করতে পারবেন?",
+   "answer_en": "**Who can apply for the super urgent passport service?**\n\nAny Bangladeshi citizen can apply for the super urgent passport service.",
+   "answer_bn": "**অতীব জরুরী পাসপোর্ট সেবার জন্য কে আবেদন করতে পারবেন?**\n\nবাংলাদেশের যেকোনো নাগরিক অতীব জরুরী পাসপোর্ট সেবার জন্য আবেদন করতে পারবেন।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "SUPER_URGENT"
+     ],
+     [
+      "WHO"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "CAN",
+     "PASSPORT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is super urgent passport for everyone?"
+    ],
+    "bn": [
+     "কারা অতীব জরুরি পাসপোর্ট নিতে পারবে?"
+    ],
+    "banglish": [
+     "ke atibo joruri passport korte parbe?"
+    ]
+   }
+  },
+  {
+   "id": 55,
+   "category": "6",
+   "category_en": "Segment 6: Super urgent service and police clearance (Q053–Q058)",
+   "category_bn": "সেগমেন্ট 6: অতীব জরুরী সেবা ও পুলিশ ক্লিয়ারেন্স (Q053–Q058)",
+   "intent": "where_apply_super_urgent",
+   "question_en": "Where can I apply for a super urgent passport? Is it available at missions abroad?",
+   "question_bn": "অতীব জরুরী পাসপোর্টের আবেদন কোথায় করা যায়? বিদেশস্থ মিশনে কি এই সেবা আছে?",
+   "answer_en": "**Where can I apply for a super urgent passport? Is it available at missions abroad?**\n\nYou can apply at any divisional or regional passport office in Bangladesh. The service is not available at Bangladesh missions abroad.",
+   "answer_bn": "**অতীব জরুরী পাসপোর্টের আবেদন কোথায় করা যায়? বিদেশস্থ মিশনে কি এই সেবা আছে?**\n\nবাংলাদেশের যেকোনো বিভাগীয় বা আঞ্চলিক পাসপোর্ট অফিসে আবেদন করা যায়। বিদেশস্থ বাংলাদেশ মিশনে এই সেবা প্রযোজ্য নয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "SUPER_URGENT"
+     ],
+     [
+      "WHERE",
+      "ABROAD",
+      "OFFICE"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "CAN",
+     "PASSPORT",
+     "REGIONAL_OFFICE"
+    ],
+    "forbid": [
+     "AGARGAON",
+     "COLLECT"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I get super urgent passport from embassy?"
+    ],
+    "bn": [
+     "বিদেশস্থ মিশনে কি অতীব জরুরি পাসপোর্ট হয়?"
+    ],
+    "banglish": [
+     "bidesh e atibo joruri passport hoy?"
+    ]
+   }
+  },
+  {
+   "id": 56,
+   "category": "6",
+   "category_en": "Segment 6: Super urgent service and police clearance (Q053–Q058)",
+   "category_bn": "সেগমেন্ট 6: অতীব জরুরী সেবা ও পুলিশ ক্লিয়ারেন্স (Q053–Q058)",
+   "intent": "super_urgent_delivered_from",
+   "question_en": "From where are super urgent passports delivered?",
+   "question_bn": "অতীব জরুরী পাসপোর্ট কোথা থেকে বিতরণ করা হয়?",
+   "answer_en": "**From where are super urgent passports delivered?**\n\nSuper urgent passports are delivered only from the Agargaon Divisional Passport & Visa Office, Building 2E-7, Sher-e-Bangla Nagar, Agargaon, Dhaka-1207. Contact: +880-2-8123788.",
+   "answer_bn": "**অতীব জরুরী পাসপোর্ট কোথা থেকে বিতরণ করা হয়?**\n\nঅতীব জরুরী পাসপোর্ট শুধুমাত্র আগারগাঁও বিভাগীয় পাসপোর্ট ও ভিসা অফিস, ভবন ২ই-৭, শেরে বাংলা নগর, আগারগাঁও, ঢাকা-১২০৭ থেকে বিতরণ করা হয়। যোগাযোগ: +৮৮০-২-৮১২৩৭৮৮।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "SUPER_URGENT",
+      "AGARGAON"
+     ],
+     [
+      "AGARGAON",
+      "COLLECT",
+      "DELIVERY"
+     ]
+    ],
+    "optional": [
+     "OFFICE",
+     "PASSPORT",
+     "WHERE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Where do I collect a super urgent passport?"
+    ],
+    "bn": [
+     "অতীব জরুরি পাসপোর্ট কোথা থেকে নেব?"
+    ],
+    "banglish": [
+     "atibo joruri passport kothay theke tulbo?"
+    ]
+   }
+  },
+  {
+   "id": 57,
+   "category": "6",
+   "category_en": "Segment 6: Super urgent service and police clearance (Q053–Q058)",
+   "category_bn": "সেগমেন্ট 6: অতীব জরুরী সেবা ও পুলিশ ক্লিয়ারেন্স (Q053–Q058)",
+   "intent": "police_clearance_urgent_new",
+   "question_en": "Do I need a police clearance certificate for an urgent new e-Passport?",
+   "question_bn": "জরুরী নতুন ই-পাসপোর্টের জন্য কি পুলিশ ক্লিয়ারেন্স সনদ লাগে?",
+   "answer_en": "**Do I need a police clearance certificate for an urgent new e-Passport?**\n\nYes. For urgent (new issue) applications, you must obtain a police clearance certificate yourself and submit it.",
+   "answer_bn": "**জরুরী নতুন ই-পাসপোর্টের জন্য কি পুলিশ ক্লিয়ারেন্স সনদ লাগে?**\n\nহ্যাঁ। অতি জরুরী (নতুন ইস্যু) আবেদনের ক্ষেত্রে নিজ উদ্যোগে পুলিশ ক্লিয়ারেন্স সনদ সংগ্রহ করে জমা দিতে হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "POLICE_CLEARANCE"
+     ],
+     [
+      "NEED",
+      "URGENT",
+      "SUPER_URGENT",
+      "NEW",
+      "MANDATORY"
+     ]
+    ],
+    "optional": [
+     "PASSPORT"
+    ],
+    "forbid": [
+     "TIME"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Is police clearance required for urgent passport?"
+    ],
+    "bn": [
+     "জরুরি পাসপোর্টে পুলিশ ক্লিয়ারেন্স লাগবে?"
+    ],
+    "banglish": [
+     "joruri passport e police clearance lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 58,
+   "category": "6",
+   "category_en": "Segment 6: Super urgent service and police clearance (Q053–Q058)",
+   "category_bn": "সেগমেন্ট 6: অতীব জরুরী সেবা ও পুলিশ ক্লিয়ারেন্স (Q053–Q058)",
+   "intent": "police_clearance_delivery_time",
+   "question_en": "What are the delivery times if I submit a police clearance certificate with my e-Passport application?",
+   "question_bn": "পুলিশ ক্লিয়ারেন্সসহ ই-পাসপোর্ট আবেদন করলে ডেলিভারিতে কত সময় লাগে?",
+   "answer_en": "**What are the delivery times if I submit a police clearance certificate with my e-Passport application?**\n\nWith police clearance submitted, delivery is 2 working days for super urgent, 7 working days for urgent and 15 working days for regular, as long as all other information is correct.",
+   "answer_bn": "**পুলিশ ক্লিয়ারেন্সসহ ই-পাসপোর্ট আবেদন করলে ডেলিভারিতে কত সময় লাগে?**\n\nপুলিশ ক্লিয়ারেন্স জমা দিলে অতীব জরুরী ২ কর্মদিবস, জরুরী ৭ কর্মদিবস এবং নিয়মিত ১৫ কর্মদিবসে ডেলিভারি হয়, যদি অন্যান্য সব তথ্য সঠিক থাকে।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "POLICE_CLEARANCE"
+     ],
+     [
+      "TIME"
+     ]
+    ],
+    "optional": [
+     "DELIVERY",
+     "PASSPORT",
+     "REGULAR",
+     "SUPER_URGENT",
+     "URGENT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How fast is delivery with police clearance?"
+    ],
+    "bn": [
+     "পুলিশ ক্লিয়ারেন্স দিলে পাসপোর্ট কত দিনে পাব?"
+    ],
+    "banglish": [
+     "police clearance dile koto dine passport pabo?"
+    ]
+   }
+  },
+  {
+   "id": 59,
+   "category": "7",
+   "category_en": "Segment 7: Required documents and photos (Q059–Q070)",
+   "category_bn": "সেগমেন্ট 7: প্রয়োজনীয় কাগজপত্র ও ছবি (Q059–Q070)",
+   "intent": "attestation_needed",
+   "question_en": "Do I need to attest or notarize documents for an e-Passport application?",
+   "question_bn": "ই-পাসপোর্ট আবেদনের জন্য কি কাগজপত্র সত্যায়ন করতে হয়?",
+   "answer_en": "**Do I need to attest or notarize documents for an e-Passport application?**\n\nNo. No documents need to be attested or notarized for an e-Passport application.",
+   "answer_bn": "**ই-পাসপোর্ট আবেদনের জন্য কি কাগজপত্র সত্যায়ন করতে হয়?**\n\nনা। ই-পাসপোর্ট আবেদনের জন্য কোনো কাগজপত্র সত্যায়ন করার প্রয়োজন নেই।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ATTEST"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "DOCUMENTS",
+     "NEED",
+     "PASSPORT"
+    ],
+    "forbid": [
+     "PHOTO"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Do passport documents need to be attested?"
+    ],
+    "bn": [
+     "পাসপোর্টের কাগজ কি সত্যায়িত করতে হবে?"
+    ],
+    "banglish": [
+     "passport er kagoj sottayon lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 60,
+   "category": "7",
+   "category_en": "Segment 7: Required documents and photos (Q059–Q070)",
+   "category_bn": "সেগমেন্ট 7: প্রয়োজনীয় কাগজপত্র ও ছবি (Q059–Q070)",
+   "intent": "photo_attach",
+   "question_en": "Do I need to attach a photo to the e-Passport application form?",
+   "question_bn": "ই-পাসপোর্ট আবেদন ফরমে কি ছবি সংযুক্ত করতে হয়?",
+   "answer_en": "**Do I need to attach a photo to the e-Passport application form?**\n\nNo. No photo needs to be attached to or attested on the form; your photo is taken at the passport office during enrolment. The only exception is applicants under 6 years old, who must submit a 3R size lab-print photo with a grey background.",
+   "answer_bn": "**ই-পাসপোর্ট আবেদন ফরমে কি ছবি সংযুক্ত করতে হয়?**\n\nনা। ফরমে কোনো ছবি সংযুক্ত বা সত্যায়ন করতে হয় না; এনরোলমেন্টের সময় পাসপোর্ট অফিসে ছবি তোলা হয়। ব্যতিক্রম শুধু ৬ বছরের নিচের আবেদনকারী, যাদের গ্রে ব্যাকগ্রাউন্ডের 3R সাইজ ল্যাব প্রিন্ট ছবি জমা দিতে হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "PHOTO"
+     ]
+    ],
+    "optional": [
+     "ADD",
+     "APPLY",
+     "ATTEST",
+     "FORM",
+     "NEED",
+     "ONLINE",
+     "PASSPORT"
+    ],
+    "forbid": [
+     "UNDER_6"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Do I need a photo for e-Passport application?"
+    ],
+    "bn": [
+     "পাসপোর্টের জন্য ছবি লাগবে?"
+    ],
+    "banglish": [
+     "passport er jonno chobi lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 61,
+   "category": "7",
+   "category_en": "Segment 7: Required documents and photos (Q059–Q070)",
+   "category_bn": "সেগমেন্ট 7: প্রয়োজনীয় কাগজপত্র ও ছবি (Q059–Q070)",
+   "intent": "photo_under_6",
+   "question_en": "What photo is needed for an e-Passport for a child under 6 years old?",
+   "question_bn": "৬ বছরের কম বয়সী শিশুর ই-পাসপোর্টের জন্য কেমন ছবি লাগে?",
+   "answer_en": "**What photo is needed for an e-Passport for a child under 6 years old?**\n\nFor applicants under 6 years old, a 3R size lab-print photo with a grey background must be submitted.",
+   "answer_bn": "**৬ বছরের কম বয়সী শিশুর ই-পাসপোর্টের জন্য কেমন ছবি লাগে?**\n\n৬ বছরের নিচের আবেদনকারীর ক্ষেত্রে গ্রে ব্যাকগ্রাউন্ডের 3R সাইজ ল্যাব প্রিন্ট ছবি জমা দিতে হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "UNDER_6"
+     ],
+     [
+      "PHOTO"
+     ]
+    ],
+    "optional": [
+     "AGE",
+     "CHILD",
+     "NEED",
+     "PASSPORT",
+     "UNDER_18",
+     "Y5"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Photo requirement for a baby's passport"
+    ],
+    "bn": [
+     "শিশুর পাসপোর্টে কেমন ছবি লাগে?"
+    ],
+    "banglish": [
+     "bacchar passport e kemon chobi lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 62,
+   "category": "7",
+   "category_en": "Segment 7: Required documents and photos (Q059–Q070)",
+   "category_bn": "সেগমেন্ট 7: প্রয়োজনীয় কাগজপত্র ও ছবি (Q059–Q070)",
+   "intent": "form_according_document",
+   "question_en": "Which document should the e-Passport form be filled according to?",
+   "question_bn": "ই-পাসপোর্ট ফরম কোন ডকুমেন্ট অনুযায়ী পূরণ করতে হবে?",
+   "answer_en": "**Which document should the e-Passport form be filled according to?**\n\nThe form must be filled according to your NID or your Online Birth Registration Certificate (BRC, English version).",
+   "answer_bn": "**ই-পাসপোর্ট ফরম কোন ডকুমেন্ট অনুযায়ী পূরণ করতে হবে?**\n\nফরমটি জাতীয় পরিচয়পত্র (NID) অথবা অনলাইন জন্মনিবন্ধন সনদ (BRC, ইংরেজি সংস্করণ) অনুযায়ী পূরণ করতে হবে।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ACCORDING"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "BRC",
+     "DOCUMENTS",
+     "FORM",
+     "NID",
+     "ONLINE",
+     "PASSPORT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Should the passport form match my NID?"
+    ],
+    "bn": [
+     "পাসপোর্ট ফরম কোন কাগজ অনুযায়ী পূরণ করব?"
+    ],
+    "banglish": [
+     "passport form kon document onujayi puron korbo?"
+    ]
+   }
+  },
+  {
+   "id": 63,
+   "category": "7",
+   "category_en": "Segment 7: Required documents and photos (Q059–Q070)",
+   "category_bn": "সেগমেন্ট 7: প্রয়োজনীয় কাগজপত্র ও ছবি (Q059–Q070)",
+   "intent": "id_by_age",
+   "question_en": "Which ID document is needed for an e-Passport based on age?",
+   "question_bn": "বয়স অনুযায়ী ই-পাসপোর্টের জন্য কোন পরিচয়পত্র লাগে?",
+   "answer_en": "**Which ID document is needed for an e-Passport based on age?**\n\nUnder 18: Birth Registration Certificate (BRC). Age 18 to 20: NID or BRC. Above 20: NID is mandatory, although a BRC is accepted for applications made from foreign missions.",
+   "answer_bn": "**বয়স অনুযায়ী ই-পাসপোর্টের জন্য কোন পরিচয়পত্র লাগে?**\n\n১৮ বছরের নিচে: জন্মনিবন্ধন সনদ (BRC)। ১৮ থেকে ২০ বছর: NID অথবা BRC। ২০ বছরের ঊর্ধ্বে: NID আবশ্যক, তবে বিদেশস্থ মিশন থেকে আবেদনের ক্ষেত্রে BRC গ্রহণযোগ্য।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "AGE",
+      "AGE_18_20",
+      "OVER_20",
+      "UNDER_18"
+     ],
+     [
+      "NID",
+      "BRC",
+      "NO_NID",
+      "DOCUMENTS",
+      "ID_SECTION",
+      "ID_DOC"
+     ]
+    ],
+    "optional": [
+     "ABROAD",
+     "APPLY",
+     "NEED",
+     "PASSPORT",
+     "WHICH"
+    ],
+    "forbid": [
+     "CHILD",
+     "PHOTO",
+     "CORRECTION"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "What ID do I need for passport at my age?"
+    ],
+    "bn": [
+     "বয়স অনুযায়ী পাসপোর্টে কোন আইডি লাগে?"
+    ],
+    "banglish": [
+     "boyos onujayi passport e ki id lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 64,
+   "category": "7",
+   "category_en": "Segment 7: Required documents and photos (Q059–Q070)",
+   "category_bn": "সেগমেন্ট 7: প্রয়োজনীয় কাগজপত্র ও ছবি (Q059–Q070)",
+   "intent": "over_20_birth_certificate_only",
+   "question_en": "Can a person over 20 apply for an e-Passport with only a birth certificate?",
+   "question_bn": "২০ বছরের বেশি বয়সী কেউ কি শুধু জন্মনিবন্ধন দিয়ে ই-পাসপোর্টের আবেদন করতে পারবেন?",
+   "answer_en": "**Can a person over 20 apply for an e-Passport with only a birth certificate?**\n\nInside Bangladesh, no — an NID is mandatory for applicants above 20. A birth registration certificate is accepted only for applications made from Bangladesh missions abroad.",
+   "answer_bn": "**২০ বছরের বেশি বয়সী কেউ কি শুধু জন্মনিবন্ধন দিয়ে ই-পাসপোর্টের আবেদন করতে পারবেন?**\n\nদেশের ভেতরে না — ২০ বছরের ঊর্ধ্বে NID আবশ্যক। শুধুমাত্র বিদেশস্থ বাংলাদেশ মিশন থেকে আবেদনের ক্ষেত্রে জন্মনিবন্ধন সনদ গ্রহণযোগ্য।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "OVER_20"
+     ],
+     [
+      "BRC",
+      "NO_NID"
+     ]
+    ],
+    "optional": [
+     "ABROAD",
+     "APPLY",
+     "CAN",
+     "ID_DOC",
+     "NID",
+     "PASSPORT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can an adult apply for passport with birth certificate?"
+    ],
+    "bn": [
+     "২০ বছরের বেশি বয়সে কি জন্মনিবন্ধন দিয়ে পাসপোর্ট হবে?"
+    ],
+    "banglish": [
+     "boyosh 25, jonmo nibondhon diye passport hobe?"
+    ]
+   }
+  },
+  {
+   "id": 65,
+   "category": "7",
+   "category_en": "Segment 7: Required documents and photos (Q059–Q070)",
+   "category_bn": "সেগমেন্ট 7: প্রয়োজনীয় কাগজপত্র ও ছবি (Q059–Q070)",
+   "intent": "child_under_18_no_nid",
+   "question_en": "My child is under 18 and has no NID. What do I provide for the e-Passport?",
+   "question_bn": "আমার সন্তানের বয়স ১৮-এর কম এবং তার NID নেই। ই-পাসপোর্টের জন্য কী দিতে হবে?",
+   "answer_en": "**My child is under 18 and has no NID. What do I provide for the e-Passport?**\n\nProvide the child's Birth Registration Certificate, and the father's or mother's NID number must be given in the application.",
+   "answer_bn": "**আমার সন্তানের বয়স ১৮-এর কম এবং তার NID নেই। ই-পাসপোর্টের জন্য কী দিতে হবে?**\n\nসন্তানের জন্মনিবন্ধন সনদ দিতে হবে এবং আবেদনে পিতা বা মাতার NID নম্বর অবশ্যই উল্লেখ করতে হবে।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "CHILD",
+      "UNDER_18"
+     ],
+     [
+      "NO_NID",
+      "BRC"
+     ]
+    ],
+    "optional": [
+     "AGE",
+     "DOCUMENTS",
+     "ID_DOC",
+     "NEED",
+     "NID",
+     "PARENTS",
+     "PASSPORT"
+    ],
+    "forbid": [
+     "PHOTO",
+     "CORRECTION",
+     "ONGIKARNAMA"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "My son has no NID, what does he need for a passport?"
+    ],
+    "bn": [
+     "বাচ্চার এনআইডি নেই, পাসপোর্টে কী দেব?"
+    ],
+    "banglish": [
+     "bacchar nid nai passport korte ki lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 66,
+   "category": "7",
+   "category_en": "Segment 7: Required documents and photos (Q059–Q070)",
+   "category_bn": "সেগমেন্ট 7: প্রয়োজনীয় কাগজপত্র ও ছবি (Q059–Q070)",
+   "intent": "mandatory_fields",
+   "question_en": "Which fields are mandatory in the e-Passport application form?",
+   "question_bn": "ই-পাসপোর্ট আবেদন ফরমের কোন ঘরগুলো বাধ্যতামূলক?",
+   "answer_en": "**Which fields are mandatory in the e-Passport application form?**\n\nAll fields marked with an asterisk (*) are mandatory.",
+   "answer_bn": "**ই-পাসপোর্ট আবেদন ফরমের কোন ঘরগুলো বাধ্যতামূলক?**\n\nতারকা চিহ্নিত (*) সকল ঘর অবশ্যই পূরণ করতে হবে।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "FIELDS"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "FORM",
+     "MANDATORY",
+     "ONLINE",
+     "PASSPORT",
+     "WHICH"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What are the required fields in the passport form?"
+    ],
+    "bn": [
+     "পাসপোর্ট ফরমের কোন ঘর পূরণ বাধ্যতামূলক?"
+    ],
+    "banglish": [
+     "passport form er kon ghor gulo puron korte hobe?"
+    ]
+   }
+  },
+  {
+   "id": 67,
+   "category": "7",
+   "category_en": "Segment 7: Required documents and photos (Q059–Q070)",
+   "category_bn": "সেগমেন্ট 7: প্রয়োজনীয় কাগজপত্র ও ছবি (Q059–Q070)",
+   "intent": "professional_documents",
+   "question_en": "Do professionals like doctors, engineers or drivers need extra documents for an e-Passport?",
+   "question_bn": "ডাক্তার, ইঞ্জিনিয়ার বা ড্রাইভারদের কি ই-পাসপোর্টের জন্য অতিরিক্ত কাগজ লাগে?",
+   "answer_en": "**Do professionals like doctors, engineers or drivers need extra documents for an e-Passport?**\n\nYes. Relevant technical certificates (for example for doctors, engineers or drivers) must be uploaded where applicable.",
+   "answer_bn": "**ডাক্তার, ইঞ্জিনিয়ার বা ড্রাইভারদের কি ই-পাসপোর্টের জন্য অতিরিক্ত কাগজ লাগে?**\n\nহ্যাঁ। প্রযোজ্য ক্ষেত্রে প্রাসঙ্গিক টেকনিক্যাল সনদ (যেমন: ডাক্তার, ইঞ্জিনিয়ার, ড্রাইভার) আপলোড করতে হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "PROFESSIONAL"
+     ]
+    ],
+    "optional": [
+     "DOCUMENTS",
+     "EXTRA",
+     "NEED",
+     "PASSPORT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Does a doctor need extra papers for passport?"
+    ],
+    "bn": [
+     "ড্রাইভারদের পাসপোর্টে কী সনদ লাগে?"
+    ],
+    "banglish": [
+     "engineer der passport e ki kagoj lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 68,
+   "category": "7",
+   "category_en": "Segment 7: Required documents and photos (Q059–Q070)",
+   "category_bn": "সেগমেন্ট 7: প্রয়োজনীয় কাগজপত্র ও ছবি (Q059–Q070)",
+   "intent": "govt_retiree_documents",
+   "question_en": "What documents do government employees or retirees need for an e-Passport?",
+   "question_bn": "সরকারি চাকরিজীবী বা অবসরপ্রাপ্তদের ই-পাসপোর্টের জন্য কী কাগজ লাগে?",
+   "answer_en": "**What documents do government employees or retirees need for an e-Passport?**\n\nWhere applicable, upload the relevant GO, NOC, certification, PRL order or pension book. A copy from the issuing authority's own website is accepted.",
+   "answer_bn": "**সরকারি চাকরিজীবী বা অবসরপ্রাপ্তদের ই-পাসপোর্টের জন্য কী কাগজ লাগে?**\n\nপ্রযোজ্য ক্ষেত্রে GO, NOC, প্রত্যয়নপত্র, PRL আদেশ বা পেনশন বই আপলোড করতে হয়। ইস্যুকারী কর্তৃপক্ষের নিজস্ব ওয়েবসাইটের কপি গ্রহণযোগ্য।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "GOVT_EMPLOYEE",
+      "RETIREE"
+     ],
+     [
+      "DOCUMENTS",
+      "NEED"
+     ]
+    ],
+    "optional": [
+     "PASSPORT"
+    ],
+    "forbid": [
+     "BENEFIT",
+     "DELIVERY",
+     "URGENT"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "What papers does a retired person need for passport?"
+    ],
+    "bn": [
+     "সরকারি চাকরিজীবীর পাসপোর্টে কী কাগজ লাগে?"
+    ],
+    "banglish": [
+     "sorkari chakrijibi der passport e ki kagoj lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 69,
+   "category": "7",
+   "category_en": "Segment 7: Required documents and photos (Q059–Q070)",
+   "category_bn": "সেগমেন্ট 7: প্রয়োজনীয় কাগজপত্র ও ছবি (Q059–Q070)",
+   "intent": "marriage_certificate_needed",
+   "question_en": "Is a marriage certificate needed for an e-Passport?",
+   "question_bn": "ই-পাসপোর্টের জন্য কি বিবাহ সনদ লাগে?",
+   "answer_en": "**Is a marriage certificate needed for an e-Passport?**\n\nWhere applicable — for example, when adding or changing spouse information — a marriage certificate/nikahnama or divorce deed must be submitted.",
+   "answer_bn": "**ই-পাসপোর্টের জন্য কি বিবাহ সনদ লাগে?**\n\nপ্রযোজ্য ক্ষেত্রে — যেমন স্বামী/স্ত্রীর তথ্য যোগ বা পরিবর্তন করলে — বিবাহ সনদ/নিকাহনামা বা তালাকনামা দাখিল করতে হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "MARRIAGE_CERT"
+     ]
+    ],
+    "optional": [
+     "MARITAL",
+     "NEED",
+     "PASSPORT",
+     "SPOUSE"
+    ],
+    "forbid": [
+     "CORRECTION"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Do I need a kabinnama for passport?"
+    ],
+    "bn": [
+     "পাসপোর্টের জন্য কাবিননামা লাগে?"
+    ],
+    "banglish": [
+     "passport e kabin nama lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 70,
+   "category": "7",
+   "category_en": "Segment 7: Required documents and photos (Q059–Q070)",
+   "category_bn": "সেগমেন্ট 7: প্রয়োজনীয় কাগজপত্র ও ছবি (Q059–Q070)",
+   "intent": "original_documents",
+   "question_en": "Which original documents must I show when applying for an e-Passport?",
+   "question_bn": "ই-পাসপোর্ট আবেদনের সময় কোন কোন মূল কাগজ দেখাতে হয়?",
+   "answer_en": "**Which original documents must I show when applying for an e-Passport?**\n\nYou must show/submit your original NID or BRC and any applicable certificates or orders at the time of application. For a re-issue, you must also show your original passport.",
+   "answer_bn": "**ই-পাসপোর্ট আবেদনের সময় কোন কোন মূল কাগজ দেখাতে হয়?**\n\nআবেদনের সময় মূল NID বা BRC এবং প্রযোজ্য সনদ/আদেশ দেখাতে/জমা দিতে হয়। রি-ইস্যুর ক্ষেত্রে মূল পাসপোর্টও দেখাতে হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ORIGINAL"
+     ]
+    ],
+    "optional": [
+     "BRC",
+     "DOCUMENTS",
+     "NEED",
+     "NID",
+     "PASSPORT",
+     "REISSUE",
+     "SHOW"
+    ],
+    "forbid": [
+     "CORRECTION"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Which original papers should I take to the passport office?"
+    ],
+    "bn": [
+     "পাসপোর্ট অফিসে কোন মূল কাগজ দেখাতে হয়?"
+    ],
+    "banglish": [
+     "passport office e ki ki original kagoj lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 71,
+   "category": "8",
+   "category_en": "Segment 8: Re-issue, lost passport and application status (Q071–Q076)",
+   "category_bn": "সেগমেন্ট 8: রি-ইস্যু, হারানো পাসপোর্ট ও আবেদনের অবস্থা (Q071–Q076)",
+   "intent": "reissue_requirements",
+   "question_en": "What do I need to re-issue (renew) my passport?",
+   "question_bn": "পাসপোর্ট রি-ইস্যু (নবায়ন) করতে কী লাগে?",
+   "answer_en": "**What do I need to re-issue (renew) my passport?**\n\nFor a passport re-issue, you must show your original passport, along with your original NID/BRC and any applicable certificates.",
+   "answer_bn": "**পাসপোর্ট রি-ইস্যু (নবায়ন) করতে কী লাগে?**\n\nপাসপোর্ট রি-ইস্যুর ক্ষেত্রে মূল পাসপোর্ট দেখাতে হয়, সাথে মূল NID/BRC ও প্রযোজ্য সনদপত্র।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "REISSUE"
+     ]
+    ],
+    "optional": [
+     "DOCUMENTS",
+     "HOW",
+     "NEED",
+     "ORIGINAL",
+     "PASSPORT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I renew my passport?",
+     "Passport renewal requirements"
+    ],
+    "bn": [
+     "পাসপোর্ট নবায়ন করতে কী লাগে?"
+    ],
+    "banglish": [
+     "passport renew korte ki ki lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 72,
+   "category": "8",
+   "category_en": "Segment 8: Re-issue, lost passport and application status (Q071–Q076)",
+   "category_bn": "সেগমেন্ট 8: রি-ইস্যু, হারানো পাসপোর্ট ও আবেদনের অবস্থা (Q071–Q076)",
+   "intent": "lost_stolen_passport",
+   "question_en": "What should I do if my passport is lost or stolen?",
+   "question_bn": "পাসপোর্ট হারিয়ে গেলে বা চুরি হলে কী করব?",
+   "answer_en": "**What should I do if my passport is lost or stolen?**\n\nFile a GD (General Diary) at the nearest police station promptly. When applying for a new passport, submit the original GD copy and a photocopy of the old passport.",
+   "answer_bn": "**পাসপোর্ট হারিয়ে গেলে বা চুরি হলে কী করব?**\n\nদ্রুত নিকটস্থ থানায় জিডি (সাধারণ ডায়েরি) করুন। নতুন পাসপোর্টের আবেদনের সময় মূল জিডির কপি এবং পুরাতন পাসপোর্টের ফটোকপি জমা দিন।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "LOST"
+     ]
+    ],
+    "optional": [
+     "ABROAD",
+     "NEW",
+     "PASSPORT",
+     "WHAT_DO"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My passport was stolen, what now?"
+    ],
+    "bn": [
+     "পাসপোর্ট হারিয়ে গেছে, কী করব?"
+    ],
+    "banglish": [
+     "amar passport hariye geche, ki korbo?"
+    ]
+   }
+  },
+  {
+   "id": 73,
+   "category": "8",
+   "category_en": "Segment 8: Re-issue, lost passport and application status (Q071–Q076)",
+   "category_bn": "সেগমেন্ট 8: রি-ইস্যু, হারানো পাসপোর্ট ও আবেদনের অবস্থা (Q071–Q076)",
+   "intent": "after_apply_pay_office",
+   "question_en": "What happens at the passport office after I apply online and pay?",
+   "question_bn": "অনলাইনে আবেদন ও ফি দেওয়ার পর পাসপোর্ট অফিসে কী হয়?",
+   "answer_en": "**What happens at the passport office after I apply online and pay?**\n\nYou visit the passport office for biometric enrolment, where your photo and fingerprints are taken. Make sure your required documents are ready before visiting. After enrolment you get a delivery slip/receipt.",
+   "answer_bn": "**অনলাইনে আবেদন ও ফি দেওয়ার পর পাসপোর্ট অফিসে কী হয়?**\n\nবায়োমেট্রিক এনরোলমেন্টের জন্য পাসপোর্ট অফিসে যেতে হয়, সেখানে ছবি ও ফিঙ্গারপ্রিন্ট নেওয়া হয়। যাওয়ার আগে প্রয়োজনীয় কাগজপত্র প্রস্তুত আছে কিনা নিশ্চিত করুন। এনরোলমেন্টের পর একটি ডেলিভারি স্লিপ/রসিদ দেওয়া হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "AFTER_PAY",
+      "ENROL"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "DELIVERY_SLIP",
+     "FEE",
+     "OFFICE",
+     "ONLINE",
+     "PASSPORT",
+     "PHOTO",
+     "WHAT_DO"
+    ],
+    "forbid": [
+     "CORRECTION",
+     "TIME"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "What happens at the passport office for biometrics?"
+    ],
+    "bn": [
+     "অনলাইনে ফি দেওয়ার পর পাসপোর্ট অফিসে কী করতে হয়?"
+    ],
+    "banglish": [
+     "fee deyar por passport office e ki hoy?"
+    ]
+   }
+  },
+  {
+   "id": 74,
+   "category": "8",
+   "category_en": "Segment 8: Re-issue, lost passport and application status (Q071–Q076)",
+   "category_bn": "সেগমেন্ট 8: রি-ইস্যু, হারানো পাসপোর্ট ও আবেদনের অবস্থা (Q071–Q076)",
+   "intent": "someone_else_collect",
+   "question_en": "Can someone else collect my e-Passport for me?",
+   "question_bn": "আমার হয়ে অন্য কেউ কি ই-পাসপোর্ট সংগ্রহ করতে পারবেন?",
+   "answer_en": "**Can someone else collect my e-Passport for me?**\n\nYes. An authorized representative may collect the e-Passport by bringing the delivery slip and their own NID.",
+   "answer_bn": "**আমার হয়ে অন্য কেউ কি ই-পাসপোর্ট সংগ্রহ করতে পারবেন?**\n\nহ্যাঁ। একজন অনুমোদিত প্রতিনিধি ডেলিভারি স্লিপ ও তার নিজের NID নিয়ে ই-পাসপোর্ট সংগ্রহ করতে পারেন।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "SOMEONE_ELSE"
+     ]
+    ],
+    "optional": [
+     "CAN",
+     "CHILD",
+     "COLLECT",
+     "DELIVERY_SLIP",
+     "NID",
+     "PARENTS",
+     "PASSPORT",
+     "SPOUSE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can my brother collect my passport?"
+    ],
+    "bn": [
+     "অন্য কেউ কি আমার পাসপোর্ট তুলতে পারবে?"
+    ],
+    "banglish": [
+     "amar passport onno keu tulte parbe?"
+    ]
+   }
+  },
+  {
+   "id": 75,
+   "category": "8",
+   "category_en": "Segment 8: Re-issue, lost passport and application status (Q071–Q076)",
+   "category_bn": "সেগমেন্ট 8: রি-ইস্যু, হারানো পাসপোর্ট ও আবেদনের অবস্থা (Q071–Q076)",
+   "intent": "application_status",
+   "question_en": "How do I check my e-Passport application status?",
+   "question_bn": "ই-পাসপোর্ট আবেদনের অবস্থা (স্ট্যাটাস) কীভাবে দেখব?",
+   "answer_en": "**How do I check my e-Passport application status?**\n\nEnter your Online Registration ID (format OIDXXXXXXXXXX) or Application ID (format XXXX-XXXXXXXXXX), select your date of birth (DD/MM/YYYY), and check the status.",
+   "answer_bn": "**ই-পাসপোর্ট আবেদনের অবস্থা (স্ট্যাটাস) কীভাবে দেখব?**\n\nঅনলাইন রেজিস্ট্রেশন আইডি (ফরম্যাট OIDXXXXXXXXXX) অথবা আবেদন আইডি (ফরম্যাট XXXX-XXXXXXXXXX) লিখুন, জন্মতারিখ (DD/MM/YYYY) নির্বাচন করুন এবং স্ট্যাটাস চেক করুন।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "STATUS"
+     ]
+    ],
+    "optional": [
+     "AFTER_SUBMIT",
+     "APPLY",
+     "HOW",
+     "ONLINE",
+     "PASSPORT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How to track my passport application?"
+    ],
+    "bn": [
+     "পাসপোর্টের স্ট্যাটাস কীভাবে দেখব?"
+    ],
+    "banglish": [
+     "passport er status kivabe check korbo?"
+    ]
+   }
+  },
+  {
+   "id": 76,
+   "category": "8",
+   "category_en": "Segment 8: Re-issue, lost passport and application status (Q071–Q076)",
+   "category_bn": "সেগমেন্ট 8: রি-ইস্যু, হারানো পাসপোর্ট ও আবেদনের অবস্থা (Q071–Q076)",
+   "intent": "fee_refundable",
+   "question_en": "Is the e-Passport fee refundable?",
+   "question_bn": "ই-পাসপোর্টের ফি কি ফেরতযোগ্য?",
+   "answer_en": "**Is the e-Passport fee refundable?**\n\nNo. The payment is non-refundable. You may lose it if the application is rejected for incorrect information, an address outside the office's jurisdiction, or hiding a previous passport.",
+   "answer_bn": "**ই-পাসপোর্টের ফি কি ফেরতযোগ্য?**\n\nনা। পরিশোধিত ফি ফেরতযোগ্য নয়। ভুল তথ্য, অফিসের এখতিয়ারের বাইরের ঠিকানা বা পূর্ববর্তী পাসপোর্ট গোপন করার কারণে আবেদন বাতিল হলে টাকা নষ্ট হতে পারে।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "REFUND"
+     ]
+    ],
+    "optional": [
+     "FEE",
+     "PASSPORT",
+     "PAY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Will I get my passport fee back?"
+    ],
+    "bn": [
+     "পাসপোর্টের টাকা কি ফেরত পাওয়া যায়?"
+    ],
+    "banglish": [
+     "passport fee ferot pabo?"
+    ]
+   }
+  },
+  {
+   "id": 77,
+   "category": "9",
+   "category_en": "Segment 9: Passport correction rules and undertaking (Ongikarnama) (Q077–Q086)",
+   "category_bn": "সেগমেন্ট 9: পাসপোর্ট সংশোধনের নিয়ম ও অঙ্গীকারনামা (Q077–Q086)",
+   "intent": "correction_steps",
+   "question_en": "What are the steps to correct information in a Bangladesh passport?",
+   "question_bn": "বাংলাদেশের পাসপোর্টের তথ্য সংশোধনের ধাপগুলো কী কী?",
+   "answer_en": "**What are the steps to correct information in a Bangladesh passport?**\n\n1) Check the correction eligibility rules\n2) fill out the undertaking (Ongikarnama)\n3) gather supporting documents\n4) understand the correction fee\n5) submit the online application\n6) pay the fee\n7) submit at the passport office and complete biometric enrolment.",
+   "answer_bn": "**বাংলাদেশের পাসপোর্টের তথ্য সংশোধনের ধাপগুলো কী কী?**\n\n1) সংশোধনের যোগ্যতার নিয়ম জানা\n2) অঙ্গীকারনামা পূরণ করা\n3) সাপোর্টিং ডকুমেন্ট সংগ্রহ করা\n4) সংশোধন ফি সম্পর্কে জানা\n5) অনলাইনে আবেদন জমা দেওয়া\n6) ফি পরিশোধ করা\n7) পাসপোর্ট অফিসে জমা দিয়ে বায়োমেট্রিক এনরোলমেন্ট সম্পন্ন করা।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "CORRECTION"
+     ],
+     [
+      "STEPS",
+      "HOW",
+      "MAKE",
+      "WHAT_DO"
+     ]
+    ],
+    "optional": [
+     "INFO",
+     "PASSPORT"
+    ],
+    "forbid": [
+     "ONLINE",
+     "AFTER_SUBMIT"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I correct my passport?"
+    ],
+    "bn": [
+     "পাসপোর্ট সংশোধন করার ধাপ কী?"
+    ],
+    "banglish": [
+     "passport correction kivabe korbo?"
+    ]
+   }
+  },
+  {
+   "id": 78,
+   "category": "9",
+   "category_en": "Segment 9: Passport correction rules and undertaking (Ongikarnama) (Q077–Q086)",
+   "category_bn": "সেগমেন্ট 9: পাসপোর্ট সংশোধনের নিয়ম ও অঙ্গীকারনামা (Q077–Q086)",
+   "intent": "correction_main_rule",
+   "question_en": "What is the main rule for correcting passport information?",
+   "question_bn": "পাসপোর্টের তথ্য সংশোধনের মূল নিয়ম কী?",
+   "answer_en": "**What is the main rule for correcting passport information?**\n\nPassport information can only be corrected to match your NID card details (or your birth registration certificate for younger applicants).",
+   "answer_bn": "**পাসপোর্টের তথ্য সংশোধনের মূল নিয়ম কী?**\n\nপাসপোর্টের তথ্য শুধুমাত্র এনআইডি কার্ডের তথ্যের সাথে মিল রেখেই সংশোধন করা যায় (কম বয়সীদের ক্ষেত্রে জন্মনিবন্ধন সনদ অনুযায়ী)।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "MAIN_RULE"
+     ]
+    ],
+    "optional": [
+     "BRC",
+     "CORRECTION",
+     "INFO",
+     "NID",
+     "PASSPORT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What is the rule for passport correction?"
+    ],
+    "bn": [
+     "পাসপোর্ট সংশোধনের মূল শর্ত কী?"
+    ],
+    "banglish": [
+     "passport correction er mul niyom ki?"
+    ]
+   }
+  },
+  {
+   "id": 79,
+   "category": "9",
+   "category_en": "Segment 9: Passport correction rules and undertaking (Ongikarnama) (Q077–Q086)",
+   "category_bn": "সেগমেন্ট 9: পাসপোর্ট সংশোধনের নিয়ম ও অঙ্গীকারনামা (Q077–Q086)",
+   "intent": "name_spelling_when",
+   "question_en": "When can I correct the spelling of my name in my passport?",
+   "question_bn": "পাসপোর্টে নামের বানান কখন সংশোধন করা যায়?",
+   "answer_en": "**When can I correct the spelling of my name in my passport?**\n\nName spelling can be corrected only if the spelling in the passport does not currently match your NID card.",
+   "answer_bn": "**পাসপোর্টে নামের বানান কখন সংশোধন করা যায়?**\n\nপাসপোর্টের নামের বানান এনআইডি কার্ডের সাথে না মিললেই কেবল নামের বানান সংশোধন করা যায়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "NAME"
+     ],
+     [
+      "SPELLING",
+      "CORRECTION",
+      "MISTAKE",
+      "CHANGE"
+     ]
+    ],
+    "optional": [
+     "CAN",
+     "NID",
+     "PASSPORT",
+     "WHEN"
+    ],
+    "forbid": [
+     "PARENTS",
+     "DOCUMENTS"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "My name spelling is wrong in passport"
+    ],
+    "bn": [
+     "পাসপোর্টে নামের বানান ভুল হলে কী করব?"
+    ],
+    "banglish": [
+     "passport er nam vul ache, kivabe thik korbo?"
+    ]
+   }
+  },
+  {
+   "id": 80,
+   "category": "9",
+   "category_en": "Segment 9: Passport correction rules and undertaking (Ongikarnama) (Q077–Q086)",
+   "category_bn": "সেগমেন্ট 9: পাসপোর্ট সংশোধনের নিয়ম ও অঙ্গীকারনামা (Q077–Q086)",
+   "intent": "dob_correction_possible",
+   "question_en": "Can I correct my date of birth in my passport?",
+   "question_bn": "পাসপোর্টে কি জন্ম তারিখ সংশোধন করা যায়?",
+   "answer_en": "**Can I correct my date of birth in my passport?**\n\nYes. If your passport's date of birth does not match your NID card, it can be corrected to match the NID.",
+   "answer_bn": "**পাসপোর্টে কি জন্ম তারিখ সংশোধন করা যায়?**\n\nহ্যাঁ। পাসপোর্টের জন্ম তারিখ এনআইডি কার্ডের সাথে না মিললে এনআইডি অনুযায়ী জন্ম তারিখ সংশোধন করা যায়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "DOB"
+     ],
+     [
+      "CORRECTION",
+      "CHANGE",
+      "MISTAKE"
+     ]
+    ],
+    "optional": [
+     "CAN",
+     "NID",
+     "PASSPORT"
+    ],
+    "forbid": [
+     "DOCUMENTS"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I change my birth date in passport?"
+    ],
+    "bn": [
+     "পাসপোর্টে জন্মতারিখ ভুল, ঠিক করা যাবে?"
+    ],
+    "banglish": [
+     "passport er date of birth change korbo kivabe?"
+    ]
+   }
+  },
+  {
+   "id": 81,
+   "category": "9",
+   "category_en": "Segment 9: Passport correction rules and undertaking (Ongikarnama) (Q077–Q086)",
+   "category_bn": "সেগমেন্ট 9: পাসপোর্ট সংশোধনের নিয়ম ও অঙ্গীকারনামা (Q077–Q086)",
+   "intent": "parents_names_bangla_nid",
+   "question_en": "My parents' names are in Bangla on my NID. How should they be written on my passport?",
+   "question_bn": "আমার এনআইডিতে পিতা-মাতার নাম বাংলায় আছে। পাসপোর্টে কীভাবে লিখতে হবে?",
+   "answer_en": "**My parents' names are in Bangla on my NID. How should they be written on my passport?**\n\nThe passport must use the exact matching English translation of the Bangla names on the NID.",
+   "answer_bn": "**আমার এনআইডিতে পিতা-মাতার নাম বাংলায় আছে। পাসপোর্টে কীভাবে লিখতে হবে?**\n\nএনআইডিতে থাকা বাংলা নামের যথাযথ ইংরেজি অনুবাদ পাসপোর্টে ব্যবহার করতে হবে।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "PARENTS"
+     ],
+     [
+      "BANGLA_SCRIPT",
+      "ENGLISH_NAME"
+     ]
+    ],
+    "optional": [
+     "HOW",
+     "NAME",
+     "NID",
+     "PASSPORT",
+     "WRITE"
+    ],
+    "forbid": [
+     "DOCUMENTS",
+     "CORRECTION"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "My NID has my parents' names in Bangla, what do I write in the passport?"
+    ],
+    "bn": [
+     "এনআইডিতে বাবা-মার নাম বাংলায়, পাসপোর্টে কী লিখব?"
+    ],
+    "banglish": [
+     "nid te baba mar nam banglay, passport e kivabe likhbo?"
+    ]
+   }
+  },
+  {
+   "id": 82,
+   "category": "9",
+   "category_en": "Segment 9: Passport correction rules and undertaking (Ongikarnama) (Q077–Q086)",
+   "category_bn": "সেগমেন্ট 9: পাসপোর্ট সংশোধনের নিয়ম ও অঙ্গীকারনামা (Q077–Q086)",
+   "intent": "young_correction_birth_certificate",
+   "question_en": "Can a young applicant correct passport information using a birth certificate instead of an NID?",
+   "question_bn": "কম বয়সী আবেদনকারী কি এনআইডির বদলে জন্মনিবন্ধন দিয়ে পাসপোর্ট সংশোধন করতে পারে?",
+   "answer_en": "**Can a young applicant correct passport information using a birth certificate instead of an NID?**\n\nYes. Applicants under roughly 18–20 years old can have corrections based on the birth registration certificate instead of the NID, as long as they are still within the eligible age range for birth-registration-based passports.",
+   "answer_bn": "**কম বয়সী আবেদনকারী কি এনআইডির বদলে জন্মনিবন্ধন দিয়ে পাসপোর্ট সংশোধন করতে পারে?**\n\nহ্যাঁ। প্রায় ১৮-২০ বছরের কম বয়সীদের ক্ষেত্রে এনআইডির পরিবর্তে জন্মনিবন্ধন সার্টিফিকেট অনুযায়ী সংশোধন করা যায়, যতক্ষণ তারা জন্মনিবন্ধন-ভিত্তিক পাসপোর্টের যোগ্য বয়সসীমার মধ্যে থাকে।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "CORRECTION"
+     ],
+     [
+      "BRC"
+     ]
+    ],
+    "optional": [
+     "AGE",
+     "CAN",
+     "NID",
+     "PASSPORT",
+     "UNDER_18"
+    ],
+    "forbid": [
+     "DOCUMENTS",
+     "ONGIKARNAMA"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Can a minor correct passport with a birth certificate?"
+    ],
+    "bn": [
+     "কম বয়সীরা কি জন্মনিবন্ধন দিয়ে পাসপোর্ট সংশোধন করতে পারে?"
+    ],
+    "banglish": [
+     "jonmo nibondhon diye passport correction kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 83,
+   "category": "9",
+   "category_en": "Segment 9: Passport correction rules and undertaking (Ongikarnama) (Q077–Q086)",
+   "category_bn": "সেগমেন্ট 9: পাসপোর্ট সংশোধনের নিয়ম ও অঙ্গীকারনামা (Q077–Q086)",
+   "intent": "what_is_ongikarnama",
+   "question_en": "What is the Ongikarnama (undertaking) for passport correction?",
+   "question_bn": "পাসপোর্ট সংশোধনের অঙ্গীকারনামা কী?",
+   "answer_en": "**What is the Ongikarnama (undertaking) for passport correction?**\n\nIt is a declaration form where you state your correct personal information, your current passport details, the current incorrect information and what it should be changed to. It is submitted with your other supporting documents.",
+   "answer_bn": "**পাসপোর্ট সংশোধনের অঙ্গীকারনামা কী?**\n\nএটি একটি ঘোষণাপত্র, যেখানে আপনার সঠিক ব্যক্তিগত তথ্য, বর্তমান পাসপোর্টের তথ্য, বর্তমানে কোন তথ্য ভুল আছে এবং সঠিক তথ্য কী হবে তা উল্লেখ করতে হয়। এটি অন্যান্য সাপোর্টিং কাগজপত্রের সাথে জমা দিতে হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ONGIKARNAMA"
+     ]
+    ],
+    "optional": [
+     "CORRECTION",
+     "DEFINITION",
+     "PASSPORT"
+    ],
+    "forbid": [
+     "WHERE",
+     "DOWNLOAD",
+     "INFO",
+     "UNDER_18",
+     "BRC"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "What is the undertaking for passport correction?"
+    ],
+    "bn": [
+     "অঙ্গীকারনামা কী?"
+    ],
+    "banglish": [
+     "ongikarnama ki?"
+    ]
+   }
+  },
+  {
+   "id": 84,
+   "category": "9",
+   "category_en": "Segment 9: Passport correction rules and undertaking (Ongikarnama) (Q077–Q086)",
+   "category_bn": "সেগমেন্ট 9: পাসপোর্ট সংশোধনের নিয়ম ও অঙ্গীকারনামা (Q077–Q086)",
+   "intent": "ongikarnama_form_where",
+   "question_en": "Where can I get the passport correction undertaking (Ongikarnama) form?",
+   "question_bn": "পাসপোর্ট সংশোধনের অঙ্গীকারনামা ফরম কোথায় পাব?",
+   "answer_en": "**Where can I get the passport correction undertaking (Ongikarnama) form?**\n\nSearch Google for \"e-passport অঙ্গীকারনামা\" and download the undertaking form from a regional passport office website.",
+   "answer_bn": "**পাসপোর্ট সংশোধনের অঙ্গীকারনামা ফরম কোথায় পাব?**\n\nগুগলে \"e-passport অঙ্গীকারনামা\" লিখে সার্চ করুন এবং আঞ্চলিক পাসপোর্ট অফিসের ওয়েবসাইট থেকে অঙ্গীকারনামা ফরমটি ডাউনলোড করুন।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ONGIKARNAMA"
+     ],
+     [
+      "WHERE",
+      "DOWNLOAD",
+      "GET",
+      "FORM"
+     ]
+    ],
+    "optional": [
+     "CORRECTION",
+     "ONLINE",
+     "PASSPORT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Where to download the ongikarnama?"
+    ],
+    "bn": [
+     "অঙ্গীকারনামা ফরম কোথায় পাব?"
+    ],
+    "banglish": [
+     "ongikarnama form kothay pabo?"
+    ]
+   }
+  },
+  {
+   "id": 85,
+   "category": "9",
+   "category_en": "Segment 9: Passport correction rules and undertaking (Ongikarnama) (Q077–Q086)",
+   "category_bn": "সেগমেন্ট 9: পাসপোর্ট সংশোধনের নিয়ম ও অঙ্গীকারনামা (Q077–Q086)",
+   "intent": "ongikarnama_contents",
+   "question_en": "What information do I write in the passport correction undertaking?",
+   "question_bn": "পাসপোর্ট সংশোধনের অঙ্গীকারনামায় কী কী তথ্য লিখতে হয়?",
+   "answer_en": "**What information do I write in the passport correction undertaking?**\n\nYour correct name, father's name, mother's name, address, occupation and religion; your NID number if you have one (birth registration number for minors); your current passport number and issue date; the incorrect information and the correct information; and finally your name and mobile number.",
+   "answer_bn": "**পাসপোর্ট সংশোধনের অঙ্গীকারনামায় কী কী তথ্য লিখতে হয়?**\n\nসঠিক নাম, পিতার নাম, মাতার নাম, ঠিকানা, পেশা ও ধর্ম; এনআইডি থাকলে এনআইডি নম্বর (অপ্রাপ্তবয়স্কদের ক্ষেত্রে জন্মনিবন্ধন নম্বর); বর্তমান পাসপোর্ট নম্বর ও ইস্যুর তারিখ; বর্তমানে ভুল তথ্য ও সঠিক তথ্য; এবং শেষে নিজের নাম ও মোবাইল নম্বর।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ONGIKARNAMA"
+     ],
+     [
+      "INFO",
+      "WRITE",
+      "WHICH"
+     ]
+    ],
+    "optional": [
+     "ADDRESS",
+     "CORRECTION",
+     "NAME",
+     "PARENTS",
+     "PASSPORT"
+    ],
+    "forbid": [
+     "UNDER_18",
+     "BRC"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "What do I fill in the ongikarnama?"
+    ],
+    "bn": [
+     "অঙ্গীকারনামায় কী লিখতে হয়?"
+    ],
+    "banglish": [
+     "ongikarnama te ki ki likhte hoy?"
+    ]
+   }
+  },
+  {
+   "id": 86,
+   "category": "9",
+   "category_en": "Segment 9: Passport correction rules and undertaking (Ongikarnama) (Q077–Q086)",
+   "category_bn": "সেগমেন্ট 9: পাসপোর্ট সংশোধনের নিয়ম ও অঙ্গীকারনামা (Q077–Q086)",
+   "intent": "ongikarnama_minor_brc",
+   "question_en": "Should a minor write a birth registration number in the passport correction undertaking?",
+   "question_bn": "পাসপোর্ট সংশোধনের অঙ্গীকারনামায় অপ্রাপ্তবয়স্কদের কি জন্মনিবন্ধন নম্বর লিখতে হয়?",
+   "answer_en": "**Should a minor write a birth registration number in the passport correction undertaking?**\n\nYes. For minors, include the birth registration number in the undertaking. If you have an NID, include the NID number instead.",
+   "answer_bn": "**পাসপোর্ট সংশোধনের অঙ্গীকারনামায় অপ্রাপ্তবয়স্কদের কি জন্মনিবন্ধন নম্বর লিখতে হয়?**\n\nহ্যাঁ। অপ্রাপ্তবয়স্কদের ক্ষেত্রে অঙ্গীকারনামায় জন্মনিবন্ধন নম্বর উল্লেখ করতে হয়। এনআইডি থাকলে এনআইডি নম্বর উল্লেখ করতে হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ONGIKARNAMA"
+     ],
+     [
+      "UNDER_18",
+      "BRC",
+      "CHILD"
+     ]
+    ],
+    "optional": [
+     "CORRECTION",
+     "NID",
+     "PASSPORT",
+     "WRITE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Birth registration number in undertaking for a child"
+    ],
+    "bn": [
+     "অপ্রাপ্তবয়স্কের অঙ্গীকারনামায় জন্মনিবন্ধন নম্বর দিতে হবে?"
+    ],
+    "banglish": [
+     "bacchar ongikarnama te jonmo nibondhon number dibo?"
+    ]
+   }
+  },
+  {
+   "id": 87,
+   "category": "10",
+   "category_en": "Segment 10: Passport correction documents (Q087–Q091)",
+   "category_bn": "সেগমেন্ট 10: পাসপোর্ট সংশোধনের কাগজপত্র (Q087–Q091)",
+   "intent": "name_dob_correction_documents",
+   "question_en": "What documents are needed to correct my name or date of birth in my passport?",
+   "question_bn": "পাসপোর্টে নাম বা জন্ম তারিখ সংশোধনের জন্য কী কী কাগজ লাগে?",
+   "answer_en": "**What documents are needed to correct my name or date of birth in my passport?**\n\nA copy of your NID card is mandatory, along with the filled-out undertaking (Ongikarnama).",
+   "answer_bn": "**পাসপোর্টে নাম বা জন্ম তারিখ সংশোধনের জন্য কী কী কাগজ লাগে?**\n\nএনআইডি কার্ডের কপি বাধ্যতামূলক, সাথে পূরণকৃত অঙ্গীকারনামা।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "NAME",
+      "DOB"
+     ],
+     [
+      "DOCUMENTS",
+      "NEED"
+     ],
+     [
+      "CORRECTION",
+      "CHANGE",
+      "MISTAKE"
+     ]
+    ],
+    "optional": [
+     "NID",
+     "ONGIKARNAMA",
+     "PASSPORT"
+    ],
+    "forbid": [
+     "PARENTS"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Documents for passport name correction"
+    ],
+    "bn": [
+     "পাসপোর্টে জন্মতারিখ ঠিক করতে কী কাগজ লাগে?"
+    ],
+    "banglish": [
+     "passport e nam thik korte ki ki kagoj lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 88,
+   "category": "10",
+   "category_en": "Segment 10: Passport correction documents (Q087–Q091)",
+   "category_bn": "সেগমেন্ট 10: পাসপোর্ট সংশোধনের কাগজপত্র (Q087–Q091)",
+   "intent": "parents_name_correction_documents",
+   "question_en": "What documents are needed to correct my parents' names in English on my passport?",
+   "question_bn": "পাসপোর্টে পিতা-মাতার ইংরেজি নাম সংশোধনের জন্য কী কাগজ লাগে?",
+   "answer_en": "**What documents are needed to correct my parents' names in English on my passport?**\n\nSubmit a copy of your SSC certificate; its spelling must exactly match the names as on the NID. If your parents' NID cards already show the correct names, submitting copies of them is optional but recommended.",
+   "answer_bn": "**পাসপোর্টে পিতা-মাতার ইংরেজি নাম সংশোধনের জন্য কী কাগজ লাগে?**\n\nএসএসসি সার্টিফিকেটের কপি জমা দিন; এর বানান এনআইডির নামের সাথে হুবহু মিলতে হবে। পিতা-মাতার এনআইডিতে নাম সঠিক থাকলে সেগুলোর কপি জমা দেওয়া ঐচ্ছিক, তবে পরামর্শযোগ্য।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "PARENTS"
+     ],
+     [
+      "CORRECTION",
+      "CHANGE",
+      "MISTAKE",
+      "DOCUMENTS"
+     ]
+    ],
+    "optional": [
+     "ENGLISH_NAME",
+     "NAME",
+     "NID",
+     "PASSPORT",
+     "SPELLING"
+    ],
+    "forbid": [
+     "BANGLA_SCRIPT"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "My father's name is wrong in my passport"
+    ],
+    "bn": [
+     "পাসপোর্টে বাবা-মায়ের নাম ভুল, কী কাগজ লাগবে?"
+    ],
+    "banglish": [
+     "amar baba mar nam passport e vul ache"
+    ]
+   }
+  },
+  {
+   "id": 89,
+   "category": "10",
+   "category_en": "Segment 10: Passport correction documents (Q087–Q091)",
+   "category_bn": "সেগমেন্ট 10: পাসপোর্ট সংশোধনের কাগজপত্র (Q087–Q091)",
+   "intent": "marital_status_change_documents",
+   "question_en": "What document is needed to change marital status in a passport?",
+   "question_bn": "পাসপোর্টে বৈবাহিক অবস্থা পরিবর্তনের জন্য কোন কাগজ লাগে?",
+   "answer_en": "**What document is needed to change marital status in a passport?**\n\nSubmit a copy of the Kabin Nama or marriage certificate. This applies only if your marital status has changed.",
+   "answer_bn": "**পাসপোর্টে বৈবাহিক অবস্থা পরিবর্তনের জন্য কোন কাগজ লাগে?**\n\nকাবিননামা বা বিবাহ সার্টিফিকেটের কপি জমা দিতে হয়। এটি কেবল বৈবাহিক অবস্থা পরিবর্তন হলে প্রযোজ্য।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "MARITAL"
+     ],
+     [
+      "CHANGE",
+      "CORRECTION",
+      "DOCUMENTS"
+     ]
+    ],
+    "optional": [
+     "MARRIAGE_CERT",
+     "PASSPORT",
+     "SPOUSE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I got married, what do I need to update my passport?"
+    ],
+    "bn": [
+     "বিয়ের পর পাসপোর্টে বৈবাহিক অবস্থা বদলাতে কী লাগে?"
+    ],
+    "banglish": [
+     "biyer por passport e ki change korte hobe?"
+    ]
+   }
+  },
+  {
+   "id": 90,
+   "category": "10",
+   "category_en": "Segment 10: Passport correction documents (Q087–Q091)",
+   "category_bn": "সেগমেন্ট 10: পাসপোর্ট সংশোধনের কাগজপত্র (Q087–Q091)",
+   "intent": "occupation_change_documents",
+   "question_en": "What document is needed to change my occupation in my passport?",
+   "question_bn": "পাসপোর্টে পেশা পরিবর্তনের জন্য কোন কাগজ লাগে?",
+   "answer_en": "**What document is needed to change my occupation in my passport?**\n\nSubmit relevant proof of the new occupation, such as an NOC, visiting card or ID card.",
+   "answer_bn": "**পাসপোর্টে পেশা পরিবর্তনের জন্য কোন কাগজ লাগে?**\n\nনতুন পেশার প্রাসঙ্গিক প্রমাণপত্র, যেমন এনওসি, ভিজিটিং কার্ড বা আইডি কার্ড জমা দিতে হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "OCCUPATION"
+     ]
+    ],
+    "optional": [
+     "CHANGE",
+     "CORRECTION",
+     "DOCUMENTS",
+     "NEED",
+     "PASSPORT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I update my profession in my passport?"
+    ],
+    "bn": [
+     "পাসপোর্টে পেশা বদলাতে কী লাগে?"
+    ],
+    "banglish": [
+     "passport e pesha change korte ki lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 91,
+   "category": "10",
+   "category_en": "Segment 10: Passport correction documents (Q087–Q091)",
+   "category_bn": "সেগমেন্ট 10: পাসপোর্ট সংশোধনের কাগজপত্র (Q087–Q091)",
+   "intent": "minor_correction_documents",
+   "question_en": "What document does a minor need for passport correction?",
+   "question_bn": "অপ্রাপ্তবয়স্কদের পাসপোর্ট সংশোধনে কোন কাগজ লাগে?",
+   "answer_en": "**What document does a minor need for passport correction?**\n\nA copy of the minor's birth registration certificate must be submitted.",
+   "answer_bn": "**অপ্রাপ্তবয়স্কদের পাসপোর্ট সংশোধনে কোন কাগজ লাগে?**\n\nঅপ্রাপ্তবয়স্কের জন্মনিবন্ধন সার্টিফিকেটের কপি জমা দিতে হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "UNDER_18",
+      "CHILD"
+     ],
+     [
+      "CORRECTION",
+      "CHANGE",
+      "MISTAKE"
+     ]
+    ],
+    "optional": [
+     "BRC",
+     "DOCUMENTS",
+     "NEED",
+     "PASSPORT"
+    ],
+    "forbid": [
+     "ONGIKARNAMA"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Papers for correcting a child's passport"
+    ],
+    "bn": [
+     "নাবালকের পাসপোর্ট সংশোধনে কী কাগজ লাগে?"
+    ],
+    "banglish": [
+     "bacchar passport correction e ki kagoj lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 92,
+   "category": "11",
+   "category_en": "Segment 11: Passport correction fee, payment and submission (Q092–Q100)",
+   "category_bn": "সেগমেন্ট 11: পাসপোর্ট সংশোধনের ফি, পরিশোধ ও জমাদান (Q092–Q100)",
+   "intent": "correction_fee",
+   "question_en": "How much does it cost to correct a passport in Bangladesh?",
+   "question_bn": "বাংলাদেশে পাসপোর্ট সংশোধন করতে কত টাকা লাগে?",
+   "answer_en": "**How much does it cost to correct a passport in Bangladesh?**\n\nThe correction fee is the same as the fee for a new passport; there is no extra charge for correction.",
+   "answer_bn": "**বাংলাদেশে পাসপোর্ট সংশোধন করতে কত টাকা লাগে?**\n\nপাসপোর্ট সংশোধনের ফি নতুন পাসপোর্ট তৈরির ফি'র সমান; সংশোধনের জন্য কোনো অতিরিক্ত ফি নেই।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "CORRECTION"
+     ],
+     [
+      "FEE"
+     ]
+    ],
+    "optional": [
+     "NEW",
+     "PASSPORT"
+    ],
+    "forbid": [
+     "OLD"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "What is the passport correction fee?"
+    ],
+    "bn": [
+     "পাসপোর্ট সংশোধনের ফি কত?"
+    ],
+    "banglish": [
+     "passport correction e koto taka lage?"
+    ]
+   }
+  },
+  {
+   "id": 93,
+   "category": "11",
+   "category_en": "Segment 11: Passport correction fee, payment and submission (Q092–Q100)",
+   "category_bn": "সেগমেন্ট 11: পাসপোর্ট সংশোধনের ফি, পরিশোধ ও জমাদান (Q092–Q100)",
+   "intent": "old_passport_extra_fee",
+   "question_en": "Do older passports need an extra fee for correction?",
+   "question_bn": "পুরাতন পাসপোর্ট সংশোধনে কি অতিরিক্ত ফি লাগে?",
+   "answer_en": "**Do older passports need an extra fee for correction?**\n\nNo. The common claim that older passports require an extra fee to correct is inaccurate. Be careful of brokers or agents who claim otherwise.",
+   "answer_bn": "**পুরাতন পাসপোর্ট সংশোধনে কি অতিরিক্ত ফি লাগে?**\n\nনা। পুরাতন পাসপোর্টের বছরের ভিত্তিতে অতিরিক্ত ফি লাগার প্রচলিত ধারণাটি সঠিক নয়। যারা অন্যরকম দাবি করে, এমন দালাল বা এজেন্ট থেকে সাবধান থাকুন।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "OLD"
+     ],
+     [
+      "FEE",
+      "EXTRA",
+      "PAY"
+     ]
+    ],
+    "optional": [
+     "CORRECTION",
+     "PASSPORT",
+     "Y10",
+     "Y5"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is there an extra charge to correct an old passport?"
+    ],
+    "bn": [
+     "পুরনো পাসপোর্ট সংশোধনে কি বেশি টাকা লাগে?"
+    ],
+    "banglish": [
+     "purono passport correction e ki extra fee lage?"
+    ]
+   }
+  },
+  {
+   "id": 94,
+   "category": "11",
+   "category_en": "Segment 11: Passport correction fee, payment and submission (Q092–Q100)",
+   "category_bn": "সেগমেন্ট 11: পাসপোর্ট সংশোধনের ফি, পরিশোধ ও জমাদান (Q092–Q100)",
+   "intent": "correction_apply_online",
+   "question_en": "How do I submit a passport correction application online?",
+   "question_bn": "অনলাইনে পাসপোর্ট সংশোধনের আবেদন কীভাবে জমা দেব?",
+   "answer_en": "**How do I submit a passport correction application online?**\n\nComplete the online application by following the same steps as a new e-Passport application.",
+   "answer_bn": "**অনলাইনে পাসপোর্ট সংশোধনের আবেদন কীভাবে জমা দেব?**\n\nনতুন ই-পাসপোর্ট আবেদনের একই ধাপগুলো অনুসরণ করে অনলাইনে আবেদন সম্পন্ন করুন।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "CORRECTION"
+     ],
+     [
+      "ONLINE",
+      "APPLY",
+      "SUBMIT"
+     ]
+    ],
+    "optional": [
+     "HOW",
+     "NEW",
+     "PASSPORT",
+     "STEPS"
+    ],
+    "forbid": [
+     "AFTER_SUBMIT",
+     "FEE",
+     "PAY",
+     "A_CHALLAN",
+     "MISTAKE"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "How to apply for passport correction online?"
+    ],
+    "bn": [
+     "পাসপোর্ট সংশোধনের আবেদন অনলাইনে কীভাবে করব?"
+    ],
+    "banglish": [
+     "passport correction online e kivabe apply korbo?"
+    ]
+   }
+  },
+  {
+   "id": 95,
+   "category": "11",
+   "category_en": "Segment 11: Passport correction fee, payment and submission (Q092–Q100)",
+   "category_bn": "সেগমেন্ট 11: পাসপোর্ট সংশোধনের ফি, পরিশোধ ও জমাদান (Q092–Q100)",
+   "intent": "correction_payment_method",
+   "question_en": "Which payment method is recommended for a passport correction application?",
+   "question_bn": "পাসপোর্ট সংশোধনের আবেদনে কোন পেমেন্ট পদ্ধতি সুপারিশ করা হয়?",
+   "answer_en": "**Which payment method is recommended for a passport correction application?**\n\nOffline payment through A Chalan is recommended over online ePay for correction applications.",
+   "answer_bn": "**পাসপোর্ট সংশোধনের আবেদনে কোন পেমেন্ট পদ্ধতি সুপারিশ করা হয়?**\n\nসংশোধনের আবেদনে অনলাইন ইপে-এর বদলে অফলাইন এ চালান পদ্ধতিতে পেমেন্ট করার পরামর্শ দেওয়া হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "CORRECTION"
+     ],
+     [
+      "PAY",
+      "A_CHALLAN",
+      "EPAY",
+      "ONLINE_PAY"
+     ]
+    ],
+    "optional": [
+     "FEE",
+     "PASSPORT",
+     "STEPS",
+     "WHICH"
+    ],
+    "forbid": [
+     "HOME"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "How should I pay for passport correction?"
+    ],
+    "bn": [
+     "পাসপোর্ট সংশোধনে কোন পদ্ধতিতে টাকা দেব?"
+    ],
+    "banglish": [
+     "passport correction er fee kivabe dibo?"
+    ]
+   }
+  },
+  {
+   "id": 96,
+   "category": "11",
+   "category_en": "Segment 11: Passport correction fee, payment and submission (Q092–Q100)",
+   "category_bn": "সেগমেন্ট 11: পাসপোর্ট সংশোধনের ফি, পরিশোধ ও জমাদান (Q092–Q100)",
+   "intent": "achallan_vs_epay",
+   "question_en": "Why is A Chalan better than ePay for passport correction?",
+   "question_bn": "পাসপোর্ট সংশোধনে ইপে-এর চেয়ে এ চালান কেন ভালো?",
+   "answer_en": "**Why is A Chalan better than ePay for passport correction?**\n\nWith offline A Chalan payment, if the application is cancelled the chalan copy can be reused on a future application. With online ePay, the paid amount cannot be reused if the application is cancelled.",
+   "answer_bn": "**পাসপোর্ট সংশোধনে ইপে-এর চেয়ে এ চালান কেন ভালো?**\n\nঅফলাইন এ চালানে পেমেন্ট করলে আবেদন বাতিল হলেও চালানের কপি পরবর্তী আবেদনে ব্যবহার করা যায়। অনলাইন ইপে-তে পেমেন্ট করলে আবেদন বাতিল হলে সেই টাকা আর ব্যবহার করা যায় না।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "A_CHALLAN",
+      "EPAY"
+     ],
+     [
+      "EPAY",
+      "WHY"
+     ]
+    ],
+    "optional": [
+     "CORRECTION",
+     "PASSPORT",
+     "PAY"
+    ],
+    "forbid": [
+     "HOME"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Which is better, A Chalan or ePay?"
+    ],
+    "bn": [
+     "এ চালান আর ইপের মধ্যে কোনটা ভালো?"
+    ],
+    "banglish": [
+     "a challan na epay konta bhalo?"
+    ]
+   }
+  },
+  {
+   "id": 97,
+   "category": "11",
+   "category_en": "Segment 11: Passport correction fee, payment and submission (Q092–Q100)",
+   "category_bn": "সেগমেন্ট 11: পাসপোর্ট সংশোধনের ফি, পরিশোধ ও জমাদান (Q092–Q100)",
+   "intent": "achallan_from_home",
+   "question_en": "Can I pay the A Chalan for passport correction from home?",
+   "question_bn": "পাসপোর্ট সংশোধনের এ চালান কি ঘরে বসে দেওয়া যায়?",
+   "answer_en": "**Can I pay the A Chalan for passport correction from home?**\n\nYes. A Chalan payment can be made either at a bank branch or from home.",
+   "answer_bn": "**পাসপোর্ট সংশোধনের এ চালান কি ঘরে বসে দেওয়া যায়?**\n\nহ্যাঁ। এ চালান পেমেন্ট ব্যাংকে গিয়ে অথবা ঘরে বসেও করা যায়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "A_CHALLAN",
+      "PAY"
+     ],
+     [
+      "HOME"
+     ]
+    ],
+    "optional": [
+     "BANK",
+     "CAN",
+     "CORRECTION",
+     "PASSPORT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I pay A Chalan online at home?"
+    ],
+    "bn": [
+     "এ চালান কি ঘরে বসে করা যায়?"
+    ],
+    "banglish": [
+     "a challan ghore bose dewa jay?"
+    ]
+   }
+  },
+  {
+   "id": 98,
+   "category": "11",
+   "category_en": "Segment 11: Passport correction fee, payment and submission (Q092–Q100)",
+   "category_bn": "সেগমেন্ট 11: পাসপোর্ট সংশোধনের ফি, পরিশোধ ও জমাদান (Q092–Q100)",
+   "intent": "correction_bring_to_office",
+   "question_en": "What should I bring to the passport office for a passport correction?",
+   "question_bn": "পাসপোর্ট সংশোধনের জন্য পাসপোর্ট অফিসে কী নিয়ে যাব?",
+   "answer_en": "**What should I bring to the passport office for a passport correction?**\n\nBring your application, the correction-supporting documents and the filled-out undertaking (Ongikarnama).",
+   "answer_bn": "**পাসপোর্ট সংশোধনের জন্য পাসপোর্ট অফিসে কী নিয়ে যাব?**\n\nআবেদনপত্র, সংশোধনের সাপোর্টিং ডকুমেন্ট এবং পূরণকৃত অঙ্গীকারনামা নিয়ে যাবেন।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "BRING"
+     ]
+    ],
+    "optional": [
+     "CORRECTION",
+     "DOCUMENTS",
+     "OFFICE",
+     "ONGIKARNAMA",
+     "PASSPORT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What documents do I take to the passport office for correction?"
+    ],
+    "bn": [
+     "সংশোধনের জন্য অফিসে কী কী নিয়ে যেতে হবে?"
+    ],
+    "banglish": [
+     "passport correction er jonno office e ki niye jabo?"
+    ]
+   }
+  },
+  {
+   "id": 99,
+   "category": "11",
+   "category_en": "Segment 11: Passport correction fee, payment and submission (Q092–Q100)",
+   "category_bn": "সেগমেন্ট 11: পাসপোর্ট সংশোধনের ফি, পরিশোধ ও জমাদান (Q092–Q100)",
+   "intent": "correction_biometric",
+   "question_en": "Is biometric enrolment needed for passport correction?",
+   "question_bn": "পাসপোর্ট সংশোধনে কি বায়োমেট্রিক এনরোলমেন্ট লাগে?",
+   "answer_en": "**Is biometric enrolment needed for passport correction?**\n\nYes. You complete biometric enrolment at the passport office the same way as for a new passport application.",
+   "answer_bn": "**পাসপোর্ট সংশোধনে কি বায়োমেট্রিক এনরোলমেন্ট লাগে?**\n\nহ্যাঁ। নতুন পাসপোর্ট আবেদনের মতোই পাসপোর্ট অফিসে বায়োমেট্রিক এনরোলমেন্ট সম্পন্ন করতে হয়।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ENROL"
+     ],
+     [
+      "CORRECTION"
+     ]
+    ],
+    "optional": [
+     "NEED",
+     "OFFICE",
+     "PASSPORT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Do I give fingerprints again for passport correction?"
+    ],
+    "bn": [
+     "পাসপোর্ট সংশোধনে কি আঙুলের ছাপ দিতে হয়?"
+    ],
+    "banglish": [
+     "passport correction e biometric lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 100,
+   "category": "11",
+   "category_en": "Segment 11: Passport correction fee, payment and submission (Q092–Q100)",
+   "category_bn": "সেগমেন্ট 11: পাসপোর্ট সংশোধনের ফি, পরিশোধ ও জমাদান (Q092–Q100)",
+   "intent": "correction_must_match_nid",
+   "question_en": "Can I change my passport information to something different from my NID?",
+   "question_bn": "পাসপোর্টের তথ্য কি এনআইডি থেকে ভিন্ন কিছুতে পরিবর্তন করা যায়?",
+   "answer_en": "**Can I change my passport information to something different from my NID?**\n\nNo. Passport corrections must match your NID card. If your NID itself is wrong, the passport cannot be corrected to differ from it.",
+   "answer_bn": "**পাসপোর্টের তথ্য কি এনআইডি থেকে ভিন্ন কিছুতে পরিবর্তন করা যায়?**\n\nনা। পাসপোর্টের সংশোধন অবশ্যই এনআইডি কার্ডের সাথে মিলতে হবে। এনআইডিতেই ভুল থাকলে পাসপোর্টকে এনআইডি থেকে ভিন্নভাবে সংশোধন করা যায় না।",
+   "answer_source": "data/passport_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "NID_WRONG"
+     ]
+    ],
+    "optional": [
+     "CAN",
+     "CHANGE",
+     "CORRECTION",
+     "NID",
+     "PASSPORT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can my passport differ from my NID?"
+    ],
+    "bn": [
+     "এনআইডিতে ভুল থাকলে কি পাসপোর্ট আলাদা করে ঠিক করা যায়?"
+    ],
+    "banglish": [
+     "nid theke alada kore passport e tottho dite parbo?"
+    ]
+   }
+  }
+ ]
+}

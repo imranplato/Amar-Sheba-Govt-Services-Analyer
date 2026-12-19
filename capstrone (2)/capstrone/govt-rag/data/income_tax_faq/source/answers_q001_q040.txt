@@ -1,0 +1,200 @@
+001
+Question (English): What is an income tax return?
+Answer (English): An income tax return is the prescribed form through which a taxpayer reports their annual income, expenses and assets to the income tax authority. For an individual, it contains a statement of all income, all assets and liabilities in and outside Bangladesh, and, where applicable, a statement of all living expenses. It must be filed in the form set by the National Board of Revenue (NBR).
+প্রশ্ন (বাংলা): আয়কর রিটার্ন কী?
+উত্তর (বাংলা): আয়কর রিটার্ন হলো নির্ধারিত ফরম, যার মাধ্যমে একজন করদাতা তার বার্ষিক আয়, ব্যয় ও সম্পদের তথ্য আয়কর কর্তৃপক্ষের কাছে উপস্থাপন করেন। একজন স্বাভাবিক ব্যক্তির রিটার্নে সকল প্রকার আয়ের বিবরণী, বাংলাদেশে ও বাংলাদেশের বাইরে অবস্থিত সকল পরিসম্পদ ও দায়ের বিবরণী এবং ক্ষেত্রমত জীবনযাপন সংশ্লিষ্ট সকল ব্যয়ের বিবরণী থাকে। জাতীয় রাজস্ব বোর্ড (এনবিআর) নির্ধারিত ফরমে রিটার্ন দাখিল করতে হয়।
+002
+Question (English): Who has to file an income tax return in Bangladesh?
+Answer (English): Two groups must file: (a) people whose income is taxable, i.e. above the tax-free threshold, and (b) people who are required to file mandatorily for other reasons, such as holding certain positions, taking certain services or applying for certain licences.
+প্রশ্ন (বাংলা): বাংলাদেশে কাদের আয়কর রিটার্ন দাখিল করতে হয়?
+উত্তর (বাংলা): দুই ধরনের ব্যক্তিকে রিটার্ন দাখিল করতে হয়: (ক) যাদের করযোগ্য আয় আছে, অর্থাৎ আয় করমুক্ত সীমার বেশি; এবং (খ) যাদের অন্য কারণে বাধ্যতামূলকভাবে রিটার্ন দাখিল করতে হয়, যেমন নির্দিষ্ট পদে থাকা, নির্দিষ্ট সেবা গ্রহণ বা নির্দিষ্ট লাইসেন্সের আবেদন করা।
+003
+Question (English): At what income level must an individual file a return for tax year 2025-2026?
+Answer (English): An individual must file if annual income exceeds 3,50,000 Taka. The limit is 4,00,000 Taka for women and taxpayers aged 65 or above; 4,75,000 Taka for third-gender taxpayers and persons with disabilities; and 5,00,000 Taka for gazetted war-wounded freedom fighters.
+প্রশ্ন (বাংলা): ২০২৫-২০২৬ করবর্ষে কত টাকা আয় হলে একজন ব্যক্তিকে রিটার্ন দাখিল করতে হবে?
+উত্তর (বাংলা): বার্ষিক আয় ৩,৫০,০০০ টাকার বেশি হলে রিটার্ন দাখিল করতে হবে। মহিলা ও ৬৫ বছর বা তদূর্ধ্ব বয়সের করদাতার জন্য এই সীমা ৪,০০,০০০ টাকা; তৃতীয় লিঙ্গের করদাতা ও প্রতিবন্ধী ব্যক্তির জন্য ৪,৭৫,০০০ টাকা; এবং গেজেটভুক্ত যুদ্ধাহত মুক্তিযোদ্ধার জন্য ৫,০০,০০০ টাকা।
+004
+Question (English): Who must file a tax return even if their income is below the taxable limit?
+Answer (English): Mandatory filers include: anyone whose income exceeds the tax-free limit; anyone assessed or with taxable income in any of the previous three years; company shareholder directors or shareholder employees; firms, partners and associations of persons; salaried employees in executive or management positions; public servants (government employees); non-residents with a permanent establishment in Bangladesh; and anyone with tax-exempt or reduced-rate income.
+প্রশ্ন (বাংলা): আয় করযোগ্য সীমার নিচে হলেও কাদের রিটার্ন দাখিল করতে হয়?
+উত্তর (বাংলা): বাধ্যতামূলক রিটার্ন দাখিলকারীদের মধ্যে রয়েছেন: যাদের আয় করমুক্ত সীমা অতিক্রম করে; পূর্ববর্তী তিন বছরের যেকোনো বছরে যাদের কর নির্ধারণ হয়েছে বা আয় করযোগ্য ছিল; কোম্পানির শেয়ারহোল্ডার পরিচালক বা শেয়ারহোল্ডার কর্মচারী; ফার্ম, অংশীদার ও ব্যক্তিসংঘ; নির্বাহী বা ব্যবস্থাপনা পদে বেতনভোগী কর্মী; গণকর্মচারী (সরকারি কর্মচারী); বাংলাদেশে স্থায়ী স্থাপনা থাকা অনিবাসী; এবং যাদের কর অব্যাহতিপ্রাপ্ত বা হ্রাসকৃত হারে করযোগ্য আয় আছে।
+005
+Question (English): Do I need to file a tax return to take a large loan?
+Answer (English): Yes. Even without taxable income, a return is mandatory when taking a loan of more than 20 lakh Taka.
+প্রশ্ন (বাংলা): বড় অঙ্কের ঋণ নিতে কি আয়কর রিটার্ন দাখিল করতে হয়?
+উত্তর (বাংলা): হ্যাঁ। করযোগ্য আয় না থাকলেও ২০ লক্ষ টাকার বেশি ঋণ গ্রহণের ক্ষেত্রে রিটার্ন দাখিল বাধ্যতামূলক।
+006
+Question (English): Is a tax return needed to open a fixed deposit or buy savings certificates?
+Answer (English): Yes. A return is mandatory to open and maintain a term deposit of more than 10 lakh Taka, and to buy savings certificates (Sanchayapatra) of more than 10 lakh Taka.
+প্রশ্ন (বাংলা): স্থায়ী আমানত খুলতে বা সঞ্চয়পত্র কিনতে কি রিটার্ন লাগে?
+উত্তর (বাংলা): হ্যাঁ। ১০ লক্ষ টাকার বেশি মেয়াদি আমানত খোলা ও বহাল রাখতে এবং ১০ লক্ষ টাকার বেশি সঞ্চয়পত্র কিনতে রিটার্ন দাখিল বাধ্যতামূলক।
+007
+Question (English): Is a tax return required for property transactions in city areas?
+Answer (English): Yes. A return is mandatory to register the sale, lease, transfer, baynanama (sale agreement) or power of attorney of land, buildings or apartments in City Corporation, Pourashava (municipality) and Cantonment Board areas.
+প্রশ্ন (বাংলা): শহর এলাকায় জমি বা ফ্ল্যাট লেনদেনে কি রিটার্ন লাগে?
+উত্তর (বাংলা): হ্যাঁ। সিটি কর্পোরেশন, পৌরসভা ও ক্যান্টনমেন্ট বোর্ড এলাকায় জমি, বিল্ডিং বা অ্যাপার্টমেন্ট বিক্রয়, লিজ, হস্তান্তর, বায়নানামা বা আমমোক্তারনামা নিবন্ধন করতে রিটার্ন দাখিল বাধ্যতামূলক।
+008
+Question (English): Do I need to file a tax return to admit my child to an English-medium school?
+Answer (English): Yes. A return is mandatory to admit a child or ward to an English-medium school located in a City Corporation, district headquarters or Pourashava.
+প্রশ্ন (বাংলা): ইংরেজি মাধ্যম স্কুলে সন্তান ভর্তি করাতে কি রিটার্ন লাগে?
+উত্তর (বাংলা): হ্যাঁ। সিটি কর্পোরেশন, জেলা সদর বা পৌরসভায় অবস্থিত ইংরেজি মাধ্যম স্কুলে শিশু বা পোষ্য ভর্তি করাতে রিটার্ন দাখিল বাধ্যতামূলক।
+009
+Question (English): Which licences and utility services require a tax return?
+Answer (English): Examples include: renewing a trade licence in City Corporation or Pourashava areas; getting or renewing import/export registration certificates; drug, fire, environment clearance, BSTI, bonded warehouse, customs agent and freight forwarding licences; a firearms licence; commercial/industrial gas connections and residential gas connections in City Corporation areas; and electricity connections in City Corporation or Cantonment Board areas.
+প্রশ্ন (বাংলা): কোন কোন লাইসেন্স ও ইউটিলিটি সেবার জন্য রিটার্ন লাগে?
+উত্তর (বাংলা): উদাহরণ: সিটি কর্পোরেশন বা পৌরসভা এলাকায় ট্রেড লাইসেন্স নবায়ন; আমদানি/রপ্তানি নিবন্ধন সনদ প্রাপ্তি ও নবায়ন; ড্রাগ, ফায়ার, পরিবেশ ছাড়পত্র, বিএসটিআই, বন্ডেড ওয়্যারহাউস, কাস্টমস এজেন্ট ও ফ্রেইট ফরওয়ার্ডিং লাইসেন্স; আগ্নেয়াস্ত্রের লাইসেন্স; বাণিজ্যিক ও শিল্প গ্যাস সংযোগ এবং সিটি কর্পোরেশন এলাকায় আবাসিক গ্যাস সংযোগ; এবং সিটি কর্পোরেশন বা ক্যান্টনমেন্ট বোর্ড এলাকায় বিদ্যুৎ সংযোগ।
+010
+Question (English): Where can I get the income tax return form?
+Answer (English): Return forms are available free of charge all year round at every income tax office, and can be downloaded from the NBR website (nbr.gov.bd). A photocopy of the return form is acceptable.
+প্রশ্ন (বাংলা): আয়কর রিটার্ন ফরম কোথায় পাওয়া যায়?
+উত্তর (বাংলা): সকল আয়কর অফিসে সারা বছর বিনামূল্যে রিটার্ন ফরম পাওয়া যায়। এছাড়া জাতীয় রাজস্ব বোর্ডের ওয়েবসাইট (nbr.gov.bd) থেকে ডাউনলোড করা যায়। রিটার্নের ফটোকপিও গ্রহণযোগ্য।
+011
+Question (English): What is the return filing deadline (Tax Day) for individuals?
+Answer (English): For individuals and Hindu undivided families, the deadline is the 30th day of November following the end of the income year. For tax year 2025-2026, that is 30 November 2025.
+প্রশ্ন (বাংলা): ব্যক্তি করদাতার রিটার্ন দাখিলের নির্দিষ্ট তারিখ (ট্যাক্স ডে) কবে?
+উত্তর (বাংলা): স্বাভাবিক ব্যক্তি ও হিন্দু অবিভক্ত পরিবারের ক্ষেত্রে আয়বর্ষ সমাপ্তির পরবর্তী নভেম্বর মাসের ৩০তম দিন। ২০২৫-২০২৬ করবর্ষের জন্য এটি ৩০ নভেম্বর ২০২৫।
+012
+Question (English): What is the filing deadline for someone filing a return for the first time?
+Answer (English): For an individual who has never filed a return before, the deadline is 30 June following the end of the income year.
+প্রশ্ন (বাংলা): যিনি প্রথমবার রিটার্ন দাখিল করছেন, তার শেষ তারিখ কবে?
+উত্তর (বাংলা): যে স্বাভাবিক ব্যক্তি আগে কখনো রিটার্ন দাখিল করেননি, তার ক্ষেত্রে আয়বর্ষ শেষ হওয়ার পরবর্তী ৩০ জুন তারিখ।
+013
+Question (English): What is the filing deadline for a taxpayer living abroad?
+Answer (English): For an individual staying abroad on leave for higher education, on deputation or lien for a job, or with a valid visa and permit to earn money, the deadline is the 90th day from the date of returning to Bangladesh.
+প্রশ্ন (বাংলা): বিদেশে অবস্থানরত করদাতার রিটার্ন দাখিলের শেষ তারিখ কবে?
+উত্তর (বাংলা): উচ্চশিক্ষার জন্য ছুটিতে, চাকরির জন্য প্রেষণে বা লিয়েনে, অথবা অর্থ উপার্জনের উদ্দেশ্যে বৈধ ভিসা ও পারমিট নিয়ে বিদেশে অবস্থানরত ব্যক্তির ক্ষেত্রে বাংলাদেশে প্রত্যাবর্তনের দিন থেকে ৯০তম দিন।
+014
+Question (English): Can the return filing deadline be extended?
+Answer (English): Yes. If an individual applies in writing before the deadline, the Tax Commissioner may extend the deadline by up to 90 days for unavoidable reasons. Also, if the deadline falls on a public holiday, the next working day becomes the deadline.
+প্রশ্ন (বাংলা): রিটার্ন দাখিলের সময় কি বাড়ানো যায়?
+উত্তর (বাংলা): হ্যাঁ। নির্দিষ্ট তারিখের আগে লিখিত আবেদন করলে অনিবার্য কারণ বিবেচনায় কর কমিশনার নির্দিষ্ট তারিখ থেকে সর্বোচ্চ ৯০ দিন পর্যন্ত সময় বাড়াতে পারেন। এছাড়া নির্দিষ্ট তারিখ সরকারি ছুটির দিন হলে তার পরবর্তী কর্মদিবসই শেষ তারিখ হবে।
+015
+Question (English): Can I file my return after the deadline?
+Answer (English): Yes. A return can be filed after the deadline, but tax must then be paid under section 174 of the Income Tax Act, which adds extra tax, and investment rebate and many exemptions are lost.
+প্রশ্ন (বাংলা): নির্দিষ্ট তারিখের পরে কি রিটার্ন দাখিল করা যায়?
+উত্তর (বাংলা): হ্যাঁ। নির্দিষ্ট তারিখের পরেও রিটার্ন দাখিল করা যায়, তবে তখন আয়কর আইনের ধারা ১৭৪ অনুযায়ী কর পরিশোধ করতে হয়, যাতে অতিরিক্ত কর যোগ হয় এবং বিনিয়োগজনিত কর রেয়াত ও অনেক কর অব্যাহতির সুবিধা পাওয়া যায় না।
+016
+Question (English): Where should I file my income tax return?
+Answer (English): File according to the jurisdiction or circle shown on your TIN certificate. If you are abroad, you can file at a Bangladesh embassy. You can also file online at https://etaxnbr.gov.bd.
+প্রশ্ন (বাংলা): আয়কর রিটার্ন কোথায় দাখিল করতে হয়?
+উত্তর (বাংলা): টিআইএন সনদে উল্লিখিত অধিক্ষেত্র বা সার্কেল অনুযায়ী রিটার্ন দাখিল করতে হবে। বিদেশে থাকলে বিদেশে অবস্থিত বাংলাদেশ দূতাবাসেও দাখিল করা যায়। এছাড়া https://etaxnbr.gov.bd ওয়েবসাইটে অনলাইনেও দাখিল করা যায়।
+017
+Question (English): What happens if I do not file my tax return on time?
+Answer (English): You may face: a penalty under section 266; reduced tax exemptions under section 174; additional tax at 2% per month; disconnection of utility services; and complications in receiving salary and allowances.
+প্রশ্ন (বাংলা): সময়মতো রিটার্ন দাখিল না করলে কী হয়?
+উত্তর (বাংলা): এর ফলে হতে পারে: ধারা ২৬৬ অনুযায়ী জরিমানা; ধারা ১৭৪ অনুযায়ী কর অব্যাহতির ক্ষেত্র সংকোচন; মাসিক ২% হারে অতিরিক্ত কর পরিশোধ; ইউটিলিটি সার্ভিসের সংযোগ বিচ্ছিন্ন হওয়া; এবং বেতন-ভাতাদি প্রাপ্তিতে জটিলতা।
+018
+Question (English): What are the two methods of filing a return for individuals?
+Answer (English): There are two methods: universal self-assessment and the normal method. Any return filed between 1 July and 30 June of the tax year must be filed under self-assessment. After 30 June, i.e. from the next 1 July, the return must be filed under the normal method, and self-assessment is no longer available.
+প্রশ্ন (বাংলা): ব্যক্তি করদাতার রিটার্ন দাখিলের দুটি পদ্ধতি কী কী?
+উত্তর (বাংলা): দুটি পদ্ধতি: সার্বজনীন স্বনির্ধারণী পদ্ধতি ও সাধারণ পদ্ধতি। সংশ্লিষ্ট করবর্ষের ১ জুলাই থেকে ৩০ জুনের মধ্যে যখনই রিটার্ন দাখিল করা হোক না কেন, স্বনির্ধারণী পদ্ধতিতে দাখিল করতে হবে। ৩০ জুনের পর অর্থাৎ পরবর্তী ১ জুলাই থেকে সাধারণ পদ্ধতিতে রিটার্ন দাখিল করতে হবে; তখন স্বনির্ধারণী পদ্ধতির সুযোগ থাকে না।
+019
+Question (English): What are the individual income tax rates for tax year 2025-2026?
+Answer (English): First 3,50,000 Taka: 0%; next 1,00,000: 5%; next 4,00,000: 10%; next 5,00,000: 15%; next 5,00,000: 20%; next 20,00,000: 25%; remaining income: 30%.
+প্রশ্ন (বাংলা): ২০২৫-২০২৬ করবর্ষে ব্যক্তি করদাতার আয়কর হার কত?
+উত্তর (বাংলা): প্রথম ৩,৫০,০০০ টাকা পর্যন্ত: শূন্য; পরবর্তী ১,০০,০০০ টাকা: ৫%; পরবর্তী ৪,০০,০০০ টাকা: ১০%; পরবর্তী ৫,০০,০০০ টাকা: ১৫%; পরবর্তী ৫,০০,০০০ টাকা: ২০%; পরবর্তী ২০,০০,০০০ টাকা: ২৫%; অবশিষ্ট আয়ের উপর: ৩০%।
+020
+Question (English): What is the tax-free income limit for women and senior citizens?
+Answer (English): For female taxpayers and taxpayers aged 65 or above, the tax-free income limit is 4,00,000 Taka.
+প্রশ্ন (বাংলা): মহিলা ও প্রবীণ করদাতাদের করমুক্ত আয়ের সীমা কত?
+উত্তর (বাংলা): মহিলা করদাতা এবং ৬৫ বছর বা তদূর্ধ্ব বয়সের করদাতার করমুক্ত আয়ের সীমা ৪,০০,০০০ টাকা।
+021
+Question (English): What is the tax-free income limit for persons with disabilities and third-gender taxpayers?
+Answer (English): For third-gender taxpayers and persons with disabilities, the tax-free income limit is 4,75,000 Taka.
+প্রশ্ন (বাংলা): প্রতিবন্ধী ও তৃতীয় লিঙ্গের করদাতাদের করমুক্ত আয়ের সীমা কত?
+উত্তর (বাংলা): তৃতীয় লিঙ্গের করদাতা এবং প্রতিবন্ধী স্বাভাবিক ব্যক্তি করদাতার করমুক্ত আয়ের সীমা ৪,৭৫,০০০ টাকা।
+022
+Question (English): What is the tax-free income limit for war-wounded freedom fighters?
+Answer (English): For gazetted war-wounded freedom fighters, the tax-free income limit is 5,00,000 Taka.
+প্রশ্ন (বাংলা): যুদ্ধাহত মুক্তিযোদ্ধাদের করমুক্ত আয়ের সীমা কত?
+উত্তর (বাংলা): গেজেটভুক্ত যুদ্ধাহত মুক্তিযোদ্ধা করদাতার করমুক্ত আয়ের সীমা ৫,০০,০০০ টাকা।
+023
+Question (English): Is there any extra tax-free allowance for parents of a child with a disability?
+Answer (English): Yes. A parent or legal guardian of a person with a disability gets an extra 50,000 Taka on the tax-free limit for each such child or dependant. If both parents are taxpayers, only one of them can take this benefit.
+প্রশ্ন (বাংলা): প্রতিবন্ধী সন্তানের পিতামাতার জন্য কি অতিরিক্ত করমুক্ত সুবিধা আছে?
+উত্তর (বাংলা): হ্যাঁ। প্রতিবন্ধী ব্যক্তির পিতামাতা বা আইনানুগ অভিভাবকের প্রত্যেক প্রতিবন্ধী সন্তান বা পোষ্যের জন্য করমুক্ত আয়ের সীমা ৫০,০০০ টাকা বেশি হবে। পিতা ও মাতা উভয়েই করদাতা হলে যেকোনো একজন এই সুবিধা পাবেন।
+024
+Question (English): How much tax does a male taxpayer pay on a total income of 50 lakh Taka in 2025-2026?
+Answer (English): 10,65,000 Taka: 0 on the first 3,50,000; 5,000 on the next 1,00,000; 40,000 on the next 4,00,000; 75,000 on the next 5,00,000; 1,00,000 on the next 5,00,000; 5,00,000 on the next 20,00,000; and 3,45,000 on the remaining 11,50,000 at 30%.
+প্রশ্ন (বাংলা): ২০২৫-২০২৬ করবর্ষে ৫০ লক্ষ টাকা মোট আয়ে একজন পুরুষ করদাতার কত কর হবে?
+উত্তর (বাংলা): ১০,৬৫,০০০ টাকা: প্রথম ৩,৫০,০০০ টাকায় শূন্য; পরবর্তী ১,০০,০০০ টাকায় ৫,০০০; পরবর্তী ৪,০০,০০০ টাকায় ৪০,০০০; পরবর্তী ৫,০০,০০০ টাকায় ৭৫,০০০; পরবর্তী ৫,০০,০০০ টাকায় ১,০০,০০০; পরবর্তী ২০,০০,০০০ টাকায় ৫,০০,০০০; এবং অবশিষ্ট ১১,৫০,০০০ টাকায় ৩০% হারে ৩,৪৫,০০০।
+025
+Question (English): How much tax does a female or 65+ taxpayer pay on 50 lakh Taka income in 2025-2026?
+Answer (English): 10,50,000 Taka, because the first 4,00,000 Taka is tax-free. The remaining slabs are the same, and the last 11,00,000 Taka is taxed at 30% (3,30,000 Taka).
+প্রশ্ন (বাংলা): ২০২৫-২০২৬ করবর্ষে ৫০ লক্ষ টাকা আয়ে মহিলা বা ৬৫+ বয়সী করদাতার কত কর হবে?
+উত্তর (বাংলা): ১০,৫০,০০০ টাকা, কারণ প্রথম ৪,০০,০০০ টাকা করমুক্ত। বাকি ধাপগুলো একই, এবং শেষ ১১,০০,০০০ টাকায় ৩০% হারে ৩,৩০,০০০ টাকা কর হয়।
+026
+Question (English): What are the steps to calculate income tax?
+Answer (English): First determine total income by adding income from all heads. Then apply the tax slabs to find the gross tax. Subtract the investment tax rebate from the gross tax to get the net tax payable. The payable tax is the higher of this net tax and the minimum tax. Then add any surcharge, environmental surcharge and penalties.
+প্রশ্ন (বাংলা): আয়কর পরিগণনার ধাপগুলো কী কী?
+উত্তর (বাংলা): প্রথমে সব খাতের আয় যোগ করে মোট আয় নির্ধারণ করতে হয়। এরপর করহারের ধাপ প্রয়োগ করে মোট করদায় বের করতে হয়। মোট করদায় থেকে বিনিয়োগজনিত কর রেয়াত বাদ দিয়ে নিট প্রদেয় কর নির্ধারণ করতে হয়। এই নিট কর ও ন্যূনতম করের মধ্যে যেটি বেশি, সেটি প্রদেয় কর। এরপর প্রযোজ্য সারচার্জ, পরিবেশ সারচার্জ ও জরিমানা যোগ করতে হয়।
+027
+Question (English): Which return forms are available for individual taxpayers?
+Answer (English): Two returns: IT-GHA (2023), a one-page return, and IT-11GA (2023). Taxpayers may also file using the older forms under the Income Tax Rules 1984 with necessary amendments, such as IT-11GA or IT-11GA 2016.
+প্রশ্ন (বাংলা): ব্যক্তি করদাতাদের জন্য কোন কোন রিটার্ন ফরম আছে?
+উত্তর (বাংলা): দুটি রিটার্ন: আইটি-ঘ (২০২৩), যা এক পাতার রিটার্ন, এবং আইটি-১১গ (২০২৩)। এছাড়া আয়কর বিধিমালা ১৯৮৪-এর অধীন প্রচলিত রিটার্নে (যেমন আইটি-১১গ বা আইটি-১১গ ২০১৬) প্রয়োজনীয় সংশোধনী এনে রিটার্ন দাখিল করা যায়।
+028
+Question (English): Who can use the one-page return IT-GHA (2023)?
+Answer (English): A taxpayer who meets all of these conditions: taxable income not over 5,00,000 Taka; total assets not over 50,00,000 Taka; does not own a motor vehicle; does not own a house or apartment in a City Corporation area; owns no assets outside Bangladesh; and is not a shareholder director of any company.
+প্রশ্ন (বাংলা): এক পাতার রিটার্ন আইটি-ঘ (২০২৩) কে ব্যবহার করতে পারবেন?
+উত্তর (বাংলা): যে করদাতা নিচের সকল শর্ত পূরণ করেন: করযোগ্য আয় ৫,০০,০০০ টাকার বেশি নয়; মোট পরিসম্পদ ৫০,০০,০০০ টাকার বেশি নয়; কোনো মোটরযানের মালিক নন; সিটি কর্পোরেশন এলাকায় কোনো গৃহ-সম্পত্তি বা অ্যাপার্টমেন্টের মালিক নন; বাংলাদেশের বাইরে কোনো পরিসম্পদের মালিক নন; এবং কোনো কোম্পানির শেয়ারহোল্ডার পরিচালক নন।
+029
+Question (English): What information is needed in the one-page IT-GHA return?
+Answer (English): Only: source of income, total assets, total income, tax on income, tax rebate, tax payable, tax deducted at source, tax paid with the return, and living expenses.
+প্রশ্ন (বাংলা): এক পাতার আইটি-ঘ রিটার্নে কী কী তথ্য দিতে হয়?
+উত্তর (বাংলা): শুধু: আয়ের উৎস, মোট পরিসম্পদ, মোট আয়, আরোপযোগ্য কর, কর রেয়াত, প্রদেয় কর, উৎসে পরিশোধিত কর, রিটার্নের সাথে পরিশোধিত কর এবং জীবনযাপন সংশ্লিষ্ট ব্যয়।
+030
+Question (English): What is the IT-11GA (2023) return?
+Answer (English): IT-11GA (2023) is for individual taxpayers only. When it is filed, the tax assessment is considered automatically completed. It shows income by head and total income, the tax and refund calculation, all living expenses, and full details of all assets in and outside Bangladesh.
+প্রশ্ন (বাংলা): আইটি-১১গ (২০২৩) রিটার্ন কী?
+উত্তর (বাংলা): আইটি-১১গ (২০২৩) শুধুমাত্র স্বাভাবিক ব্যক্তি করদাতাদের জন্য। এটি দাখিল করলে কর নির্ধারণ স্বয়ংক্রিয়ভাবে সম্পন্ন হয়েছে বলে গণ্য হয়। এতে খাতভিত্তিক আয় ও মোট আয়, আয়কর ও প্রত্যর্পণ নির্ধারণ, জীবনযাপন সংক্রান্ত সকল ব্যয় এবং বাংলাদেশে ও বাংলাদেশের বাইরে অবস্থিত সকল পরিসম্পদের বিস্তারিত বিবরণ থাকে।
+031
+Question (English): What is the statement of living expenses (IT-10BB)?
+Answer (English): It is a part of the IT-11GA return where the taxpayer lists annual living expenses by head: personal and family maintenance, housing, personal transport, utilities (electricity, gas, water, phone, mobile, internet), education, travel and holidays at own cost, festivals and special expenses, tax deducted at source and tax paid in the previous year, and interest paid on personal loans. If another family member bears part of an expense, it can be noted in the remarks column.
+প্রশ্ন (বাংলা): জীবনযাপন সংশ্লিষ্ট ব্যয়ের বিবরণী (আইটি-১০বিবি) কী?
+উত্তর (বাংলা): এটি আইটি-১১গ রিটার্নের একটি অংশ, যেখানে করদাতা খাতভিত্তিক বার্ষিক ব্যয় উল্লেখ করেন: ব্যক্তিগত ও পরিবারের ভরণপোষণ, আবাসন, ব্যক্তিগত যানবাহন, ইউটিলিটি (বিদ্যুৎ, গ্যাস, পানি, টেলিফোন, মোবাইল, ইন্টারনেট), শিক্ষা, নিজ খরচে দেশ-বিদেশ ভ্রমণ ও অবকাশ, উৎসব ও বিশেষ ব্যয়, উৎসে কর্তিত কর ও বিগত বছরে প্রদত্ত কর, এবং ব্যক্তিগত ঋণের সুদ পরিশোধ। ব্যয়ের কোনো অংশ পরিবারের অন্য কেউ বহন করলে মন্তব্যের কলামে তা উল্লেখ করা যায়।
+032
+Question (English): Who must submit the statement of assets, liabilities and expenses (IT-10B)?
+Answer (English): It is mandatory if: (a) the taxpayer is a public servant; (b) total assets in and outside Bangladesh exceed 50,00,000 Taka; or (c) total assets are below 50,00,000 Taka but during the income year the taxpayer owned a motor vehicle, invested in a house or apartment in a City Corporation area, owned assets abroad, or was a shareholder director of a company.
+প্রশ্ন (বাংলা): পরিসম্পদ, দায় ও ব্যয় বিবরণী (আইটি-১০বি) কাদের দাখিল করতে হয়?
+উত্তর (বাংলা): যাদের জন্য বাধ্যতামূলক: (ক) করদাতা গণকর্মচারী হলে; (খ) দেশে ও বিদেশে অবস্থিত মোট পরিসম্পদের মূল্য ৫০,০০,০০০ টাকার বেশি হলে; অথবা (গ) মোট পরিসম্পদ ৫০,০০,০০০ টাকার কম হলেও আয়বর্ষের কোনো সময় মোটরযানের মালিক থাকলে, সিটি কর্পোরেশন এলাকায় গৃহ-সম্পত্তি বা অ্যাপার্টমেন্টে বিনিয়োগ করলে, বিদেশে কোনো পরিসম্পদের মালিক হলে, অথবা কোনো কোম্পানির শেয়ারহোল্ডার পরিচালক হলে।
+033
+Question (English): What documents do I need to prepare a return if I have salary income?
+Answer (English): Your salary statement; a bank statement or bank certificate if you have a bank account or bank interest income; and proof supporting any investment rebate claim, such as proof of life insurance premium payment.
+প্রশ্ন (বাংলা): চাকরির আয় থাকলে রিটার্ন প্রস্তুতে কী কী কাগজ লাগে?
+উত্তর (বাংলা): বেতন বিবরণী; ব্যাংক হিসাব বা ব্যাংক সুদ আয় থাকলে ব্যাংক বিবরণী বা ব্যাংক সার্টিফিকেট; এবং বিনিয়োগ রেয়াত দাবি করলে তার সমর্থনে প্রমাণ, যেমন জীবন বীমার প্রিমিয়াম পরিশোধের প্রমাণ।
+034
+Question (English): What documents are needed for house rent income in the tax return?
+Answer (English): Rental agreement or copies of rent receipts, monthly rent details and the bank statement where the rent was deposited; receipts for municipal tax, City Corporation tax and land revenue; bank statement and certificate for interest on a house loan; insurance premium receipts if the property is insured; electricity bills if claiming vacancy allowance; and documents supporting other rental receipts and expenses.
+প্রশ্ন (বাংলা): রিটার্নে বাড়িভাড়া আয়ের জন্য কী কী কাগজ লাগে?
+উত্তর (বাংলা): ভাড়ার চুক্তিনামা বা ভাড়ার রশিদের কপি, মাসভিত্তিক ভাড়া প্রাপ্তির বিবরণ ও ভাড়া জমার ব্যাংক বিবরণী; পৌর কর, সিটি কর্পোরেশন কর ও ভূমি রাজস্বের রশিদ; গৃহঋণের সুদের জন্য ব্যাংক বিবরণী ও সার্টিফিকেট; গৃহ-সম্পত্তি বীমাকৃত হলে প্রিমিয়ামের রশিদ; শূন্যতা ভাতা দাবি করলে বিদ্যুৎ বিলের কপি; এবং অন্যান্য ভাড়ার প্রাপ্তি ও ব্যয়ের সমর্থনে দলিল।
+035
+Question (English): What are the heads of income under Bangladesh income tax law?
+Answer (English): There are seven heads: (a) income from employment, (b) income from rent, (c) income from agriculture, (d) income from business, (e) capital gains, (f) income from financial assets, and (g) income from other sources.
+প্রশ্ন (বাংলা): বাংলাদেশের আয়কর আইনে আয়ের খাতগুলো কী কী?
+উত্তর (বাংলা): সাতটি খাত: (ক) চাকরি হইতে আয়, (খ) ভাড়া হইতে আয়, (গ) কৃষি হইতে আয়, (ঘ) ব্যবসা হইতে আয়, (ঙ) মূলধনি আয়, (চ) আর্থিক পরিসম্পদ হইতে আয় এবং (ছ) অন্যান্য উৎস হইতে আয়।
+036
+Question (English): What does 'income from financial assets' include?
+Answer (English): It includes bank interest or profit, dividends, interest on savings certificates (Sanchayapatra) and income from securities.
+প্রশ্ন (বাংলা): ‘আর্থিক পরিসম্পদ হইতে আয়’-এর মধ্যে কী কী পড়ে?
+উত্তর (বাংলা): এর মধ্যে আছে ব্যাংক সুদ বা মুনাফা, লভ্যাংশ, সঞ্চয়পত্রের মুনাফা এবং সিকিউরিটিজ থেকে আয়।
+037
+Question (English): Is the income of my spouse or minor child included in my tax return?
+Answer (English): If your spouse or minor child has income but no separate tax file, their income is included in your return under section 31(1), provided they depend on you, you have reasonable control over that income, or you choose to combine it. This does not apply if they are assessed separately.
+প্রশ্ন (বাংলা): স্বামী/স্ত্রী বা অপ্রাপ্তবয়স্ক সন্তানের আয় কি আমার রিটার্নে অন্তর্ভুক্ত হবে?
+উত্তর (বাংলা): স্বামী/স্ত্রী বা অপ্রাপ্তবয়স্ক সন্তানের আয় থাকলে কিন্তু তাদের পৃথক আয়কর নথি না থাকলে, ধারা ৩১(১) অনুযায়ী তাদের আয় আপনার রিটার্নে অন্তর্ভুক্ত হবে, যদি তারা আপনার উপর নির্ভরশীল হন, ওই আয়ের উপর আপনার যুক্তিসঙ্গত নিয়ন্ত্রণ থাকে, অথবা আপনি একত্রীকরণে ইচ্ছুক হন। তাদের পৃথক কর নির্ধারণ হলে এই বিধান প্রযোজ্য হবে না।
+038
+Question (English): What is included in income from employment (salary)?
+Answer (English): Any monetary receipt, salary and benefits received or receivable from employment; income from an employee share scheme; untaxed arrear salary; and any amount or benefit received from a past or future employer. Salary includes wages, allowances, leave encashment, bonus, fees, commission, overtime, advance salary, gratuity, annuity, pension and perquisites.
+প্রশ্ন (বাংলা): চাকরি হইতে আয়ের মধ্যে কী কী অন্তর্ভুক্ত?
+উত্তর (বাংলা): চাকরি থেকে প্রাপ্ত বা প্রাপ্য যেকোনো আর্থিক প্রাপ্তি, বেতন ও সুযোগ-সুবিধা; কর্মচারী শেয়ার স্কিম থেকে অর্জিত আয়; কর অনারোপিত বকেয়া বেতন; এবং অতীত বা ভবিষ্যতের কোনো নিয়োগকর্তা থেকে প্রাপ্ত যেকোনো অঙ্ক বা সুবিধা। বেতনের মধ্যে আছে মজুরি, ভাতা, ছুটি নগদায়ন, বোনাস, ফি, কমিশন, ওভারটাইম, অগ্রিম বেতন, আনুতোষিক, অ্যানুইটি, পেনশন ও পারকুইজিট।
+039
+Question (English): How much of salary income is tax-free?
+Answer (English): One-third of income from employment or 5 lakh Taka, whichever is lower, is excluded from total income.
+প্রশ্ন (বাংলা): চাকরির আয়ের কতটুকু করমুক্ত?
+উত্তর (বাংলা): চাকরি হইতে আয়ের এক-তৃতীয়াংশ অথবা ৫ লক্ষ টাকা, যেটি কম, তা মোট আয় থেকে বাদ যাবে।
+040
+Question (English): Which employer payments are not counted as salary income?
+Answer (English): These are not salary income: medical expenses an employer pays for an employee (not a shareholder director) for heart, kidney, eye, liver or brain operations, artificial organ transplants or cancer treatment; conveyance, travel and daily allowances received and spent wholly for official duties; and group insurance premiums the company pays on the employee's behalf. Any unspent part of the duty allowances is taxed as salary.
+প্রশ্ন (বাংলা): নিয়োগকর্তার কোন পরিশোধ চাকরির আয় হিসেবে গণ্য হয় না?
+উত্তর (বাংলা): যা চাকরির আয় নয়: শেয়ারহোল্ডার পরিচালক নন এমন কর্মচারীর হৃদযন্ত্র, বৃক্ক, চক্ষু, যকৃত ও মস্তিষ্ক সংক্রান্ত অপারেশন, কৃত্রিম অঙ্গ প্রতিস্থাপন ও ক্যান্সার চিকিৎসার জন্য নিয়োগকর্তার দেওয়া অর্থ; শুধুমাত্র চাকরির দায়িত্ব পালনে প্রাপ্ত ও ব্যয়িত যাতায়াত, ভ্রমণ ও দৈনিক ভাতা; এবং কোম্পানি কর্তৃক কর্মচারীর পক্ষে পরিশোধিত গোষ্ঠী বীমার প্রিমিয়াম। দায়িত্ব পালনের ভাতার অব্যয়িত অংশ চাকরির আয় হিসেবে গণ্য হবে।

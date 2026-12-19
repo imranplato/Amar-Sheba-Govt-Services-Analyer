@@ -1,0 +1,74 @@
+[
+  {
+    "question_bn": "মিউটেশন (নামজারি) আবেদনের কোর্ট ফি কত?",
+    "answer_bn": "মিউটেশন আবেদনের কোর্ট ফি ২০ টাকা।",
+    "question_en": "What is the court fee for a mutation (Namjari) application?",
+    "answer_en": "The court fee for a mutation application is BDT 20.",
+    "level": "detail",
+    "category": "fees",
+    "source": "fees.txt"
+  },
+  {
+    "question_bn": "মিউটেশন আবেদনের নোটিশ জারি ফি কত?",
+    "answer_bn": "আবেদন নোটিশ জারি ফি ৫০ টাকা।",
+    "question_en": "What is the notice-issuance fee for a mutation application?",
+    "answer_en": "The notice issuance fee is BDT 50.",
+    "level": "detail",
+    "category": "fees",
+    "source": "fees.txt"
+  },
+  {
+    "question_bn": "মিউটেশনের ডিসিআর (DCR) ফি কত?",
+    "answer_bn": "ডিসিআর ফি ১১০০ টাকা।",
+    "question_en": "What is the DCR (Deposit of Cash Receipt) fee for mutation?",
+    "answer_en": "The DCR fee is BDT 1,100.",
+    "level": "detail",
+    "category": "fees",
+    "source": "fees.txt"
+  },
+  {
+    "question_bn": "মিউটেশনের রিভিউ আবেদনের ফি কত?",
+    "answer_bn": "রিভিউ আবেদনের কোর্ট ফি ও নোটিশ জারি ফি মিলিয়ে মোট ৭০ টাকা, এবং রিভিউ ডিসিআর ফি ১১০০ টাকা।",
+    "question_en": "What are the fees for a mutation review application?",
+    "answer_en": "The court fee plus notice-issuance fee for a review application together total BDT 70, and the review DCR fee is BDT 1,100.",
+    "level": "detail",
+    "category": "fees",
+    "source": "fees.txt"
+  },
+  {
+    "question_bn": "খতিয়ান সংশোধনের আবেদন ফি কত?",
+    "answer_bn": "খতিয়ান সংশোধন আবেদন ফি ২০ টাকা।",
+    "question_en": "What is the fee to apply for a Khatian (land record) correction?",
+    "answer_en": "The Khatian correction application fee is BDT 20.",
+    "level": "detail",
+    "category": "fees",
+    "source": "fees.txt"
+  },
+  {
+    "question_bn": "খতিয়ান সার্টিফাইড কপির আবেদন ফি কত?",
+    "answer_bn": "খতিয়ান সার্টিফাইড আবেদন ফি ১০০ টাকা; ডাক বিভাগের মাধ্যমে গ্রহণ করলে অতিরিক্ত ৪০ টাকা ডাক মাশুলসহ মোট ১৪০ টাকা লাগবে।",
+    "question_en": "What is the fee for a certified copy of a Khatian?",
+    "answer_en": "The application fee is BDT 100; if you want it delivered by post, an extra BDT 40 postal charge applies, making the total BDT 140.",
+    "level": "detail",
+    "category": "fees",
+    "source": "fees.txt"
+  },
+  {
+    "question_bn": "খতিয়ান অনলাইনে প্রাপ্তির (আপলোডকৃত/সার্টিফাইড নয়) জন্য ফি কত?",
+    "answer_bn": "খতিয়ান অনলাইন আবেদনের মাধ্যমে প্রাপ্তির জন্য ফি ১০০ টাকা।",
+    "question_en": "What is the fee to obtain a Khatian through the online application (e-Porcha) system?",
+    "answer_en": "The fee to receive a Khatian through the online application is BDT 100.",
+    "level": "detail",
+    "category": "fees",
+    "source": "fees.txt"
+  },
+  {
+    "question_bn": "মৌজা ম্যাপ পেতে কত ফি লাগে?",
+    "answer_bn": "মৌজা ম্যাপের ফি ৫২০ টাকা; দেশের ভেতরে ডাকযোগে পেতে চাইলে অতিরিক্ত ১১০ টাকা ডাক মাশুলসহ মোট ৬৩০ টাকা লাগবে।",
+    "question_en": "What is the fee to get a Mouza map?",
+    "answer_en": "The Mouza map fee is BDT 520; if you want it delivered by post within the country, an extra BDT 110 postal charge applies, making the total BDT 630.",
+    "level": "detail",
+    "category": "fees",
+    "source": "fees.txt"
+  }
+]

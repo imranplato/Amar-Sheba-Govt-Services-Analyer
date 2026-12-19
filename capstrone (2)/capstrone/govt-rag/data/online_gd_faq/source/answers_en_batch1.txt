@@ -1,0 +1,480 @@
+Segment 1: Basic Knowledge (Q1–Q10)
+Q1. I want to know the complete process of filing an Online GD in Bangladesh.
+
+Answer: Visit the Bangladesh Police Online GD portal at https://gd.police.gov.bd/. Register or log in to your account, select the type of complaint, choose the relevant police station, provide the incident details, attach supporting documents if required, and submit the application. Save the reference number and monitor the application status. The police may contact you for additional information or require you to visit the police station.
+
+Q2. What is a General Diary (GD)?
+
+Answer: A General Diary (GD) is an official record maintained by a police station to document reported incidents, complaints, lost items, threats, and other relevant information. It helps create an official record of an incident.
+
+Q3. What is an Online GD?
+
+Answer: An Online GD is a facility that allows people to submit eligible General Diary applications through the Bangladesh Police online portal instead of initially visiting a police station.
+
+Q4. Why is a GD filed with the police?
+
+Answer: A GD is filed to officially inform the police about an incident, such as losing important documents, receiving threats, or experiencing other reportable events. It creates an official record that may be useful for future reference or necessary action.
+
+Q5. Which authority handles Online GD applications in Bangladesh?
+
+Answer: The Bangladesh Police handles Online GD applications through its official Online GD portal. The relevant police station receives and processes the application.
+
+Q6. Is Online GD legally valid in Bangladesh?
+
+Answer: An Online GD submitted through the official Bangladesh Police portal is an official reporting channel. Its acceptance and legal effect depend on the nature of the incident and the police's processing. An Online GD should not automatically be treated as an FIR or a substitute for other legal procedures.
+
+Q7. What is the difference between a GD and an FIR?
+
+Answer: A GD records information about an incident or complaint at a police station. An FIR (First Information Report) is a formal record concerning information about a cognizable offence, which may initiate a criminal investigation. The police determine the appropriate legal procedure based on the facts of the incident.
+
+Q8. Can I file a GD without visiting a police station?
+
+Answer: Yes. Eligible incidents can be reported through the official Online GD portal without initially visiting a police station. However, the police may ask you to visit the station for identity verification, clarification, or further investigation.
+
+Q9. Is filing an Online GD free of charge?
+
+Answer: Online GD submission through the official Bangladesh Police portal is generally provided without an application fee. Always check the official portal for current instructions and avoid paying unofficial intermediaries.
+
+Q10. Can anyone file an Online GD in Bangladesh?
+
+Answer: Anyone who meets the portal's registration and eligibility requirements may submit an Online GD for an eligible incident. The applicant must provide accurate information and follow the instructions of the relevant police station.
+Segment 2: Online GD Registration and Login (Q11–Q20)
+Q11. I want to know the Online GD registration process.
+
+Answer: Visit https://gd.police.gov.bd/ and select the registration option. Provide the required personal information, mobile number, and identity details. Complete the verification process and create your account according to the portal's instructions.
+
+Q12. What is the Online GD portal?
+
+Answer: The Online GD portal is the official Bangladesh Police website where eligible users can submit and manage General Diary applications online. The website is https://gd.police.gov.bd/.
+
+Q13. How can I create an account on the Online GD portal?
+
+Answer: Open the official Online GD portal and select the registration option. Enter the requested personal details, provide your mobile number and other required information, complete identity verification, and follow the instructions to create your account.
+
+Q14. What information is required to register for Online GD?
+
+Answer: The portal may require your name, date of birth, mobile number, NID or other accepted identity information, and address. The exact requirements depend on the current registration process.
+
+Q15. Can I register for Online GD using my mobile number?
+
+Answer: A mobile number is used as part of the Online GD registration and verification process. Follow the portal's instructions to provide and verify your number.
+
+Q16. Is NID required to create an Online GD account?
+
+Answer: The portal may require NID information for identity verification. If you do not have an NID, check whether another identity document is accepted under the current registration rules or contact the Online GD support team.
+
+Q17. How can I log in to the Online GD portal?
+
+Answer: Visit the official Online GD portal, select the login option, and enter your registered account credentials. Complete any verification step requested by the portal to access your account.
+
+Q18. What should I do if I forget my Online GD portal password?
+
+Answer: Open the Online GD portal login page and select the password recovery option, if available. Follow the instructions to verify your account and create a new password. If you cannot recover your account, contact the portal's support team or the relevant police station.
+
+Q19. How can I change my Online GD account password?
+
+Answer: Log in to your Online GD account and check the account settings or profile section for a password-change option. Follow the instructions to verify your identity and set a new password. If the option is unavailable, contact support.
+
+Q20. Can I use the same account to file multiple GDs?
+
+Answer: You can use your registered account to submit applications for separate eligible incidents, subject to the portal's rules. Provide accurate information for each incident and avoid submitting duplicate applications for the same event.
+Segment 3: Eligibility and Requirements (Q21–Q30)
+Q21. What are the eligibility requirements for filing an Online GD?
+
+Answer: Applicants must meet the registration and identity verification requirements of the Online GD portal. They must provide accurate personal details and report an incident that can be handled through the Online GD service. Additional requirements may depend on the type of incident.
+
+Q22. Can a person under 18 years of age file an Online GD?
+
+Answer: The ability of a person under 18 to submit an Online GD may depend on the portal's registration rules and the circumstances of the incident. A minor should seek assistance from a parent, legal guardian, or the relevant police station. In an emergency, contact 999.
+
+Q23. Can a woman file an Online GD independently?
+
+Answer: Yes. A woman can submit an Online GD independently if she meets the portal's registration requirements. She should provide accurate information about the incident and select the appropriate police station.
+
+Q24. Can a foreign national file an Online GD in Bangladesh?
+
+Answer: A foreign national who experiences a reportable incident in Bangladesh should contact the nearest police station or the relevant police authority. Whether they can submit the application directly through the Online GD portal depends on its identity verification and registration requirements.
+
+Q25. Can I file an Online GD without an NID card?
+
+Answer: It depends on the portal's current identity verification requirements. Check whether the portal accepts another identity document, such as a passport or birth registration certificate. If no alternative is available, contact the relevant police station for assistance.
+
+Q26. Can I file an Online GD using my birth registration certificate?
+
+Answer: Whether a birth registration certificate can be used depends on the portal's accepted identity documents and registration rules. Check the available options during registration or contact the relevant police station if you cannot complete verification.
+
+Q27. Can someone file an Online GD on behalf of another person?
+
+Answer: It depends on the type of incident and the applicant's relationship with the affected person. The person submitting the application must provide truthful information and must not falsely claim to be the affected person. Contact the relevant police station if you need to report an incident on someone else's behalf.
+
+Q28. Can a family member file an Online GD for me?
+
+Answer: A family member may report an incident on your behalf where the circumstances and applicable rules allow it. They should clearly identify themselves and explain their relationship with the affected person. The police may require the affected person's details or direct confirmation.
+
+Q29. Can I file an Online GD from outside Bangladesh?
+
+Answer: You may be able to access the Online GD portal from outside Bangladesh, but submission depends on account verification, the nature of the incident, and the portal's requirements. If you cannot complete the process, contact the relevant Bangladesh Police authority or the nearest Bangladeshi mission for guidance.
+
+Q30. Do I need to file an Online GD at the police station in my own area?
+
+Answer: You should select the police station responsible for the location or jurisdiction relevant to the incident. It does not necessarily have to be the police station in your permanent-address area. If you are unsure, contact the nearest police station for guidance.
+Segment 4: Documents and Information Required (Q31–Q40)
+Q31. What documents are required to file an Online GD?
+
+Answer: The required documents depend on the type of incident. You may need identity information, photographs, receipts, ownership documents, serial or registration numbers, or other supporting evidence. Follow the document requirements shown on the official portal.
+
+Q32. What information is required when submitting an Online GD?
+
+Answer: You generally need to provide your personal details, incident date and location, a clear description of what happened, and relevant information about any lost property or affected person. Additional information may be required depending on the incident.
+
+Q33. Do I need to upload my NID card when filing an Online GD?
+
+Answer: Whether an NID copy is required depends on the portal's current application requirements and the type of GD. Provide the identity information or documents requested by the portal.
+
+Q34. Can I file an Online GD without uploading any documents?
+
+Answer: Some incidents may not require supporting document uploads, while others may require evidence or identity documents. Complete the application according to the portal's instructions. If an attachment is marked as mandatory, you must provide it.
+
+Q35. What should I do if my NID information does not match my Online GD account?
+
+Answer: Check the information entered in your account against your official NID details. If there is an error in your NID record, contact the Election Commission for correction. If the portal displays incorrect information despite accurate details, contact Online GD support or the relevant police station.
+
+Q36. Can I upload photos or screenshots as evidence in an Online GD?
+
+Answer: If the portal provides an attachment option for your application, you may upload relevant photographs or screenshots in the accepted format and size. Make sure the evidence is genuine and directly related to the incident.
+
+Q37. What file formats are accepted for Online GD attachments?
+
+Answer: Accepted file formats and size limits depend on the portal's current upload settings. Check the attachment instructions displayed on the application page before uploading your files.
+
+Q38. How can I upload supporting documents to an Online GD?
+
+Answer: During the application process, find the document or attachment section. Select the required files from your device, upload them in the accepted format, and confirm that they have been attached successfully before submitting the application.
+
+Q39. What should I do if I upload the wrong document?
+
+Answer: If you have not submitted the application, remove the incorrect attachment and upload the correct document. If the application has already been submitted, contact the relevant police station or Online GD support and explain the mistake. Do not submit false or altered documents.
+
+Q40. Can I edit my personal information after submitting an Online GD?
+
+Answer: Changes may not be possible directly after submission. Contact the relevant police station or Online GD support and explain which information needs correction. Follow their instructions for updating the application.
+Segment 5: Online GD Application and Submission (Q41–Q50)
+Q41. I want to know the Online GD application process.
+
+Answer: Log in to the official Online GD portal, select the appropriate incident category, choose the relevant police station, and provide the requested details. Upload supporting documents if required and submit the application. Save the reference number to track its progress.
+
+Q42. How can I submit an Online GD application?
+
+Answer: Log in to https://gd.police.gov.bd/, choose the appropriate type of incident, complete the application form, attach the required documents, and submit it. Keep the application reference number for future communication.
+
+Q43. How do I select the correct police station for an Online GD?
+
+Answer: Select the police station responsible for the location or jurisdiction of the incident. If you do not know which police station covers that area, contact the nearest police station for guidance before submitting the application.
+
+Q44. How can I describe an incident in an Online GD?
+
+Answer: Describe the incident clearly and truthfully. Include when and where it happened, what happened, who was involved if known, and any relevant details or evidence. Avoid guesses, exaggerations, or unrelated information.
+
+Q45. Can I save an Online GD application as a draft?
+
+Answer: Draft-saving availability depends on the portal's current features. Check whether a Save Draft option is displayed while completing your application. If it is unavailable, prepare the required information before starting the submission process.
+
+Q46. Can I submit an Online GD without an incident date?
+
+Answer: The incident date may be a required field in the application. If you do not know the exact date, provide the most accurate available information or explain the uncertainty in the incident description. Do not invent a date.
+
+Q47. What should I do if the Online GD portal shows an error during submission?
+
+Answer: Check your internet connection, required fields, document formats, and file sizes. Try again after refreshing the page or using another browser. If the error continues, take a screenshot and contact Online GD support.
+
+Q48. What should I do if my Online GD application is not submitted?
+
+Answer: Check whether all mandatory fields and attachments have been completed. If the application was not submitted, correct the errors and try again. If you are unsure whether it was submitted, check your application list before submitting again to avoid duplicates.
+
+Q49. Can I submit an Online GD using a mobile phone?
+
+Answer: Yes. You can access the Online GD portal using a smartphone with an internet connection and a compatible browser. You may need to upload photographs or documents stored on your phone.
+
+Q50. Can I submit multiple Online GD applications for different incidents?
+
+Answer: Yes, separate eligible incidents can generally be reported through separate applications using your account. Provide accurate details for each incident and follow the portal's instructions.
+Segment 6: Types of Online GD and Reportable Incidents (Q51–Q60)
+Q51. What types of incidents can be reported through Online GD?
+
+Answer: Depending on the portal's eligibility rules, incidents such as lost documents, lost mobile phones, threats, missing persons, and certain other reportable events may be submitted through Online GD. Serious crimes or emergencies may require direct police assistance or a formal criminal complaint.
+
+Q52. Can I file an Online GD for a lost NID card?
+
+Answer: Yes, if the portal accepts lost NID reports. Log in, select the relevant lost-document category, provide your NID details and information about when and where it was lost, and submit the application. Keep the reference number for future use.
+
+Q53. How can I file an Online GD for a lost passport?
+
+Answer: Log in to the Online GD portal and select the appropriate lost-document category. Provide your passport information, incident date, location, and other requested details. Submit the application and follow the police instructions. You may also need to contact the Department of Immigration and Passports for passport-related procedures.
+
+Q54. Can I file an Online GD for a lost mobile phone?
+
+Answer: Yes, if the portal accepts this type of report. Provide the phone's brand, model, colour, IMEI number if available, SIM number, and the circumstances of the loss. If the phone was stolen, clearly state that it was stolen rather than simply lost. Contact your mobile operator to block your SIM if necessary.
+
+Q55. How can I file an Online GD for a lost birth certificate?
+
+Answer: Log in to the Online GD portal and select the appropriate lost-document category. Provide your birth registration number, personal details, and information about the loss. Submit the application and follow any additional instructions from the police.
+
+Q56. Can I file an Online GD for lost educational certificates?
+
+Answer: Yes, if the portal accepts reports for lost educational documents. Mention the certificate name, examination, board or institution, roll number, registration number if available, and the circumstances of the loss. Follow the relevant institution's instructions for obtaining replacement documents.
+
+Q57. Can I file an Online GD for a lost driving license?
+
+Answer: Yes, if the portal accepts lost driving-license reports. Provide your driving license number if available, name, vehicle category, and details about when and where it was lost. After obtaining the necessary GD record, follow BRTA's procedure for applying for a duplicate driving license.
+
+Q58. Can I file an Online GD for a missing person?
+
+Answer: If the Online GD portal accepts missing-person reports, provide the person's name, age, photograph, last known location, physical description, and the circumstances of disappearance. Do not delay reporting a missing person. If there is immediate danger or a suspected crime, contact 999 or visit the nearest police station.
+
+Q59. Can I file an Online GD for threats or harassment?
+
+Answer: You may report eligible threats or harassment through the Online GD portal. Describe what happened, when and where it occurred, and provide relevant evidence such as messages, screenshots, or call details if available. If there is an immediate threat to your safety, contact 999 or the nearest police station.
+
+Q60. Can I file an Online GD for a stolen item?
+
+Answer: You may report an eligible incident involving stolen property, but theft may require police action beyond a general lost-item report. Clearly explain that the item was stolen, provide its description and ownership details, and contact the nearest police station. If the incident involves a serious crime, report it directly to the police.
+Segment 7: Application Status and Tracking (Q61–Q70)
+Q61. I want to know how to check my Online GD application status.
+
+Answer: Log in to the Online GD portal using your registered account. Open the application list or status section, select the relevant GD, and check its current status and any instructions from the police.
+
+Q62. How long does it take to receive a response after submitting an Online GD?
+
+Answer: The response time depends on the type of incident, the relevant police station, workload, and whether additional verification is required. There is no guaranteed processing time for every application. Check your account regularly for updates.
+
+Q63. How can I track my Online GD application?
+
+Answer: Log in to your Online GD account and open the application history or tracking section. Select the application you want to follow. Keep your reference number available when contacting the relevant police station.
+
+Q64. What does pending status mean in an Online GD application?
+
+Answer: Pending status generally means that the application has been received but is still awaiting review, verification, or further action. Check for instructions in your account and contact the relevant police station if necessary.
+
+Q65. What does an accepted Online GD application mean?
+
+Answer: An accepted status generally indicates that the application has been accepted for processing or recording by the relevant authority. Read the status details carefully because acceptance does not necessarily mean that an investigation has been completed or that the reported item has been recovered.
+
+Q66. What should I do if my Online GD application is rejected?
+
+Answer: Check the rejection reason displayed in your account. If information or documents are missing, correct them if the portal allows resubmission. Otherwise, contact the relevant police station to understand the reason and ask how to proceed.
+
+Q67. How can I know whether my Online GD has been approved?
+
+Answer: Log in to your Online GD account and check the application's latest status and any available police response or confirmation. If the status is unclear, contact the relevant police station using your reference number.
+
+Q68. Will I receive an SMS after submitting an Online GD?
+
+Answer: The portal may send an SMS notification or verification message depending on its current notification system. Keep your registered mobile number active and check your Online GD account for the official application status.
+
+Q69. How can I contact the police station regarding my Online GD?
+
+Answer: Use the contact information of the relevant police station or visit the station if necessary. Provide your GD reference number, submission date, and a brief explanation of your concern.
+
+Q70. What should I do if my Online GD status does not change?
+
+Answer: Check your account for pending instructions and allow reasonable time for processing. If there is no update, contact the relevant police station with your reference number. Visit the station if the police ask you to do so.
+Segment 8: GD Copy, Download and Verification (Q71–Q80)
+Q71. I want to know how to download my Online GD copy.
+
+Answer: Log in to your Online GD account and open the relevant submitted application. If the GD copy or download option is available, select it to download the document. Follow any additional instructions provided by the police.
+
+Q72. How can I obtain a copy of my Online GD?
+
+Answer: Log in to the Online GD portal and check the relevant application for a copy or download option. If a copy is not available online, contact the responsible police station and request guidance on obtaining it.
+
+Q73. Can I print my Online GD copy?
+
+Answer: If a downloadable GD copy is available, you can open the document and print it using a printer. Keep a digital copy for future reference as well.
+
+Q74. How can I download the GD acknowledgment receipt?
+
+Answer: Log in to your Online GD account and open the submitted application. Look for an acknowledgment, receipt, or download option. If the portal does not provide one, contact the relevant police station for confirmation of your submission.
+
+Q75. Is an Online GD copy accepted as official proof?
+
+Answer: An official Online GD copy or record can serve as evidence that an incident was reported to the police. However, whether it is sufficient for a particular administrative or legal purpose depends on the authority requesting it and the nature of the matter.
+
+Q76. Can I verify the authenticity of an Online GD?
+
+Answer: Use the verification facility if one is provided by the official portal. Otherwise, contact the relevant police station and provide the GD reference number to confirm the record.
+
+Q77. What should I do if I cannot download my Online GD copy?
+
+Answer: Check your internet connection and try again using another browser or device. Make sure the application has reached the stage at which a copy is available. If the problem continues, contact Online GD support or the relevant police station.
+
+Q78. Can I get a physical copy of my Online GD from the police station?
+
+Answer: You may contact the relevant police station to ask whether a printed or certified copy can be provided. The availability and procedure depend on the police station and the type of record.
+
+Q79. How can I retrieve an old Online GD copy?
+
+Answer: Log in to the account used to submit the original application and check your application history. If the old application is not visible, contact the relevant police station with your reference number or other identifying information.
+
+Q80. Can I share my Online GD copy with another authority?
+
+Answer: You may share your official GD copy with an authority when it is required for a relevant administrative or legal purpose. Make sure you share the correct document and avoid exposing unnecessary personal information.
+Segment 9: Correction, Cancellation and Special Cases (Q81–Q90)
+Q81. I want to know how to correct information in an Online GD.
+
+Answer: If you notice incorrect information in your submitted application, contact the relevant police station as soon as possible. Explain the mistake and provide supporting documents if required. Whether the application can be edited depends on its current processing status and police instructions.
+
+Q82. I want to know how to cancel an Online GD application.
+
+Answer: Contact the police station responsible for your application and explain why you want to cancel or withdraw it. Provide your GD reference number and follow the instructions given by the police. Do not assume that an already submitted GD can be deleted directly from your account.
+
+Q83. Can I correct the name in my submitted Online GD?
+
+Answer: If your name is incorrect in a submitted GD, contact the relevant police station and request a correction. Provide your correct identity information and supporting documents. The police will guide you through the applicable correction process.
+
+Q84. Can I change the incident date after submitting an Online GD?
+
+Answer: You may not be able to edit the incident date directly after submission. Contact the responsible police station, explain the mistake, and provide the correct date and any supporting information.
+
+Q85. What should I do if I select the wrong police station?
+
+Answer: Contact the police station selected in your application or the police station responsible for the incident location. Provide your reference number and explain the selection error. Follow the police instructions for transferring or correcting the application.
+
+Q86. Can I withdraw an Online GD after submitting it?
+
+Answer: You should contact the relevant police station and explain why you want to withdraw the application. The police will determine whether withdrawal or an additional statement is appropriate based on the application's status and circumstances.
+
+Q87. What should I do if I accidentally submit duplicate Online GD applications?
+
+Answer: Contact the relevant police station and provide the reference numbers of both applications. Explain that they concern the same incident and ask the police how to proceed. Do not submit further duplicate applications.
+
+Q88. Can I file another GD if my previous GD was rejected?
+
+Answer: You may submit a new application if the previous application was rejected and the issue remains eligible for Online GD. First check the rejection reason and correct any missing or incorrect information. Contact the relevant police station if you are unsure whether a new application is appropriate.
+
+Q89. What should I do if I lose my Online GD reference number?
+
+Answer: Log in to your Online GD account and check your application history. If you cannot find the reference number, contact the relevant police station or Online GD support and provide your registered mobile number, name, and approximate submission date.
+
+Q90. Can I change the mobile number linked to my Online GD account?
+
+Answer: Check your account profile or settings for a mobile-number update option. If the portal does not allow you to change it, contact Online GD support or the relevant police station. You may need to verify your identity before the number can be updated.
+Segment 10: Complaints, Police Assistance and Emergency Situations (Q91–Q100)
+Q91. I want to know how to contact the police regarding an Online GD.
+
+Answer: Contact the police station responsible for your Online GD application. Provide your GD reference number, registered mobile number, and a brief explanation of your concern. You can also visit the police station if necessary.
+
+Q92. What should I do if the police do not respond to my Online GD?
+
+Answer: Contact the relevant police station and ask about the application's status. Provide your reference number and submission date. If you still do not receive assistance, contact a higher police authority or submit a complaint through the appropriate official complaint channel.
+
+Q93. How can I complain about an Online GD service problem?
+
+Answer: First, contact the Online GD support team or the relevant police station. Explain the problem, provide your application reference number, and attach screenshots or other evidence if available. If the issue remains unresolved, you may submit a complaint through the official government grievance redress system (GRS).
+
+Q94. What should I do if my Online GD application is pending for a long time?
+
+Answer: Log in to your account and check whether the police have requested additional information. If there are no updates, contact the responsible police station with your GD reference number and ask for the current status.
+
+Q95. Can I visit the police station after filing an Online GD?
+
+Answer: Yes. You can visit the relevant police station after submitting an Online GD. You may also be asked by the police to visit for identity verification, additional information, document verification, or further investigation.
+
+Q96. What should I do if my Online GD is related to a criminal offence?
+
+Answer: Provide accurate details about the incident and contact the relevant police station directly. Depending on the nature of the offence, the police may require a formal complaint or FIR instead of handling the matter only as a GD. Do not delay reporting a serious crime.
+
+Q97. Can I file an Online GD for an immediate threat to my life?
+
+Answer: If your life or safety is in immediate danger, do not wait for an Online GD application to be processed. Call the national emergency number 999 or go to the nearest police station immediately. You may provide an additional written or online report if instructed by the police.
+
+Q98. What should I do if someone misuses my identity to file an Online GD?
+
+Answer: Contact the relevant police station immediately and explain that someone may have used your identity without permission. Provide your identity documents and any available evidence. Also contact Online GD support if your account has been accessed without authorization. Change your password if you suspect your account has been compromised.
+
+Q99. How can I report a false or fraudulent Online GD?
+
+Answer: Contact the relevant police station and explain why you believe the GD is false or fraudulent. Provide the reference number, supporting evidence, and any relevant information. The police will review the matter and determine the appropriate legal action.
+
+Q100. Where can I get official assistance for Online GD-related problems?
+
+Answer: You can contact the relevant police station or use the official Bangladesh Police Online GD portal. For urgent assistance, call 999. For unresolved service-related complaints, you may contact the appropriate higher police authority or use the government GRS platform.
+Segment 11: Lost Items and Belongings (Q101–Q110)
+Q101. What should I do if I lose something?
+
+Answer: If you lose something, first try to identify when and where it went missing. Note its description, identifying details, and estimated value. If necessary, report the loss to the nearest police station or submit an Online GD through the official Bangladesh Police portal, if the incident is eligible. Keep the GD reference number for future use.
+
+Q102. How can I file an Online GD for a lost item?
+
+Answer: Visit https://gd.police.gov.bd/ and log in to your account. Select the relevant lost-item category, provide a description of the missing item, mention when and where it was lost, and complete the required information. Submit the application and save the reference number. Follow any additional instructions from the police.
+
+Q103. What should I do if I lose my mobile phone, laptop, or other electronic device?
+
+Answer: Record the device's brand, model, colour, serial number, IMEI number if applicable, and other identifying details. Report the loss through the Online GD portal if the incident is eligible. If the device was stolen, clearly explain the circumstances. For a lost mobile phone, contact your SIM operator to block the SIM and secure your personal accounts.
+
+Q104. What should I do if I lose my bike, motorcycle, car, or any other vehicle?
+
+Answer: Gather the vehicle's registration number, model, colour, chassis number, engine number, and ownership documents if available. Contact the nearest police station immediately and report the incident. You may also submit an Online GD if the incident is eligible. Clearly explain whether the vehicle was lost, went missing, or was stolen. Do not treat suspected theft as an ordinary lost-item case.
+
+Q105. What should I do if I lose my gold, diamond, or valuable jewellery?
+
+Answer: Write down the type, description, approximate weight, design, identifying marks, and estimated value of the missing jewellery. Keep any purchase receipts, photographs, or ownership documents. Report the incident to the police and submit an Online GD if eligible. If you suspect theft, clearly mention the circumstances and contact the police directly.
+
+Q106. What should I do if I lose my wallet, bag, or personal belongings?
+
+Answer: Make a list of the missing belongings and note where and when you last had them. If your wallet contained bank cards, contact your bank immediately to block them. If it contained identity documents, record which documents are missing. Report the loss to the police or through the Online GD portal if eligible.
+
+Q107. What should I do if I lose important documents or certificates?
+
+Answer: Identify the missing documents, such as your NID, passport, birth certificate, educational certificates, or driving license. Record their document numbers if available and report the loss to the police through the appropriate channel. After obtaining the necessary GD record, contact the issuing authority to learn how to obtain replacement documents.
+
+Q108. What information is required to file an Online GD for a lost item?
+
+Answer: You may need to provide the item's name, brand or model, colour, serial or registration number, identifying marks, estimated value, date and location of loss, and a clear description of the incident. Supporting photographs, receipts, or ownership documents may also be useful if the portal allows attachments.
+
+Q109. Can I file an Online GD if I do not know where or how I lost something?
+
+Answer: Yes, you can explain that you do not know the exact location or circumstances of the loss. Provide the last known location, approximate date and time, and any other relevant information. Do not guess or provide false details. The police may contact you for further clarification.
+
+Q110. What should I do after filing an Online GD for a lost item?
+
+Answer: Save your GD reference number and download the available copy or acknowledgment. Check your application status regularly and respond to any police requests. Contact the relevant police station if necessary. If you recover the item, inform the police and follow their instructions to update the record.
+Segment 12: Emergency Police Number and Assistance (Q111–Q120)
+Q111. What is the emergency police number in Bangladesh?
+
+Answer: The national emergency service number in Bangladesh is 999. You can call this number for emergency assistance from the police, fire service, and ambulance services.
+
+Q112. How can I contact the police in an emergency?
+
+Answer: Call 999 from your mobile or telephone in an emergency. Explain your situation, provide your current location, and describe the assistance you need. Follow the instructions given by the emergency operator.
+
+Q113. Is 999 the emergency number for police, fire service, and ambulance in Bangladesh?
+
+Answer: Yes. The national emergency service number 999 connects callers with emergency assistance from the Bangladesh Police, Fire Service, and ambulance services.
+
+Q114. When should I call 999?
+
+Answer: Call 999 when you need urgent assistance, such as during a robbery, violent incident, serious accident, fire, immediate threat to life, or other emergency. Do not wait to submit an Online GD if someone is in immediate danger.
+
+Q115. Is the 999 emergency service available 24 hours a day?
+
+Answer: Yes. Bangladesh's national emergency service 999 operates 24 hours a day, seven days a week. You can call whenever an emergency occurs.
+
+Q116. Is calling 999 free of charge?
+
+Answer: Yes. Calling the national emergency service number 999 is free of charge in Bangladesh. You do not need to pay a service fee to make an emergency call.
+
+Q117. What information should I provide when calling 999?
+
+Answer: Clearly explain what happened, where the incident occurred, whether anyone is injured or in danger, and what type of assistance you need. Provide your contact number and other relevant details. Speak calmly and follow the operator's instructions.
+
+Q118. What should I do if I cannot reach the police through 999?
+
+Answer: Try calling 999 again if possible. You can also contact or visit the nearest police station directly. If there is an immediate threat, seek help from nearby people and move to a safe location.
+
+Q119. Can I call 999 to report a theft, robbery, or missing person?
+
+Answer: Yes. You can call 999 to report an emergency involving theft, robbery, or a missing person, particularly when immediate police assistance is required. Provide the location, time, incident details, and any available information about the people or property involved.
+
+Q120. What should I do if I need urgent police assistance but cannot file an Online GD?
+
+Answer: Do not wait for the Online GD portal if you need urgent assistance. Call 999 or visit the nearest police station immediately. Explain the incident and provide any available evidence. The police will guide you through the appropriate reporting process.

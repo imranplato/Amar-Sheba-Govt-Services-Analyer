@@ -1,0 +1,11 @@
+[
+  {
+    "question_bn": "ldtax.gov.bd / land.gov.bd -এ কীভাবে নতুন নিবন্ধন (রেজিস্ট্রেশন) করব?",
+    "answer_bn": "নিবন্ধনের ধাপগুলো হলো:\n১. মোবাইল অথবা ইমেইল — যেকোনো একটি নির্বাচন করুন।\n২. আপনার নাম ইংরেজিতে লিখুন।\n৩. মোবাইল নম্বর (ইংরেজিতে) অথবা ইমেইল দিন।\n৪. ছবিতে প্রদর্শিত ক্যাপচা কোডটি প্রদান করুন।\n৫. মোবাইল/ইমেইলে পাঠানো ৬ সংখ্যার ওটিপি (OTP) কোডটি লিখে নিশ্চিত করুন।\n৬. নতুন পাসওয়ার্ড সেট করুন।\n৭. ড্যাশবোর্ডে প্রবেশ করার পর আপনার নামের উপর ক্লিক করে 'আমার প্রোফাইল' এ ক্লিক করুন।\n৮. জাতীয় পরিচয়পত্রের (এনআইডি) তথ্য দিয়ে অ্যাকাউন্ট ভেরিফিকেশন সম্পন্ন করুন — অন্যথায় আপনি ভূমি মন্ত্রণালয়ের অনলাইন পরিষেবা গ্রহণ থেকে বঞ্চিত হবেন।",
+    "question_en": "How do I create a new registration on ldtax.gov.bd / land.gov.bd?",
+    "answer_en": "The registration steps are:\n1. Choose either mobile number or email.\n2. Enter your name in English.\n3. Enter your mobile number (in English) or your email address.\n4. Enter the captcha code shown in the image.\n5. Confirm by entering the 6-digit OTP code sent to your mobile/email.\n6. Set a new password.\n7. After reaching the dashboard, click your name, then click 'My Profile'.\n8. Complete account verification with your National ID (NID) details — otherwise you will not be able to use the Ministry of Land's online services.",
+    "level": "detail",
+    "category": "registration_steps",
+    "source": "registration(ldtax).txt"
+  }
+]

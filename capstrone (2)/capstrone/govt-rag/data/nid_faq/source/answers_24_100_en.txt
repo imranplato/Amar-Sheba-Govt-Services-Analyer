@@ -1,0 +1,339 @@
+24. Can a Bangladeshi citizen apply for new voter/NID registration after turning 18?
+
+Answer: Yes. A Bangladeshi citizen who meets the eligibility requirements and has not previously been registered as a voter can apply for new voter and NID registration. The applicant can submit an online application and must provide biometric information at the designated Upazila or Thana Election Office according to the instructions.
+
+25. Can someone apply for an NID card before turning 18?
+
+Answer: Yes. The Election Commission's NID registration system provides an opportunity for individuals under 18 to register. However, NID registration does not automatically make someone eligible to vote. To be included in the voter list, the individual must reach the required age of 18 and satisfy the applicable voter-list requirements.
+
+26. Can a person born abroad with Bangladeshi citizenship apply for voter registration and an NID card?
+
+Answer: Yes. A person born abroad may apply for voter registration and an NID card if they hold Bangladeshi citizenship and meet the other legal eligibility requirements. Documents such as a birth registration certificate, passport, or other accepted documents may be required to establish Bangladeshi citizenship and identity.
+
+27. Can someone apply for new voter/NID registration without a birth registration certificate?
+
+Answer: Not having a birth registration certificate does not necessarily make registration impossible. Other acceptable documents, such as an SSC or equivalent certificate, passport, driving licence, or other identity and age verification documents, may be considered. However, the applicant must follow the instructions of the relevant Election Office.
+
+28. Can someone apply for voter/NID registration if their parents do not have NID cards?
+
+Answer: Yes. An applicant may apply even if their parents do not have NID cards, provided they can establish their own citizenship, age, identity, and address through acceptable documents. Parents' NID copies may be requested as supporting documents where applicable.
+
+29. Can an unmarried person apply for new voter/NID registration?
+
+Answer: Yes. Being unmarried is not a barrier to new voter or NID registration. The applicant must provide the required documents to establish their identity, age, citizenship, and address.
+
+30. Can a married woman apply for voter/NID registration using her husband's address?
+
+Answer: Yes. A married woman who lives at her husband's address may apply for voter registration using that address, provided she can establish her residential address. Documents such as a marriage certificate or Kabinnama, her husband's NID, and proof of address may be required. Actual residential information is important when determining the voter area.
+
+31. Can someone apply for voter/NID registration if their educational certificates contain different names?
+
+Answer: Yes, an application may be submitted, but the applicant must explain the differences and provide acceptable evidence supporting the correct name. If the applicant has an SSC or equivalent certificate, it is generally considered an important supporting document. A birth registration certificate, passport, or other documents may also be required.
+
+32. Can someone apply for new voter/NID registration without a passport?
+
+Answer: Yes. A passport is not the only mandatory document for new voter registration. Applicants may use a birth registration certificate, educational certificates, citizenship certificate, proof of address, and other required supporting documents.
+
+33. What should I do if I previously completed voter/NID registration but never received my NID card?
+
+Answer: The applicant should not submit another new voter registration application. Instead, they should visit the NID Services Portal and use the Claim Account option with their form number and date of birth. After completing the account registration process, they may log in and download their NID copy if the service is available.
+
+34. What should I do if my online voter/NID registration application is rejected?
+
+Answer: First, the applicant should identify the reason for rejection. If the application was rejected because of incorrect information or incomplete documents, the applicant should correct the information and provide the necessary supporting documents. They should contact the relevant Upazila or District Election Office before submitting another application.
+
+35. What should I do if my new voter/NID registration application remains pending for a long time?
+
+Answer: The applicant should log in to the NID Services Portal and check the current application status. If there is no progress for an extended period, they should contact the relevant Upazila or District Election Office with their application number or form number. They may also contact the Election Commission's helpline at 105.
+
+36. How can I check whether my voter/NID registration application has been approved?
+
+Answer: The applicant can log in to their account on the NID Services Portal and check the current application status. If the application is approved, the applicant may receive their NID number or card copy according to the next instructions provided by the Election Commission.
+
+37. How can I correct mistakes in my submitted voter/NID registration application?
+
+Answer: First, the applicant should check the current stage of the application. If changes are not available after submission, they should contact the relevant Upazila or Thana Election Office to learn about the correction procedure. Supporting documents proving the correct information may be required.
+
+38. Can I cancel my submitted voter/NID registration application?
+
+Answer: If an applicant needs to cancel a submitted application, they should contact the relevant Election Office and ask about the applicable procedure based on the application's current status. If the application has already been approved or registration has been completed, the normal cancellation procedure may not apply.
+
+39. What should I do if I lose my voter/NID registration application tracking number?
+
+Answer: The applicant should contact the relevant Upazila or Thana Election Office with their application receipt, form number, date of birth, and other identity-related information. After verifying the applicant's identity, the office may provide the necessary application information.
+
+40. How can I contact the Election Commission regarding my voter/NID application?
+
+Answer: Applicants can contact the Election Commission through the following channels:
+- Helpline: 105
+- Alternative number: +880 1708-501261
+- Email: info@nidw.gov.bd
+- Relevant Upazila, Thana, or District Election Office.
+The official portal generally lists its contact service hours as Sunday to Thursday, from 9:00 AM to 5:00 PM.
+
+41. What should I do if my biometric information cannot be captured during voter/NID registration?
+
+Answer: If fingerprints or other biometric information cannot be captured, the applicant should inform the relevant Election Office. The office may arrange another biometric collection session or an alternative verification process if necessary. The applicant must follow the instructions provided by the Election Office.
+
+42. Is physical presence required for new voter/NID registration?
+
+Answer: Yes. During new voter and NID registration, applicants are generally required to appear physically at the designated Election Office to provide their photograph, fingerprints, iris information, and other required biometric information.
+
+43. Is fingerprint verification mandatory for new voter/NID registration?
+
+Answer: Biometric information, including fingerprints, is collected and verified during new voter registration. However, if fingerprints cannot be collected due to a physical condition, the applicant should contact the relevant Election Office to learn about alternative verification arrangements.
+
+44. How can I create an account on the Bangladesh NID Services website?
+
+Answer: First, visit https://services.nidw.gov.bd. Then select the Register or Claim Account option. Provide the required information, such as the NID number or form number, date of birth, and other requested details. Complete mobile number verification, NID Wallet face verification, and password setup if required by the system.
+
+45. How can I register for an online NID account using my NID number?
+
+Answer: Visit the NID Services Portal and select Claim Account. Enter your NID number, date of birth, and the CAPTCHA code. Continue to the next step and complete the required identity verification process to create your online NID account.
+
+46. How can I verify my NID account using an activation code?
+
+Answer: During account registration, the system may send a verification code to the registered contact method. Enter the received code in the designated field. If the code is correct, the verification process will be completed. For expatriate Bangladeshis, OTP and notification services may also be provided through email.
+
+47. What should I do if I do not receive the OTP during NID account verification?
+
+Answer: First, check whether the registered mobile number or email address is correct. Also check the Spam or Junk folder if the OTP is sent through email. Wait for a short period and try requesting another OTP. If the problem continues, contact the NID helpline at 105.
+
+48. How can I change the mobile number linked to my NID account?
+
+Answer: Log in to the NID Services Portal and check whether the account settings or profile section provides an option to change the registered mobile number. If the option is available, complete the required verification process. If online modification is unavailable, contact the relevant Election Office or NID helpline.
+
+49. What should I do if my registered mobile number linked to my NID account is no longer active?
+
+Answer: First, contact the mobile operator to check whether the old mobile number can be recovered. If recovery is not possible, contact the NID Services authority to learn about changing the registered mobile number through identity verification. Applicants should not use another person's mobile number to create or access their NID account without proper authorization.
+
+50. How can I change my NID account password?
+
+Answer: Log in to the NID Services Portal and use the Password Change option if available in the account settings. If the current password has been forgotten, select Forgot Password and complete the required verification process to set a new password.
+
+51. What should I do if my online NID account is locked?
+
+Answer: If the account is locked due to repeated incorrect password attempts, wait for some time and try again. The Forgot Password option may be used to recover access. If the issue continues, contact the NID helpline at 105.
+
+52. How can I log in to my NID account from a new mobile phone?
+
+Answer: Open the NID Services Portal using a browser on the new mobile phone. Enter the existing NID account username or NID number and password. For security purposes, additional verification or NID Wallet face verification may be required on the new device.
+
+53. Can I access my online NID account without a smartphone?
+
+Answer: Yes. The NID Services Portal can be accessed through a computer or another device with a compatible web browser. However, certain security and identity verification procedures may require the NID Wallet application and face verification.
+
+54. How can I download my NID card PDF for the first time?
+
+Answer: First, create an account or complete the Claim Account process on https://services.nidw.gov.bd. Then log in and navigate to the Download option. If the NID card download service is available for the applicant, they can download their NID card PDF from there.
+
+55. Can I download my NID card before receiving the physical NID card?
+
+Answer: Yes. An individual whose voter registration has been completed but who has not yet received the physical NID card may use their form number and date of birth to complete the Claim Account process. After logging in, they may be able to download their NID copy through the Download option.
+
+56. How can I print my downloaded NID card?
+
+Answer: First, download the NID card PDF. Open the PDF file on a computer or mobile device and select the Print option. Before printing, make sure that the photograph, text, NID number, and other information are clearly visible.
+
+57. Is a downloaded online NID card PDF valid for official purposes?
+
+Answer: An NID copy downloaded from the Election Commission's official online system can be used as a digital copy of the identity document. However, individual institutions may require the original Smart NID card, additional verification, or other supporting documents. Therefore, acceptance may vary depending on the institution and purpose.
+
+58. Where can I collect my physical NID card after voter registration?
+
+Answer: After completing new voter registration, the applicant should contact the relevant Upazila or Thana Election Office to learn about the card distribution process. Once the Smart NID card is ready, it can be collected according to the distribution arrangements established by the Election Commission.
+
+59. What should I do if my Smart NID card has not been delivered for a long time?
+
+Answer: First, check the current card status using the Election Commission's Smart Card Status service. Then contact the relevant Upazila or Thana Election Office to obtain information about card distribution.
+
+60. How can I check whether my Smart NID card is ready for collection?
+
+Answer: Visit https://services.nidw.gov.bd/nid-pub/card-status. Enter your NID number or form number, date of birth, and CAPTCHA code. Then submit the information to check the current status of your Smart NID card.
+
+61. Can I collect my NID card from a different Upazila Election Office?
+
+Answer: Normally, NID cards are distributed through the designated Election Office or distribution centre. Permission to collect a card from another Upazila Election Office is not automatically available. Applicants should contact the relevant Election Office to confirm whether such an arrangement is possible.
+
+62. Can someone else collect my NID card on my behalf?
+
+Answer: Whether another person can collect an NID card depends on the card distribution rules and permission from the relevant Election Office. If the applicant is required to appear personally, another person cannot collect the card on their behalf. Applicants should contact the Election Office to learn about the requirements for an authorized representative, identity documents, and authorization letter.
+
+63. What documents are required to correct my name on my NID card?
+
+Answer: The following documents may be required depending on the type of name correction:
+- SSC or equivalent educational certificate.
+- Online birth registration certificate.
+- Passport or driving licence.
+- Service book or appointment letter for employed individuals, where applicable.
+- Marriage certificate or Kabinnama, where relevant.
+- Other supporting documents requested by the Election Commission.
+For major name changes, an affidavit and a notice published in a national daily newspaper may also be required.
+
+64. Can I correct my name on my NID card using only my birth certificate?
+
+Answer: A birth registration certificate may be considered depending on the applicant's circumstances and the type of correction requested. However, if the applicant has passed the SSC or an equivalent examination, the educational certificate is generally given greater importance. Therefore, it cannot be guaranteed that every name correction will be approved using only a birth registration certificate.
+
+65. How can I change my name on my NID card after marriage?
+
+Answer: After marriage, the applicant must submit a correction application through the NID Services Portal. Supporting documents may include a Kabinnama, educational certificates, birth registration certificate, and other acceptable evidence. Major name changes may require additional documents.
+
+66. How can I add or remove a title from my NID card name?
+
+Answer: The applicant must submit a name correction application through the NID Services Portal. Supporting documents such as educational certificates, birth registration certificates, passports, or other acceptable evidence may be required to establish the proposed name. Approval depends on verification by the Election Commission.
+
+67. How can I correct my father's or mother's NID number in my NID records?
+
+Answer: The applicant must submit a correction application through the NID Services Portal or contact the relevant Election Office. Documents such as the applicant's birth registration certificate, educational certificates, and copies of the parents' NID cards may be required. The Election Commission may verify family information if necessary.
+
+68. How can I update my marital status on my NID card?
+
+Answer: Log in to the NID Services Portal and submit a correction application. If the applicant is married, a Kabinnama or other marriage evidence may be required. In case of divorce, a divorce certificate or applicable legal document must be submitted. The information may be updated after verification.
+
+69. How can I add my spouse's name to my NID information?
+
+Answer: Submit an NID information correction application along with the required marriage documents, such as a Kabinnama and a copy of the spouse's NID card. The information that can be added or displayed in the NID record will depend on the current rules of the Election Commission.
+
+70. How can I remove my spouse's name from my NID information after divorce?
+
+Answer: Submit a correction application through the NID Services Portal or contact the relevant Election Office. A divorce certificate or applicable court document must be provided as evidence of the divorce. The Election Commission will review the application and decide on the necessary correction.
+
+71. How can I correct my blood group on my NID card?
+
+Answer: To correct the blood group, the applicant should obtain a blood group test report from a recognized diagnostic centre or hospital. The report must then be submitted with the NID correction application.
+
+72. Can I change my date of birth on my NID card more than once?
+
+Answer: Date-of-birth correction is considered a highly important matter. Under Election Commission rules, every correction requires appropriate supporting evidence, and repeated changes to the same information are generally not accepted without proper justification. If the date of birth has already been corrected, a new application may require special verification and approval from the relevant authority.
+
+73. What documents are required for a major date-of-birth correction on my NID card?
+
+Answer: Strong supporting evidence is required for major date-of-birth corrections. Documents may include:
+- SSC or equivalent educational certificate.
+- Birth registration certificate.
+- Passport.
+- Previous educational certificates.
+- Other acceptable age verification documents.
+If an SSC or equivalent certificate is available, it is generally given special importance. The Election Commission may conduct additional verification or investigation for major corrections.
+
+74. How can I correct my occupation information on my NID card?
+
+Answer: The applicant must submit a correction application through the NID Services Portal or contact the relevant Election Office. Employment-related documents or other acceptable evidence may be required if the occupation has changed. However, according to the Election Commission's FAQ, occupation information is not printed on the NID card.
+
+75. How can I update my educational qualification in my NID information?
+
+Answer: Submit a correction application through the NID Services Portal and provide an attested copy of the highest educational qualification certificate. SSC, HSC, bachelor's degree, or other accepted certificates may be used as supporting evidence.
+
+76. Can I correct my NID information if my SSC certificate and birth certificate contain different information?
+
+Answer: First, the applicant must identify which information is correct. If an SSC or equivalent certificate is available, it is generally given greater importance during NID correction. The applicant may need to correct the birth registration information to make it consistent with the NID record. Both documents should be submitted, and the applicant should follow the instructions of the relevant Election Office.
+
+77. How can I update my photograph or signature on my NID card?
+
+Answer: Log in to the NID Services Portal and follow the designated procedure for photograph or signature updates. The applicant may need to attend an appointment in person to provide a new photograph or signature. Additional supporting documents may be required for signature correction.
+
+78. Can I change my gender information on my NID card?
+
+Answer: If the gender information on an NID card is incorrect, the applicant must submit a correction application. Supporting documents such as a birth registration certificate, educational certificates, medical documents, or other acceptable evidence may be required. The application may undergo special verification by the Election Commission.
+
+79. How can I correct my place of birth on my NID card?
+
+Answer: Submit a correction application through the NID Services Portal. Documents such as a birth registration certificate, educational certificates, passport, or other acceptable proof of birthplace may be required. The Election Commission will review the documents and decide on the correction.
+
+80. What should I do if my NID information is incorrect due to a data-entry mistake?
+
+Answer: The applicant must submit an NID correction application with acceptable documents proving the correct information. If the mistake occurred during data entry by the Election Commission, the applicant should clearly mention this in the application. They may also contact the relevant Election Office to request verification and correction.
+
+81. What documents are required to change my present address on my NID card?
+
+Answer: The following documents may be required to change the present address on an NID card:
+- Copy of an NID card belonging to a family member.
+- Electricity, gas, or telephone bill.
+- House rent receipt.
+- Holding tax receipt.
+- Address verification certificate from the Chairman, Ward Councillor, or relevant local representative.
+The applicant must submit the application to the relevant Election Office with the required supporting documents.
+
+82. Can I change my permanent address on my NID card without changing my voter area?
+
+Answer: Changing a permanent address and transferring a voter area are two separate matters. If the applicant only needs to correct the spelling or details of an existing address, a general correction application may be sufficient. However, if the applicant needs to change the voter area due to a change of residence, the prescribed voter area transfer procedure must be followed.
+
+83. How can I transfer my voter area from one district to another?
+
+Answer: If an applicant permanently moves to another district, they can apply to transfer their voter area through the NID Services Portal or the relevant Upazila or Thana Election Office. Form 13 is generally used for voter area transfer. The applicant must provide proof of the new address and a copy of their NID card. The voter area will be changed after verification and approval.
+
+84. How can I transfer my voter registration from one Upazila to another?
+
+Answer: If an individual permanently moves from one Upazila to another, they can apply for voter area transfer using Form 13. The application must be submitted to the relevant Election Office along with supporting documents proving the new address. After verification and approval, the voter registration will be transferred.
+
+85. How can I change my assigned polling center for voter registration?
+
+Answer: Changing an assigned polling centre depends on the applicant's voter area and the procedures established by the Election Commission. A voter cannot freely select any polling centre simply based on personal preference. If the applicant changes their actual residential address or voter area, they should contact the relevant Election Office and follow the prescribed transfer procedure.
+
+86. What is Form 13 for NID and voter area transfer, and when is it required?
+
+Answer: Form 13 is an application form used to transfer a voter's registration from one voter area to another. An individual who wants to move their voter registration because of a change in residence may use this form. The completed form must be submitted to the relevant Upazila or Thana Election Office.
+
+87. What is Form 14 for NID and voter information, and when is it required?
+
+Answer: Form 14 is an application form used to correct information in the voter list. If a voter's name or other information is incorrect in the voter list, this form may be used to request correction. The application must be submitted to the relevant Election Office along with the necessary supporting documents.
+
+88. Can I vote in my previous voter area after applying for voter area transfer?
+
+Answer: Submitting a voter area transfer application does not automatically complete the transfer. The applicant must verify whether the application has been approved and which area contains their name in the final voter list. Voting rights must be exercised according to the final voter list and the Election Commission's instructions.
+
+89. How can I find my assigned polling station using my NID information?
+
+Answer: Visit the Bangladesh Election Commission's polling station search service. Enter your NID or voter number and date of birth to search for your assigned polling station. Depending on the available service, you may also search using division, district, Upazila, and electoral area information.
+
+Official website: https://ecs.gov.bd/polling-station
+
+90. What should I do if my name is missing from the voter list despite having an NID card?
+
+Answer: First, contact the relevant Upazila or Thana Election Office to verify your voter registration status. If you have an NID number but your name is missing from the voter list, request verification of your registration records. Depending on the situation, you may submit a complaint or correction application to the Election Commission.
+
+91. What should I do if someone else is using my NID information?
+
+Answer: If someone uses your NID information without your permission, immediately submit a written complaint to the relevant Election Office. If necessary, file a General Diary (GD) at the nearest police station. If there is evidence of identity theft or fraud, seek assistance from the relevant law enforcement authorities.
+
+92. What should I do if my NID number shows incorrect information on a government website?
+
+Answer: First, compare the information displayed on the government website with the information available in your own NID Services Portal account. If the information in the NID database itself is incorrect, submit a correction application with the necessary supporting documents. If the problem is related to how another government website displays your information, contact the authority responsible for that website.
+
+93. Can a person legally have two NID numbers in Bangladesh?
+
+Answer: No. Under Bangladesh's National Identity Registration Act, having more than one National Identity Card is a punishable offence. Each eligible citizen is required to have only one NID.
+
+94. What should I do if I accidentally receive two NID numbers?
+
+Answer: Immediately inform the relevant Upazila or District Election Office in writing. Submit copies of both NID numbers along with supporting identity documents. The Election Commission will verify the records, determine the correct registration, and take the necessary steps. Applicants should not independently attempt to cancel or use one of the NID numbers without official instructions.
+
+95. How can I report a fake or fraudulent NID card?
+
+Answer: Collect a copy of the suspected fake NID card or other relevant evidence and submit a complaint to the NID Division of the Election Commission. If necessary, file a complaint or General Diary (GD) at the nearest police station. Creating, using, or possessing a fraudulent NID card is a punishable offence under applicable law.
+
+96. What should I do if my NID card is stolen?
+
+Answer: First, file a General Diary (GD) at the nearest police station. Then log in to the NID Services Portal and select the Reissue option to apply for a replacement card. Submit the GD copy and other required information where applicable. After approval, the applicant may be able to download an NID copy online.
+
+97. Can I apply for a duplicate NID card if my original NID card is damaged?
+
+Answer: Yes. If the original NID card is damaged, the applicant can apply for reissue through the NID Services Portal. The applicant must provide the necessary information and supporting documents. After approval, a replacement NID card may be issued. Applicable fees may be required.
+
+98. What should I do if my NID card is damaged but the NID number is still readable?
+
+Answer: Even if the NID number is still readable, the applicant should apply for reissue if the card is no longer usable. They can access their online NID account using their NID number and date of birth and submit a reissue application. Depending on the requirements, information or a copy of the damaged card may need to be provided.
+
+99. Can a person who has acquired foreign citizenship retain eligibility for a Bangladeshi NID card?
+
+Answer: This depends on the person's actual citizenship status. Acquiring foreign citizenship does not automatically cancel Bangladeshi citizenship in every situation. It is necessary to verify whether Bangladeshi citizenship remains valid, whether dual citizenship permission applies, and whether the relevant citizenship law requirements are fulfilled. If necessary, the applicant should confirm their citizenship status through the Ministry of Home Affairs or the relevant Bangladesh Embassy before applying for an NID card.
+
+100. What legal action can be taken if someone provides false information during NID registration?
+
+Answer: Under the National Identity Registration Act, 2023, knowingly providing false information or concealing information to obtain an NID may constitute a criminal offence.
+
+The possible penalties include:
+- Imprisonment for up to 1 year.
+- A fine of up to BDT 20,000.
+- Or both imprisonment and a fine.
+Knowingly obtaining more than one NID is also subject to punishment under the applicable law.

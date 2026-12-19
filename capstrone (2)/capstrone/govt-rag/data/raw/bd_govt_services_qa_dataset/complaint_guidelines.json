@@ -1,0 +1,83 @@
+[
+  {
+    "question_bn": "এই নির্দেশিকা অনুযায়ী 'অভিযোগ' বলতে কী বোঝায়?",
+    "answer_bn": "ভূমি মন্ত্রণালয় ও এর আওতাধীন দপ্তর বা কর্মকর্তা-কর্মচারী কর্তৃক (ক) নির্ধারিত সেবা বা সেবাপদ্ধতি সম্পর্কে সেবাপ্রত্যাশীর অসন্তুষ্টি, (খ) বৈধ ভূমিসেবা প্রদানে অস্বীকৃতি, হয়রানি বা অকারণ বিলম্ব অথবা উৎকোচ দাবি/গ্রহণ, (গ) সেবা প্রদানে বিধিবহির্ভূত কাজ বা আচরণ — এসবের যেকোনো একটি বা একাধিক বিষয়কে অভিযোগ বলা হয়। তবে রাজস্ব আদালত বা সিভিল আদালতে বিচারাধীন কোনো বিষয় বা আদেশ এর অন্তর্ভুক্ত নয়।",
+    "question_en": "What counts as a 'complaint' under this guideline?",
+    "answer_en": "A complaint means any one or more of the following made by a service seeker against the Ministry of Land or its officials: (a) dissatisfaction about a prescribed service or service procedure, (b) refusal to provide a legitimate land service, harassment, unreasonable delay, or demanding/accepting a bribe, or (c) any unauthorized act or conduct related to the service provided. It does NOT include any matter or order that is sub judice (pending) in a revenue court or civil court.",
+    "level": "detail",
+    "category": "complaint_guidelines",
+    "source": "ভূমিসেবায় অভিযোগ ব্যবস্থাপনা নির্দেশিকা, ২০২৬"
+  },
+  {
+    "question_bn": "কে অভিযোগকারী হতে পারবেন?",
+    "answer_bn": "ভূমি মন্ত্রণালয়ের আওতাধীন ভূমিসেবা প্রাপ্তিতে সংক্ষুব্ধ বা অসন্তুষ্ট যেকোনো নাগরিক, অথবা তার পক্ষে অনুমতিপ্রাপ্ত কোনো ব্যক্তি বা প্রতিষ্ঠান এই নির্দেশিকার অধীনে প্রতিকারের জন্য অভিযোগ দাখিল করতে পারবেন।",
+    "question_en": "Who can be a complainant?",
+    "answer_en": "Any citizen who is aggrieved or dissatisfied with a land service under the Ministry of Land, or a person/organization authorized on their behalf, can file a complaint under this guideline seeking remedy.",
+    "level": "detail",
+    "category": "complaint_guidelines",
+    "source": "ভূমিসেবায় অভিযোগ ব্যবস্থাপনা নির্দেশিকা, ২০২৬"
+  },
+  {
+    "question_bn": "কোন কোন মাধ্যমে অভিযোগ দাখিল করা যাবে?",
+    "answer_bn": "অভিযোগ দাখিল করা যাবে: হার্ডকপি (স্বাক্ষরিত ও হাতে লেখা বা মুদ্রিত), সফটকপি (অনলাইনে নির্দিষ্ট ওয়েবলিংকে ফর্ম পূরণ বা স্ক্যান/ছবি আপলোড করে), রেকর্ডকৃত কণ্ঠ, ছাপা বা ইলেকট্রনিক সংবাদমাধ্যমে প্রকাশিত প্রতিবেদন, সোশ্যাল মিডিয়া প্ল্যাটফর্মে শেয়ারকৃত অভিযোগ, অথবা মৌখিকভাবে জানানো তথ্যের ভিত্তিতে লিখিত আকারে।",
+    "question_en": "Through which channels can a complaint be filed?",
+    "answer_en": "A complaint may be filed as: a hardcopy (signed, handwritten or printed), a softcopy (via an online form on the designated web link, or by uploading a scanned copy/photo), a recorded voice message, a report published in print or electronic media, a complaint shared on a social media platform, or written down based on information reported orally.",
+    "level": "detail",
+    "category": "complaint_guidelines",
+    "source": "ভূমিসেবায় অভিযোগ ব্যবস্থাপনা নির্দেশিকা, ২০২৬"
+  },
+  {
+    "question_bn": "একজন সাধারণ নাগরিক তার ইউনিয়ন/উপজেলা ভূমি অফিসের কোনো কর্মকর্তার বিরুদ্ধে অভিযোগ করতে চাইলে কার কাছে করবেন?",
+    "answer_bn": "ইউনিয়ন ভূমি অফিসের কোনো কর্মকর্তা/কর্মচারী বা উপজেলা ভূমি অফিসের কোনো কর্মকর্তা/কর্মচারীর বিরুদ্ধে অভিযোগ সহকারী কমিশনার (ভূমি)-এর কাছে করতে হবে। উপজেলা নির্বাহী অফিসারের অফিসের কর্মকর্তা-কর্মচারীর বিরুদ্ধে অভিযোগ করতে হবে উপজেলা নির্বাহী অফিসারের কাছে।",
+    "question_en": "If a citizen wants to complain about an official at their Union/Upazila Land Office, who should they complain to?",
+    "answer_en": "A complaint against an official/staff member of the Union Land Office, or of the Upazila Land Office, should be filed with the Assistant Commissioner (Land). A complaint against staff of the Upazila Nirbahi Officer's (UNO) office should be filed with the Upazila Nirbahi Officer.",
+    "level": "detail",
+    "category": "complaint_guidelines",
+    "source": "ভূমিসেবায় অভিযোগ ব্যবস্থাপনা নির্দেশিকা, ২০২৬"
+  },
+  {
+    "question_bn": "সাধারণভাবে একটি অভিযোগ নিষ্পত্তি হতে সর্বোচ্চ কত দিন সময় লাগতে পারে?",
+    "answer_bn": "সাধারণভাবে অভিযোগ নিষ্পত্তির জন্য সময়সীমা অনধিক ৩০ (ত্রিশ) কার্যদিবস। তদন্তের প্রয়োজন হলে অতিরিক্ত ১০ (দশ) কার্যদিবস সময় পাওয়া যাবে।",
+    "question_en": "What is the maximum time normally allowed to resolve a complaint?",
+    "answer_en": "Normally, a complaint must be resolved within 30 (thirty) working days. If an investigation is needed, an additional 10 (ten) working days are allowed.",
+    "level": "detail",
+    "category": "complaint_guidelines",
+    "source": "ভূমিসেবায় অভিযোগ ব্যবস্থাপনা নির্দেশিকা, ২০২৬"
+  },
+  {
+    "question_bn": "অভিযোগ নিষ্পত্তির সিদ্ধান্তে সন্তুষ্ট না হলে আপিল করতে কত দিনের মধ্যে করতে হবে?",
+    "answer_bn": "মূল অভিযোগ নিষ্পত্তির ফলাফল অবহিত হওয়ার তারিখ থেকে অনধিক ১৫ (পনেরো) কার্যদিবসের মধ্যে আপিল দাখিল করতে হবে। এর পরে দাখিল করা আপিল আমলে নেওয়া হবে না।",
+    "question_en": "Within how many days must an appeal be filed after being unsatisfied with a complaint decision?",
+    "answer_en": "An appeal must be filed within 15 (fifteen) working days from the date the complainant was notified of the original complaint's outcome. Appeals filed after this deadline will not be considered.",
+    "level": "detail",
+    "category": "complaint_guidelines",
+    "source": "ভূমিসেবায় অভিযোগ ব্যবস্থাপনা নির্দেশিকা, ২০২৬"
+  },
+  {
+    "question_bn": "আপিল নিষ্পত্তির জন্য সময়সীমা কত?",
+    "answer_bn": "আপিল দাখিলের তারিখ থেকে অনধিক ৩০ (ত্রিশ) কার্যদিবসের মধ্যে আপিল নিষ্পত্তি করতে হবে, এবং আপিল কর্তৃপক্ষের সিদ্ধান্তই চূড়ান্ত বলে গণ্য হবে।",
+    "question_en": "What is the time limit for resolving an appeal?",
+    "answer_en": "An appeal must be resolved within 30 (thirty) working days from the date it was filed, and the decision of the appellate authority is treated as final.",
+    "level": "detail",
+    "category": "complaint_guidelines",
+    "source": "ভূমিসেবায় অভিযোগ ব্যবস্থাপনা নির্দেশিকা, ২০২৬"
+  },
+  {
+    "question_bn": "সহকারী কমিশনার (ভূমি) কর্তৃক নিষ্পত্তিকৃত অভিযোগের বিরুদ্ধে আপিল করতে হলে কার কাছে করব?",
+    "answer_bn": "সহকারী কমিশনার (ভূমি) কর্তৃক নিষ্পত্তিকৃত অভিযোগের সিদ্ধান্তের বিরুদ্ধে আপিল কর্তৃপক্ষ হলেন অতিরিক্ত জেলা প্রশাসক (রাজস্ব)।",
+    "question_en": "If I want to appeal a decision made by the Assistant Commissioner (Land), who is the appellate authority?",
+    "answer_en": "The appellate authority for a decision made by the Assistant Commissioner (Land) is the Additional Deputy Commissioner (Revenue).",
+    "level": "detail",
+    "category": "complaint_guidelines",
+    "source": "ভূমিসেবায় অভিযোগ ব্যবস্থাপনা নির্দেশিকা, ২০২৬"
+  },
+  {
+    "question_bn": "অভিযোগ যদি মিথ্যা বা হয়রানিমূলক প্রমাণিত হয় তাহলে কী হতে পারে?",
+    "answer_bn": "অভিযোগ অসত্য ও হয়রানিমূলক প্রমাণিত হলে সংশ্লিষ্ট কমপ্লেইন্ট ম্যানেজমেন্ট অফিসার (CMO) অভিযোগকারীকে প্রথমবার সতর্ক করতে পারবেন, এবং দ্বিতীয়বার একই ধরনের অভিযোগ করলে অফিস প্রধানের সম্মতিতে সেই ব্যক্তিকে নির্দিষ্ট সময়ের জন্য অভিযোগ দাখিল করা থেকে বিরত রাখা যেতে পারে।",
+    "question_en": "What can happen if a complaint is proven false and made to harass an official?",
+    "answer_en": "If a complaint is proven to be untrue and made for harassment, the relevant Complaint Management Officer (CMO) may issue a warning to the complainant the first time; if the same person repeats such a complaint a second time, with the head of office's consent they may be barred from filing complaints for a specified period.",
+    "level": "detail",
+    "category": "complaint_guidelines",
+    "source": "ভূমিসেবায় অভিযোগ ব্যবস্থাপনা নির্দেশিকা, ২০২৬"
+  }
+]

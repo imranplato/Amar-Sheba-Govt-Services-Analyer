@@ -1,0 +1,92 @@
+{
+  "total_chunks": 346,
+  "generated_at": "2026-09-17T17:10:31.425468+00:00",
+  "by_service": {
+    "driving_license": 94,
+    "nid_registration": 14,
+    "nid_correction": 14,
+    "epassport": 22,
+    "online_gd": 56,
+    "ereturn": 60,
+    "education_certificate_correction": 5,
+    "land_development_tax": 64,
+    "platform": 1,
+    "land_mutation_records": 14,
+    "vehicle_ownership_tax": 2
+  },
+  "by_authority_level": {
+    "1": 1,
+    "3": 2,
+    "4": 4,
+    "6": 338,
+    "7": 1
+  },
+  "by_verification_status": {
+    "provider_asserted": 338,
+    "verified": 3,
+    "needs_review": 4,
+    "unverified": 1
+  },
+  "issues_summary": {
+    "missing_source_url": 342,
+    "duplicate_content_hash": 2
+  },
+  "issues_detail": {
+    "missing_source_url": [
+      "qa_7957c850d4f9",
+      "qa_e256c1a84b79",
+      "qa_28443c544048",
+      "qa_83d29a252122",
+      "qa_2852091c3b60",
+      "qa_ab52dd451056",
+      "qa_e38779aabd8a",
+      "qa_74570f2b4b9f",
+      "qa_8f6f81447552",
+      "qa_ac740c5bf9cb",
+      "qa_704526fc668a",
+      "qa_f14b01c1840d",
+      "qa_fc7c80c50e09",
+      "qa_6681c2eac3f9",
+      "qa_a4b5dd96ca5d",
+      "qa_76685e713206",
+      "qa_9f3660a3ae11",
+      "qa_659557ab4005",
+      "qa_60db1d1edf5e",
+      "qa_d3e6010309de",
+      "qa_84f9c009c958",
+      "qa_428c73b2c019",
+      "qa_0cb96d081064",
+      "qa_0944b75bd638",
+      "qa_95690ae5f0fc",
+      "qa_4cda8a97300a",
+      "qa_41d9d33ec384",
+      "qa_8663aa797518",
+      "qa_f28936abeae2",
+      "qa_351916661444",
+      "qa_3aef4111ff22",
+      "qa_ec28457995d5",
+      "qa_2bbab34d1f26",
+      "qa_c63274f73f66",
+      "qa_808c2bf87122",
+      "qa_cf90febbd768",
+      "qa_aa1166cc7045",
+      "qa_7a866c9db66b",
+      "qa_18754ad356fc",
+      "qa_526a3e7308f7",
+      "qa_224b42dab251",
+      "qa_d63a8e25f5bf",
+      "qa_00fb9dbd5521",
+      "qa_30e2f10d59db",
+      "qa_b603f119a385",
+      "qa_5c2709e19780",
+      "qa_ec473339abbf",
+      "qa_e00b8cd1248e",
+      "qa_9b8e7e46026d",
+      "qa_154561919275"
+    ],
+    "duplicate_content_hash": [
+      "sha256:0daebf90ec435555",
+      "sha256:ea39fe7b5f671c59"
+    ]
+  }
+}

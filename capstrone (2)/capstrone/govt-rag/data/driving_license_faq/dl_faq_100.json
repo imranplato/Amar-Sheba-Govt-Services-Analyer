@@ -1,0 +1,3894 @@
+{
+ "version": 1,
+ "description": "101 driving-license FAQ questions with their active answers and intent-matching specs. Built by scripts/build_dl_faq_dataset.py; concepts are defined in app/retrieval/dl_lexicon.py.",
+ "inactive_alternatives": {
+  "1": "previous answer (existing:process) kept in its source file, not used",
+  "21": "answers_en.json / answers_bn.json (newer alternative, not used)",
+  "31": "answers_en.json / answers_bn.json (newer alternative, not used)",
+  "41": "answers_en.json / answers_bn.json (newer alternative, not used)",
+  "51": "answers_en.json / answers_bn.json (newer alternative, not used)",
+  "61": "answers_en.json / answers_bn.json (newer alternative, not used)",
+  "62": "answers_en.json / answers_bn.json (newer alternative, not used)",
+  "71": "answers_en.json / answers_bn.json (newer alternative, not used)",
+  "72": "answers_en.json / answers_bn.json (newer alternative, not used)",
+  "81": "answers_en.json / answers_bn.json (newer alternative, not used)",
+  "82": "answers_en.json / answers_bn.json (newer alternative, not used)",
+  "91": "answers_en.json / answers_bn.json (newer alternative, not used)",
+  "92": "answers_en.json / answers_bn.json (newer alternative, not used)",
+  "97": "answers_en.json / answers_bn.json (newer alternative, not used)",
+  "98": "previous answer (existing:reschedule) kept in its source file, not used"
+ },
+ "categories": [
+  {
+   "code": "1",
+   "title_en": "Basic Knowledge",
+   "title_bn": "ড্রাইভিং লাইসেন্সের প্রাথমিক ধারণা",
+   "question_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "code": "2",
+   "title_en": "Learner Driving License",
+   "title_bn": "শিক্ষানবিশ ড্রাইভিং লাইসেন্স",
+   "question_ids": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "code": "3",
+   "title_en": "Eligibility and Requirements",
+   "title_bn": "যোগ্যতা ও প্রয়োজনীয় শর্তাবলি",
+   "question_ids": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+   ]
+  },
+  {
+   "code": "4",
+   "title_en": "Documents and Application Issues",
+   "title_bn": "প্রয়োজনীয় কাগজপত্র ও আবেদনসংক্রান্ত সমস্যা",
+   "question_ids": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+   ]
+  },
+  {
+   "code": "5",
+   "title_en": "Fees and Payment",
+   "title_bn": "ফি ও পেমেন্ট",
+   "question_ids": [
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+   ]
+  },
+  {
+   "code": "6",
+   "title_en": "Driving Test and Examination",
+   "title_bn": "ড্রাইভিং পরীক্ষা ও মূল্যায়ন",
+   "question_ids": [
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+   ]
+  },
+  {
+   "code": "7",
+   "title_en": "Application Status and Card Delivery",
+   "title_bn": "আবেদনের অবস্থা ও লাইসেন্স কার্ড বিতরণ",
+   "question_ids": [
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70
+   ]
+  },
+  {
+   "code": "8",
+   "title_en": "Renewal and Lost License",
+   "title_bn": "নবায়ন ও হারানো লাইসেন্স",
+   "question_ids": [
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80
+   ]
+  },
+  {
+   "code": "9",
+   "title_en": "License Categories and Types",
+   "title_bn": "ড্রাইভিং লাইসেন্সের ক্যাটাগরি ও ধরন",
+   "question_ids": [
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90
+   ]
+  },
+  {
+   "code": "10",
+   "title_en": "Correction, Rescheduling and Special Cases",
+   "title_bn": "তথ্য সংশোধন, পরীক্ষার তারিখ পরিবর্তন ও বিশেষ সমস্যা",
+   "question_ids": [
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "id": 1,
+   "category": "1",
+   "category_en": "Basic Knowledge",
+   "category_bn": "ড্রাইভিং লাইসেন্সের প্রাথমিক ধারণা",
+   "intent": "process",
+   "question_en": "I want to know the complete process for getting a driving license",
+   "question_bn": "আমি ড্রাইভিং লাইসেন্স পাওয়ার সম্পূর্ণ প্রক্রিয়া সম্পর্কে জানতে চাই।",
+   "answer_en": "**Complete Process of Getting a Driving License in Bangladesh**\n\nTo legally drive a motor vehicle in Bangladesh, you must obtain a driving license from the Bangladesh Road Transport Authority (BRTA). The process generally involves two main stages: first, obtaining a Learner or Learner Driving License, and then passing the required examinations to apply for a Smart Card Driving License.\n\n### **1. Check the Eligibility Requirements**\n\nThe general eligibility requirements for obtaining a driving license are:\n\n- **Non-Professional License:** Minimum age of 18 years.\n- **Professional License:** Minimum age of 21 years.\n- Minimum educational qualification of passing Class Eight or an equivalent examination.\n- Must be physically and mentally fit to drive.\n\n### **2. Create an Account on the BRTA Service Portal**\n\nFirst, visit the official BRTA online service portal:\n\n**Website:** https://bsp.brta.gov.bd/\n\nRegister using your National Identity Card (NID) and provide the required personal information to create an account.\n\n### **3. Apply for a Learner Driving License**\n\nLog in to your account and select the Learner License Application option under the Driving License section.\n\nThe following information and documents are generally required:\n\n- Applicant's photograph.\n- National Identity Card (NID) or an accepted identity document.\n- Medical certificate issued by a registered physician.\n- Educational qualification certificate.\n- Required proof of present and permanent addresses.\n- Selection of vehicle category (e.g., motorcycle or motor car).\n\nComplete the application, upload the required documents, and pay the prescribed fee online. After completing the application, download or print your Learner Driving License.\n\n### **4. Receive Driving Training**\n\nAfter obtaining the Learner License, you should generally receive driving training for approximately 2–3 months.\n\nDuring this period, learn driving rules, traffic laws, road safety regulations, and practical driving skills.\n\n### **5. Attend the Driving Examinations**\n\nYou must attend the driving competency examinations at the designated BRTA examination center on the scheduled date and time.\n\nThe examinations generally consist of three parts:\n\n1. **Written Test:** Questions about traffic laws, road signs, and driving regulations.\n2. **Oral Test:** Questions about driving rules and traffic regulations.\n3. **Practical Test (Field Test):** Assessment of your practical vehicle-driving skills.\n\nBring your Learner License and all other documents required by BRTA when attending the examinations.\n\n### **6. Apply for a Smart Card Driving License After Passing the Examinations**\n\nAfter successfully passing the written, oral, and practical examinations, log in to the BRTA Service Portal and check your examination results.\n\nThen complete the required application for a Smart Card Driving License, upload the necessary documents, and pay the prescribed fee online.\n\nFor professional driving licenses, an additional drug test report may be required.\n\n### **7. Provide Biometric Information**\n\nAs instructed by BRTA, you may need to visit the designated BRTA office or center to provide your biometric information.\n\nThis may include:\n\n- Digital photograph.\n- Digital signature.\n- Fingerprints.\n\n### **8. Receive Your Driving License**\n\nAfter verifying your application and documents, BRTA will process and approve your license. You may receive a temporary approval document or slip through your BSP account, where applicable.\n\nOnce the Smart Card is prepared and the distribution process is completed, you will be notified through SMS. You can then receive your Smart Card by post or through the method specified by BRTA.\n\n### **Important Information**\n\n- You cannot directly apply for a Smart Card Driving License without first obtaining a Learner License.\n- You must successfully pass the required examinations before proceeding with the Smart Card application.\n- Application procedures and fees may change from time to time. Therefore, always check the latest instructions on the official BRTA Service Portal before applying.\n\n**Official Information:** [BRTA – Driving License Application Process](https://brta.gov.bd/pages/static-pages/6922e0e7933eb65569e2919e) and [BRTA Service Portal](https://bsp.brta.gov.bd/).",
+   "answer_bn": "**ড্রাইভিং লাইসেন্স পাওয়ার সম্পূর্ণ প্রক্রিয়া**\n\nবাংলাদেশে বৈধভাবে মোটরযান চালানোর জন্য বাংলাদেশ সড়ক পরিবহন কর্তৃপক্ষ (BRTA) থেকে ড্রাইভিং লাইসেন্স নিতে হয়। ড্রাইভিং লাইসেন্স পাওয়ার প্রক্রিয়াটি মূলত দুইটি পর্যায়ে সম্পন্ন হয়—প্রথমে Learner বা শিক্ষানবিশ লাইসেন্স নিতে হয়, এরপর নির্ধারিত পরীক্ষায় উত্তীর্ণ হয়ে Smart Card Driving License-এর জন্য আবেদন করতে হয়।\n\n**১. যোগ্যতা যাচাই করুন**\n\nড্রাইভিং লাইসেন্সের জন্য সাধারণত নিম্নলিখিত যোগ্যতা থাকতে হয়:\n- অপেশাদার (Non-Professional): ন্যূনতম বয়স ১৮ বছর।\n- পেশাদার (Professional): ন্যূনতম বয়স ২১ বছর।\n- ন্যূনতম শিক্ষাগত যোগ্যতা অষ্টম শ্রেণি বা সমমান পাস।\n- শারীরিক ও মানসিকভাবে সুস্থ হতে হবে।\n\n**২. BRTA Service Portal-এ অ্যাকাউন্ট তৈরি করুন**\n\nপ্রথমে BRTA-এর অনলাইন সার্ভিস পোর্টালে প্রবেশ করুন:\n\nওয়েবসাইট: https://bsp.brta.gov.bd/\n\nনিজের NID ব্যবহার করে Register করুন এবং প্রয়োজনীয় ব্যক্তিগত তথ্য দিয়ে অ্যাকাউন্ট তৈরি করুন।\n\n**৩. Learner Driving License-এর জন্য আবেদন করুন**\n\nঅ্যাকাউন্টে Login করে Driving License অপশন থেকে Learner License Application নির্বাচন করুন।\n\nআবেদনের সময় সাধারণত যেসব তথ্য ও কাগজপত্র প্রয়োজন হয়:\n- আবেদনকারীর ছবি।\n- জাতীয় পরিচয়পত্র (NID) অথবা গ্রহণযোগ্য পরিচয়পত্র।\n- নিবন্ধিত চিকিৎসকের মেডিকেল সার্টিফিকেট।\n- শিক্ষাগত যোগ্যতার সনদ।\n- বর্তমান ও স্থায়ী ঠিকানার প্রয়োজনীয় প্রমাণপত্র।\n- গাড়ির ক্যাটাগরি নির্বাচন (যেমন: মোটরসাইকেল বা মোটরকার)।\n\nপ্রয়োজনীয় তথ্য ও কাগজপত্র জমা দিয়ে নির্ধারিত ফি অনলাইনে পরিশোধ করুন। আবেদন সম্পন্ন হলে Learner Driving License সংগ্রহ বা প্রিন্ট করুন।\n\n**৪. ড্রাইভিং প্রশিক্ষণ নিন**\n\nLearner License পাওয়ার পর সাধারণত ২–৩ মাস ড্রাইভিং প্রশিক্ষণ নিতে হয়। এ সময় গাড়ি চালানোর নিয়ম, ট্রাফিক আইন, সড়ক নিরাপত্তা এবং ব্যবহারিক ড্রাইভিং সম্পর্কে ভালোভাবে শিখুন।\n\n**৫. ড্রাইভিং পরীক্ষায় অংশগ্রহণ করুন**\n\nBRTA নির্ধারিত তারিখ, সময় ও পরীক্ষাকেন্দ্রে উপস্থিত হয়ে দক্ষতা যাচাই পরীক্ষায় অংশগ্রহণ করতে হবে।\n\nসাধারণত পরীক্ষার তিনটি অংশ থাকে:\n1. লিখিত পরীক্ষা: ট্রাফিক আইন, সড়ক চিহ্ন ও ড্রাইভিং-সংক্রান্ত নিয়ম সম্পর্কে প্রশ্ন করা হয়।\n2. মৌখিক পরীক্ষা: ড্রাইভিং ও ট্রাফিক নিয়ম সম্পর্কে মৌখিক প্রশ্ন করা হয়।\n3. ব্যবহারিক পরীক্ষা (Field Test): বাস্তবে গাড়ি চালানোর দক্ষতা যাচাই করা হয়।\n\nপরীক্ষায় অংশগ্রহণের সময় Learner License এবং BRTA নির্দেশিত প্রয়োজনীয় কাগজপত্র সঙ্গে রাখুন।\n\n**৬. পরীক্ষায় উত্তীর্ণ হলে Smart Card-এর জন্য আবেদন করুন**\n\nলিখিত, মৌখিক ও ব্যবহারিক পরীক্ষায় উত্তীর্ণ হলে BRTA Service Portal-এ Login করে পরীক্ষার ফলাফল দেখুন।\n\nএরপর Smart Card Driving License-এর জন্য প্রয়োজনীয় আবেদন সম্পন্ন করুন, প্রয়োজনীয় কাগজপত্র আপলোড করুন এবং নির্ধারিত ফি অনলাইনে পরিশোধ করুন।\n\nপেশাদার লাইসেন্সের ক্ষেত্রে অতিরিক্ত ডোপ টেস্ট রিপোর্ট প্রয়োজন হতে পারে।\n\n**৭. বায়োমেট্রিক তথ্য প্রদান করুন**\n\nBRTA-এর নির্দেশনা অনুযায়ী নির্ধারিত সময়ে প্রয়োজন হলে সংশ্লিষ্ট অফিস বা কেন্দ্রে উপস্থিত হয়ে বায়োমেট্রিক তথ্য প্রদান করতে হবে।\n\nএর মধ্যে রয়েছে:\n- ডিজিটাল ছবি।\n- ডিজিটাল স্বাক্ষর।\n- আঙুলের ছাপ।\n\n**৮. ড্রাইভিং লাইসেন্স সংগ্রহ করুন**\n\nBRTA কর্তৃপক্ষ আবেদন ও কাগজপত্র যাচাই করে লাইসেন্স অনুমোদন করলে BSP অ্যাকাউন্টে প্রয়োজনীয় অস্থায়ী অনুমোদনপত্র বা স্লিপ পাওয়া যেতে পারে।\n\nSmart Card তৈরি ও বিতরণের প্রক্রিয়া সম্পন্ন হলে SMS-এর মাধ্যমে জানানো হয়। এরপর নির্ধারিত পদ্ধতিতে ডাকযোগে বা BRTA-এর নির্দেশনা অনুযায়ী Smart Card সংগ্রহ করুন।\n\n**গুরুত্বপূর্ণ তথ্য**\n- Learner License ছাড়া সরাসরি Smart Card Driving License-এর জন্য আবেদন করা যায় না।\n- পরীক্ষায় উত্তীর্ণ না হলে Smart Card-এর জন্য আবেদন করা যাবে না।\n- আবেদন ও ফি-সংক্রান্ত নিয়ম সময়ে সময়ে পরিবর্তিত হতে পারে। তাই আবেদন করার আগে BRTA Service Portal-এর সর্বশেষ নির্দেশনা দেখে নিন।\n\nঅফিশিয়াল তথ্য: BRTA – ড্রাইভিং লাইসেন্স পাওয়ার প্রক্রিয়া এবং BRTA Service Portal।",
+   "answer_source": "replacement:2026-11-14",
+   "match": {
+    "required": [
+     [
+      "PROCESS",
+      "HOW",
+      "GET",
+      "APPLY",
+      "MAKE"
+     ]
+    ],
+    "optional": [
+     "NEED",
+     "NEW"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I get a driving license in Bangladesh?",
+     "How to apply for driving License",
+     "i want create driving license",
+     "complete Process of Driving License"
+    ],
+    "bn": [
+     "কীভাবে ড্রাইভিং লাইসেন্স করব?"
+    ],
+    "banglish": [
+     "driving license kivabe korbo?"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "category": "1",
+   "category_en": "Basic Knowledge",
+   "category_bn": "ড্রাইভিং লাইসেন্সের প্রাথমিক ধারণা",
+   "intent": "definition",
+   "question_en": "What is a driving license?",
+   "question_bn": "ড্রাইভিং লাইসেন্স কী?",
+   "answer_en": "**What is a driving license?**\n\nA driving license is an official authorization issued by the Bangladesh Road Transport Authority (BRTA) that allows a person to legally drive specific categories of motor vehicles. It confirms that the holder has met the required eligibility conditions and passed the necessary driving tests.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্স কী?**\n\nড্রাইভিং লাইসেন্স হলো বাংলাদেশ সড়ক পরিবহন কর্তৃপক্ষ (BRTA) কর্তৃক ইস্যু করা একটি সরকারি অনুমতিপত্র, যা একজন ব্যক্তিকে নির্দিষ্ট শ্রেণির মোটরযান আইনগতভাবে চালানোর অনুমতি দেয়। এটি প্রমাণ করে যে লাইসেন্সধারী প্রয়োজনীয় যোগ্যতা পূরণ করেছেন এবং নির্ধারিত ড্রাইভিং পরীক্ষায় উত্তীর্ণ হয়েছেন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "DEFINITION"
+     ]
+    ],
+    "optional": [],
+    "forbid": [
+     "PROCESS",
+     "HOW",
+     "GET",
+     "APPLY",
+     "MAKE"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "What does a driving license mean?"
+    ],
+    "bn": [
+     "ড্রাইভিং লাইসেন্স বলতে কী বোঝায়?"
+    ],
+    "banglish": [
+     "driving license mane ki?"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "category": "1",
+   "category_en": "Basic Knowledge",
+   "category_bn": "ড্রাইভিং লাইসেন্সের প্রাথমিক ধারণা",
+   "intent": "why_required",
+   "question_en": "Why is a driving license required in Bangladesh?",
+   "question_bn": "বাংলাদেশে ড্রাইভিং লাইসেন্স কেন প্রয়োজন?",
+   "answer_en": "**Why is a driving license required in Bangladesh?**\n\nA driving license is legally required to drive a motor vehicle on public roads in Bangladesh. It confirms that the driver has met the legal requirements and has the necessary driving qualifications. Driving without a valid license may result in legal penalties.",
+   "answer_bn": "**বাংলাদেশে ড্রাইভিং লাইসেন্স কেন প্রয়োজন?**\n\nবাংলাদেশে জনসাধারণের ব্যবহৃত সড়কে মোটরযান চালানোর জন্য বৈধ ড্রাইভিং লাইসেন্স প্রয়োজন। এটি নিশ্চিত করে যে চালক আইনগত যোগ্যতা পূরণ করেছেন এবং গাড়ি চালানোর প্রয়োজনীয় দক্ষতা অর্জন করেছেন। বৈধ লাইসেন্স ছাড়া গাড়ি চালালে আইনগত শাস্তির সম্মুখীন হতে পারেন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "WHY",
+      "MANDATORY"
+     ]
+    ],
+    "optional": [
+     "DRIVE",
+     "NEED"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is a driving license mandatory in Bangladesh?"
+    ],
+    "bn": [
+     "ড্রাইভিং লাইসেন্স কেন দরকার?"
+    ],
+    "banglish": [
+     "driving license keno lage?"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "category": "1",
+   "category_en": "Basic Knowledge",
+   "category_bn": "ড্রাইভিং লাইসেন্সের প্রাথমিক ধারণা",
+   "intent": "issuing_authority",
+   "question_en": "Which authority issues driving licenses in Bangladesh?",
+   "question_bn": "বাংলাদেশে কোন কর্তৃপক্ষ ড্রাইভিং লাইসেন্স প্রদান করে?",
+   "answer_en": "**Which authority issues driving licenses in Bangladesh?**\n\nThe Bangladesh Road Transport Authority (BRTA) is responsible for issuing driving licenses in Bangladesh. Applicants can apply for learner and driving licenses through the BRTA Service Portal (BSP) and complete the required procedures through the relevant BRTA office.",
+   "answer_bn": "**বাংলাদেশে কোন কর্তৃপক্ষ ড্রাইভিং লাইসেন্স প্রদান করে?**\n\nবাংলাদেশে ড্রাইভিং লাইসেন্স ইস্যু করার দায়িত্ব বাংলাদেশ সড়ক পরিবহন কর্তৃপক্ষের (BRTA)। আবেদনকারীরা BRTA Service Portal (BSP)-এর মাধ্যমে শিক্ষানবিশ ও ড্রাইভিং লাইসেন্সের জন্য আবেদন করতে পারেন এবং সংশ্লিষ্ট BRTA অফিসের মাধ্যমে প্রয়োজনীয় কার্যক্রম সম্পন্ন করতে পারেন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "AUTHORITY"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Who issues driving licenses in Bangladesh?"
+    ],
+    "bn": [
+     "ড্রাইভিং লাইসেন্স কে দেয়?"
+    ],
+    "banglish": [
+     "driving license kon office dey?"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "category": "1",
+   "category_en": "Basic Knowledge",
+   "category_bn": "ড্রাইভিং লাইসেন্সের প্রাথমিক ধারণা",
+   "intent": "drive_without_license",
+   "question_en": "Can I drive a vehicle without a driving license?",
+   "question_bn": "ড্রাইভিং লাইসেন্স ছাড়া কি আমি কোনো যানবাহন চালাতে পারব?",
+   "answer_en": "**Can I drive a vehicle without a driving license?**\n\nNo. You cannot legally drive a motor vehicle on public roads in Bangladesh without the required valid driving license. A learner license is intended for learning and must be used according to the applicable BRTA rules and conditions. Driving without proper authorization may result in legal action.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্স ছাড়া কি আমি কোনো যানবাহন চালাতে পারব?**\n\nনা। বাংলাদেশে প্রয়োজনীয় বৈধ ড্রাইভিং লাইসেন্স ছাড়া জনসাধারণের ব্যবহৃত সড়কে মোটরযান চালানো আইনসম্মত নয়। শিক্ষানবিশ লাইসেন্স শেখার জন্য দেওয়া হয় এবং এটি BRTA-এর নির্ধারিত নিয়ম ও শর্ত অনুযায়ী ব্যবহার করতে হয়। যথাযথ অনুমতি ছাড়া গাড়ি চালালে আইনগত ব্যবস্থা নেওয়া হতে পারে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "DRIVE"
+     ],
+     [
+      "NOT_HAVE"
+     ]
+    ],
+    "optional": [
+     "CAR",
+     "MOTORCYCLE",
+     "ROAD"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is it legal to drive without a license?"
+    ],
+    "bn": [
+     "লাইসেন্স ছাড়া গাড়ি চালানো যাবে?"
+    ],
+    "banglish": [
+     "license chara gari chalano jabe?"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "category": "1",
+   "category_en": "Basic Knowledge",
+   "category_bn": "ড্রাইভিং লাইসেন্সের প্রাথমিক ধারণা",
+   "intent": "learner_vs_regular",
+   "question_en": "What is the difference between a driving license and a learner driving license?",
+   "question_bn": "ড্রাইভিং লাইসেন্স এবং শিক্ষানবিশ ড্রাইভিং লাইসেন্সের মধ্যে পার্থক্য কী?",
+   "answer_en": "**What is the difference between a driving license and a learner driving license?**\n\nA learner driving license is issued to a person who is learning to drive and wants to complete the required training and driving tests. A regular driving license is issued after the applicant fulfills the requirements and passes the necessary examinations. A learner license does not provide the same driving authorization as a regular driving license.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্স এবং শিক্ষানবিশ ড্রাইভিং লাইসেন্সের মধ্যে পার্থক্য কী?**\n\nশিক্ষানবিশ ড্রাইভিং লাইসেন্স এমন ব্যক্তিকে দেওয়া হয়, যিনি গাড়ি চালানো শিখছেন এবং প্রয়োজনীয় প্রশিক্ষণ ও পরীক্ষায় অংশ নিতে চান। অন্যদিকে, নিয়মিত ড্রাইভিং লাইসেন্স দেওয়া হয় প্রয়োজনীয় যোগ্যতা পূরণ এবং নির্ধারিত পরীক্ষায় উত্তীর্ণ হওয়ার পর। শিক্ষানবিশ লাইসেন্স নিয়মিত ড্রাইভিং লাইসেন্সের মতো একই ধরনের গাড়ি চালানোর অনুমতি দেয় না।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "DIFFERENCE"
+     ],
+     [
+      "LEARNER"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How is a learner license different from a regular driving license?"
+    ],
+    "bn": [
+     "লার্নার আর আসল লাইসেন্সের পার্থক্য কী?"
+    ],
+    "banglish": [
+     "learner ar driving license er parthokko ki?"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "category": "1",
+   "category_en": "Basic Knowledge",
+   "category_bn": "ড্রাইভিং লাইসেন্সের প্রাথমিক ধারণা",
+   "intent": "digital_license",
+   "question_en": "What is a digital driving license?",
+   "question_bn": "ডিজিটাল ড্রাইভিং লাইসেন্স কী?",
+   "answer_en": "**What is a digital driving license?**\n\nA digital driving license, also known as an e-driving license, is an electronic version of a driving license issued through the BRTA system. It can be downloaded and stored on a digital device. The BRTA-issued e-license contains information that can be verified through its QR code or official verification system.",
+   "answer_bn": "**ডিজিটাল ড্রাইভিং লাইসেন্স কী?**\n\nডিজিটাল ড্রাইভিং লাইসেন্স বা ই-ড্রাইভিং লাইসেন্স হলো BRTA কর্তৃক ইস্যু করা ড্রাইভিং লাইসেন্সের একটি ইলেকট্রনিক সংস্করণ। এটি ডাউনলোড করে মোবাইল বা অন্য ডিজিটাল ডিভাইসে সংরক্ষণ করা যায়। BRTA-এর ইস্যু করা ই-লাইসেন্সের QR কোড অথবা সরকারি যাচাইকরণ ব্যবস্থার মাধ্যমে এর সত্যতা যাচাই করা যায়।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "DIGITAL"
+     ]
+    ],
+    "optional": [
+     "DOWNLOAD",
+     "VERIFY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What is an e-driving license?"
+    ],
+    "bn": [
+     "ই-ড্রাইভিং লাইসেন্স কী?"
+    ],
+    "banglish": [
+     "digital driving license ki jinis?"
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "category": "1",
+   "category_en": "Basic Knowledge",
+   "category_bn": "ড্রাইভিং লাইসেন্সের প্রাথমিক ধারণা",
+   "intent": "physical_vs_digital",
+   "question_en": "Is a physical driving license card mandatory, or can I use a digital copy?",
+   "question_bn": "ড্রাইভিং লাইসেন্সের ফিজিক্যাল কার্ড কি বাধ্যতামূলক, নাকি ডিজিটাল কপি ব্যবহার করা যাবে?",
+   "answer_en": "**Is a physical driving license card mandatory, or can I use a digital copy?**\n\nBRTA provides an official e-driving license that can be downloaded through the BRTA Service Portal. An approved and valid e-driving license can be used as an official driving license document. You should keep the original digital document or a clear copy with its verification QR code and ensure that the license is valid.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্সের ফিজিক্যাল কার্ড কি বাধ্যতামূলক, নাকি ডিজিটাল কপি ব্যবহার করা যাবে?**\n\nBRTA-এর BRTA Service Portal থেকে সরকারি ই-ড্রাইভিং লাইসেন্স ডাউনলোড করা যায়। অনুমোদিত ও বৈধ ই-ড্রাইভিং লাইসেন্স সরকারি ড্রাইভিং লাইসেন্সের দলিল হিসেবে ব্যবহার করা যায়। তাই মূল ডিজিটাল ডকুমেন্ট অথবা QR কোডসহ পরিষ্কার কপি সংরক্ষণ করুন এবং লাইসেন্সের মেয়াদ বৈধ আছে কি না নিশ্চিত করুন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "PHYSICAL",
+      "MANDATORY",
+      "USE"
+     ],
+     [
+      "DIGITAL"
+     ]
+    ],
+    "optional": [
+     "VALID"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Do I have to carry the physical card or is the digital copy enough?"
+    ],
+    "bn": [
+     "কার্ড না রেখে ডিজিটাল কপি দেখালে চলবে?"
+    ],
+    "banglish": [
+     "digital copy dekhale cholbe naki card lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 9,
+   "category": "1",
+   "category_en": "Basic Knowledge",
+   "category_bn": "ড্রাইভিং লাইসেন্সের প্রাথমিক ধারণা",
+   "intent": "verify_genuine",
+   "question_en": "How can I verify whether a driving license is genuine?",
+   "question_bn": "ড্রাইভিং লাইসেন্স আসল নাকি নকল, তা কীভাবে যাচাই করব?",
+   "answer_en": "**How can I verify whether a driving license is genuine?**\n\nYou can verify a driving license through the official BRTA Service Portal. Visit the Driving License Verification page and provide the required information, such as the driving license reference number and first issue date. You can also scan the QR code on an official e-driving license using the BRTA verification system. If the information does not match, contact BRTA for confirmation.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্স আসল নাকি নকল, তা কীভাবে যাচাই করব?**\n\nঅফিশিয়াল BRTA Service Portal-এর মাধ্যমে ড্রাইভিং লাইসেন্সের সত্যতা যাচাই করা যায়। Driving License Verification পেজে গিয়ে লাইসেন্সের রেফারেন্স নম্বর এবং প্রথম ইস্যুর তারিখসহ প্রয়োজনীয় তথ্য প্রদান করুন। এছাড়া সরকারি ই-ড্রাইভিং লাইসেন্সের QR কোড BRTA-এর যাচাইকরণ ব্যবস্থার মাধ্যমে স্ক্যান করেও সত্যতা যাচাই করা যায়। তথ্যের অমিল থাকলে নিশ্চিত হওয়ার জন্য BRTA-এর সঙ্গে যোগাযোগ করুন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "GENUINE",
+      "VERIFY"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I check if a driving license is fake?"
+    ],
+    "bn": [
+     "লাইসেন্স আসল কিনা কীভাবে বুঝব?"
+    ],
+    "banglish": [
+     "license asol naki nokol kivabe bujhbo?"
+    ]
+   }
+  },
+  {
+   "id": 10,
+   "category": "1",
+   "category_en": "Basic Knowledge",
+   "category_bn": "ড্রাইভিং লাইসেন্সের প্রাথমিক ধারণা",
+   "intent": "multiple_licenses",
+   "question_en": "Can one person have more than one driving license?",
+   "question_bn": "একজন ব্যক্তির কি একাধিক ড্রাইভিং লাইসেন্স থাকতে পারে?",
+   "answer_en": "**Can one person have more than one driving license?**\n\nA person should not obtain multiple driving licenses for the same identity. If you need to add another vehicle category, you should apply for the appropriate category through BRTA instead of obtaining a separate license under a different identity. If you already have duplicate or conflicting license records, contact BRTA for clarification.",
+   "answer_bn": "**একজন ব্যক্তির কি একাধিক ড্রাইভিং লাইসেন্স থাকতে পারে?**\n\nএকজন ব্যক্তির একই পরিচয়ের অধীনে একাধিক ড্রাইভিং লাইসেন্স তৈরি করা উচিত নয়। নতুন কোনো যানবাহনের শ্রেণি যুক্ত করতে চাইলে আলাদা পরিচয়ে নতুন লাইসেন্স না করে BRTA-এর মাধ্যমে বিদ্যমান লাইসেন্সে প্রয়োজনীয় শ্রেণি যুক্ত করার আবেদন করতে হবে। আগে থেকেই একাধিক বা অসামঞ্জস্যপূর্ণ লাইসেন্সের রেকর্ড থাকলে BRTA-এর সঙ্গে যোগাযোগ করুন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "MORE_THAN_ONE"
+     ]
+    ],
+    "optional": [
+     "ADD"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I hold two driving licenses?"
+    ],
+    "bn": [
+     "একজনের কি দুইটা ড্রাইভিং লাইসেন্স থাকতে পারে?"
+    ],
+    "banglish": [
+     "ekjon er ki duita driving license thakte pare?"
+    ]
+   }
+  },
+  {
+   "id": 11,
+   "category": "2",
+   "category_en": "Learner Driving License",
+   "category_bn": "শিক্ষানবিশ ড্রাইভিং লাইসেন্স",
+   "intent": "learner_process",
+   "question_en": "I want to know the driving license learner application process",
+   "question_bn": "আমি ড্রাইভিং লাইসেন্সের শিক্ষানবিশ আবেদন প্রক্রিয়া সম্পর্কে জানতে চাই।",
+   "answer_en": "**Learner Driving License Application Process**\n\nA Learner Driving License is a preliminary permit that lets you receive driving training before getting a full license. Application procedure:\n1. Log in to the BRTA Service Portal (bsp.brta.gov.bd).\n2. Select the Learner Driving License application option and enter your personal/NID details.\n3. Select the required vehicle category.\n4. Upload your photo, medical certificate, NID, and education certificate (plus address proof if your current and NID addresses differ).\n5. Pay the application fee, submit, and keep the application and payment receipt.\nPublished learner license fees: Tk. 518 for one category, Tk. 748 for two categories (subject to confirmation on the live BSP portal, plus any payment-gateway charges).",
+   "answer_bn": "**লার্নার ড্রাইভিং লাইসেন্স আবেদন প্রক্রিয়া**\n\nলার্নার ড্রাইভিং লাইসেন্স হলো মূল ড্রাইভিং লাইসেন্স পাওয়ার আগের শিক্ষানবিশ অনুমতিপত্র, যা দিয়ে নির্ধারিত নিয়মে গাড়ি চালানোর প্রশিক্ষণ নেওয়া যায়। আবেদনের নিয়ম:\n১. bsp.brta.gov.bd-এ প্রবেশ করে নিজের অ্যাকাউন্টে Login করুন।\n২. Learner Driving License আবেদন অপশন নির্বাচন করে ব্যক্তিগত তথ্য ও NID অনুযায়ী তথ্য দিন।\n৩. মোটরযানের ক্যাটাগরি নির্বাচন করুন।\n৪. ছবি, মেডিকেল সার্টিফিকেট, NID এবং শিক্ষাগত যোগ্যতার প্রমাণপত্র আপলোড করুন (বর্তমান ও NID-এর ঠিকানা আলাদা হলে ঠিকানার প্রমাণপত্রও যুক্ত করুন)।\n৫. নির্ধারিত আবেদন ফি পরিশোধ করে আবেদন জমা দিন এবং আবেদনপত্র ও রসিদ সংরক্ষণ করুন।\nলার্নার লাইসেন্সের প্রকাশিত ফি: এক ক্যাটাগরির জন্য ৫১৮ টাকা, দুটি ক্যাটাগরির জন্য ৭৪৮ টাকা (অনলাইন পেমেন্ট গেটওয়ের অতিরিক্ত চার্জ প্রযোজ্য হতে পারে -- ফি প্রদানের আগে BSP-তে প্রদর্শিত চূড়ান্ত পরিমাণ যাচাই করুন)।",
+   "answer_source": "existing:learner",
+   "match": {
+    "required": [
+     [
+      "LEARNER"
+     ]
+    ],
+    "optional": [
+     "NEW"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I apply for a learner license?"
+    ],
+    "bn": [
+     "লার্নার লাইসেন্সের জন্য কীভাবে আবেদন করব?"
+    ],
+    "banglish": [
+     "learner license er jonno kivabe apply korbo?"
+    ]
+   }
+  },
+  {
+   "id": 12,
+   "category": "2",
+   "category_en": "Learner Driving License",
+   "category_bn": "শিক্ষানবিশ ড্রাইভিং লাইসেন্স",
+   "intent": "learner_definition",
+   "question_en": "What is a learner driving license?",
+   "question_bn": "শিক্ষানবিশ ড্রাইভিং লাইসেন্স কী?",
+   "answer_en": "**What is a learner driving license?**\n\nA learner driving license is a temporary authorization issued by BRTA to an eligible person who wants to learn how to drive. It allows the applicant to complete driving practice and prepare for the required driving examination under applicable rules and conditions. It is not a regular driving license.",
+   "answer_bn": "**শিক্ষানবিশ ড্রাইভিং লাইসেন্স কী?**\n\nশিক্ষানবিশ ড্রাইভিং লাইসেন্স হলো BRTA কর্তৃক যোগ্য আবেদনকারীকে দেওয়া একটি অস্থায়ী অনুমতিপত্র, যার মাধ্যমে তিনি গাড়ি চালানো শেখার সুযোগ পান। এটি নির্ধারিত নিয়ম ও শর্ত অনুযায়ী ড্রাইভিং অনুশীলন এবং প্রয়োজনীয় পরীক্ষার প্রস্তুতি নেওয়ার জন্য ব্যবহৃত হয়। এটি নিয়মিত ড্রাইভিং লাইসেন্স নয়।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "LEARNER"
+     ],
+     [
+      "DEFINITION"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What does a learner license mean?"
+    ],
+    "bn": [
+     "লার্নার লাইসেন্স কী?"
+    ],
+    "banglish": [
+     "learner license ki?"
+    ]
+   }
+  },
+  {
+   "id": 13,
+   "category": "2",
+   "category_en": "Learner Driving License",
+   "category_bn": "শিক্ষানবিশ ড্রাইভিং লাইসেন্স",
+   "intent": "learner_download",
+   "question_en": "How can I download my learner driving license?",
+   "question_bn": "কীভাবে শিক্ষানবিশ ড্রাইভিং লাইসেন্স ডাউনলোড করব?",
+   "answer_en": "**How can I download my learner driving license?**\n\nTo download your learner driving license, first visit the BRTA Service Portal (BSP) and log in to your registered account. Check your driving license application details. Once your application is approved and the required fee is paid, you may download or print your learner license from the available option. If you face any problems, contact the relevant BRTA Circle Office.",
+   "answer_bn": "**কীভাবে শিক্ষানবিশ ড্রাইভিং লাইসেন্স ডাউনলোড করব?**\n\nশিক্ষানবিশ ড্রাইভিং লাইসেন্স ডাউনলোড করতে প্রথমে BRTA Service Portal (BSP)-এ প্রবেশ করুন। আপনার নিবন্ধিত অ্যাকাউন্টে লগইন করে ড্রাইভিং লাইসেন্সের আবেদনের তথ্য দেখুন। আবেদন অনুমোদিত এবং প্রয়োজনীয় ফি পরিশোধ সম্পন্ন হলে সংশ্লিষ্ট অপশন থেকে শিক্ষানবিশ লাইসেন্স ডাউনলোড বা প্রিন্ট করতে পারবেন। কোনো সমস্যা হলে সংশ্লিষ্ট BRTA সার্কেল অফিসে যোগাযোগ করুন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "LEARNER"
+     ],
+     [
+      "DOWNLOAD"
+     ]
+    ],
+    "optional": [
+     "DIGITAL"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Where can I download the learner license?"
+    ],
+    "bn": [
+     "লার্নার লাইসেন্স কোথা থেকে ডাউনলোড করব?"
+    ],
+    "banglish": [
+     "learner license download korbo kivabe?"
+    ]
+   }
+  },
+  {
+   "id": 14,
+   "category": "2",
+   "category_en": "Learner Driving License",
+   "category_bn": "শিক্ষানবিশ ড্রাইভিং লাইসেন্স",
+   "intent": "learner_validity",
+   "question_en": "How long is a learner driving license valid?",
+   "question_bn": "শিক্ষানবিশ ড্রাইভিং লাইসেন্সের মেয়াদ কত দিন?",
+   "answer_en": "**How long is a learner driving license valid?**\n\nA learner driving license remains valid for a specific period from its date of issuance. Under the commonly published BRTA arrangement, its validity is generally 60 days. You should prepare for the driving test before the license expires. For confirmation, check the validity date on your learner license or contact the relevant BRTA office.",
+   "answer_bn": "**শিক্ষানবিশ ড্রাইভিং লাইসেন্সের মেয়াদ কত দিন?**\n\nশিক্ষানবিশ ড্রাইভিং লাইসেন্সের মেয়াদ সাধারণত ইস্যুর তারিখ থেকে নির্ধারিত সময় পর্যন্ত কার্যকর থাকে। BRTA-এর প্রচলিত ব্যবস্থায় এর মেয়াদ সাধারণত ৬০ দিন। মেয়াদ শেষ হওয়ার আগে নির্ধারিত পরীক্ষা দেওয়ার প্রস্তুতি নিন। প্রয়োজনে BSP বা সংশ্লিষ্ট BRTA অফিস থেকে বর্তমান মেয়াদ যাচাই করুন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "LEARNER"
+     ],
+     [
+      "VALIDITY"
+     ]
+    ],
+    "optional": [
+     "TIME"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How many days is a learner license valid?"
+    ],
+    "bn": [
+     "লার্নার লাইসেন্সের মেয়াদ কতদিন থাকে?"
+    ],
+    "banglish": [
+     "learner license er meyad koto din?"
+    ]
+   }
+  },
+  {
+   "id": 15,
+   "category": "2",
+   "category_en": "Learner Driving License",
+   "category_bn": "শিক্ষানবিশ ড্রাইভিং লাইসেন্স",
+   "intent": "learner_public_road",
+   "question_en": "Can I drive on public roads with a learner driving license?",
+   "question_bn": "শিক্ষানবিশ ড্রাইভিং লাইসেন্স নিয়ে কি আমি জনসাধারণের ব্যবহৃত রাস্তায় গাড়ি চালাতে পারব?",
+   "answer_en": "**Can I drive on public roads with a learner driving license?**\n\nA learner driving license is primarily issued to allow applicants to receive driving training and develop their driving skills. It is not a substitute for a full driving license and should not be treated as permission to drive independently like a fully licensed driver. You must follow the applicable laws and BRTA instructions during training.",
+   "answer_bn": "**শিক্ষানবিশ ড্রাইভিং লাইসেন্স নিয়ে কি আমি জনসাধারণের ব্যবহৃত রাস্তায় গাড়ি চালাতে পারব?**\n\nশিক্ষানবিশ ড্রাইভিং লাইসেন্স মূলত গাড়ি চালানোর প্রশিক্ষণ ও দক্ষতা অর্জনের জন্য দেওয়া হয়। এটি পূর্ণাঙ্গ ড্রাইভিং লাইসেন্সের বিকল্প নয়। তাই সাধারণ ড্রাইভারের মতো স্বাধীনভাবে গাড়ি চালানোর অনুমতি হিসেবে এটি ব্যবহার করা যাবে না। প্রশিক্ষণের সময় প্রযোজ্য আইন ও BRTA-এর নির্দেশনা মেনে চলতে হবে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "LEARNER"
+     ],
+     [
+      "DRIVE"
+     ]
+    ],
+    "optional": [
+     "ROAD"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I drive on the road with a learner license?"
+    ],
+    "bn": [
+     "লার্নার লাইসেন্স দিয়ে রাস্তায় গাড়ি চালানো যাবে?"
+    ],
+    "banglish": [
+     "learner license diye rastay gari chalano jabe?"
+    ]
+   }
+  },
+  {
+   "id": 16,
+   "category": "2",
+   "category_en": "Learner Driving License",
+   "category_bn": "শিক্ষানবিশ ড্রাইভিং লাইসেন্স",
+   "intent": "learner_renew_expired",
+   "question_en": "Can I renew an expired learner driving license?",
+   "question_bn": "মেয়াদ শেষ হয়ে যাওয়া শিক্ষানবিশ ড্রাইভিং লাইসেন্স কি নবায়ন করা যায়?",
+   "answer_en": "**Can I renew an expired learner driving license?**\n\nYes, you may apply for the renewal of an expired learner driving license, subject to the applicable conditions and fees. Log in to the BRTA Service Portal (BSP) and check the available renewal process, or contact the relevant BRTA Circle Office. Renewal fees and requirements may change over time.",
+   "answer_bn": "**মেয়াদ শেষ হয়ে যাওয়া শিক্ষানবিশ ড্রাইভিং লাইসেন্স কি নবায়ন করা যায়?**\n\nহ্যাঁ, নির্ধারিত শর্ত ও ফি পরিশোধ করে মেয়াদোত্তীর্ণ শিক্ষানবিশ ড্রাইভিং লাইসেন্স নবায়নের আবেদন করা যেতে পারে। এজন্য BRTA Service Portal (BSP)-এ লগইন করে সংশ্লিষ্ট নবায়ন প্রক্রিয়া অনুসরণ করুন অথবা সংশ্লিষ্ট BRTA সার্কেল অফিসে যোগাযোগ করুন। নবায়নের ফি ও শর্ত সময় অনুযায়ী পরিবর্তিত হতে পারে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "LEARNER"
+     ],
+     [
+      "RENEW",
+      "EXPIRED"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My learner license expired, can I renew it?"
+    ],
+    "bn": [
+     "লার্নার লাইসেন্সের মেয়াদ শেষ, নবায়ন করা যাবে?"
+    ],
+    "banglish": [
+     "learner license er meyad sesh, renew kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 17,
+   "category": "2",
+   "category_en": "Learner Driving License",
+   "category_bn": "শিক্ষানবিশ ড্রাইভিং লাইসেন্স",
+   "intent": "learner_lost",
+   "question_en": "What should I do if I lose my learner driving license?",
+   "question_bn": "শিক্ষানবিশ ড্রাইভিং লাইসেন্স হারিয়ে গেলে আমার কী করা উচিত?",
+   "answer_en": "**What should I do if I lose my learner driving license?**\n\nIf you lose your learner driving license, first log in to your BRTA Service Portal (BSP) account and check whether you can download or print it again from your application details. If the document is unavailable, contact the relevant BRTA Circle Office and ask about the procedure for obtaining another copy. Keep your application reference number and identification documents ready. Follow any additional requirements specified by BRTA.",
+   "answer_bn": "**শিক্ষানবিশ ড্রাইভিং লাইসেন্স হারিয়ে গেলে আমার কী করা উচিত?**\n\nআপনার শিক্ষানবিশ ড্রাইভিং লাইসেন্স হারিয়ে গেলে প্রথমে BRTA Service Portal (BSP)-এ লগইন করে আবেদনের তথ্য থেকে লাইসেন্সটি পুনরায় ডাউনলোড বা প্রিন্ট করা যায় কি না দেখুন। ডকুমেন্টটি পাওয়া না গেলে পুনরায় কপি সংগ্রহের নিয়ম জানতে সংশ্লিষ্ট BRTA সার্কেল অফিসে যোগাযোগ করুন। এ সময় আবেদনের রেফারেন্স নম্বর ও পরিচয়পত্র প্রস্তুত রাখুন। BRTA-এর নির্দেশনা অনুযায়ী প্রয়োজনীয় অতিরিক্ত কার্যক্রম সম্পন্ন করুন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "LEARNER"
+     ],
+     [
+      "LOST"
+     ]
+    ],
+    "optional": [
+     "DOWNLOAD",
+     "DUPLICATE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I lost my learner license, what now?"
+    ],
+    "bn": [
+     "লার্নার লাইসেন্স হারিয়ে ফেলেছি, কী করব?"
+    ],
+    "banglish": [
+     "learner license hariye geche ki korbo?"
+    ]
+   }
+  },
+  {
+   "id": 18,
+   "category": "2",
+   "category_en": "Learner Driving License",
+   "category_bn": "শিক্ষানবিশ ড্রাইভিং লাইসেন্স",
+   "intent": "learner_correction",
+   "question_en": "Can I correct my name or date of birth on my learner driving license?",
+   "question_bn": "শিক্ষানবিশ ড্রাইভিং লাইসেন্সে নাম বা জন্মতারিখ সংশোধন করা যাবে কি?",
+   "answer_en": "**Can I correct my name or date of birth on my learner driving license?**\n\nYes, you should contact the relevant BRTA Circle Office or check your BSP account to find out how to correct incorrect information on your learner driving license. You may need to submit supporting documents, such as your National ID card, birth registration certificate, or passport, depending on the information being corrected. Make sure the information matches your official identity documents. The correction procedure depends on your application status and BRTA requirements.",
+   "answer_bn": "**শিক্ষানবিশ ড্রাইভিং লাইসেন্সে নাম বা জন্মতারিখ সংশোধন করা যাবে কি?**\n\nহ্যাঁ, শিক্ষানবিশ ড্রাইভিং লাইসেন্সে নাম বা জন্মতারিখ ভুল থাকলে সংশোধনের জন্য সংশ্লিষ্ট BRTA সার্কেল অফিসে যোগাযোগ করুন অথবা BSP অ্যাকাউন্টে সংশোধনের কোনো সুযোগ আছে কি না যাচাই করুন। সংশোধনের ধরন অনুযায়ী জাতীয় পরিচয়পত্র, জন্মনিবন্ধন সনদ বা পাসপোর্টের মতো প্রমাণপত্র জমা দিতে হতে পারে। নিশ্চিত করুন যে সংশোধিত তথ্য আপনার সরকারি পরিচয়পত্রের সঙ্গে মিল রয়েছে। আবেদনের অবস্থা ও BRTA-এর নিয়ম অনুযায়ী সংশোধনের প্রক্রিয়া নির্ধারিত হবে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "LEARNER"
+     ],
+     [
+      "NAME",
+      "DOB"
+     ]
+    ],
+    "optional": [
+     "CORRECT",
+     "NIDCARD",
+     "SPELLING"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My name is wrong on my learner license"
+    ],
+    "bn": [
+     "লার্নার লাইসেন্সে নাম ভুল, ঠিক করব কীভাবে?"
+    ],
+    "banglish": [
+     "learner license e nam vul ase"
+    ]
+   }
+  },
+  {
+   "id": 19,
+   "category": "2",
+   "category_en": "Learner Driving License",
+   "category_bn": "শিক্ষানবিশ ড্রাইভিং লাইসেন্স",
+   "intent": "professional_direct",
+   "question_en": "Can I apply for a professional driving license directly?",
+   "question_bn": "আমি কি সরাসরি পেশাদার ড্রাইভিং লাইসেন্সের জন্য আবেদন করতে পারব?",
+   "answer_en": "**Can I apply for a professional driving license directly?**\n\nNo, you cannot skip the learner driving license stage when applying for a professional driving license in Bangladesh. According to BRTA's published requirements, applicants must first obtain a learner driving license, meet the applicable eligibility and age requirements, complete the required training, and pass the necessary driving tests. The minimum age for a professional driving license is generally 21 years. You can select the professional license type when applying through the BRTA Service Portal (BSP).",
+   "answer_bn": "**আমি কি সরাসরি পেশাদার ড্রাইভিং লাইসেন্সের জন্য আবেদন করতে পারব?**\n\nনা, বাংলাদেশে পেশাদার ড্রাইভিং লাইসেন্সের জন্য আবেদন করতে হলে শিক্ষানবিশ ড্রাইভিং লাইসেন্সের ধাপ বাদ দেওয়া যায় না। BRTA-এর প্রকাশিত নিয়ম অনুযায়ী, প্রথমে শিক্ষানবিশ ড্রাইভিং লাইসেন্স নিতে হবে, নির্ধারিত যোগ্যতা ও বয়স পূরণ করতে হবে, প্রয়োজনীয় প্রশিক্ষণ সম্পন্ন করতে হবে এবং নির্ধারিত ড্রাইভিং পরীক্ষায় উত্তীর্ণ হতে হবে। পেশাদার ড্রাইভিং লাইসেন্সের জন্য সাধারণত ন্যূনতম বয়স ২১ বছর। BRTA Service Portal (BSP)-এ আবেদন করার সময় Professional License Type নির্বাচন করতে পারবেন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "PROFESSIONAL"
+     ],
+     [
+      "DIRECT"
+     ]
+    ],
+    "optional": [
+     "LEARNER"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I get a professional license without a learner license?"
+    ],
+    "bn": [
+     "লার্নার ছাড়া সরাসরি পেশাদার লাইসেন্স করা যাবে?"
+    ],
+    "banglish": [
+     "sorasori professional license kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 20,
+   "category": "2",
+   "category_en": "Learner Driving License",
+   "category_bn": "শিক্ষানবিশ ড্রাইভিং লাইসেন্স",
+   "intent": "learner_rejected",
+   "question_en": "What should I do if my learner driving license application is rejected?",
+   "question_bn": "আমার শিক্ষানবিশ ড্রাইভিং লাইসেন্সের আবেদন বাতিল হলে কী করব?",
+   "answer_en": "**What should I do if my learner driving license application is rejected?**\n\nIf your learner driving license application is rejected, log in to your BRTA Service Portal (BSP) account and check the application status and rejection reason, if provided. Review your submitted information and documents to identify any errors or missing requirements. Correct the issues and contact the relevant BRTA Circle Office to confirm whether you can update the existing application or need to submit a new one. Do not make another payment until you confirm the required procedure.",
+   "answer_bn": "**আমার শিক্ষানবিশ ড্রাইভিং লাইসেন্সের আবেদন বাতিল হলে কী করব?**\n\nআপনার শিক্ষানবিশ ড্রাইভিং লাইসেন্সের আবেদন বাতিল হলে BRTA Service Portal (BSP)-এ লগইন করে আবেদনের অবস্থা এবং বাতিলের কারণ উল্লেখ থাকলে তা যাচাই করুন। জমা দেওয়া তথ্য ও ডকুমেন্ট পরীক্ষা করে কোনো ভুল বা অসম্পূর্ণতা আছে কি না দেখুন। সমস্যাগুলো সংশোধন করে বিদ্যমান আবেদন আপডেট করা যাবে নাকি নতুন করে আবেদন করতে হবে, তা নিশ্চিত হওয়ার জন্য সংশ্লিষ্ট BRTA সার্কেল অফিসে যোগাযোগ করুন। প্রয়োজনীয় নিয়ম নিশ্চিত না হয়ে পুনরায় কোনো ফি জমা দেবেন না।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "REJECTED"
+     ]
+    ],
+    "optional": [
+     "LEARNER"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My learner application got rejected"
+    ],
+    "bn": [
+     "লার্নার আবেদন বাতিল হয়ে গেছে, কী করব?"
+    ],
+    "banglish": [
+     "learner abedon reject hoye geche"
+    ]
+   }
+  },
+  {
+   "id": 21,
+   "category": "3",
+   "category_en": "Eligibility and Requirements",
+   "category_bn": "যোগ্যতা ও প্রয়োজনীয় শর্তাবলি",
+   "intent": "eligibility",
+   "question_en": "I want to know the driving license eligibility and age requirements",
+   "question_bn": "আমি ড্রাইভিং লাইসেন্স পাওয়ার যোগ্যতা ও বয়সের শর্ত সম্পর্কে জানতে চাই।",
+   "answer_en": "**Driving License Eligibility and Age Requirements**\n\nApplicants must meet age, education, and physical/mental fitness requirements.\nNon-Professional: minimum age 18; at least Class Eight (or equivalent); physically/mentally fit; must pass the driving competency test.\nProfessional: minimum age 21 under Section 6 of the Road Transport Act, 2018; at least Class Eight (or equivalent); physically/mentally fit; must pass the competency test.\nHigher professional categories: Professional Light -- age 21, requires an initial professional license; Professional Medium -- age 23, requires 3 years on a Light license; Professional Heavy -- age 26, requires 3 years on a Medium license.\n**Note:** some BRTA online material lists age 20 for Professional Light, but Section 6 of the Road Transport Act, 2018 sets the legal minimum at 21 -- the law takes precedence.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্সের যোগ্যতা ও বয়সের শর্ত**\n\nড্রাইভিং লাইসেন্স পেতে নির্দিষ্ট বয়স, শিক্ষাগত যোগ্যতা এবং শারীরিক/মানসিক সক্ষমতার শর্ত পূরণ করতে হয়।\nঅপেশাদার (Non-Professional): ন্যূনতম বয়স ১৮ বছর; অষ্টম শ্রেণি বা সমমান পাস; শারীরিক ও মানসিকভাবে সুস্থ হতে হবে; দক্ষতা পরীক্ষায় উত্তীর্ণ হতে হবে।\nপেশাদার (Professional): সড়ক পরিবহন আইন, ২০১৮-এর ধারা ৬ অনুযায়ী ন্যূনতম বয়স ২১ বছর; অষ্টম শ্রেণি বা সমমান পাস; শারীরিক ও মানসিকভাবে সক্ষম হতে হবে; দক্ষতা পরীক্ষায় উত্তীর্ণ হতে হবে।\nপেশাদার লাইসেন্সের উচ্চতর ক্যাটাগরির শর্ত -- পেশাদার হালকা: ২১ বছর (প্রাথমিক পেশাদার লাইসেন্স প্রয়োজন); পেশাদার মধ্যম: ২৩ বছর (হালকা লাইসেন্সের ৩ বছরের অভিজ্ঞতা প্রয়োজন); পেশাদার ভারী: ২৬ বছর (মধ্যম লাইসেন্সের ৩ বছরের অভিজ্ঞতা প্রয়োজন)।\n**বিশেষ দ্রষ্টব্য:** BRTA-এর কিছু অনলাইন তথ্যে পেশাদার হালকা লাইসেন্সের বয়স ২০ বছর উল্লেখ থাকলেও, সড়ক পরিবহন আইন, ২০১৮-এর ধারা ৬ অনুযায়ী আইনি ন্যূনতম বয়স ২১ বছর -- তাই আইনের শর্তকেই অগ্রাধিকার দিতে হবে।",
+   "answer_source": "existing:eligibility",
+   "match": {
+    "required": [
+     [
+      "ELIGIBILITY"
+     ]
+    ],
+    "optional": [
+     "NONPRO",
+     "PROFESSIONAL"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What is the minimum age for a driving license?"
+    ],
+    "bn": [
+     "ড্রাইভিং লাইসেন্স করতে কত বছর বয়স লাগে?"
+    ],
+    "banglish": [
+     "driving license korte koto boyos lage?"
+    ]
+   }
+  },
+  {
+   "id": 22,
+   "category": "3",
+   "category_en": "Eligibility and Requirements",
+   "category_bn": "যোগ্যতা ও প্রয়োজনীয় শর্তাবলি",
+   "intent": "student",
+   "question_en": "Can a student apply for a driving license?",
+   "question_bn": "একজন শিক্ষার্থী কি ড্রাইভিং লাইসেন্সের জন্য আবেদন করতে পারবে?",
+   "answer_en": "**Can a student apply for a driving license?**\n\nYes, a student can apply for a driving license if they meet the required age, educational qualifications, and other eligibility conditions. The minimum age for a non-professional driving license is 18 years. The applicant must submit the required documents, obtain a learner driving license, and pass the prescribed examinations to receive the final license.",
+   "answer_bn": "**একজন শিক্ষার্থী কি ড্রাইভিং লাইসেন্সের জন্য আবেদন করতে পারবে?**\n\nহ্যাঁ, একজন শিক্ষার্থী প্রয়োজনীয় বয়স, শিক্ষাগত যোগ্যতা এবং অন্যান্য শর্ত পূরণ করলে ড্রাইভিং লাইসেন্সের জন্য আবেদন করতে পারবে। অপেশাদার ড্রাইভিং লাইসেন্সের ক্ষেত্রে ন্যূনতম বয়স ১৮ বছর। আবেদনকারীকে প্রয়োজনীয় কাগজপত্র জমা দিয়ে প্রথমে শিক্ষানবিশ লাইসেন্স নিতে হবে এবং পরবর্তীতে নির্ধারিত পরীক্ষায় উত্তীর্ণ হতে হবে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "STUDENT"
+     ]
+    ],
+    "optional": [
+     "ELIGIBILITY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can students get a driving license?"
+    ],
+    "bn": [
+     "ছাত্ররা কি ড্রাইভিং লাইসেন্স করতে পারবে?"
+    ],
+    "banglish": [
+     "student hoye ki driving license kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 23,
+   "category": "3",
+   "category_en": "Eligibility and Requirements",
+   "category_bn": "যোগ্যতা ও প্রয়োজনীয় শর্তাবলি",
+   "intent": "foreigner",
+   "question_en": "Can a foreign national apply for a driving license in Bangladesh?",
+   "question_bn": "একজন বিদেশি নাগরিক কি বাংলাদেশে ড্রাইভিং লাইসেন্সের জন্য আবেদন করতে পারবেন?",
+   "answer_en": "**Can a foreign national apply for a driving license in Bangladesh?**\n\nForeign nationals may be eligible to obtain a driving license in Bangladesh under specific rules and documentation requirements. Generally, a valid passport, visa or proof of lawful stay in Bangladesh, and information about an existing foreign driving license may be required. Requirements depend on the applicant's circumstances. Contact the relevant BRTA Circle Office to confirm the applicable process.",
+   "answer_bn": "**একজন বিদেশি নাগরিক কি বাংলাদেশে ড্রাইভিং লাইসেন্সের জন্য আবেদন করতে পারবেন?**\n\nবিদেশি নাগরিকদের ক্ষেত্রে বাংলাদেশে ড্রাইভিং লাইসেন্স পাওয়ার জন্য নির্দিষ্ট নিয়ম ও কাগজপত্র প্রযোজ্য। সাধারণত বৈধ পাসপোর্ট, ভিসা বা বাংলাদেশে অবস্থানের বৈধ প্রমাণ এবং প্রযোজ্য ক্ষেত্রে বিদেশি ড্রাইভিং লাইসেন্সের তথ্য প্রয়োজন হতে পারে। আবেদনকারীর পরিস্থিতি অনুযায়ী BRTA-এর সংশ্লিষ্ট সার্কেল অফিসে যোগাযোগ করে প্রয়োজনীয় শর্ত জেনে নিতে হবে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "FOREIGNER"
+     ]
+    ],
+    "optional": [
+     "ELIGIBILITY",
+     "LIVE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can a foreigner get a Bangladeshi driving license?"
+    ],
+    "bn": [
+     "বিদেশি নাগরিক কি বাংলাদেশে লাইসেন্স করতে পারবে?"
+    ],
+    "banglish": [
+     "bideshi ra ki ekhane driving license korte pare?"
+    ]
+   }
+  },
+  {
+   "id": 24,
+   "category": "3",
+   "category_en": "Eligibility and Requirements",
+   "category_bn": "যোগ্যতা ও প্রয়োজনীয় শর্তাবলি",
+   "intent": "no_nid",
+   "question_en": "Can I apply for a driving license if I do not have an NID card?",
+   "question_bn": "জাতীয় পরিচয়পত্র (NID) না থাকলে কি ড্রাইভিং লাইসেন্সের জন্য আবেদন করতে পারব?",
+   "answer_en": "**Can I apply for a driving license if I do not have an NID card?**\n\nIn certain cases, an applicant may be able to apply for a learner driving license without a National Identity Card (NID) by providing another accepted identity document, such as a birth registration certificate or passport. However, the applicant must meet BRTA's requirements for identity, age, and address verification. Confirm the accepted documents with the relevant BRTA Circle Office before applying.",
+   "answer_bn": "**জাতীয় পরিচয়পত্র (NID) না থাকলে কি ড্রাইভিং লাইসেন্সের জন্য আবেদন করতে পারব?**\n\nজাতীয় পরিচয়পত্র না থাকলেও নির্দিষ্ট ক্ষেত্রে জন্মনিবন্ধন সনদ বা পাসপোর্টের মতো গ্রহণযোগ্য পরিচয়পত্র ব্যবহার করে শিক্ষানবিশ ড্রাইভিং লাইসেন্সের জন্য আবেদন করা যেতে পারে। তবে আবেদনকারীর বয়স, পরিচয় ও ঠিকানা যাচাইয়ের জন্য BRTA-এর নির্ধারিত শর্ত পূরণ করতে হবে। আবেদন করার আগে সংশ্লিষ্ট BRTA সার্কেল অফিসে প্রয়োজনীয় কাগজপত্র সম্পর্কে নিশ্চিত হয়ে নিন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "NIDCARD"
+     ],
+     [
+      "NOT_HAVE",
+      "NEED",
+      "MANDATORY"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is NID required for a driving license?"
+    ],
+    "bn": [
+     "এনআইডি ছাড়া লাইসেন্স করা যাবে?"
+    ],
+    "banglish": [
+     "nid chara driving license kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 25,
+   "category": "3",
+   "category_en": "Eligibility and Requirements",
+   "category_bn": "যোগ্যতা ও প্রয়োজনীয় শর্তাবলি",
+   "intent": "birth_certificate",
+   "question_en": "Can I apply for a driving license using my birth registration certificate?",
+   "question_bn": "জন্মনিবন্ধন সনদ ব্যবহার করে কি ড্রাইভিং লাইসেন্সের জন্য আবেদন করা যাবে?",
+   "answer_en": "**Can I apply for a driving license using my birth registration certificate?**\n\nYes, according to BRTA's published instructions, a birth registration certificate or passport may be accepted as an alternative identity document for a learner driving license application in certain circumstances. The applicant must still meet the required age and identity verification conditions. Follow the instructions displayed on the BSP portal when applying online.",
+   "answer_bn": "**জন্মনিবন্ধন সনদ ব্যবহার করে কি ড্রাইভিং লাইসেন্সের জন্য আবেদন করা যাবে?**\n\nহ্যাঁ, BRTA-এর প্রকাশিত নির্দেশনা অনুযায়ী শিক্ষানবিশ ড্রাইভিং লাইসেন্সের আবেদনে জাতীয় পরিচয়পত্রের পাশাপাশি জন্মনিবন্ধন সনদ বা পাসপোর্টের সত্যায়িত কপি গ্রহণযোগ্য হতে পারে। তবে আবেদনকারীর বয়স ও পরিচয় যাচাইয়ের জন্য প্রয়োজনীয় শর্ত পূরণ করতে হবে। অনলাইন আবেদনের সময় BSP পোর্টালে প্রদর্শিত নির্দেশনা অনুসরণ করুন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "BIRTH_CERT"
+     ]
+    ],
+    "optional": [
+     "NIDCARD",
+     "NOT_HAVE",
+     "USE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I use my birth certificate instead of NID for a driving license?"
+    ],
+    "bn": [
+     "জন্মনিবন্ধন দিয়ে লাইসেন্সের আবেদন করা যাবে?"
+    ],
+    "banglish": [
+     "birth certificate diye driving license er apply kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 26,
+   "category": "3",
+   "category_en": "Eligibility and Requirements",
+   "category_bn": "যোগ্যতা ও প্রয়োজনীয় শর্তাবলি",
+   "intent": "motorcycle_and_car",
+   "question_en": "Can I apply for a motorcycle and car driving license together?",
+   "question_bn": "আমি কি একই সঙ্গে মোটরসাইকেল ও গাড়ির ড্রাইভিং লাইসেন্সের জন্য আবেদন করতে পারব?",
+   "answer_en": "**Can I apply for a motorcycle and car driving license together?**\n\nYes, applicants may apply for motorcycle and light motor vehicle categories together, subject to the applicable BRTA requirements. You must select the required categories during the application and pay the prescribed fees. You must also pass the required examinations for both categories.",
+   "answer_bn": "**আমি কি একই সঙ্গে মোটরসাইকেল ও গাড়ির ড্রাইভিং লাইসেন্সের জন্য আবেদন করতে পারব?**\n\nহ্যাঁ, মোটরসাইকেল ও হালকা মোটরযান—এই দুই ক্যাটাগরির জন্য একসঙ্গে আবেদন করার সুযোগ রয়েছে। এজন্য আবেদন করার সময় প্রয়োজনীয় ক্যাটাগরি নির্বাচন করতে হবে এবং নির্ধারিত ফি পরিশোধ করতে হবে। উভয় ক্যাটাগরির জন্য প্রযোজ্য পরীক্ষায় উত্তীর্ণ হতে হবে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "TOGETHER",
+      "MORE_THAN_ONE"
+     ],
+     [
+      "MOTORCYCLE",
+      "CAR",
+      "CATEGORY"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I get bike and car license at the same time?"
+    ],
+    "bn": [
+     "মোটরসাইকেল ও গাড়ির লাইসেন্স একসাথে করা যাবে?"
+    ],
+    "banglish": [
+     "bike ar car er license eksathe kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 27,
+   "category": "3",
+   "category_en": "Eligibility and Requirements",
+   "category_bn": "যোগ্যতা ও প্রয়োজনীয় শর্তাবলি",
+   "intent": "disability",
+   "question_en": "Can I apply for a driving license if I have a physical disability?",
+   "question_bn": "শারীরিক প্রতিবন্ধকতা থাকলে কি ড্রাইভিং লাইসেন্সের জন্য আবেদন করা যাবে?",
+   "answer_en": "**Can I apply for a driving license if I have a physical disability?**\n\nHaving a physical disability does not automatically disqualify someone from applying for a driving license. The applicant's physical ability, medical assessment, and capability to operate the relevant vehicle safely may be evaluated. Special conditions or suitable vehicle arrangements may apply depending on the disability. Contact the relevant BRTA Circle Office for guidance.",
+   "answer_bn": "**শারীরিক প্রতিবন্ধকতা থাকলে কি ড্রাইভিং লাইসেন্সের জন্য আবেদন করা যাবে?**\n\nশারীরিক প্রতিবন্ধকতা থাকলেই ড্রাইভিং লাইসেন্সের আবেদন স্বয়ংক্রিয়ভাবে বাতিল হয় না। আবেদনকারীর শারীরিক সক্ষমতা, চিকিৎসকের মতামত এবং নিরাপদে সংশ্লিষ্ট যানবাহন চালানোর উপযোগিতা যাচাই করা হতে পারে। প্রয়োজন অনুযায়ী বিশেষ শর্ত বা উপযোগী যানবাহনের ব্যবস্থা থাকতে পারে। এ বিষয়ে BRTA-এর সংশ্লিষ্ট সার্কেল অফিসে যোগাযোগ করতে হবে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "DISABILITY"
+     ]
+    ],
+    "optional": [
+     "ELIGIBILITY",
+     "MEDICAL"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can a disabled person get a driving license?"
+    ],
+    "bn": [
+     "প্রতিবন্ধী ব্যক্তি কি লাইসেন্স পাবে?"
+    ],
+    "banglish": [
+     "protibondhi hole driving license pabo?"
+    ]
+   }
+  },
+  {
+   "id": 28,
+   "category": "3",
+   "category_en": "Eligibility and Requirements",
+   "category_bn": "যোগ্যতা ও প্রয়োজনীয় শর্তাবলি",
+   "intent": "medical_certificate",
+   "question_en": "Is a medical fitness certificate mandatory for a driving license?",
+   "question_bn": "ড্রাইভিং লাইসেন্সের জন্য কি মেডিকেল ফিটনেস সার্টিফিকেট বাধ্যতামূলক?",
+   "answer_en": "**Is a medical fitness certificate mandatory for a driving license?**\n\nYes, a medical certificate issued by a registered physician using the prescribed form is generally required for a driving license application. The certificate helps verify whether the applicant is physically and mentally fit to operate a motor vehicle. Follow BRTA's current instructions regarding the required medical form.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্সের জন্য কি মেডিকেল ফিটনেস সার্টিফিকেট বাধ্যতামূলক?**\n\nহ্যাঁ, ড্রাইভিং লাইসেন্সের আবেদনের জন্য নির্ধারিত ফরমে নিবন্ধিত চিকিৎসকের দেওয়া মেডিকেল সার্টিফিকেট প্রয়োজন হয়। এই সার্টিফিকেটের মাধ্যমে আবেদনকারীর শারীরিক ও মানসিকভাবে গাড়ি চালানোর উপযুক্ততা যাচাই করা হয়। আবেদন করার সময় BRTA-এর নির্ধারিত মেডিকেল ফরম ও নির্দেশনা অনুসরণ করুন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "MEDICAL"
+     ]
+    ],
+    "optional": [
+     "MANDATORY",
+     "NEED"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Do I need a medical certificate for a driving license?"
+    ],
+    "bn": [
+     "লাইসেন্সের জন্য মেডিকেল সার্টিফিকেট লাগবে?"
+    ],
+    "banglish": [
+     "driving license er jonno medical certificate lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 29,
+   "category": "3",
+   "category_en": "Eligibility and Requirements",
+   "category_bn": "যোগ্যতা ও প্রয়োজনীয় শর্তাবলি",
+   "intent": "know_driving_before_learner",
+   "question_en": "Do I need to know how to drive before applying for a learner license?",
+   "question_bn": "শিক্ষানবিশ ড্রাইভিং লাইসেন্সের জন্য আবেদন করার আগে কি গাড়ি চালানো জানতে হবে?",
+   "answer_en": "**Do I need to know how to drive before applying for a learner license?**\n\nNo, you do not need to be an experienced driver before applying for a learner driving license. The purpose of a learner license is to allow applicants to receive driving training and develop the necessary skills. After obtaining the learner license, you must gain the required driving skills and pass BRTA's prescribed written, oral, and practical examinations.",
+   "answer_bn": "**শিক্ষানবিশ ড্রাইভিং লাইসেন্সের জন্য আবেদন করার আগে কি গাড়ি চালানো জানতে হবে?**\n\nনা, শিক্ষানবিশ ড্রাইভিং লাইসেন্সের মূল উদ্দেশ্যই হলো আবেদনকারীকে গাড়ি চালানোর প্রশিক্ষণ নেওয়ার সুযোগ দেওয়া। তবে লাইসেন্স পাওয়ার পর প্রশিক্ষণ গ্রহণ করে প্রয়োজনীয় দক্ষতা অর্জন করতে হবে। এরপর BRTA-এর নির্ধারিত লিখিত, মৌখিক ও ব্যবহারিক পরীক্ষায় উত্তীর্ণ হতে হবে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "KNOW_DRIVE"
+     ]
+    ],
+    "optional": [
+     "BEFORE",
+     "LEARNER",
+     "NEED"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Must I know driving before applying for learner?"
+    ],
+    "bn": [
+     "গাড়ি চালানো না জানলে লার্নার করা যাবে?"
+    ],
+    "banglish": [
+     "gari chalate na jante learner kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 30,
+   "category": "3",
+   "category_en": "Eligibility and Requirements",
+   "category_bn": "যোগ্যতা ও প্রয়োজনীয় শর্তাবলি",
+   "intent": "other_district",
+   "question_en": "Can I apply for a driving license from a different district than my permanent address?",
+   "question_bn": "স্থায়ী ঠিকানার জেলা থেকে ভিন্ন কোনো জেলা থেকে কি ড্রাইভিং লাইসেন্সের জন্য আবেদন করতে পারব?",
+   "answer_en": "**Can I apply for a driving license from a different district than my permanent address?**\n\nYes, you may be able to apply through the BRTA Circle Office responsible for your present address instead of your permanent address, subject to the applicable conditions. You may need to provide acceptable proof of your present address. Before applying, confirm the relevant office's jurisdiction and documentation requirements.",
+   "answer_bn": "**স্থায়ী ঠিকানার জেলা থেকে ভিন্ন কোনো জেলা থেকে কি ড্রাইভিং লাইসেন্সের জন্য আবেদন করতে পারব?**\n\nহ্যাঁ, নির্দিষ্ট শর্ত পূরণ করলে স্থায়ী ঠিকানার পরিবর্তে বর্তমান ঠিকানার আওতাধীন BRTA সার্কেল অফিসে আবেদন করা যেতে পারে। তবে বর্তমান ঠিকানার গ্রহণযোগ্য প্রমাণপত্র জমা দিতে হবে। আবেদন করার আগে সংশ্লিষ্ট সার্কেল অফিসের এখতিয়ার ও প্রয়োজনীয় কাগজপত্র যাচাই করুন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "DISTRICT",
+      "LIVE"
+     ]
+    ],
+    "optional": [
+     "ADDRESS",
+     "PERM_PRES"
+    ],
+    "forbid": [
+     "CORRECT"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I apply from another district?"
+    ],
+    "bn": [
+     "অন্য জেলা থেকে লাইসেন্সের আবেদন করা যাবে?"
+    ],
+    "banglish": [
+     "onno jela theke driving license apply kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 31,
+   "category": "4",
+   "category_en": "Documents and Application Issues",
+   "category_bn": "প্রয়োজনীয় কাগজপত্র ও আবেদনসংক্রান্ত সমস্যা",
+   "intent": "documents",
+   "question_en": "What documents are needed for a driving license",
+   "question_bn": "ড্রাইভিং লাইসেন্সের জন্য কী কী কাগজপত্র প্রয়োজন?",
+   "answer_en": "**Documents Required for a Driving License**\n\nApplicants generally need:\nFor a Learner License: NID scan copy; recent photograph; medical certificate from a registered doctor; education certificate (Class Eight or equivalent); proof of current address (if different from NID); application and payment receipt.\nFor a Smart Card License: prescribed application form; learner license and test-pass details; NID information; medical certificate where applicable; payment receipt; police verification report for professional licenses; any additional documents BRTA requests.\n**Important:** scan all documents clearly, and make sure your name, date of birth, and NID number are consistent across everything you submit.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্সের জন্য প্রয়োজনীয় কাগজপত্র**\n\nড্রাইভিং লাইসেন্সের আবেদনে কয়েক ধরনের কাগজপত্র প্রয়োজন হয়।\nলার্নার লাইসেন্সের জন্য: NID-এর স্ক্যান কপি; সাম্প্রতিক ছবি; নিবন্ধিত চিকিৎসকের মেডিকেল সার্টিফিকেট; অষ্টম শ্রেণি বা সমমানের শিক্ষাগত সনদ; বর্তমান ঠিকানার প্রমাণপত্র (NID-এর ঠিকানা আলাদা হলে); আবেদন ও ফি পরিশোধের রসিদ।\nস্মার্টকার্ড ড্রাইভিং লাইসেন্সের জন্য: নির্ধারিত আবেদনপত্র; লার্নার লাইসেন্স ও পরীক্ষায় উত্তীর্ণ হওয়ার তথ্য; NID-এর তথ্য; মেডিকেল সার্টিফিকেট (যেখানে প্রযোজ্য); ফি পরিশোধের রসিদ; পেশাদার লাইসেন্সের ক্ষেত্রে পুলিশি তদন্ত প্রতিবেদন; BRTA চাইলে অতিরিক্ত কাগজপত্র।\n**গুরুত্বপূর্ণ:** আপলোডের আগে সব ডকুমেন্ট পরিষ্কারভাবে স্ক্যান করুন এবং নাম, জন্মতারিখ ও NID নম্বরে কোনো অসামঞ্জস্য না থাকে তা নিশ্চিত করুন।",
+   "answer_source": "existing:documents",
+   "match": {
+    "required": [
+     [
+      "DOCUMENTS"
+     ]
+    ],
+    "optional": [
+     "LEARNER",
+     "MANDATORY",
+     "NEED",
+     "NIDCARD"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Which papers do I need for a driving license?"
+    ],
+    "bn": [
+     "ড্রাইভিং লাইসেন্স করতে কী কী কাগজ লাগে?"
+    ],
+    "banglish": [
+     "driving license korte ki ki kagoj lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 32,
+   "category": "4",
+   "category_en": "Documents and Application Issues",
+   "category_bn": "প্রয়োজনীয় কাগজপত্র ও আবেদনসংক্রান্ত সমস্যা",
+   "intent": "documents_motorcycle",
+   "question_en": "What documents are required for a motorcycle driving license?",
+   "question_bn": "মোটরসাইকেলের ড্রাইভিং লাইসেন্সের জন্য কী কী কাগজপত্র প্রয়োজন?",
+   "answer_en": "**What documents are required for a motorcycle driving license?**\n\nThe following documents are generally required for a motorcycle driving license:\n1. National Identity Card or another accepted identity document.\n2. Medical fitness certificate.\n3. Proof of educational qualification.\n4. Recent photograph.\n5. Payment receipt for the prescribed fee.\n\nYou must first apply for a learner driving license. After completing the required training and passing the prescribed examinations, you can proceed with the final driving license process.",
+   "answer_bn": "**মোটরসাইকেলের ড্রাইভিং লাইসেন্সের জন্য কী কী কাগজপত্র প্রয়োজন?**\n\nমোটরসাইকেলের ড্রাইভিং লাইসেন্সের জন্য সাধারণত জাতীয় পরিচয়পত্র বা গ্রহণযোগ্য পরিচয়পত্র, মেডিকেল সার্টিফিকেট, শিক্ষাগত যোগ্যতার প্রমাণপত্র, ছবি এবং নির্ধারিত ফি জমার রসিদ প্রয়োজন হয়। প্রথমে শিক্ষানবিশ লাইসেন্সের জন্য আবেদন করতে হবে। পরবর্তীতে নির্ধারিত পরীক্ষায় উত্তীর্ণ হলে চূড়ান্ত লাইসেন্সের জন্য আবেদন করা যাবে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "DOCUMENTS"
+     ],
+     [
+      "MOTORCYCLE"
+     ]
+    ],
+    "optional": [
+     "LEARNER",
+     "MANDATORY",
+     "NEED"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Papers needed for a bike license"
+    ],
+    "bn": [
+     "বাইকের লাইসেন্সের জন্য কী কাগজ লাগে?"
+    ],
+    "banglish": [
+     "motorcycle license er jonno ki ki kagoj lage?"
+    ]
+   }
+  },
+  {
+   "id": 33,
+   "category": "4",
+   "category_en": "Documents and Application Issues",
+   "category_bn": "প্রয়োজনীয় কাগজপত্র ও আবেদনসংক্রান্ত সমস্যা",
+   "intent": "documents_professional",
+   "question_en": "What documents are required for a professional driving license?",
+   "question_bn": "পেশাদার ড্রাইভিং লাইসেন্সের জন্য কী কী কাগজপত্র প্রয়োজন?",
+   "answer_en": "**What documents are required for a professional driving license?**\n\nThe following documents are generally required for a professional driving license:\n1. Prescribed application form.\n2. Copy of National Identity Card (NID).\n3. Medical fitness certificate.\n4. Proof of educational qualification.\n5. Recent passport-size photograph.\n6. Payment receipt for the prescribed fee.\n7. Police verification report, if required.\n8. Learner license and examination-related information.\n\nAdditional requirements may apply depending on the professional license category.",
+   "answer_bn": "**পেশাদার ড্রাইভিং লাইসেন্সের জন্য কী কী কাগজপত্র প্রয়োজন?**\n\nপেশাদার ড্রাইভিং লাইসেন্সের জন্য সাধারণত নিচের কাগজপত্র প্রয়োজন হয়:\n1. নির্ধারিত আবেদন ফরম।\n2. জাতীয় পরিচয়পত্রের কপি।\n3. মেডিকেল ফিটনেস সার্টিফিকেট।\n4. শিক্ষাগত যোগ্যতার প্রমাণপত্র।\n5. সাম্প্রতিক পাসপোর্ট সাইজের ছবি।\n6. নির্ধারিত ফি জমার রসিদ।\n7. প্রয়োজন অনুযায়ী পুলিশি তদন্ত প্রতিবেদন।\n8. শিক্ষানবিশ লাইসেন্স ও পরীক্ষার ফলাফলের তথ্য।\n\nক্যাটাগরি অনুযায়ী অতিরিক্ত শর্ত প্রযোজ্য হতে পারে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "DOCUMENTS"
+     ],
+     [
+      "PROFESSIONAL"
+     ]
+    ],
+    "optional": [
+     "LEARNER",
+     "MANDATORY",
+     "NEED"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Papers needed for a professional license"
+    ],
+    "bn": [
+     "পেশাদার লাইসেন্সের জন্য কী কাগজ লাগে?"
+    ],
+    "banglish": [
+     "professional license er jonno ki ki document lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 34,
+   "category": "4",
+   "category_en": "Documents and Application Issues",
+   "category_bn": "প্রয়োজনীয় কাগজপত্র ও আবেদনসংক্রান্ত সমস্যা",
+   "intent": "original_documents",
+   "question_en": "Do I need to submit original documents during the driving license application?",
+   "question_bn": "ড্রাইভিং লাইসেন্সের আবেদনের সময় কি মূল কাগজপত্র জমা দিতে হবে?",
+   "answer_en": "**Do I need to submit original documents during the driving license application?**\n\nDuring an online application, applicants generally need to upload scanned or digital copies of the required documents. However, BRTA may require original documents for identity and information verification at its office. Therefore, it is advisable to keep all original documents available when attending the relevant BRTA office.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্সের আবেদনের সময় কি মূল কাগজপত্র জমা দিতে হবে?**\n\nঅনলাইনে আবেদন করার সময় সাধারণত প্রয়োজনীয় কাগজপত্রের স্ক্যান কপি বা ডিজিটাল কপি আপলোড করতে হয়। তবে পরিচয় ও তথ্য যাচাইয়ের জন্য BRTA অফিসে মূল কাগজপত্র প্রদর্শনের প্রয়োজন হতে পারে। তাই আবেদন করার সময় মূল কাগজপত্র সঙ্গে রাখা উচিত।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "ORIGINAL"
+     ]
+    ],
+    "optional": [
+     "BRING",
+     "DOCUMENTS",
+     "NEED",
+     "SUBMIT",
+     "UPLOAD"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Do I have to submit originals for a driving license?"
+    ],
+    "bn": [
+     "লাইসেন্সের জন্য মূল কাগজ জমা দিতে হবে?"
+    ],
+    "banglish": [
+     "driving license er jonno original kagoj jama dite hobe?"
+    ]
+   }
+  },
+  {
+   "id": 35,
+   "category": "4",
+   "category_en": "Documents and Application Issues",
+   "category_bn": "প্রয়োজনীয় কাগজপত্র ও আবেদনসংক্রান্ত সমস্যা",
+   "intent": "nid_mismatch",
+   "question_en": "What should I do if my NID information does not match my driving license application?",
+   "question_bn": "আমার NID-এর তথ্যের সঙ্গে ড্রাইভিং লাইসেন্সের আবেদনের তথ্য না মিললে কী করব?",
+   "answer_en": "**What should I do if my NID information does not match my driving license application?**\n\nIf the information on your NID does not match the information in your driving license application, first identify which information is incorrect. If your NID information is incorrect, apply for correction through the Election Commission. If the driving license application contains incorrect information, contact the relevant BRTA Circle Office and request a correction. Do not submit another application without resolving the mismatch.",
+   "answer_bn": "**আমার NID-এর তথ্যের সঙ্গে ড্রাইভিং লাইসেন্সের আবেদনের তথ্য না মিললে কী করব?**\n\nNID এবং ড্রাইভিং লাইসেন্সের আবেদনের তথ্যের মধ্যে অমিল থাকলে প্রথমে কোন তথ্যটি ভুল তা যাচাই করুন। NID-এর তথ্য ভুল হলে নির্বাচন কমিশনের মাধ্যমে সংশোধনের ব্যবস্থা নিন। অন্যদিকে, ড্রাইভিং লাইসেন্সের আবেদনে ভুল থাকলে BRTA-এর সংশ্লিষ্ট সার্কেল অফিসে যোগাযোগ করে তথ্য সংশোধনের আবেদন করুন। তথ্যের অমিল গোপন করে নতুন আবেদন করা উচিত নয়।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "NIDCARD"
+     ],
+     [
+      "MISMATCH"
+     ]
+    ],
+    "optional": [
+     "CORRECT",
+     "VERIFY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My NID details don't match my license application"
+    ],
+    "bn": [
+     "এনআইডির সাথে লাইসেন্সের আবেদনের তথ্য মিলছে না"
+    ],
+    "banglish": [
+     "nid er sathe license application er tottho milche na"
+    ]
+   }
+  },
+  {
+   "id": 36,
+   "category": "4",
+   "category_en": "Documents and Application Issues",
+   "category_bn": "প্রয়োজনীয় কাগজপত্র ও আবেদনসংক্রান্ত সমস্যা",
+   "intent": "nid_under_correction",
+   "question_en": "Can I apply for a driving license if my NID is under correction?",
+   "question_bn": "আমার NID সংশোধনের প্রক্রিয়া চলমান থাকলে কি ড্রাইভিং লাইসেন্সের জন্য আবেদন করতে পারব?",
+   "answer_en": "**Can I apply for a driving license if my NID is under correction?**\n\nIf your NID correction application is still being processed, whether you can apply for a driving license depends on identity verification requirements and BRTA's current rules. Contact the relevant BRTA Circle Office with your available identity documents and proof of the ongoing correction process. Confirm whether the information mismatch may cause problems before submitting your application.",
+   "answer_bn": "**আমার NID সংশোধনের প্রক্রিয়া চলমান থাকলে কি ড্রাইভিং লাইসেন্সের জন্য আবেদন করতে পারব?**\n\nNID সংশোধনের আবেদন চলমান থাকলে ড্রাইভিং লাইসেন্সের আবেদন গ্রহণ করা হবে কি না, তা পরিচয় যাচাই এবং BRTA-এর বর্তমান নিয়মের ওপর নির্ভর করে। প্রয়োজনীয় পরিচয়পত্র ও সংশোধনের প্রমাণসহ সংশ্লিষ্ট BRTA সার্কেল অফিসে যোগাযোগ করুন। আবেদন করার আগে তথ্যের অমিলের কারণে ভবিষ্যতে সমস্যা হবে কি না তা নিশ্চিত হওয়া উচিত।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "NIDCARD"
+     ],
+     [
+      "CORRECT"
+     ]
+    ],
+    "optional": [
+     "ONGOING"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My NID correction is pending, can I apply for a driving license?"
+    ],
+    "bn": [
+     "এনআইডি সংশোধন চলছে, লাইসেন্সের আবেদন করা যাবে?"
+    ],
+    "banglish": [
+     "nid correction cholche, driving license apply korte parbo?"
+    ]
+   }
+  },
+  {
+   "id": 37,
+   "category": "4",
+   "category_en": "Documents and Application Issues",
+   "category_bn": "প্রয়োজনীয় কাগজপত্র ও আবেদনসংক্রান্ত সমস্যা",
+   "intent": "wrong_document_uploaded",
+   "question_en": "What should I do if I upload the wrong document during my application?",
+   "question_bn": "আবেদনের সময় ভুল কাগজপত্র আপলোড করলে কী করব?",
+   "answer_en": "**What should I do if I upload the wrong document during my application?**\n\nIf you upload an incorrect document, first log in to the BRTA Service Portal (BSP) and check whether the application allows document correction. If no correction option is available, contact the relevant BRTA Circle Office and request instructions for replacing the incorrect document. You may need to submit the correct document again.",
+   "answer_bn": "**আবেদনের সময় ভুল কাগজপত্র আপলোড করলে কী করব?**\n\nআবেদনের সময় ভুল কাগজপত্র আপলোড করলে দ্রুত BRTA Service Portal (BSP)-এ লগইন করে আবেদন সংশোধনের কোনো অপশন আছে কি না যাচাই করুন। সংশোধনের সুযোগ না থাকলে সংশ্লিষ্ট BRTA সার্কেল অফিসে যোগাযোগ করে ভুল ডকুমেন্ট পরিবর্তনের জন্য প্রয়োজনীয় নির্দেশনা নিন। প্রয়োজনে সঠিক কাগজপত্র পুনরায় জমা দিতে হবে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "UPLOAD"
+     ],
+     [
+      "DOCUMENTS",
+      "CORRECT"
+     ]
+    ],
+    "optional": [
+     "ACCIDENT",
+     "SUBMIT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I uploaded the wrong document in my driving license application"
+    ],
+    "bn": [
+     "লাইসেন্সের আবেদনে ভুল ডকুমেন্ট আপলোড করেছি"
+    ],
+    "banglish": [
+     "driving license application e vul document upload korechi"
+    ]
+   }
+  },
+  {
+   "id": 38,
+   "category": "4",
+   "category_en": "Documents and Application Issues",
+   "category_bn": "প্রয়োজনীয় কাগজপত্র ও আবেদনসংক্রান্ত সমস্যা",
+   "intent": "change_photo",
+   "question_en": "Can I change my uploaded photograph after submitting my application?",
+   "question_bn": "আবেদন জমা দেওয়ার পর কি আপলোড করা ছবি পরিবর্তন করা যাবে?",
+   "answer_en": "**Can I change my uploaded photograph after submitting my application?**\n\nWhether you can change your uploaded photograph after submitting your application depends on its current processing status. If the BSP portal provides an option to correct the photograph, you may use it. Otherwise, contact the relevant BRTA Circle Office to request permission and instructions for changing the photograph.",
+   "answer_bn": "**আবেদন জমা দেওয়ার পর কি আপলোড করা ছবি পরিবর্তন করা যাবে?**\n\nআবেদন জমা দেওয়ার পর ছবি পরিবর্তনের সুযোগ আবেদনটির বর্তমান অবস্থার ওপর নির্ভর করে। BSP পোর্টালে সংশোধনের অপশন থাকলে সেটি ব্যবহার করতে পারেন। অন্যথায় সংশ্লিষ্ট BRTA সার্কেল অফিসে যোগাযোগ করে ছবি পরিবর্তনের অনুমতি ও প্রক্রিয়া সম্পর্কে জানতে হবে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "PHOTO"
+     ],
+     [
+      "CORRECT",
+      "UPLOAD"
+     ]
+    ],
+    "optional": [
+     "AFTER",
+     "SUBMIT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I change my photo on the driving license application?"
+    ],
+    "bn": [
+     "লাইসেন্সের আবেদনে ছবি পরিবর্তন করা যাবে?"
+    ],
+    "banglish": [
+     "driving license application e chobi change kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 39,
+   "category": "4",
+   "category_en": "Documents and Application Issues",
+   "category_bn": "প্রয়োজনীয় কাগজপত্র ও আবেদনসংক্রান্ত সমস্যা",
+   "intent": "wrong_personal_info",
+   "question_en": "What should I do if my application contains incorrect personal information?",
+   "question_bn": "আমার আবেদনে ব্যক্তিগত তথ্য ভুল থাকলে কী করব?",
+   "answer_en": "**What should I do if my application contains incorrect personal information?**\n\nIf your driving license application contains incorrect personal information, such as your name, date of birth, or address, contact the relevant BRTA Circle Office as soon as possible. Submit a correction request along with valid identity documents and supporting evidence. It is advisable to correct the information before proceeding with further application activities.",
+   "answer_bn": "**আমার আবেদনে ব্যক্তিগত তথ্য ভুল থাকলে কী করব?**\n\nড্রাইভিং লাইসেন্সের আবেদনে নাম, জন্মতারিখ, ঠিকানা বা অন্য কোনো ব্যক্তিগত তথ্য ভুল থাকলে দ্রুত BRTA-এর সংশ্লিষ্ট সার্কেল অফিসে যোগাযোগ করুন। ভুল তথ্যের পক্ষে সঠিক পরিচয়পত্র ও প্রয়োজনীয় প্রমাণপত্র জমা দিয়ে সংশোধনের আবেদন করতে হবে। তথ্য সংশোধন না হওয়া পর্যন্ত ভুল তথ্যের ভিত্তিতে পরবর্তী কার্যক্রম সম্পন্ন না করাই ভালো।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "WRONG_INFO"
+     ],
+     [
+      "PERSONAL"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My personal details are wrong in my driving license application"
+    ],
+    "bn": [
+     "লাইসেন্সের আবেদনে ব্যক্তিগত তথ্য ভুল হয়েছে"
+    ],
+    "banglish": [
+     "driving license application e personal info vul"
+    ]
+   }
+  },
+  {
+   "id": 40,
+   "category": "4",
+   "category_en": "Documents and Application Issues",
+   "category_bn": "প্রয়োজনীয় কাগজপত্র ও আবেদনসংক্রান্ত সমস্যা",
+   "intent": "application_incomplete",
+   "question_en": "Why is my driving license application showing incomplete?",
+   "question_bn": "আমার ড্রাইভিং লাইসেন্সের আবেদনে 'Incomplete' দেখালে কী করব?",
+   "answer_en": "**Why is my driving license application showing incomplete?**\n\nIf your application shows 'Incomplete', first log in to your BSP account and review the application details. Check whether any documents, information, or payments are missing. Complete any outstanding requirements. If everything appears correct but the status remains unchanged, contact the relevant BRTA Circle Office with your application number.",
+   "answer_bn": "**আমার ড্রাইভিং লাইসেন্সের আবেদনে 'Incomplete' দেখালে কী করব?**\n\nআবেদনে 'Incomplete' দেখালে প্রথমে BSP অ্যাকাউন্টে লগইন করে আবেদনের বিস্তারিত অবস্থা যাচাই করুন। কোনো কাগজপত্র, তথ্য বা পেমেন্ট অসম্পূর্ণ থাকলে তা সম্পন্ন করুন। সবকিছু সঠিক থাকার পরও একই অবস্থা দেখালে আবেদন নম্বরসহ সংশ্লিষ্ট BRTA সার্কেল অফিসে যোগাযোগ করুন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "INCOMPLETE"
+     ]
+    ],
+    "optional": [
+     "STATUS",
+     "WHY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My driving license application says incomplete"
+    ],
+    "bn": [
+     "লাইসেন্সের আবেদন অসম্পূর্ণ দেখাচ্ছে কেন?"
+    ],
+    "banglish": [
+     "license application incomplete dekhacche keno?"
+    ]
+   }
+  },
+  {
+   "id": 41,
+   "category": "5",
+   "category_en": "Fees and Payment",
+   "category_bn": "ফি ও পেমেন্ট",
+   "intent": "fee",
+   "question_en": "I want to know the driving license fee",
+   "question_bn": "আমি ড্রাইভিং লাইসেন্সের ফি সম্পর্কে জানতে চাই।",
+   "answer_en": "**Driving License Fees**\n\nDriving license fees depend on license type, category, and service. A BRTA notice published in 2026 lists:\n• Learner License (1 category): Tk. 518\n• Learner License (2 categories): Tk. 748\n• Non-Professional Smart Card: Tk. 4,497\n• Professional Smart Card: Tk. 2,772\n• Postal delivery: additional Tk. 60\nValidity -- Non-Professional: 10 years; Professional: 5 years.\nPayment methods: Visa, MasterCard, Nexus, AMEX, bKash, Rocket, Nagad.\n**Note:** these are published government figures, not a guarantee for every case -- verify the final amount shown in the BSP portal before paying, as online payment charges and future fee changes may apply.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্সের ফি**\n\nড্রাইভিং লাইসেন্সের ফি নির্ভর করে লাইসেন্সের ধরন, ক্যাটাগরি এবং সেবার ওপর। BRTA-এর ২০২৬ সালে প্রকাশিত একটি সরকারি নির্দেশনা অনুযায়ী:\n• Learner License (১ ক্যাটাগরি): ৫১৮ টাকা\n• Learner License (২ ক্যাটাগরি): ৭৪৮ টাকা\n• অপেশাদার স্মার্টকার্ড লাইসেন্স: ৪,৪৯৭ টাকা\n• পেশাদার স্মার্টকার্ড লাইসেন্স: ২,৭৭২ টাকা\n• ডাকযোগে সরবরাহ: অতিরিক্ত ৬০ টাকা\nলাইসেন্সের মেয়াদ -- অপেশাদার: ১০ বছর; পেশাদার: ৫ বছর।\nফি পরিশোধের মাধ্যম: Visa, MasterCard, Nexus, AMEX, bKash, Rocket, Nagad।\n**উল্লেখ্য:** এগুলো প্রকাশিত সরকারি ফি, চূড়ান্ত পরিমাণ হিসেবে নয় -- অনলাইন পেমেন্ট চার্জ ও ভবিষ্যৎ ফি পরিবর্তনের কারণে BSP পোর্টালে প্রদর্শিত পরিমাণই অনুসরণ করুন।",
+   "answer_source": "existing:fee",
+   "match": {
+    "required": [
+     [
+      "FEE"
+     ]
+    ],
+    "optional": [
+     "LEARNER",
+     "MOBILE_BANKING",
+     "NONPRO",
+     "PAY",
+     "PROFESSIONAL"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How much does a driving license cost?"
+    ],
+    "bn": [
+     "ড্রাইভিং লাইসেন্স করতে কত টাকা লাগে?"
+    ],
+    "banglish": [
+     "driving license korte koto taka lage?"
+    ]
+   }
+  },
+  {
+   "id": 42,
+   "category": "5",
+   "category_en": "Fees and Payment",
+   "category_bn": "ফি ও পেমেন্ট",
+   "intent": "pay_online",
+   "question_en": "Can I pay my driving license application fee online?",
+   "question_bn": "ড্রাইভিং লাইসেন্সের আবেদন ফি কি অনলাইনে পরিশোধ করা যায়?",
+   "answer_en": "**Can I pay my driving license application fee online?**\n\nYes, you can pay the prescribed driving license application fee online through the BRTA Service Portal (BSP). Log in to your BSP account, select the relevant application, and choose the available payment option. After completing the payment, save the payment receipt for future reference.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্সের আবেদন ফি কি অনলাইনে পরিশোধ করা যায়?**\n\nহ্যাঁ, BRTA Service Portal (BSP)-এর মাধ্যমে ড্রাইভিং লাইসেন্সের নির্ধারিত ফি অনলাইনে পরিশোধ করা যায়। এজন্য নিজের BSP অ্যাকাউন্টে লগইন করে সংশ্লিষ্ট আবেদনের পেমেন্ট অপশন নির্বাচন করতে হবে। পেমেন্ট সম্পন্ন হলে রসিদ সংরক্ষণ করুন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "FEE",
+      "PAY"
+     ],
+     [
+      "ONLINE"
+     ]
+    ],
+    "optional": [
+     "MOBILE_BANKING"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can the license fee be paid online?"
+    ],
+    "bn": [
+     "লাইসেন্সের ফি অনলাইনে দেওয়া যায়?"
+    ],
+    "banglish": [
+     "license er fee online e deya jay?"
+    ]
+   }
+  },
+  {
+   "id": 43,
+   "category": "5",
+   "category_en": "Fees and Payment",
+   "category_bn": "ফি ও পেমেন্ট",
+   "intent": "pay_bkash",
+   "question_en": "Can I pay the driving license fee through bKash?",
+   "question_bn": "বিকাশের মাধ্যমে কি ড্রাইভিং লাইসেন্সের ফি পরিশোধ করা যাবে?",
+   "answer_en": "**Can I pay the driving license fee through bKash?**\n\nYes, bKash may be available as a payment method through BRTA's authorized online payment system. Log in to your BSP account, select the payment option, choose bKash if available, and follow the displayed instructions. Save the transaction details and payment receipt after completing the payment.",
+   "answer_bn": "**বিকাশের মাধ্যমে কি ড্রাইভিং লাইসেন্সের ফি পরিশোধ করা যাবে?**\n\nহ্যাঁ, BRTA-এর অনলাইন পেমেন্ট ব্যবস্থায় বিকাশের মাধ্যমে নির্ধারিত ড্রাইভিং লাইসেন্স ফি পরিশোধের সুবিধা রয়েছে। BSP অ্যাকাউন্ট থেকে পেমেন্ট অপশন নির্বাচন করে বিকাশের নির্দেশনা অনুসরণ করুন। লেনদেন সম্পন্ন হওয়ার পর পেমেন্টের রসিদ সংরক্ষণ করুন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "BKASH"
+     ]
+    ],
+    "optional": [
+     "FEE",
+     "PAY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I pay the license fee with bKash?"
+    ],
+    "bn": [
+     "বিকাশে লাইসেন্সের ফি দেওয়া যাবে?"
+    ],
+    "banglish": [
+     "bkash diye license fee deya jabe?"
+    ]
+   }
+  },
+  {
+   "id": 44,
+   "category": "5",
+   "category_en": "Fees and Payment",
+   "category_bn": "ফি ও পেমেন্ট",
+   "intent": "pay_nagad",
+   "question_en": "Can I pay the driving license fee through Nagad?",
+   "question_bn": "নগদের মাধ্যমে কি ড্রাইভিং লাইসেন্সের ফি পরিশোধ করা যাবে?",
+   "answer_en": "**Can I pay the driving license fee through Nagad?**\n\nYes, Nagad may be available through BRTA's authorized online payment system. Log in to your BSP account, select the relevant payment option, choose Nagad if available, and follow the displayed instructions. Save the payment receipt after completing the transaction.",
+   "answer_bn": "**নগদের মাধ্যমে কি ড্রাইভিং লাইসেন্সের ফি পরিশোধ করা যাবে?**\n\nহ্যাঁ, BRTA-এর অনুমোদিত অনলাইন পেমেন্ট ব্যবস্থায় নগদের মাধ্যমে ড্রাইভিং লাইসেন্সের ফি পরিশোধের সুবিধা রয়েছে। BSP অ্যাকাউন্টে লগইন করে পেমেন্ট অপশনে নগদ নির্বাচন করুন এবং প্রদর্শিত নির্দেশনা অনুসরণ করুন। পেমেন্টের পর রসিদ সংরক্ষণ করুন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "NAGAD"
+     ]
+    ],
+    "optional": [
+     "FEE",
+     "PAY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I pay the license fee with Nagad?"
+    ],
+    "bn": [
+     "নগদে লাইসেন্সের ফি দেওয়া যাবে?"
+    ],
+    "banglish": [
+     "nagad diye license fee deya jabe?"
+    ]
+   }
+  },
+  {
+   "id": 45,
+   "category": "5",
+   "category_en": "Fees and Payment",
+   "category_bn": "ফি ও পেমেন্ট",
+   "intent": "payment_deducted",
+   "question_en": "What should I do if money is deducted but my driving license payment is not updated?",
+   "question_bn": "টাকা কেটে নেওয়া হয়েছে, কিন্তু ড্রাইভিং লাইসেন্সের পেমেন্ট আপডেট হয়নি। এখন কী করব?",
+   "answer_en": "**What should I do if money is deducted but my driving license payment is not updated?**\n\nIf money has been deducted but your driving license payment status has not been updated, wait for some time and check your BSP account again. Do not immediately make another payment for the same fee. Save the transaction ID, payment date, time, and receipt. If the problem continues, contact the payment service provider and the relevant BRTA office.",
+   "answer_bn": "**টাকা কেটে নেওয়া হয়েছে, কিন্তু ড্রাইভিং লাইসেন্সের পেমেন্ট আপডেট হয়নি। এখন কী করব?**\n\nটাকা কেটে নেওয়ার পরও পেমেন্ট আপডেট না হলে প্রথমে কিছুক্ষণ অপেক্ষা করে BSP অ্যাকাউন্টে পেমেন্টের অবস্থা যাচাই করুন। একই ফি পুনরায় পরিশোধ করবেন না। লেনদেনের আইডি, তারিখ, সময় এবং পেমেন্টের রসিদ সংরক্ষণ করুন। সমস্যা সমাধান না হলে পেমেন্ট সেবাদাতা এবং সংশ্লিষ্ট BRTA অফিসে যোগাযোগ করুন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "DEDUCTED"
+     ]
+    ],
+    "optional": [
+     "FEE",
+     "PAY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Money was taken but the license payment shows unpaid"
+    ],
+    "bn": [
+     "টাকা কেটেছে কিন্তু লাইসেন্সের পেমেন্ট দেখাচ্ছে না"
+    ],
+    "banglish": [
+     "taka kete niyeche kintu payment update hoy nai"
+    ]
+   }
+  },
+  {
+   "id": 46,
+   "category": "5",
+   "category_en": "Fees and Payment",
+   "category_bn": "ফি ও পেমেন্ট",
+   "intent": "payment_receipt",
+   "question_en": "How can I download my driving license payment receipt?",
+   "question_bn": "ড্রাইভিং লাইসেন্সের পেমেন্ট রসিদ কীভাবে ডাউনলোড করব?",
+   "answer_en": "**How can I download my driving license payment receipt?**\n\nTo download your driving license payment receipt, log in to your BSP account. Open the relevant driving license application or payment history section. If the payment was successful, use the available download or print option to save your receipt.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্সের পেমেন্ট রসিদ কীভাবে ডাউনলোড করব?**\n\nপেমেন্ট রসিদ ডাউনলোড করতে BSP অ্যাকাউন্টে লগইন করুন। এরপর সংশ্লিষ্ট ড্রাইভিং লাইসেন্সের আবেদন বা পেমেন্ট হিস্টোরি অপশনে প্রবেশ করুন। পেমেন্ট সফল হলে রসিদ ডাউনলোড বা প্রিন্ট করার অপশন থেকে সেটি সংরক্ষণ করতে পারবেন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "RECEIPT"
+     ]
+    ],
+    "optional": [
+     "DOWNLOAD",
+     "FEE",
+     "PAY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Where do I get the license payment receipt?"
+    ],
+    "bn": [
+     "লাইসেন্সের পেমেন্টের রসিদ কোথায় পাব?"
+    ],
+    "banglish": [
+     "license payment er roshid kivabe pabo?"
+    ]
+   }
+  },
+  {
+   "id": 47,
+   "category": "5",
+   "category_en": "Fees and Payment",
+   "category_bn": "ফি ও পেমেন্ট",
+   "intent": "learner_fee_included",
+   "question_en": "Is the learner license fee included in the final driving license fee?",
+   "question_bn": "চূড়ান্ত ড্রাইভিং লাইসেন্সের ফির মধ্যে কি শিক্ষানবিশ লাইসেন্সের ফি অন্তর্ভুক্ত থাকে?",
+   "answer_en": "**Is the learner license fee included in the final driving license fee?**\n\nThe learner license fee and the final driving license fee are generally charged for separate services. Therefore, paying the learner license fee does not necessarily cover all fees for the final driving license. After passing the required examinations, you must pay the prescribed fee for the final license application.",
+   "answer_bn": "**চূড়ান্ত ড্রাইভিং লাইসেন্সের ফির মধ্যে কি শিক্ষানবিশ লাইসেন্সের ফি অন্তর্ভুক্ত থাকে?**\n\nশিক্ষানবিশ লাইসেন্স এবং চূড়ান্ত ড্রাইভিং লাইসেন্সের ফি পৃথক সেবার জন্য নির্ধারিত। তাই শিক্ষানবিশ লাইসেন্সের ফি পরিশোধ করলেই চূড়ান্ত লাইসেন্সের সব ফি পরিশোধ হয়ে যায় না। পরীক্ষায় উত্তীর্ণ হওয়ার পর চূড়ান্ত লাইসেন্সের জন্য নির্ধারিত ফি পরিশোধ করতে হবে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "FEE"
+     ],
+     [
+      "LEARNER"
+     ],
+     [
+      "INCLUDED",
+      "FINAL"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Does the final license fee include the learner fee?"
+    ],
+    "bn": [
+     "চূড়ান্ত ফিতে কি লার্নারের ফি ধরা থাকে?"
+    ],
+    "banglish": [
+     "final fee er moddhe ki learner fee included?"
+    ]
+   }
+  },
+  {
+   "id": 48,
+   "category": "5",
+   "category_en": "Fees and Payment",
+   "category_bn": "ফি ও পেমেন্ট",
+   "intent": "fee_pro_vs_nonpro",
+   "question_en": "Are professional and non-professional driving license fees different?",
+   "question_bn": "পেশাদার ও অপেশাদার ড্রাইভিং লাইসেন্সের ফি কি আলাদা?",
+   "answer_en": "**Are professional and non-professional driving license fees different?**\n\nYes, professional and non-professional driving license fees may be different. The applicable fee depends on the license category and whether the application is for a new license or renewal. Check the relevant service and payment details on the BSP portal to find the correct fee.",
+   "answer_bn": "**পেশাদার ও অপেশাদার ড্রাইভিং লাইসেন্সের ফি কি আলাদা?**\n\nহ্যাঁ, পেশাদার ও অপেশাদার ড্রাইভিং লাইসেন্সের ফি আলাদা হতে পারে। লাইসেন্সের ক্যাটাগরি, ইস্যু বা নবায়নের ধরন অনুযায়ী ফি নির্ধারিত হয়। সঠিক ফি জানতে BSP পোর্টালে সংশ্লিষ্ট সেবার পেমেন্ট অপশন যাচাই করুন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "FEE"
+     ],
+     [
+      "DIFFERENCE"
+     ]
+    ],
+    "optional": [
+     "NONPRO",
+     "NONPRO_TO_PRO",
+     "PROFESSIONAL",
+     "PRO_TO_NONPRO",
+     "TOGETHER"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is the professional license fee different from the non-professional fee?"
+    ],
+    "bn": [
+     "পেশাদার আর অপেশাদার লাইসেন্সের ফি কি আলাদা?"
+    ],
+    "banglish": [
+     "professional ar non professional license er fee ki alada?"
+    ]
+   }
+  },
+  {
+   "id": 49,
+   "category": "5",
+   "category_en": "Fees and Payment",
+   "category_bn": "ফি ও পেমেন্ট",
+   "intent": "fee_after_fail",
+   "question_en": "Do I need to pay an additional fee if I fail the driving test?",
+   "question_bn": "ড্রাইভিং পরীক্ষায় ফেল করলে কি অতিরিক্ত ফি দিতে হবে?",
+   "answer_en": "**Do I need to pay an additional fee if I fail the driving test?**\n\nIf you fail the driving test, you must follow BRTA's prescribed procedure to participate in another examination. Whether an additional fee is required for a retest depends on the examination type and the applicable BRTA fee structure. Contact the relevant BRTA Circle Office to confirm the requirements.",
+   "answer_bn": "**ড্রাইভিং পরীক্ষায় ফেল করলে কি অতিরিক্ত ফি দিতে হবে?**\n\nড্রাইভিং পরীক্ষায় ফেল করলে পুনরায় পরীক্ষায় অংশগ্রহণের জন্য নির্ধারিত নিয়ম অনুসরণ করতে হবে। পুনঃপরীক্ষার জন্য অতিরিক্ত ফি প্রয়োজন হবে কি না, তা সংশ্লিষ্ট পরীক্ষার ধরন ও BRTA-এর প্রচলিত ফি কাঠামোর ওপর নির্ভর করে। এ বিষয়ে সংশ্লিষ্ট BRTA সার্কেল অফিস থেকে নিশ্চিত তথ্য নিন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "FEE",
+      "ADDITIONAL",
+      "PAY"
+     ],
+     [
+      "FAIL",
+      "RETAKE"
+     ]
+    ],
+    "optional": [
+     "AGAIN",
+     "NEED",
+     "TEST"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is there an extra fee to retake the driving test after failing?"
+    ],
+    "bn": [
+     "ড্রাইভিং পরীক্ষায় ফেল করলে আবার টাকা দিতে হবে?"
+    ],
+    "banglish": [
+     "driving test e fail korle abar fee dite hobe?"
+    ]
+   }
+  },
+  {
+   "id": 50,
+   "category": "5",
+   "category_en": "Fees and Payment",
+   "category_bn": "ফি ও পেমেন্ট",
+   "intent": "refund",
+   "question_en": "Can I get a refund if my driving license application is cancelled?",
+   "question_bn": "ড্রাইভিং লাইসেন্সের আবেদন বাতিল হলে কি ফি ফেরত পাওয়া যাবে?",
+   "answer_en": "**Can I get a refund if my driving license application is cancelled?**\n\nA driving license application cancellation does not automatically guarantee a refund. Refund eligibility depends on the reason for cancellation, payment status, and applicable BRTA rules. Contact the relevant BRTA office with your application number and payment receipt to find out whether a refund is possible.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্সের আবেদন বাতিল হলে কি ফি ফেরত পাওয়া যাবে?**\n\nড্রাইভিং লাইসেন্সের আবেদন বাতিল হলে স্বয়ংক্রিয়ভাবে ফি ফেরত পাওয়া যায়—এমন নিশ্চয়তা নেই। ফি ফেরতের বিষয়টি আবেদনের কারণ, পেমেন্টের অবস্থা এবং BRTA-এর প্রযোজ্য নিয়মের ওপর নির্ভর করে। এ ক্ষেত্রে পেমেন্ট রসিদ ও আবেদন নম্বরসহ সংশ্লিষ্ট BRTA অফিসে যোগাযোগ করতে হবে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "REFUND"
+     ]
+    ],
+    "optional": [
+     "FEE",
+     "REJECTED"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Will I get my money back if my license application is cancelled?"
+    ],
+    "bn": [
+     "আবেদন বাতিল হলে টাকা ফেরত পাব?"
+    ],
+    "banglish": [
+     "application cancel hole taka ferot pabo?"
+    ]
+   }
+  },
+  {
+   "id": 51,
+   "category": "6",
+   "category_en": "Driving Test and Examination",
+   "category_bn": "ড্রাইভিং পরীক্ষা ও মূল্যায়ন",
+   "intent": "test",
+   "question_en": "I want to know about the driving license test/exam",
+   "question_bn": "আমি ড্রাইভিং লাইসেন্সের পরীক্ষা বা পরীক্ষার প্রক্রিয়া সম্পর্কে জানতে চাই।",
+   "answer_en": "**Driving License Test/Exam**\n\nApplicants must pass BRTA's driving competency test, which usually has three parts:\n1. Written test -- traffic signals/signs, road safety, overtaking rules, vehicle brakes/lights, accident response, and traffic laws.\n2. Oral test -- questions checking knowledge of traffic laws and road safety (e.g. meaning of a red light, why zebra crossings matter, seatbelts, giving way to ambulances).\n3. Practical test -- starting/stopping, steering control, forward/reverse driving, parking, turning, and following traffic rules safely.\nBring on exam day: your Learner License (original or accepted digital copy), required ID, any other documents named in the exam notice, and a pen for the written test. The date, time, and center are communicated by BRTA.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্সের পরীক্ষা (টেস্ট)**\n\nড্রাইভিং লাইসেন্স পেতে BRTA-এর নির্ধারিত দক্ষতা যাচাই পরীক্ষায় অংশ নিতে হয়, যাতে সাধারণত তিনটি অংশ থাকে:\n১. লিখিত পরীক্ষা -- ট্রাফিক সিগন্যাল ও চিহ্ন, গাড়ি চালানোর নিরাপত্তা, ওভারটেকিংয়ের নিয়ম, গাড়ির ব্রেক/লাইট, দুর্ঘটনায় করণীয়, এবং ট্রাফিক আইন সম্পর্কে প্রশ্ন।\n২. মৌখিক পরীক্ষা -- পরীক্ষক বিভিন্ন প্রশ্নে ট্রাফিক আইন ও গাড়ি চালানোর জ্ঞান যাচাই করেন (যেমন: লাল বাতির অর্থ, জেব্রা ক্রসিং, সিটবেল্ট, অ্যাম্বুলেন্সকে রাস্তা দেওয়া)।\n৩. ব্যবহারিক পরীক্ষা -- গাড়ি স্টার্ট/থামানো, স্টিয়ারিং নিয়ন্ত্রণ, সামনে-পেছনে চালানো, পার্কিং, বাঁক নেওয়া এবং নিরাপদে ট্রাফিক নিয়ম মেনে চালানো।\nপরীক্ষার দিন সঙ্গে রাখুন: Learner License (মূল বা গ্রহণযোগ্য ডিজিটাল কপি), প্রয়োজনীয় পরিচয়পত্র, নির্দেশনায় চাওয়া অন্যান্য কাগজপত্র এবং লিখিত পরীক্ষার জন্য কলম। পরীক্ষার তারিখ, সময় ও কেন্দ্র BRTA থেকে জানানো হয়।",
+   "answer_source": "existing:test",
+   "match": {
+    "required": [
+     [
+      "TEST"
+     ]
+    ],
+    "optional": [
+     "ORAL",
+     "WRITTEN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How does the driving test work?"
+    ],
+    "bn": [
+     "ড্রাইভিং পরীক্ষা কীভাবে হয়?"
+    ],
+    "banglish": [
+     "driving test kivabe hoy?"
+    ]
+   }
+  },
+  {
+   "id": 52,
+   "category": "6",
+   "category_en": "Driving Test and Examination",
+   "category_bn": "ড্রাইভিং পরীক্ষা ও মূল্যায়ন",
+   "intent": "written_question_types",
+   "question_en": "What types of questions are asked in the driving license written test?",
+   "question_bn": "ড্রাইভিং লাইসেন্সের লিখিত পরীক্ষায় কী ধরনের প্রশ্ন করা হয়?",
+   "answer_en": "**What types of questions are asked in the driving license written test?**\n\nThe driving license written test generally includes questions about traffic laws, road signs, vehicle operating rules, safe driving, traffic signals, and road safety. Applicants should prepare by studying BRTA's published sample questions and answers and learning the relevant traffic rules.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্সের লিখিত পরীক্ষায় কী ধরনের প্রশ্ন করা হয়?**\n\nড্রাইভিং লাইসেন্সের লিখিত পরীক্ষায় সাধারণত ট্রাফিক আইন, সড়ক চিহ্ন, যানবাহন চালানোর নিয়ম, নিরাপদ ড্রাইভিং, ট্রাফিক সিগন্যাল এবং সড়ক নিরাপত্তা সম্পর্কিত প্রশ্ন করা হয়। পরীক্ষার প্রস্তুতির জন্য BRTA-এর প্রকাশিত নমুনা প্রশ্নোত্তর এবং ট্রাফিক আইন সম্পর্কে পড়াশোনা করা উচিত।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "QUESTION_TYPE"
+     ]
+    ],
+    "optional": [
+     "ORAL",
+     "TEST",
+     "WRITTEN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What kind of questions come in the written driving test?"
+    ],
+    "bn": [
+     "লিখিত পরীক্ষায় কেমন প্রশ্ন আসে?"
+    ],
+    "banglish": [
+     "likhito porikkhay ki dhoroner proshno ase?"
+    ]
+   }
+  },
+  {
+   "id": 53,
+   "category": "6",
+   "category_en": "Driving Test and Examination",
+   "category_bn": "ড্রাইভিং পরীক্ষা ও মূল্যায়ন",
+   "intent": "written_topics",
+   "question_en": "What topics are covered in the driving license written examination?",
+   "question_bn": "ড্রাইভিং লাইসেন্সের লিখিত পরীক্ষায় কোন কোন বিষয় অন্তর্ভুক্ত থাকে?",
+   "answer_en": "**What topics are covered in the driving license written examination?**\n\nThe driving license written examination generally covers the following topics:\n1. Traffic laws and regulations.\n2. Traffic signs and road markings.\n3. Meaning of traffic signals.\n4. Rules for operating motor vehicles.\n5. Overtaking and parking rules.\n6. Road accident prevention.\n7. Safe driving practices and road safety.\n\nApplicants should follow the examination syllabus and instructions provided by BRTA.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্সের লিখিত পরীক্ষায় কোন কোন বিষয় অন্তর্ভুক্ত থাকে?**\n\nলিখিত পরীক্ষায় সাধারণত নিচের বিষয়গুলো অন্তর্ভুক্ত থাকে:\n1. ট্রাফিক আইন ও বিধিমালা।\n2. ট্রাফিক সাইন ও সড়ক চিহ্ন।\n3. ট্রাফিক সিগন্যালের অর্থ।\n4. যানবাহন চালানোর নিয়ম।\n5. ওভারটেকিং ও পার্কিংয়ের নিয়ম।\n6. সড়ক দুর্ঘটনা প্রতিরোধ।\n7. নিরাপদ ড্রাইভিং ও প্রাথমিক করণীয়।\n\nপরীক্ষার বিষয়বস্তু BRTA-এর নির্ধারিত সিলেবাস অনুযায়ী অনুসরণ করতে হবে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "TOPICS"
+     ]
+    ],
+    "optional": [
+     "INCLUDED",
+     "TEST",
+     "WRITTEN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What is the syllabus of the driving license written exam?"
+    ],
+    "bn": [
+     "লিখিত পরীক্ষার সিলেবাস কী?"
+    ],
+    "banglish": [
+     "likhito porikkhar syllabus ki?"
+    ]
+   }
+  },
+  {
+   "id": 54,
+   "category": "6",
+   "category_en": "Driving Test and Examination",
+   "category_bn": "ড্রাইভিং পরীক্ষা ও মূল্যায়ন",
+   "intent": "written_language",
+   "question_en": "Is the driving license written test conducted in Bangla or English?",
+   "question_bn": "ড্রাইভিং লাইসেন্সের লিখিত পরীক্ষা কি বাংলা নাকি ইংরেজিতে নেওয়া হয়?",
+   "answer_en": "**Is the driving license written test conducted in Bangla or English?**\n\nThe language and question format of the driving license written examination depend on BRTA's prescribed examination system. Before attending the examination, contact the relevant BRTA examination centre to confirm whether the test is available in Bangla or English.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্সের লিখিত পরীক্ষা কি বাংলা নাকি ইংরেজিতে নেওয়া হয়?**\n\nড্রাইভিং লাইসেন্সের পরীক্ষার ভাষা ও প্রশ্নপত্রের ধরন BRTA-এর নির্ধারিত পরীক্ষাব্যবস্থার ওপর নির্ভর করে। পরীক্ষার আগে সংশ্লিষ্ট BRTA পরীক্ষাকেন্দ্র থেকে বাংলা বা ইংরেজিতে পরীক্ষার সুযোগ সম্পর্কে নিশ্চিত হয়ে নিন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "LANGUAGE"
+     ]
+    ],
+    "optional": [
+     "TEST",
+     "WRITTEN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I take the written driving test in English?"
+    ],
+    "bn": [
+     "লিখিত পরীক্ষা ইংরেজিতে দেওয়া যাবে?"
+    ],
+    "banglish": [
+     "written test ki english e dewa jabe?"
+    ]
+   }
+  },
+  {
+   "id": 55,
+   "category": "6",
+   "category_en": "Driving Test and Examination",
+   "category_bn": "ড্রাইভিং পরীক্ষা ও মূল্যায়ন",
+   "intent": "practical_test",
+   "question_en": "What is the practical driving test?",
+   "question_bn": "ব্যবহারিক ড্রাইভিং পরীক্ষা কী?",
+   "answer_en": "**What is the practical driving test?**\n\nA practical driving test is an examination designed to evaluate an applicant's actual driving skills. During this test, the applicant's ability to control the vehicle, drive safely, use brakes, turn correctly, park, and follow traffic rules may be assessed. Applicants must demonstrate the required skills for their selected vehicle category.",
+   "answer_bn": "**ব্যবহারিক ড্রাইভিং পরীক্ষা কী?**\n\nব্যবহারিক ড্রাইভিং পরীক্ষা হলো এমন একটি পরীক্ষা, যেখানে আবেদনকারীর প্রকৃত গাড়ি চালানোর দক্ষতা যাচাই করা হয়। এ পরীক্ষায় গাড়ি নিয়ন্ত্রণ, সঠিকভাবে চালানো, ব্রেক ব্যবহার, বাঁক নেওয়া, পার্কিং এবং ট্রাফিক নিয়ম মেনে চলার সক্ষমতা মূল্যায়ন করা হতে পারে। পরীক্ষায় সংশ্লিষ্ট যানবাহনের ক্যাটাগরি অনুযায়ী দক্ষতা প্রদর্শন করতে হবে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "PRACTICAL"
+     ]
+    ],
+    "optional": [
+     "TEST"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What happens in the practical driving test?"
+    ],
+    "bn": [
+     "প্র্যাকটিক্যাল পরীক্ষায় কী করতে হয়?"
+    ],
+    "banglish": [
+     "practical test e ki korte hoy?"
+    ]
+   }
+  },
+  {
+   "id": 56,
+   "category": "6",
+   "category_en": "Driving Test and Examination",
+   "category_bn": "ড্রাইভিং পরীক্ষা ও মূল্যায়ন",
+   "intent": "bring_on_test_day",
+   "question_en": "What should I bring on the day of my driving test?",
+   "question_bn": "ড্রাইভিং পরীক্ষার দিন আমার সঙ্গে কী কী নিয়ে যেতে হবে?",
+   "answer_en": "**What should I bring on the day of my driving test?**\n\nApplicants should generally bring the following items on the day of their driving test:\n1. Original learner driving license.\n2. Examination admit card or appointment information, if applicable.\n3. National Identity Card or another accepted identity document.\n4. Required application-related documents.\n5. A pen for the written examination.\n\nApplicants should arrive at the examination centre before the scheduled time.",
+   "answer_bn": "**ড্রাইভিং পরীক্ষার দিন আমার সঙ্গে কী কী নিয়ে যেতে হবে?**\n\nড্রাইভিং পরীক্ষার দিন সাধারণত নিচের জিনিসগুলো সঙ্গে নিতে হবে:\n1. মূল শিক্ষানবিশ ড্রাইভিং লাইসেন্স।\n2. পরীক্ষার প্রবেশপত্র বা অ্যাপয়েন্টমেন্ট সংক্রান্ত তথ্য, যদি প্রযোজ্য হয়।\n3. জাতীয় পরিচয়পত্র বা গ্রহণযোগ্য পরিচয়পত্র।\n4. প্রয়োজনীয় আবেদনসংক্রান্ত কাগজপত্র।\n5. লিখিত পরীক্ষার জন্য কলম।\n\nনির্ধারিত সময়ের আগে পরীক্ষাকেন্দ্রে উপস্থিত হওয়া উচিত।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "BRING"
+     ]
+    ],
+    "optional": [
+     "DOCUMENTS",
+     "TEST"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What do I need to take to the driving test?"
+    ],
+    "bn": [
+     "পরীক্ষার দিন সাথে কী নিতে হবে?"
+    ],
+    "banglish": [
+     "test er din sathe ki ki nite hobe?"
+    ]
+   }
+  },
+  {
+   "id": 57,
+   "category": "6",
+   "category_en": "Driving Test and Examination",
+   "category_bn": "ড্রাইভিং পরীক্ষা ও মূল্যায়ন",
+   "intent": "fail_written",
+   "question_en": "What happens if I fail the written driving test?",
+   "question_bn": "লিখিত ড্রাইভিং পরীক্ষায় ফেল করলে কী হবে?",
+   "answer_en": "**What happens if I fail the written driving test?**\n\nIf you fail the written driving test, you will not qualify for the final driving license at that stage. You must follow BRTA's instructions regarding the opportunity and schedule for another examination. Meanwhile, prepare by studying traffic laws, road signs, and safe driving practices.",
+   "answer_bn": "**লিখিত ড্রাইভিং পরীক্ষায় ফেল করলে কী হবে?**\n\nলিখিত ড্রাইভিং পরীক্ষায় ফেল করলে আবেদনকারী চূড়ান্ত ড্রাইভিং লাইসেন্স পাওয়ার যোগ্য হবেন না। পরবর্তী পরীক্ষায় অংশগ্রহণের জন্য BRTA-এর নির্দেশনা অনুযায়ী পুনরায় পরীক্ষার সুযোগ ও তারিখ সম্পর্কে জানতে হবে। এর মধ্যে ট্রাফিক আইন, সড়ক চিহ্ন এবং নিরাপদ ড্রাইভিং সম্পর্কে প্রস্তুতি নেওয়া উচিত।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "FAIL"
+     ],
+     [
+      "WRITTEN"
+     ]
+    ],
+    "optional": [
+     "TEST"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I failed the written test, what now?"
+    ],
+    "bn": [
+     "লিখিত পরীক্ষায় ফেল করেছি, এখন কী?"
+    ],
+    "banglish": [
+     "likhito porikkhay fail korle ki hobe?"
+    ]
+   }
+  },
+  {
+   "id": 58,
+   "category": "6",
+   "category_en": "Driving Test and Examination",
+   "category_bn": "ড্রাইভিং পরীক্ষা ও মূল্যায়ন",
+   "intent": "fail_practical",
+   "question_en": "What happens if I fail the practical driving test?",
+   "question_bn": "ব্যবহারিক ড্রাইভিং পরীক্ষায় ফেল করলে কী হবে?",
+   "answer_en": "**What happens if I fail the practical driving test?**\n\nIf you fail the practical driving test, you must follow BRTA's prescribed procedure for participating in another examination. You should receive additional driving training to improve your skills. Contact the relevant BRTA Circle Office to learn about the retest schedule and applicable fees.",
+   "answer_bn": "**ব্যবহারিক ড্রাইভিং পরীক্ষায় ফেল করলে কী হবে?**\n\nব্যবহারিক ড্রাইভিং পরীক্ষায় ফেল করলে আবেদনকারীকে পুনরায় পরীক্ষায় অংশগ্রহণের নিয়ম অনুসরণ করতে হবে। প্রয়োজন অনুযায়ী আরও প্রশিক্ষণ নিয়ে গাড়ি চালানোর দক্ষতা বাড়াতে হবে। পুনঃপরীক্ষার তারিখ ও প্রযোজ্য ফি সম্পর্কে সংশ্লিষ্ট BRTA সার্কেল অফিসে যোগাযোগ করুন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "FAIL"
+     ],
+     [
+      "PRACTICAL"
+     ]
+    ],
+    "optional": [
+     "TEST"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I failed the practical test, what now?"
+    ],
+    "bn": [
+     "প্র্যাকটিক্যালে ফেল করলে কী হবে?"
+    ],
+    "banglish": [
+     "practical e fail korle ki hobe?"
+    ]
+   }
+  },
+  {
+   "id": 59,
+   "category": "6",
+   "category_en": "Driving Test and Examination",
+   "category_bn": "ড্রাইভিং পরীক্ষা ও মূল্যায়ন",
+   "intent": "test_result",
+   "question_en": "How can I check my driving test results?",
+   "question_bn": "ড্রাইভিং পরীক্ষার ফলাফল কীভাবে জানতে পারব?",
+   "answer_en": "**How can I check my driving test results?**\n\nYou can check your driving test results through the BRTA website, your BSP account, or the relevant BRTA Circle Office. Once the results are published, follow the official instructions to verify your result. You may need your application number or learner license information.",
+   "answer_bn": "**ড্রাইভিং পরীক্ষার ফলাফল কীভাবে জানতে পারব?**\n\nড্রাইভিং পরীক্ষার ফলাফল জানতে BRTA-এর ওয়েবসাইট, BSP অ্যাকাউন্ট অথবা সংশ্লিষ্ট BRTA সার্কেল অফিসের মাধ্যমে খোঁজ নিতে পারেন। পরীক্ষার ফলাফল প্রকাশিত হলে সংশ্লিষ্ট কর্তৃপক্ষের নির্দেশনা অনুযায়ী তা যাচাই করতে হবে। প্রয়োজন হলে আবেদন নম্বর বা শিক্ষানবিশ লাইসেন্সের তথ্য ব্যবহার করুন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "RESULT"
+     ]
+    ],
+    "optional": [
+     "PASS",
+     "TEST",
+     "VERIFY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Where can I see my driving test result?"
+    ],
+    "bn": [
+     "পরীক্ষার রেজাল্ট কোথায় দেখব?"
+    ],
+    "banglish": [
+     "driving test er result kivabe dekhbo?"
+    ]
+   }
+  },
+  {
+   "id": 60,
+   "category": "6",
+   "category_en": "Driving Test and Examination",
+   "category_bn": "ড্রাইভিং পরীক্ষা ও মূল্যায়ন",
+   "intent": "retake_after_fail",
+   "question_en": "Can I apply for another driving test after failing?",
+   "question_bn": "ড্রাইভিং পরীক্ষায় ফেল করার পর কি আবার পরীক্ষার জন্য আবেদন করতে পারব?",
+   "answer_en": "**Can I apply for another driving test after failing?**\n\nYes, if you fail a driving test, you may have an opportunity to participate in another examination according to BRTA's prescribed rules. Contact the relevant BRTA Circle Office to learn about the retest date, application procedure, and applicable fees.",
+   "answer_bn": "**ড্রাইভিং পরীক্ষায় ফেল করার পর কি আবার পরীক্ষার জন্য আবেদন করতে পারব?**\n\nহ্যাঁ, ড্রাইভিং পরীক্ষায় ফেল করলে BRTA-এর নির্ধারিত নিয়ম অনুযায়ী পুনরায় পরীক্ষায় অংশগ্রহণের সুযোগ থাকতে পারে। এজন্য সংশ্লিষ্ট সার্কেল অফিসে যোগাযোগ করে পুনঃপরীক্ষার তারিখ, প্রয়োজনীয় প্রক্রিয়া এবং ফি সম্পর্কে জানতে হবে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "FAIL",
+      "RETAKE"
+     ]
+    ],
+    "optional": [
+     "AGAIN",
+     "TEST"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I sit the driving test again if I fail?"
+    ],
+    "bn": [
+     "ফেল করলে আবার পরীক্ষা দেওয়া যাবে?"
+    ],
+    "banglish": [
+     "fail korle abar porikkha dite parbo?"
+    ]
+   }
+  },
+  {
+   "id": 61,
+   "category": "7",
+   "category_en": "Application Status and Card Delivery",
+   "category_bn": "আবেদনের অবস্থা ও লাইসেন্স কার্ড বিতরণ",
+   "intent": "status",
+   "question_en": "I want to know how to check my driving license application status",
+   "question_bn": "আমি কীভাবে আমার ড্রাইভিং লাইসেন্সের আবেদনের অবস্থা জানতে পারব?",
+   "answer_en": "**Checking Your Driving License Application Status**\n\nCheck your driving license application status via the BRTA Service Portal.\n1. Visit bsp.brta.gov.bd.\n2. Log in to your registered account.\n3. Open the Dashboard or the application/license section.\n4. Find your application under Submitted Applications and check its status.\n**You can verify:** whether it was submitted, whether verification is pending, whether payment is complete, whether an exam instruction was issued, whether biometrics are pending, and whether the license is ready.\n**If the status doesn't update:** keep your application number and payment receipt, verify your BSP account details, contact the relevant BRTA circle office, or call the BRTA helpline at 16307.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্স আবেদনের অবস্থা (স্ট্যাটাস) যাচাই**\n\nড্রাইভিং লাইসেন্সের আবেদনের বর্তমান অবস্থা BRTA Service Portal-এর মাধ্যমে যাচাই করা যায়।\n১. bsp.brta.gov.bd-এ প্রবেশ করুন।\n২. নিজের নিবন্ধিত অ্যাকাউন্টে Login করুন।\n৩. Dashboard বা সংশ্লিষ্ট আবেদন/লাইসেন্স সেকশনে যান।\n৪. Submitted Applications থেকে নিজের আবেদনটি খুঁজুন এবং বর্তমান অবস্থা দেখুন।\n**যা যাচাই করতে পারবেন:** আবেদন জমা হয়েছে কি না, যাচাইয়ের পর্যায়ে আছে কি না, পেমেন্ট সম্পন্ন হয়েছে কি না, পরীক্ষার নির্দেশনা দেওয়া হয়েছে কি না, বায়োমেট্রিক বাকি আছে কি না, এবং লাইসেন্স প্রস্তুত হয়েছে কি না।\n**স্ট্যাটাস আপডেট না হলে:** আবেদন নম্বর ও পেমেন্ট রসিদ সংরক্ষণ করুন, BSP অ্যাকাউন্টের তথ্য যাচাই করুন, সংশ্লিষ্ট BRTA সার্কেল অফিসে যোগাযোগ করুন, অথবা BRTA কল সেন্টার ১৬৩০৭-এ যোগাযোগ করুন।",
+   "answer_source": "existing:status",
+   "match": {
+    "required": [
+     [
+      "STATUS"
+     ]
+    ],
+    "optional": [
+     "VERIFY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I check my driving license application?"
+    ],
+    "bn": [
+     "লাইসেন্সের আবেদনের স্ট্যাটাস কীভাবে দেখব?"
+    ],
+    "banglish": [
+     "driving license er status kivabe check korbo?"
+    ]
+   }
+  },
+  {
+   "id": 62,
+   "category": "7",
+   "category_en": "Application Status and Card Delivery",
+   "category_bn": "আবেদনের অবস্থা ও লাইসেন্স কার্ড বিতরণ",
+   "intent": "time",
+   "question_en": "I want to know how long it takes to get a driving license",
+   "question_bn": "ড্রাইভিং লাইসেন্স পেতে কত দিন সময় লাগে?",
+   "answer_en": "**Time Required to Get a Driving License**\n\nThere's no single fixed timeline -- it depends on application verification, training, exam scheduling, results, and smart card production.\n• Learner application verification -- depends on the application and office process\n• Driving training -- usually 2-3 months\n• Waiting for the exam -- per BRTA's schedule\n• Exam results -- per BRTA's process after the test\n• Smart card production -- depends on printing/delivery\nA BRTA citizen charter mentions one working day for the e-driving license and 15-20 working days for postal smart-card delivery, but that applies to specific services, not the full new-license timeline. So no single guaranteed completion period exists for the whole process.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্স পেতে কত সময় লাগে**\n\nড্রাইভিং লাইসেন্স পেতে একটি নির্দিষ্ট সময় সবার জন্য প্রযোজ্য নয় -- এটি আবেদন যাচাই, প্রশিক্ষণ, পরীক্ষার তারিখ, ফলাফল এবং স্মার্টকার্ড প্রিন্টিংয়ের ওপর নির্ভর করে।\n• Learner আবেদন যাচাই -- আবেদন ও অফিসের প্রক্রিয়ার ওপর নির্ভরশীল\n• ড্রাইভিং প্রশিক্ষণ -- সাধারণত ২-৩ মাস\n• পরীক্ষার জন্য অপেক্ষা -- BRTA-এর নির্ধারিত সময়সূচি অনুযায়ী\n• পরীক্ষার ফলাফল -- পরীক্ষার পর BRTA-এর প্রক্রিয়া অনুযায়ী\n• স্মার্টকার্ড প্রস্তুত -- প্রিন্টিং ও বিতরণ প্রক্রিয়ার ওপর নির্ভরশীল\nBRTA-এর একটি সরকারি নাগরিক সনদে ই-ড্রাইভিং লাইসেন্সের জন্য এক কার্যদিবস এবং ডাকযোগে স্মার্টকার্ড সরবরাহের জন্য ১৫-২০ কর্মদিবসের কথা বলা হয়েছে, তবে এটি নির্দিষ্ট সেবার শর্তসাপেক্ষ -- পুরো নতুন লাইসেন্স পাওয়ার সময় নয়। তাই সম্পূর্ণ প্রক্রিয়ার জন্য একটি নির্দিষ্ট দিন বা মাসের নিশ্চয়তা দেওয়া যায় না।",
+   "answer_source": "existing:time",
+   "match": {
+    "required": [
+     [
+      "TIME"
+     ]
+    ],
+    "optional": [
+     "DELIVERY",
+     "NEW",
+     "SMARTCARD"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How many days does it take to get a driving license?"
+    ],
+    "bn": [
+     "লাইসেন্স পেতে কতদিন লাগে?"
+    ],
+    "banglish": [
+     "driving license pete koto din lage?"
+    ]
+   }
+  },
+  {
+   "id": 63,
+   "category": "7",
+   "category_en": "Application Status and Card Delivery",
+   "category_bn": "আবেদনের অবস্থা ও লাইসেন্স কার্ড বিতরণ",
+   "intent": "track_delivery",
+   "question_en": "How can I track my smart driving license card delivery?",
+   "question_bn": "স্মার্ট ড্রাইভিং লাইসেন্স কার্ডের ডেলিভারি কীভাবে ট্র্যাক করব?",
+   "answer_en": "**How can I track my smart driving license card delivery?**\n\nTo track your smart driving license card delivery, log in to your BSP account and check your application status. BRTA may send an SMS to your registered mobile number when card printing or delivery reaches the relevant stage. You can also contact the relevant BRTA Circle Office to check the current status of your card.",
+   "answer_bn": "**স্মার্ট ড্রাইভিং লাইসেন্স কার্ডের ডেলিভারি কীভাবে ট্র্যাক করব?**\n\nস্মার্ট ড্রাইভিং লাইসেন্স কার্ডের ডেলিভারি সম্পর্কে জানতে BSP অ্যাকাউন্টে লগইন করে আবেদনের বর্তমান অবস্থা যাচাই করুন। কার্ড প্রিন্টিং সম্পন্ন হলে BRTA সাধারণত আবেদনকারীর নিবন্ধিত মোবাইল নম্বরে SMS পাঠায়। প্রয়োজন হলে সংশ্লিষ্ট BRTA সার্কেল অফিসে যোগাযোগ করে কার্ডের বর্তমান অবস্থা জানতে পারেন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "TRACK",
+      "DELIVERY"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How can I find out where my smart card is?"
+    ],
+    "bn": [
+     "স্মার্ট কার্ড কোথায় আছে কীভাবে জানব?"
+    ],
+    "banglish": [
+     "smart card delivery track korbo kivabe?"
+    ]
+   }
+  },
+  {
+   "id": 64,
+   "category": "7",
+   "category_en": "Application Status and Card Delivery",
+   "category_bn": "আবেদনের অবস্থা ও লাইসেন্স কার্ড বিতরণ",
+   "intent": "card_not_arrived",
+   "question_en": "What should I do if my driving license card has not arrived?",
+   "question_bn": "আমার ড্রাইভিং লাইসেন্স কার্ড না এলে কী করব?",
+   "answer_en": "**What should I do if my driving license card has not arrived?**\n\nIf your driving license card has not arrived within the expected period, first check your application status through your BSP account. Verify whether the card has been printed or dispatched. If you still do not receive the card after a considerable period, contact the relevant BRTA Circle Office with your application number and payment receipt.",
+   "answer_bn": "**আমার ড্রাইভিং লাইসেন্স কার্ড না এলে কী করব?**\n\nনির্ধারিত সময়ের মধ্যে ড্রাইভিং লাইসেন্স কার্ড না পেলে প্রথমে BSP অ্যাকাউন্টে আবেদনের অবস্থা যাচাই করুন। কার্ড প্রিন্টিং সম্পন্ন হয়েছে কি না এবং ডাকযোগে পাঠানো হয়েছে কি না তা নিশ্চিত করুন। দীর্ঘদিন অপেক্ষার পরও কার্ড না পেলে আবেদন নম্বর ও পেমেন্ট রসিদসহ সংশ্লিষ্ট BRTA সার্কেল অফিসে যোগাযোগ করুন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "NOT_ARRIVED",
+      "DELAY"
+     ]
+    ],
+    "optional": [
+     "DELIVERY",
+     "TIME",
+     "YEARS"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I still haven't received my driving license card"
+    ],
+    "bn": [
+     "এখনো লাইসেন্স কার্ড পাইনি"
+    ],
+    "banglish": [
+     "ekhono driving license card pai nai"
+    ]
+   }
+  },
+  {
+   "id": 65,
+   "category": "7",
+   "category_en": "Application Status and Card Delivery",
+   "category_bn": "আবেদনের অবস্থা ও লাইসেন্স কার্ড বিতরণ",
+   "intent": "temporary_license",
+   "question_en": "Can I download a temporary driving license after passing the test?",
+   "question_bn": "পরীক্ষায় উত্তীর্ণ হওয়ার পর কি অস্থায়ী ড্রাইভিং লাইসেন্স ডাউনলোড করতে পারব?",
+   "answer_en": "**Can I download a temporary driving license after passing the test?**\n\nAfter passing the required examinations, completing the final license application, and paying the prescribed fee, applicants may be able to obtain an e-driving license through BRTA's current system. You may download the approved e-driving license through your BSP account. However, simply passing the examination does not automatically issue a final driving license. You must complete the required final application process.",
+   "answer_bn": "**পরীক্ষায় উত্তীর্ণ হওয়ার পর কি অস্থায়ী ড্রাইভিং লাইসেন্স ডাউনলোড করতে পারব?**\n\nপরীক্ষায় উত্তীর্ণ হওয়ার পর চূড়ান্ত লাইসেন্সের আবেদন অনুমোদিত এবং প্রয়োজনীয় ফি পরিশোধ সম্পন্ন হলে BRTA-এর বর্তমান ব্যবস্থায় ই-ড্রাইভিং লাইসেন্স পাওয়ার সুযোগ রয়েছে। BSP অ্যাকাউন্ট থেকে অনুমোদিত ই-লাইসেন্স ডাউনলোড করা যেতে পারে। তবে পরীক্ষায় উত্তীর্ণ হওয়া মাত্রই পূর্ণাঙ্গ ড্রাইভিং লাইসেন্স পাওয়া যায় না; চূড়ান্ত আবেদন প্রক্রিয়া সম্পন্ন করতে হবে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "TEMPORARY"
+     ]
+    ],
+    "optional": [
+     "DIGITAL",
+     "DOWNLOAD",
+     "PASS",
+     "TEST"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is there a temporary license after passing the test?"
+    ],
+    "bn": [
+     "পাস করার পর অস্থায়ী লাইসেন্স পাওয়া যায়?"
+    ],
+    "banglish": [
+     "pass korar por temporary license download kora jay?"
+    ]
+   }
+  },
+  {
+   "id": 66,
+   "category": "7",
+   "category_en": "Application Status and Card Delivery",
+   "category_bn": "আবেদনের অবস্থা ও লাইসেন্স কার্ড বিতরণ",
+   "intent": "card_spelling_mistake",
+   "question_en": "What should I do if there is a spelling mistake on my printed driving license card?",
+   "question_bn": "প্রিন্ট করা ড্রাইভিং লাইসেন্স কার্ডে বানান ভুল থাকলে কী করব?",
+   "answer_en": "**What should I do if there is a spelling mistake on my printed driving license card?**\n\nIf your name or other information is misspelled on your printed driving license card, you must apply for information correction through the relevant BRTA Circle Office. You may need to submit your National Identity Card, birth registration certificate, or other accepted documents as proof of the correct information. The prescribed correction fee may apply.",
+   "answer_bn": "**প্রিন্ট করা ড্রাইভিং লাইসেন্স কার্ডে বানান ভুল থাকলে কী করব?**\n\nড্রাইভিং লাইসেন্স কার্ডে নাম বা অন্য কোনো তথ্যের বানান ভুল থাকলে সংশ্লিষ্ট BRTA সার্কেল অফিসে তথ্য সংশোধনের আবেদন করতে হবে। সঠিক তথ্যের প্রমাণ হিসেবে জাতীয় পরিচয়পত্র, জন্মনিবন্ধন সনদ বা প্রয়োজনীয় অন্যান্য কাগজপত্র জমা দিতে হতে পারে। সংশোধনের জন্য নির্ধারিত ফি প্রযোজ্য হলে তা পরিশোধ করতে হবে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "SPELLING"
+     ],
+     [
+      "CARD",
+      "PRINTED"
+     ]
+    ],
+    "optional": [
+     "CORRECT",
+     "DOWNLOAD",
+     "NAME"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My license card has a spelling error"
+    ],
+    "bn": [
+     "লাইসেন্স কার্ডে নামের বানান ভুল এসেছে"
+    ],
+    "banglish": [
+     "license card e banan vul"
+    ]
+   }
+  },
+  {
+   "id": 67,
+   "category": "7",
+   "category_en": "Application Status and Card Delivery",
+   "category_bn": "আবেদনের অবস্থা ও লাইসেন্স কার্ড বিতরণ",
+   "intent": "card_damaged",
+   "question_en": "What should I do if my driving license card is damaged?",
+   "question_bn": "আমার ড্রাইভিং লাইসেন্স কার্ড নষ্ট হয়ে গেলে কী করব?",
+   "answer_en": "**What should I do if my driving license card is damaged?**\n\nIf your driving license card is damaged, you can apply to BRTA for a duplicate or replacement driving license. Log in to the BSP portal and select the relevant service, or contact the relevant BRTA Circle Office. You may need to provide a copy of the damaged card, identity documents, and proof of payment of the prescribed fee.",
+   "answer_bn": "**আমার ড্রাইভিং লাইসেন্স কার্ড নষ্ট হয়ে গেলে কী করব?**\n\nড্রাইভিং লাইসেন্স কার্ড নষ্ট হয়ে গেলে BRTA-এর মাধ্যমে ডুপ্লিকেট বা প্রতিলিপি লাইসেন্সের জন্য আবেদন করতে পারেন। এজন্য BSP পোর্টালে প্রবেশ করে সংশ্লিষ্ট সেবা নির্বাচন করুন অথবা BRTA সার্কেল অফিসে যোগাযোগ করুন। নষ্ট কার্ডের কপি, পরিচয়পত্র এবং নির্ধারিত ফি জমার প্রমাণ প্রয়োজন হতে পারে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "DAMAGED"
+     ],
+     [
+      "CARD"
+     ]
+    ],
+    "optional": [
+     "DUPLICATE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My license card is broken"
+    ],
+    "bn": [
+     "লাইসেন্স কার্ড ভেঙে গেছে"
+    ],
+    "banglish": [
+     "license card nosto hoye geche"
+    ]
+   }
+  },
+  {
+   "id": 68,
+   "category": "7",
+   "category_en": "Application Status and Card Delivery",
+   "category_bn": "আবেদনের অবস্থা ও লাইসেন্স কার্ড বিতরণ",
+   "intent": "collect_on_behalf",
+   "question_en": "Can someone else collect my driving license card on my behalf?",
+   "question_bn": "আমার পরিবর্তে অন্য কেউ কি ড্রাইভিং লাইসেন্স কার্ড সংগ্রহ করতে পারবে?",
+   "answer_en": "**Can someone else collect my driving license card on my behalf?**\n\nCollecting a driving license card requires identity verification and compliance with BRTA's prescribed procedures. Whether another person can collect the card on your behalf depends on the permission and requirements of the relevant BRTA Circle Office. Contact the office in advance to confirm whether an authorization letter or other documents are required.",
+   "answer_bn": "**আমার পরিবর্তে অন্য কেউ কি ড্রাইভিং লাইসেন্স কার্ড সংগ্রহ করতে পারবে?**\n\nড্রাইভিং লাইসেন্স কার্ড সংগ্রহের ক্ষেত্রে আবেদনকারীর পরিচয় যাচাই এবং BRTA-এর নির্ধারিত নিয়ম অনুসরণ করতে হয়। অন্য কেউ আবেদনকারীর পরিবর্তে কার্ড সংগ্রহ করতে পারবেন কি না, তা সংশ্লিষ্ট সার্কেল অফিসের অনুমতি ও প্রযোজ্য প্রক্রিয়ার ওপর নির্ভর করে। যাওয়ার আগে অফিস থেকে প্রয়োজনীয় অনুমতিপত্র ও কাগজপত্র সম্পর্কে নিশ্চিত হয়ে নিন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "SOMEONE_ELSE"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can my brother collect my license card?"
+    ],
+    "bn": [
+     "অন্য কেউ কি আমার লাইসেন্স কার্ড তুলতে পারবে?"
+    ],
+    "banglish": [
+     "onno keu ki amar license card tulte parbe?"
+    ]
+   }
+  },
+  {
+   "id": 69,
+   "category": "7",
+   "category_en": "Application Status and Card Delivery",
+   "category_bn": "আবেদনের অবস্থা ও লাইসেন্স কার্ড বিতরণ",
+   "intent": "duplicate_card",
+   "question_en": "How can I get a duplicate copy of my driving license card?",
+   "question_bn": "ড্রাইভিং লাইসেন্স কার্ডের ডুপ্লিকেট কপি কীভাবে পাব?",
+   "answer_en": "**How can I get a duplicate copy of my driving license card?**\n\nTo obtain a duplicate driving license card, log in to the BRTA Service Portal (BSP) and apply for the duplicate driving license service. Generally, you may need to provide your National Identity Card, the required application documents, proof of loss or damage, and the prescribed fee receipt. Once the application is approved, BRTA will issue the duplicate license according to its procedures.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্স কার্ডের ডুপ্লিকেট কপি কীভাবে পাব?**\n\nড্রাইভিং লাইসেন্সের ডুপ্লিকেট কপি পেতে BRTA Service Portal (BSP)-এ লগইন করে ডুপ্লিকেট ড্রাইভিং লাইসেন্সের জন্য আবেদন করতে হবে। সাধারণত জাতীয় পরিচয়পত্র, প্রয়োজনীয় আবেদনপত্র, হারানো বা নষ্ট হওয়ার প্রমাণ এবং নির্ধারিত ফি জমার রসিদ প্রয়োজন হতে পারে। আবেদন অনুমোদিত হলে BRTA-এর নিয়ম অনুযায়ী ডুপ্লিকেট লাইসেন্স দেওয়া হবে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "DUPLICATE"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I get a duplicate driving license?"
+    ],
+    "bn": [
+     "ডুপ্লিকেট লাইসেন্স কীভাবে পাব?"
+    ],
+    "banglish": [
+     "duplicate license kivabe pabo?"
+    ]
+   }
+  },
+  {
+   "id": 70,
+   "category": "7",
+   "category_en": "Application Status and Card Delivery",
+   "category_bn": "আবেদনের অবস্থা ও লাইসেন্স কার্ড বিতরণ",
+   "intent": "submitted_twice",
+   "question_en": "What should I do if I accidentally submit the same driving license application twice?",
+   "question_bn": "ভুলবশত একই ড্রাইভিং লাইসেন্সের আবেদন দুইবার জমা দিলে কী করব?",
+   "answer_en": "**What should I do if I accidentally submit the same driving license application twice?**\n\nIf you accidentally submit the same driving license application twice, do not immediately cancel either application or make another payment. Save both application numbers and payment details, then contact the relevant BRTA Circle Office. The authority will verify the applications and take the necessary action.",
+   "answer_bn": "**ভুলবশত একই ড্রাইভিং লাইসেন্সের আবেদন দুইবার জমা দিলে কী করব?**\n\nভুলবশত একই ড্রাইভিং লাইসেন্সের আবেদন দুইবার জমা দিলে নিজে থেকে কোনো আবেদন বাতিল বা নতুন করে পেমেন্ট করবেন না। দুটি আবেদনের নম্বর ও পেমেন্টের তথ্য সংরক্ষণ করে সংশ্লিষ্ট BRTA সার্কেল অফিসে যোগাযোগ করুন। কর্তৃপক্ষ যাচাই করে প্রয়োজনীয় ব্যবস্থা গ্রহণ করবে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "TWICE"
+     ]
+    ],
+    "optional": [
+     "ACCIDENT",
+     "SUBMIT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I submitted my driving license application twice"
+    ],
+    "bn": [
+     "ভুল করে দুইবার আবেদন করে ফেলেছি"
+    ],
+    "banglish": [
+     "vul kore duibar abedon kore felechi"
+    ]
+   }
+  },
+  {
+   "id": 71,
+   "category": "8",
+   "category_en": "Renewal and Lost License",
+   "category_bn": "নবায়ন ও হারানো লাইসেন্স",
+   "intent": "renewal",
+   "question_en": "I want to know the driving license renewal process",
+   "question_bn": "আমি ড্রাইভিং লাইসেন্স নবায়নের প্রক্রিয়া সম্পর্কে জানতে চাই।",
+   "answer_en": "**Driving License Renewal Process**\n\nA driving license must be renewed once it expires. Renewal procedure:\n1. Log in to the BRTA Service Portal.\n2. Select Driving License Renewal.\n3. Enter your license number/details and upload the required documents.\n4. Pay the applicable renewal fee.\n5. Visit the BRTA office for biometric verification, if required.\n6. Professional license holders must pass the practical competency test again.\n7. Collect the renewed license once processing is complete.\nRequired documents: existing license, NID, medical certificate (where applicable), payment receipt, prescribed application form, and additional documents for professional licenses.\n**Important:** renewing after expiry may involve a late fee or penalty, based on the current fee schedule.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্স নবায়ন প্রক্রিয়া**\n\nড্রাইভিং লাইসেন্সের মেয়াদ শেষ হলে BRTA থেকে নবায়ন করতে হয়। নবায়নের নিয়ম:\n১. BRTA Service Portal-এ Login করুন।\n২. Driving License Renewal অপশন নির্বাচন করুন।\n৩. লাইসেন্স নম্বর ও প্রয়োজনীয় তথ্য দিন এবং কাগজপত্র আপলোড করুন।\n৪. নির্ধারিত নবায়ন ফি পরিশোধ করুন।\n৫. প্রয়োজন অনুযায়ী BRTA অফিসে গিয়ে বায়োমেট্রিক তথ্য দিন।\n৬. পেশাদার লাইসেন্সের ক্ষেত্রে পুনরায় ব্যবহারিক দক্ষতা পরীক্ষায় উত্তীর্ণ হতে হবে।\n৭. প্রক্রিয়া সম্পন্ন হলে নবায়নকৃত লাইসেন্স সংগ্রহ করুন।\nপ্রয়োজনীয় কাগজপত্র: পুরোনো ড্রাইভিং লাইসেন্স, NID, মেডিকেল সার্টিফিকেট (যেখানে প্রয়োজন), ফি পরিশোধের রসিদ, নির্ধারিত আবেদনপত্র, এবং পেশাদার লাইসেন্সের ক্ষেত্রে প্রযোজ্য অতিরিক্ত কাগজপত্র।\n**গুরুত্বপূর্ণ:** মেয়াদ শেষ হওয়ার পর নবায়ন করলে বিলম্ব ফি বা জরিমানা প্রযোজ্য হতে পারে, যা বর্তমান সরকারি ফি-তালিকা অনুযায়ী নির্ধারিত হবে।",
+   "answer_source": "existing:renewal",
+   "match": {
+    "required": [
+     [
+      "RENEW",
+      "EXPIRED"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I renew my driving license?"
+    ],
+    "bn": [
+     "ড্রাইভিং লাইসেন্স নবায়ন করব কীভাবে?"
+    ],
+    "banglish": [
+     "driving license renew korbo kivabe?"
+    ]
+   }
+  },
+  {
+   "id": 72,
+   "category": "8",
+   "category_en": "Renewal and Lost License",
+   "category_bn": "নবায়ন ও হারানো লাইসেন্স",
+   "intent": "lost_or_damaged",
+   "question_en": "I want to know what to do if my driving license is lost or damaged",
+   "question_bn": "আমার ড্রাইভিং লাইসেন্স হারিয়ে গেলে বা নষ্ট হয়ে গেলে কী করব?",
+   "answer_en": "**If Your Driving License Is Lost or Damaged**\n\nIf your license is lost or damaged, apply to BRTA for a Duplicate Driving License.\nIf lost: 1. File a General Diary (GD) at the nearest police station. 2. Collect a copy of the GD. 3. Obtain traffic clearance if required. 4. Apply for a duplicate license via the BRTA portal or relevant circle office. 5. Submit documents and pay the fee. 6. Collect the duplicate license after verification.\nIf damaged: submit the remaining portion of the original license, complete the prescribed form, provide ID, and pay the fee.\nRequired documents: prescribed application form, NID copy, GD copy and traffic clearance (if lost), remaining portion of the original license (if damaged), payment receipt, and photo if needed.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্স হারিয়ে গেলে বা ক্ষতিগ্রস্ত হলে করণীয়**\n\nড্রাইভিং লাইসেন্স হারিয়ে গেলে বা নষ্ট হয়ে গেলে BRTA-এর কাছে Duplicate Driving License-এর আবেদন করতে হয়।\nলাইসেন্স হারিয়ে গেলে: ১. নিকটস্থ থানায় গিয়ে সাধারণ ডায়েরি (GD) করুন। ২. GD-এর কপি সংগ্রহ করুন। ৩. প্রয়োজন অনুযায়ী ট্রাফিক ক্লিয়ারেন্স সংগ্রহ করুন। ৪. BRTA Service Portal বা সংশ্লিষ্ট সার্কেল অফিসে যোগাযোগ করে Duplicate Driving License-এর আবেদন করুন। ৫. কাগজপত্র জমা দিয়ে ফি পরিশোধ করুন। ৬. যাচাই শেষে ডুপ্লিকেট লাইসেন্স সংগ্রহ করুন।\nলাইসেন্স ক্ষতিগ্রস্ত হলে: ক্ষতিগ্রস্ত লাইসেন্সের অবশিষ্ট অংশ জমা দিন, নির্ধারিত আবেদনপত্র পূরণ করুন, পরিচয়পত্র দিন এবং ফি পরিশোধ করুন।\nপ্রয়োজনীয় কাগজপত্র: নির্ধারিত আবেদনপত্র, NID-এর কপি, হারিয়ে গেলে GD কপি ও ট্রাফিক ক্লিয়ারেন্স, ক্ষতিগ্রস্ত হলে মূল লাইসেন্সের অবশিষ্ট অংশ, ফি প্রদানের রসিদ, এবং প্রয়োজনে ছবি।",
+   "answer_source": "existing:lost",
+   "match": {
+    "required": [
+     [
+      "LOST",
+      "DAMAGED"
+     ]
+    ],
+    "optional": [
+     "DUPLICATE",
+     "GD"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I lost my driving license"
+    ],
+    "bn": [
+     "ড্রাইভিং লাইসেন্স হারিয়ে গেছে"
+    ],
+    "banglish": [
+     "driving license hariye geche ki korbo?"
+    ]
+   }
+  },
+  {
+   "id": 73,
+   "category": "8",
+   "category_en": "Renewal and Lost License",
+   "category_bn": "নবায়ন ও হারানো লাইসেন্স",
+   "intent": "check_expiry_date",
+   "question_en": "How can I check the expiry date of my driving license?",
+   "question_bn": "আমার ড্রাইভিং লাইসেন্সের মেয়াদ শেষ হওয়ার তারিখ কীভাবে যাচাই করব?",
+   "answer_en": "**How can I check the expiry date of my driving license?**\n\nTo check the expiry date of your driving license, review the information printed on your smart driving license card. You may also log in to the BRTA Service Portal (BSP) and check your license details. If there is any inconsistency in the license information or validity date, contact the relevant BRTA Circle Office.",
+   "answer_bn": "**আমার ড্রাইভিং লাইসেন্সের মেয়াদ শেষ হওয়ার তারিখ কীভাবে যাচাই করব?**\n\nড্রাইভিং লাইসেন্সের মেয়াদ শেষ হওয়ার তারিখ জানতে আপনার স্মার্ট কার্ডের তথ্য যাচাই করুন। এছাড়া BRTA Service Portal (BSP)-এ লগইন করে লাইসেন্সের বিস্তারিত তথ্য দেখা যেতে পারে। লাইসেন্সের মেয়াদ বা তথ্য নিয়ে কোনো অসঙ্গতি থাকলে সংশ্লিষ্ট BRTA সার্কেল অফিসে যোগাযোগ করুন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "EXPIRY_DATE",
+      "VALIDITY"
+     ]
+    ],
+    "optional": [
+     "TIME",
+     "VERIFY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "When does my driving license expire?"
+    ],
+    "bn": [
+     "আমার লাইসেন্সের মেয়াদ কবে শেষ হবে?"
+    ],
+    "banglish": [
+     "amar license er meyad kobe sesh?"
+    ]
+   }
+  },
+  {
+   "id": 74,
+   "category": "8",
+   "category_en": "Renewal and Lost License",
+   "category_bn": "নবায়ন ও হারানো লাইসেন্স",
+   "intent": "drive_expired",
+   "question_en": "Can I drive with an expired driving license?",
+   "question_bn": "মেয়াদ শেষ হয়ে যাওয়া ড্রাইভিং লাইসেন্স দিয়ে কি গাড়ি চালানো যাবে?",
+   "answer_en": "**Can I drive with an expired driving license?**\n\nNo, you cannot legally drive with an expired driving license. You must renew your license before driving a motor vehicle. Using an expired driving license may result in legal penalties under the applicable laws.",
+   "answer_bn": "**মেয়াদ শেষ হয়ে যাওয়া ড্রাইভিং লাইসেন্স দিয়ে কি গাড়ি চালানো যাবে?**\n\nনা, মেয়াদ শেষ হয়ে যাওয়া ড্রাইভিং লাইসেন্স দিয়ে বৈধভাবে গাড়ি চালানো যাবে না। গাড়ি চালানোর আগে লাইসেন্স নবায়ন করতে হবে। মেয়াদোত্তীর্ণ লাইসেন্স ব্যবহার করলে আইন অনুযায়ী শাস্তিমূলক ব্যবস্থা নেওয়া হতে পারে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "DRIVE"
+     ],
+     [
+      "EXPIRED"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is it legal to drive with an expired license?"
+    ],
+    "bn": [
+     "মেয়াদ শেষ লাইসেন্স দিয়ে গাড়ি চালানো যাবে?"
+    ],
+    "banglish": [
+     "meyad sesh license diye gari chalano jabe?"
+    ]
+   }
+  },
+  {
+   "id": 75,
+   "category": "8",
+   "category_en": "Renewal and Lost License",
+   "category_bn": "নবায়ন ও হারানো লাইসেন্স",
+   "intent": "renew_how_early",
+   "question_en": "How early can I apply for driving license renewal?",
+   "question_bn": "ড্রাইভিং লাইসেন্সের মেয়াদ শেষ হওয়ার কত দিন আগে নবায়নের আবেদন করা যাবে?",
+   "answer_en": "**How early can I apply for driving license renewal?**\n\nYou should apply for driving license renewal before the expiry date. The specific renewal period and requirements may vary depending on the license type. Check your license expiry date and apply through the BSP portal in advance. Follow the latest BRTA instructions regarding the renewal period.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্সের মেয়াদ শেষ হওয়ার কত দিন আগে নবায়নের আবেদন করা যাবে?**\n\nড্রাইভিং লাইসেন্সের মেয়াদ শেষ হওয়ার আগেই নবায়নের আবেদন করা উচিত। নবায়নের আবেদন করার নির্দিষ্ট সময়সীমা ও শর্ত লাইসেন্সের ধরন অনুযায়ী ভিন্ন হতে পারে। তাই মেয়াদ শেষ হওয়ার তারিখ দেখে আগেভাগে BSP পোর্টালে আবেদন করুন এবং BRTA-এর সর্বশেষ নির্দেশনা অনুসরণ করুন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "RENEW"
+     ],
+     [
+      "EARLY"
+     ]
+    ],
+    "optional": [
+     "EXPIRED",
+     "TIME"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How long before expiry can I renew?"
+    ],
+    "bn": [
+     "মেয়াদ শেষ হওয়ার আগে কবে নবায়ন করা যায়?"
+    ],
+    "banglish": [
+     "meyad sesh howar koto din age renew kora jay?"
+    ]
+   }
+  },
+  {
+   "id": 76,
+   "category": "8",
+   "category_en": "Renewal and Lost License",
+   "category_bn": "নবায়ন ও হারানো লাইসেন্স",
+   "intent": "renewal_documents",
+   "question_en": "What documents are required for driving license renewal?",
+   "question_bn": "ড্রাইভিং লাইসেন্স নবায়নের জন্য কী কী কাগজপত্র প্রয়োজন?",
+   "answer_en": "**What documents are required for driving license renewal?**\n\nThe following documents are generally required for driving license renewal:\n1. Prescribed renewal application.\n2. Copy of the existing driving license.\n3. Copy of National Identity Card (NID).\n4. Medical fitness certificate issued by a registered physician.\n5. Payment receipt for the prescribed renewal fee.\n6. Photograph and other required documents, if applicable.\n\nProfessional license holders may have additional training or competency assessment requirements.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্স নবায়নের জন্য কী কী কাগজপত্র প্রয়োজন?**\n\nড্রাইভিং লাইসেন্স নবায়নের জন্য সাধারণত নিচের কাগজপত্র প্রয়োজন হয়:\n1. নির্ধারিত নবায়ন আবেদন।\n2. বর্তমান ড্রাইভিং লাইসেন্সের কপি।\n3. জাতীয় পরিচয়পত্রের কপি।\n4. নিবন্ধিত চিকিৎসকের দেওয়া মেডিকেল সার্টিফিকেট।\n5. নির্ধারিত ফি জমার রসিদ।\n6. প্রয়োজন অনুযায়ী ছবি ও অন্যান্য কাগজপত্র।\n\nপেশাদার ড্রাইভিং লাইসেন্সের ক্ষেত্রে অতিরিক্ত প্রশিক্ষণ বা দক্ষতা যাচাইয়ের শর্ত থাকতে পারে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "RENEW"
+     ],
+     [
+      "DOCUMENTS"
+     ]
+    ],
+    "optional": [
+     "ELIGIBILITY",
+     "EXPIRED",
+     "MANDATORY",
+     "NEED"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Which papers are needed to renew a driving license?"
+    ],
+    "bn": [
+     "লাইসেন্স নবায়নে কী কী কাগজ লাগে?"
+    ],
+    "banglish": [
+     "license renew korte ki ki kagoj lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 77,
+   "category": "8",
+   "category_en": "Renewal and Lost License",
+   "category_bn": "নবায়ন ও হারানো লাইসেন্স",
+   "intent": "renewal_test",
+   "question_en": "Do I need to take a driving test again during license renewal?",
+   "question_bn": "ড্রাইভিং লাইসেন্স নবায়নের সময় কি আবার ড্রাইভিং পরীক্ষা দিতে হবে?",
+   "answer_en": "**Do I need to take a driving test again during license renewal?**\n\nWhether you need to take another examination during driving license renewal depends on the type of license. Generally, non-professional driving license renewal does not require another practical driving test. However, professional driving license holders may need to participate in a practical or competency assessment examination.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্স নবায়নের সময় কি আবার ড্রাইভিং পরীক্ষা দিতে হবে?**\n\nড্রাইভিং লাইসেন্স নবায়নের সময় পরীক্ষা দেওয়ার নিয়ম লাইসেন্সের ধরনের ওপর নির্ভর করে। সাধারণত অপেশাদার ড্রাইভিং লাইসেন্স নবায়নের জন্য পুনরায় ব্যবহারিক পরীক্ষা দিতে হয় না। তবে পেশাদার ড্রাইভিং লাইসেন্স নবায়নের ক্ষেত্রে ব্যবহারিক বা দক্ষতা যাচাই পরীক্ষায় অংশগ্রহণ করতে হতে পারে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "RENEW"
+     ],
+     [
+      "TEST",
+      "RETAKE"
+     ]
+    ],
+    "optional": [
+     "AGAIN",
+     "NEED",
+     "PRACTICAL",
+     "PROFESSIONAL"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is a driving test needed to renew my license?"
+    ],
+    "bn": [
+     "নবায়নের সময় কি আবার পরীক্ষা দিতে হয়?"
+    ],
+    "banglish": [
+     "renew korte ki abar test dite hobe?"
+    ]
+   }
+  },
+  {
+   "id": 78,
+   "category": "8",
+   "category_en": "Renewal and Lost License",
+   "category_bn": "নবায়ন ও হারানো লাইসেন্স",
+   "intent": "renew_after_years",
+   "question_en": "Can I renew my driving license after several years of expiration?",
+   "question_bn": "কয়েক বছর আগে মেয়াদ শেষ হয়ে যাওয়া ড্রাইভিং লাইসেন্স কি নবায়ন করা যাবে?",
+   "answer_en": "**Can I renew my driving license after several years of expiration?**\n\nYes, you may apply to renew a driving license that expired several years ago, subject to the applicable conditions. Additional fees or penalties may apply depending on how long the license has been expired. Professional license holders may also need to complete additional examinations or training. Contact the relevant BRTA office or check the BSP portal for the current requirements.",
+   "answer_bn": "**কয়েক বছর আগে মেয়াদ শেষ হয়ে যাওয়া ড্রাইভিং লাইসেন্স কি নবায়ন করা যাবে?**\n\nহ্যাঁ, কয়েক বছর আগে মেয়াদ শেষ হয়ে যাওয়া ড্রাইভিং লাইসেন্সও নির্ধারিত শর্ত পূরণ করে নবায়নের আবেদন করা যেতে পারে। তবে মেয়াদোত্তীর্ণের সময় অনুযায়ী অতিরিক্ত জরিমানা বা ফি প্রযোজ্য হতে পারে। পেশাদার লাইসেন্সের ক্ষেত্রে অতিরিক্ত পরীক্ষা বা প্রশিক্ষণের প্রয়োজন হতে পারে। সঠিক নিয়ম জানতে BSP বা সংশ্লিষ্ট BRTA অফিসে যোগাযোগ করুন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "RENEW",
+      "EXPIRED"
+     ],
+     [
+      "YEARS"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My license expired years ago, can I still renew it?"
+    ],
+    "bn": [
+     "অনেক বছর আগে মেয়াদ শেষ হয়েছে, নবায়ন করা যাবে?"
+    ],
+    "banglish": [
+     "onek bochor age meyad sesh hoyeche, renew kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 79,
+   "category": "8",
+   "category_en": "Renewal and Lost License",
+   "category_bn": "নবায়ন ও হারানো লাইসেন্স",
+   "intent": "expired_abroad",
+   "question_en": "What should I do if my driving license expires while I am abroad?",
+   "question_bn": "বিদেশে থাকা অবস্থায় আমার ড্রাইভিং লাইসেন্সের মেয়াদ শেষ হয়ে গেলে কী করব?",
+   "answer_en": "**What should I do if my driving license expires while I am abroad?**\n\nIf your Bangladeshi driving license expires while you are abroad, check the renewal options and requirements through the BRTA Service Portal (BSP). Although online application may be available, you may need to be physically present in Bangladesh for biometric information, a medical certificate, or an examination. Contact the relevant BRTA Circle Office for guidance.",
+   "answer_bn": "**বিদেশে থাকা অবস্থায় আমার ড্রাইভিং লাইসেন্সের মেয়াদ শেষ হয়ে গেলে কী করব?**\n\nবিদেশে থাকা অবস্থায় বাংলাদেশের ড্রাইভিং লাইসেন্সের মেয়াদ শেষ হয়ে গেলে BRTA Service Portal (BSP)-এর মাধ্যমে নবায়নের সুযোগ ও প্রয়োজনীয় শর্ত যাচাই করুন। অনলাইনে আবেদন করা সম্ভব হলেও বায়োমেট্রিক তথ্য, মেডিকেল সার্টিফিকেট বা পরীক্ষার প্রয়োজনে বাংলাদেশে উপস্থিত হতে হতে পারে। এ বিষয়ে BRTA-এর সংশ্লিষ্ট সার্কেল অফিসের সঙ্গে যোগাযোগ করুন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "ABROAD"
+     ],
+     [
+      "EXPIRED",
+      "RENEW"
+     ]
+    ],
+    "optional": [
+     "LIVE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My license expired while I'm living abroad"
+    ],
+    "bn": [
+     "বিদেশে থাকা অবস্থায় লাইসেন্সের মেয়াদ শেষ হয়ে গেছে"
+    ],
+    "banglish": [
+     "bideshe thaka obosthay license er meyad sesh hoye geche"
+    ]
+   }
+  },
+  {
+   "id": 80,
+   "category": "8",
+   "category_en": "Renewal and Lost License",
+   "category_bn": "নবায়ন ও হারানো লাইসেন্স",
+   "intent": "renew_online",
+   "question_en": "Can I renew my driving license online?",
+   "question_bn": "ড্রাইভিং লাইসেন্স কি অনলাইনে নবায়ন করা যায়?",
+   "answer_en": "**Can I renew my driving license online?**\n\nYes, you can apply for driving license renewal and pay the prescribed fee online through the BRTA Service Portal (BSP). Log in to your BSP account and select the Driving License Renewal option. Submit the required information and documents, then complete the remaining steps according to BRTA's instructions.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্স কি অনলাইনে নবায়ন করা যায়?**\n\nহ্যাঁ, BRTA Service Portal (BSP)-এর মাধ্যমে ড্রাইভিং লাইসেন্স নবায়নের জন্য অনলাইনে আবেদন ও ফি পরিশোধ করা যায়। এজন্য BSP অ্যাকাউন্টে লগইন করে Driving License Renewal অপশন নির্বাচন করতে হবে। প্রয়োজনীয় তথ্য ও কাগজপত্র জমা দেওয়ার পর BRTA-এর নির্দেশনা অনুযায়ী পরবর্তী কার্যক্রম সম্পন্ন করতে হবে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "RENEW"
+     ],
+     [
+      "ONLINE"
+     ]
+    ],
+    "optional": [
+     "EXPIRED"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is online driving license renewal possible?"
+    ],
+    "bn": [
+     "অনলাইনে লাইসেন্স নবায়ন করা যায়?"
+    ],
+    "banglish": [
+     "online e license renew kora jay?"
+    ]
+   }
+  },
+  {
+   "id": 81,
+   "category": "9",
+   "category_en": "License Categories and Types",
+   "category_bn": "ড্রাইভিং লাইসেন্সের ক্যাটাগরি ও ধরন",
+   "intent": "categories",
+   "question_en": "I want to know the driving license categories (motorcycle, light vehicle, heavy vehicle)",
+   "question_bn": "আমি ড্রাইভিং লাইসেন্সের ক্যাটাগরি (মোটরসাইকেল, হালকা যানবাহন, ভারী যানবাহন) সম্পর্কে জানতে চাই।",
+   "answer_en": "**Driving License Categories**\n\nDriving licenses in Bangladesh are classified by vehicle type:\n• Motorcycle -- for two-wheeled vehicles\n• Light Motor Vehicle -- private cars, jeeps, and other light vehicles\n• Medium Motor Vehicle -- roughly 2,500-6,500 kg under BRTA's classification\n• Heavy Motor Vehicle -- over 6,500 kg (trucks, etc.)\n• Special Purpose Vehicle -- specially designed vehicles, subject to BRTA approval\nYou can apply for more than one category, provided you meet each category's own requirements and exams.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্সের ক্যাটাগরি**\n\nবাংলাদেশে ড্রাইভিং লাইসেন্স বিভিন্ন ধরনের মোটরযান চালানোর অনুমতি অনুযায়ী ভাগ করা হয়। প্রধান ক্যাটাগরি:\n• মোটরসাইকেল -- দুই চাকার মোটরযান চালানোর জন্য\n• হালকা মোটরযান (Light) -- সাধারণত ব্যক্তিগত গাড়ি, জিপ ও নির্ধারিত ওজনসীমার অন্যান্য হালকা যান\n• মধ্যম মোটরযান (Medium) -- BRTA-এর শ্রেণিবিভাগ অনুযায়ী প্রায় ২,৫০০ থেকে ৬,৫০০ কেজি ওজনের যান\n• ভারী মোটরযান (Heavy) -- ৬,৫০০ কেজির বেশি ওজনের ভারী ট্রাক ও অন্যান্য যান\n• বিশেষ ধরনের মোটরযান -- বিশেষ কাজের জন্য তৈরি যান, BRTA-এর নিয়ম অনুযায়ী নির্ধারিত\nএকজন আবেদনকারী একাধিক ক্যাটাগরির জন্য আবেদন করতে পারেন, তবে প্রতিটির জন্য প্রযোজ্য যোগ্যতা, পরীক্ষা ও অনুমোদন পূরণ করতে হবে।",
+   "answer_source": "existing:category",
+   "match": {
+    "required": [
+     [
+      "CATEGORY"
+     ]
+    ],
+    "optional": [
+     "CAR",
+     "HEAVY",
+     "LIGHT",
+     "MEDIUM",
+     "MORE_THAN_ONE",
+     "MOTORCYCLE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What types of driving licenses are there?"
+    ],
+    "bn": [
+     "ড্রাইভিং লাইসেন্স কত ধরনের?"
+    ],
+    "banglish": [
+     "driving license koto dhoroner?"
+    ]
+   }
+  },
+  {
+   "id": 82,
+   "category": "9",
+   "category_en": "License Categories and Types",
+   "category_bn": "ড্রাইভিং লাইসেন্সের ক্যাটাগরি ও ধরন",
+   "intent": "professional_vs_nonpro",
+   "question_en": "I want to know the difference between professional and non-professional driving licenses",
+   "question_bn": "পেশাদার ও অপেশাদার ড্রাইভিং লাইসেন্সের মধ্যে পার্থক্য কী?",
+   "answer_en": "**Professional vs Non-Professional Driving License**\n\nBangladesh has two main license types:\n**Non-Professional** -- for personal driving (own car/motorcycle, family use). Minimum age 18, validity 10 years.\n**Professional** -- for occupational driving (bus/truck drivers, employed drivers). Legal minimum age 21, validity 5 years, and additional competency requirements apply.\nBoth require a competency test, but renewing a Professional license requires passing the practical test again, unlike Non-Professional renewal.",
+   "answer_bn": "**পেশাদার বনাম অপেশাদার ড্রাইভিং লাইসেন্স**\n\nবাংলাদেশে ড্রাইভিং লাইসেন্স প্রধানত দুই ধরনের:\n**অপেশাদার (Non-Professional)** -- ব্যক্তিগত প্রয়োজনে (নিজের গাড়ি/মোটরসাইকেল, পারিবারিক ব্যবহার) গাড়ি চালানোর জন্য। ন্যূনতম বয়স ১৮ বছর, মেয়াদ ১০ বছর।\n**পেশাদার (Professional)** -- জীবিকা বা পেশাগত দায়িত্বে (বাস/ট্রাক চালক, নিয়োগকর্তার অধীনে চালক) গাড়ি চালানোর জন্য। আইনি ন্যূনতম বয়স ২১ বছর, মেয়াদ ৫ বছর, এবং দক্ষতা যাচাই ও অন্যান্য অতিরিক্ত শর্ত পূরণ করতে হয়।\nদুটোরই দক্ষতা পরীক্ষা প্রয়োজন, তবে পেশাদার লাইসেন্স নবায়নে ব্যবহারিক দক্ষতা পরীক্ষা আবার দিতে হয়, অপেশাদারের ক্ষেত্রে তা প্রযোজ্য নয়।",
+   "answer_source": "existing:professional",
+   "match": {
+    "required": [
+     [
+      "DIFFERENCE"
+     ],
+     [
+      "PROFESSIONAL",
+      "NONPRO"
+     ]
+    ],
+    "optional": [
+     "NONPRO_TO_PRO",
+     "PRO_TO_NONPRO",
+     "TOGETHER"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Professional vs non-professional license"
+    ],
+    "bn": [
+     "পেশাদার আর অপেশাদার লাইসেন্সের পার্থক্য কী?"
+    ],
+    "banglish": [
+     "professional ar non professional license er parthokko ki?"
+    ]
+   }
+  },
+  {
+   "id": 83,
+   "category": "9",
+   "category_en": "License Categories and Types",
+   "category_bn": "ড্রাইভিং লাইসেন্সের ক্যাটাগরি ও ধরন",
+   "intent": "nonpro_to_pro",
+   "question_en": "Can I convert a non-professional driving license into a professional driving license?",
+   "question_bn": "অপেশাদার ড্রাইভিং লাইসেন্সকে কি পেশাদার ড্রাইভিং লাইসেন্সে পরিবর্তন করা যায়?",
+   "answer_en": "**Can I convert a non-professional driving license into a professional driving license?**\n\nYes, you may apply for a professional driving license if you meet the required eligibility conditions. You must fulfil the age, educational qualification, medical fitness, and other requirements for a professional license. Depending on the applicable rules, you may also need to obtain a learner license and complete the prescribed examinations.",
+   "answer_bn": "**অপেশাদার ড্রাইভিং লাইসেন্সকে কি পেশাদার ড্রাইভিং লাইসেন্সে পরিবর্তন করা যায়?**\n\nহ্যাঁ, নির্ধারিত যোগ্যতা ও শর্ত পূরণ করলে অপেশাদার ড্রাইভিং লাইসেন্স থেকে পেশাদার ড্রাইভিং লাইসেন্সের জন্য আবেদন করা যেতে পারে। এজন্য পেশাদার লাইসেন্সের বয়স, শিক্ষাগত যোগ্যতা, মেডিকেল ফিটনেস এবং অন্যান্য শর্ত পূরণ করতে হবে। প্রয়োজন অনুযায়ী শিক্ষানবিশ লাইসেন্স ও নির্ধারিত পরীক্ষার প্রক্রিয়াও অনুসরণ করতে হবে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "NONPRO_TO_PRO"
+     ]
+    ],
+    "optional": [
+     "CONVERT",
+     "CORRECT",
+     "NONPRO",
+     "PROFESSIONAL",
+     "UPGRADE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I change my non-professional license to professional?"
+    ],
+    "bn": [
+     "অপেশাদার লাইসেন্স পেশাদার করা যাবে?"
+    ],
+    "banglish": [
+     "non professional license ke professional e convert kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 84,
+   "category": "9",
+   "category_en": "License Categories and Types",
+   "category_bn": "ড্রাইভিং লাইসেন্সের ক্যাটাগরি ও ধরন",
+   "intent": "light_to_heavy",
+   "question_en": "Can I upgrade my light vehicle driving license to a heavy vehicle driving license?",
+   "question_bn": "হালকা যানবাহনের ড্রাইভিং লাইসেন্স কি ভারী যানবাহনের ড্রাইভিং লাইসেন্সে উন্নীত করা যায়?",
+   "answer_en": "**Can I upgrade my light vehicle driving license to a heavy vehicle driving license?**\n\nYes, you may apply to upgrade your light vehicle driving license to a heavy vehicle category if you meet the required age, experience, and eligibility conditions. Professional medium and heavy vehicle licenses may require previous driving experience in another category and successful completion of the prescribed examinations.",
+   "answer_bn": "**হালকা যানবাহনের ড্রাইভিং লাইসেন্স কি ভারী যানবাহনের ড্রাইভিং লাইসেন্সে উন্নীত করা যায়?**\n\nহ্যাঁ, নির্ধারিত যোগ্যতা, বয়স ও অভিজ্ঞতার শর্ত পূরণ করলে হালকা যানবাহনের লাইসেন্স থেকে ভারী যানবাহনের ক্যাটাগরিতে উন্নীত হওয়ার আবেদন করা যেতে পারে। পেশাদার মধ্যম ও ভারী লাইসেন্সের ক্ষেত্রে পূর্ববর্তী ক্যাটাগরির লাইসেন্স ব্যবহারের অভিজ্ঞতা এবং নির্ধারিত পরীক্ষার শর্ত প্রযোজ্য।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "LIGHT",
+      "UPGRADE"
+     ],
+     [
+      "HEAVY",
+      "MEDIUM"
+     ]
+    ],
+    "optional": [
+     "CONVERT",
+     "CORRECT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How can I upgrade from light to heavy license?"
+    ],
+    "bn": [
+     "হালকা থেকে ভারী লাইসেন্সে যাওয়া যায়?"
+    ],
+    "banglish": [
+     "light theke heavy license e upgrade kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 85,
+   "category": "9",
+   "category_en": "License Categories and Types",
+   "category_bn": "ড্রাইভিং লাইসেন্সের ক্যাটাগরি ও ধরন",
+   "intent": "add_category",
+   "question_en": "How can I add a new vehicle category to my existing driving license?",
+   "question_bn": "আমার বর্তমান ড্রাইভিং লাইসেন্সে নতুন গাড়ির ক্যাটাগরি কীভাবে যুক্ত করব?",
+   "answer_en": "**How can I add a new vehicle category to my existing driving license?**\n\nTo add a new vehicle category to your existing driving license, you must apply to BRTA for the addition of a vehicle class. Log in to the BSP portal, select the relevant service, and submit the required documents and prescribed fee. You must meet the eligibility requirements and pass the necessary examinations for the new category.",
+   "answer_bn": "**আমার বর্তমান ড্রাইভিং লাইসেন্সে নতুন গাড়ির ক্যাটাগরি কীভাবে যুক্ত করব?**\n\nবর্তমান ড্রাইভিং লাইসেন্সে নতুন যানবাহনের ক্যাটাগরি যুক্ত করতে BRTA-এর কাছে লাইসেন্সের শ্রেণি সংযোজনের জন্য আবেদন করতে হবে। এজন্য BSP পোর্টালে সংশ্লিষ্ট সেবা নির্বাচন করে প্রয়োজনীয় কাগজপত্র ও ফি জমা দিতে হবে। নতুন ক্যাটাগরির জন্য নির্ধারিত যোগ্যতা পূরণ এবং প্রয়োজনীয় পরীক্ষায় উত্তীর্ণ হতে হবে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "ADD"
+     ]
+    ],
+    "optional": [
+     "CAR",
+     "CATEGORY",
+     "HEAVY",
+     "LIGHT",
+     "MEDIUM",
+     "MOTORCYCLE",
+     "NEW"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I add a motorcycle to my car license?"
+    ],
+    "bn": [
+     "লাইসেন্সে নতুন ক্যাটাগরি যোগ করব কীভাবে?"
+    ],
+    "banglish": [
+     "license e notun category add korbo kivabe?"
+    ]
+   }
+  },
+  {
+   "id": 86,
+   "category": "9",
+   "category_en": "License Categories and Types",
+   "category_bn": "ড্রাইভিং লাইসেন্সের ক্যাটাগরি ও ধরন",
+   "intent": "pro_to_nonpro",
+   "question_en": "Can I change my professional driving license to a non-professional license?",
+   "question_bn": "পেশাদার ড্রাইভিং লাইসেন্সকে কি অপেশাদার ড্রাইভিং লাইসেন্সে পরিবর্তন করা যায়?",
+   "answer_en": "**Can I change my professional driving license to a non-professional license?**\n\nTo change the type of your driving license, you must follow BRTA's prescribed application procedure. Changing a professional license to a non-professional license depends on your eligibility, existing license information, and the relevant documentation requirements. Contact the relevant BRTA Circle Office to confirm whether this change is permitted and how to apply.",
+   "answer_bn": "**পেশাদার ড্রাইভিং লাইসেন্সকে কি অপেশাদার ড্রাইভিং লাইসেন্সে পরিবর্তন করা যায়?**\n\nলাইসেন্সের ধরন পরিবর্তনের জন্য BRTA-এর নির্ধারিত নিয়ম অনুযায়ী আবেদন করতে হবে। পেশাদার থেকে অপেশাদার লাইসেন্সে পরিবর্তনের ক্ষেত্রে আবেদনকারীর যোগ্যতা, বর্তমান লাইসেন্সের তথ্য এবং সংশ্লিষ্ট কাগজপত্র যাচাই করা হবে। এ ধরনের পরিবর্তনের সুযোগ ও প্রক্রিয়া সম্পর্কে সংশ্লিষ্ট BRTA সার্কেল অফিসে যোগাযোগ করুন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "PRO_TO_NONPRO"
+     ]
+    ],
+    "optional": [
+     "CONVERT",
+     "CORRECT",
+     "NONPRO",
+     "PROFESSIONAL"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can a professional license be converted to non-professional?"
+    ],
+    "bn": [
+     "পেশাদার লাইসেন্স অপেশাদার করা যাবে?"
+    ],
+    "banglish": [
+     "professional license ke non professional kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 87,
+   "category": "9",
+   "category_en": "License Categories and Types",
+   "category_bn": "ড্রাইভিং লাইসেন্সের ক্যাটাগরি ও ধরন",
+   "intent": "valid_abroad",
+   "question_en": "Is a Bangladeshi driving license valid in other countries?",
+   "question_bn": "বাংলাদেশের ড্রাইভিং লাইসেন্স কি অন্য দেশে বৈধ?",
+   "answer_en": "**Is a Bangladeshi driving license valid in other countries?**\n\nA Bangladeshi driving license is not automatically valid in every country. You must follow the driving laws and regulations of the destination country. Some countries may require an International Driving Permit (IDP) along with your original Bangladeshi driving license. Before travelling, check the driving requirements of the country you plan to visit.",
+   "answer_bn": "**বাংলাদেশের ড্রাইভিং লাইসেন্স কি অন্য দেশে বৈধ?**\n\nবাংলাদেশের ড্রাইভিং লাইসেন্স সব দেশে সরাসরি বৈধ নয়। বিদেশে গাড়ি চালানোর ক্ষেত্রে সংশ্লিষ্ট দেশের আইন ও নিয়ম অনুসরণ করতে হয়। কিছু দেশে আন্তর্জাতিক ড্রাইভিং পারমিট (IDP) এবং মূল বাংলাদেশি ড্রাইভিং লাইসেন্স একসঙ্গে প্রয়োজন হতে পারে। ভ্রমণের আগে গন্তব্য দেশের কর্তৃপক্ষের কাছ থেকে বৈধতার নিয়ম জেনে নিন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "ABROAD"
+     ]
+    ],
+    "optional": [
+     "DRIVE",
+     "INTERNATIONAL",
+     "LIVE",
+     "USE",
+     "VALID"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I drive abroad with a Bangladeshi license?"
+    ],
+    "bn": [
+     "বাংলাদেশি লাইসেন্স দিয়ে বিদেশে চালানো যাবে?"
+    ],
+    "banglish": [
+     "bangladeshi license bideshe cholbe?"
+    ]
+   }
+  },
+  {
+   "id": 88,
+   "category": "9",
+   "category_en": "License Categories and Types",
+   "category_bn": "ড্রাইভিং লাইসেন্সের ক্যাটাগরি ও ধরন",
+   "intent": "motorcycle_with_car_license",
+   "question_en": "Can I drive a motorcycle with a car driving license?",
+   "question_bn": "গাড়ির ড্রাইভিং লাইসেন্স দিয়ে কি মোটরসাইকেল চালানো যাবে?",
+   "answer_en": "**Can I drive a motorcycle with a car driving license?**\n\nNo, having a driving license for a car or light motor vehicle does not automatically authorize you to drive a motorcycle. Your driving license must include the motorcycle category. If it does not, you must apply to BRTA to add the motorcycle category to your existing license and complete the required process.",
+   "answer_bn": "**গাড়ির ড্রাইভিং লাইসেন্স দিয়ে কি মোটরসাইকেল চালানো যাবে?**\n\nনা, শুধু গাড়ি বা হালকা মোটরযানের ড্রাইভিং লাইসেন্স থাকলে মোটরসাইকেল চালানোর অনুমতি পাওয়া যায় না। মোটরসাইকেল চালানোর জন্য ড্রাইভিং লাইসেন্সে মোটরসাইকেল ক্যাটাগরি অন্তর্ভুক্ত থাকতে হবে। প্রয়োজন হলে BRTA-এর মাধ্যমে নতুন ক্যাটাগরি সংযোজনের আবেদন করতে হবে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "DRIVE"
+     ],
+     [
+      "MOTORCYCLE"
+     ],
+     [
+      "CAR",
+      "VEHICLE",
+      "LIGHT"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can a car license holder ride a motorcycle?"
+    ],
+    "bn": [
+     "কার লাইসেন্স দিয়ে বাইক চালানো যাবে?"
+    ],
+    "banglish": [
+     "car license diye bike chalano jabe?"
+    ]
+   }
+  },
+  {
+   "id": 89,
+   "category": "9",
+   "category_en": "License Categories and Types",
+   "category_bn": "ড্রাইভিং লাইসেন্সের ক্যাটাগরি ও ধরন",
+   "intent": "private_with_professional",
+   "question_en": "Can I drive a private car with a professional driving license?",
+   "question_bn": "পেশাদার ড্রাইভিং লাইসেন্স দিয়ে কি ব্যক্তিগত গাড়ি চালানো যাবে?",
+   "answer_en": "**Can I drive a private car with a professional driving license?**\n\nA professional driving license holder can operate vehicles that belong to the categories authorized on their license. Therefore, if the relevant car category is included in the professional license, the holder may drive a private car of that category. However, the holder cannot operate a vehicle outside the categories specified on the license.",
+   "answer_bn": "**পেশাদার ড্রাইভিং লাইসেন্স দিয়ে কি ব্যক্তিগত গাড়ি চালানো যাবে?**\n\nপেশাদার ড্রাইভিং লাইসেন্সধারী ব্যক্তি তার লাইসেন্সে অনুমোদিত যানবাহনের ক্যাটাগরির গাড়ি চালাতে পারবেন। তাই পেশাদার লাইসেন্সে যদি সংশ্লিষ্ট গাড়ির ক্যাটাগরি অন্তর্ভুক্ত থাকে, তাহলে সেই ধরনের ব্যক্তিগত গাড়িও চালানো যাবে। তবে লাইসেন্সের অনুমোদিত ক্যাটাগরির বাইরে কোনো যানবাহন চালানো যাবে না।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "DRIVE"
+     ],
+     [
+      "PROFESSIONAL"
+     ]
+    ],
+    "optional": [
+     "CAR",
+     "PRIVATE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I drive my own car with a professional license?"
+    ],
+    "bn": [
+     "পেশাদার লাইসেন্স দিয়ে প্রাইভেট কার চালানো যাবে?"
+    ],
+    "banglish": [
+     "professional license diye private car chalano jabe?"
+    ]
+   }
+  },
+  {
+   "id": 90,
+   "category": "9",
+   "category_en": "License Categories and Types",
+   "category_bn": "ড্রাইভিং লাইসেন্সের ক্যাটাগরি ও ধরন",
+   "intent": "light_vs_heavy",
+   "question_en": "What is the difference between a light and a heavy vehicle driving license?",
+   "question_bn": "হালকা ও ভারী যানবাহনের ড্রাইভিং লাইসেন্সের মধ্যে পার্থক্য কী?",
+   "answer_en": "**What is the difference between a light and a heavy vehicle driving license?**\n\nThe main difference between light and heavy vehicle driving licenses is the type and weight of vehicles they authorize the holder to operate. A light vehicle license permits driving vehicles within the prescribed light vehicle weight limit. A heavy vehicle license permits driving vehicles within the applicable heavy vehicle category. Heavy vehicle licenses generally have additional age, experience, and skill requirements.",
+   "answer_bn": "**হালকা ও ভারী যানবাহনের ড্রাইভিং লাইসেন্সের মধ্যে পার্থক্য কী?**\n\nহালকা ও ভারী যানবাহনের ড্রাইভিং লাইসেন্সের মধ্যে প্রধান পার্থক্য হলো অনুমোদিত যানবাহনের ওজন ও ধরন। হালকা লাইসেন্স দিয়ে নির্ধারিত ওজনসীমার মধ্যে থাকা যানবাহন চালানো যায়। অন্যদিকে ভারী লাইসেন্স দিয়ে নির্ধারিত উচ্চ ওজনসীমার যানবাহন চালানো যায়। ভারী যানবাহনের লাইসেন্সের জন্য সাধারণত অতিরিক্ত বয়স, অভিজ্ঞতা ও দক্ষতার শর্ত থাকে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "DIFFERENCE"
+     ],
+     [
+      "LIGHT",
+      "HEAVY",
+      "MEDIUM"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Light vehicle vs heavy vehicle license"
+    ],
+    "bn": [
+     "হালকা আর ভারী যানবাহনের লাইসেন্সের পার্থক্য"
+    ],
+    "banglish": [
+     "light ar heavy license er parthokko ki?"
+    ]
+   }
+  },
+  {
+   "id": 91,
+   "category": "10",
+   "category_en": "Correction, Rescheduling and Special Cases",
+   "category_bn": "তথ্য সংশোধন, পরীক্ষার তারিখ পরিবর্তন ও বিশেষ সমস্যা",
+   "intent": "name_change",
+   "question_en": "I want to know how to change or correct my name on my driving license",
+   "question_bn": "আমি আমার ড্রাইভিং লাইসেন্সের নাম কীভাবে পরিবর্তন বা সংশোধন করব?",
+   "answer_en": "**Changing or Correcting Your Name on a Driving License**\n\nIf your name is misspelled or you've legally changed it, request an information correction from BRTA. Two situations:\nA. Spelling/typing correction -- submit your NID and other ID documents proving the correct spelling.\nB. Legal name change (previous name changed, marriage, or other legal reason) -- supporting legal documents may be required.\nProcedure: 1. Log in to the BRTA Service Portal. 2. Use the online correction option if available, or Form 8(Kha) at your BRTA circle office if not. 3. State your existing and corrected name, with supporting documents. 4. Pay the applicable fee. 5. Collect the corrected information after BRTA verification.\n**Required documents:** existing license, NID copy, legal name-change documents (where applicable), education certificate/passport (where necessary), application form, payment receipt.\n**Important:** if the original error is in your NID, you may need to correct that first with the Election Commission.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্সে নাম পরিবর্তন বা সংশোধন**\n\nড্রাইভিং লাইসেন্সে নামের বানান ভুল থাকলে বা আইনগতভাবে নাম পরিবর্তন হলে BRTA-এর মাধ্যমে তথ্য সংশোধনের আবেদন করতে হয়। দুটি আলাদা পরিস্থিতি:\nক. বানান/টাইপিং ভুল সংশোধন -- সঠিক নামের প্রমাণ হিসেবে NID ও প্রয়োজনীয় পরিচয়পত্র জমা দিতে হবে।\nখ. আইনগত নাম পরিবর্তন (পুরোনো নাম বদলে নতুন নাম, বিবাহ বা অন্য আইনগত কারণ) -- নাম পরিবর্তনের বৈধ প্রমাণপত্র প্রয়োজন হতে পারে।\nআবেদনের নিয়ম: ১. BRTA Service Portal-এ Login করুন। ২. তথ্য/লাইসেন্স সংশোধনের সুবিধা থাকলে সেটি নির্বাচন করুন, না থাকলে Form-8(খ) ব্যবহার করে সংশ্লিষ্ট BRTA সার্কেল অফিসে আবেদন করুন। ৩. বর্তমান ও সংশোধিত নাম উল্লেখ করে প্রমাণপত্র সংযুক্ত করুন। ৪. প্রযোজ্য ফি পরিশোধ করুন। ৫. BRTA-এর যাচাই শেষে সংশোধিত তথ্য সংগ্রহ করুন।\n**প্রয়োজনীয় কাগজপত্র:** বর্তমান ড্রাইভিং লাইসেন্স, NID কপি, নাম পরিবর্তনের বৈধ প্রমাণপত্র, শিক্ষাগত সনদ/পাসপোর্ট (যেখানে প্রয়োজন), আবেদনপত্র, ফি পরিশোধের রসিদ।\n**গুরুত্বপূর্ণ:** মূল ভুল যদি NID-তে থাকে, তাহলে আগে নির্বাচন কমিশনের NID তথ্য সংশোধন করে নেওয়া প্রয়োজন হতে পারে।",
+   "answer_source": "existing:name_change",
+   "match": {
+    "required": [
+     [
+      "NAME"
+     ],
+     [
+      "CORRECT",
+      "SPELLING"
+     ]
+    ],
+    "optional": [
+     "NIDCARD"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My name is wrong on my driving license"
+    ],
+    "bn": [
+     "লাইসেন্সে নাম ভুল আছে, ঠিক করব কীভাবে?"
+    ],
+    "banglish": [
+     "license e nam vul, thik korbo kivabe?"
+    ]
+   }
+  },
+  {
+   "id": 92,
+   "category": "10",
+   "category_en": "Correction, Rescheduling and Special Cases",
+   "category_bn": "তথ্য সংশোধন, পরীক্ষার তারিখ পরিবর্তন ও বিশেষ সমস্যা",
+   "intent": "info_update",
+   "question_en": "I want to know how to update my information or address on my driving license",
+   "question_bn": "আমি আমার ড্রাইভিং লাইসেন্সের তথ্য বা ঠিকানা কীভাবে আপডেট করব?",
+   "answer_en": "**Updating Your Address/Information on a Driving License**\n\nTo change your address or other personal details on a driving license, apply to BRTA for an information/address correction. Under Section 6 of the Road Transport Act, 2018, you must notify BRTA within three months of an address change.\n1. Log in to the BRTA Service Portal.\n2. Select the Information Correction service if available online, or use Form 8(Kha)/Form 5 if not.\n3. Provide your current license details and old/new address.\n4. Attach proof of the new address and pay the applicable fee.\n5. Submit at the relevant circle office if required; the address updates after verification.\n**Required documents:** existing license, NID copy, proof of new address (utility bill), citizenship/residence proof where applicable, application form, payment receipt.\nForm 8(Kha) also has dedicated sections for correcting name, father's name, mother's name, spouse's name, date of birth, and blood group.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্সে ঠিকানা/তথ্য আপডেট**\n\nড্রাইভিং লাইসেন্সে বর্তমান ঠিকানা বা অন্য তথ্য পরিবর্তন করতে হলে BRTA-এর কাছে তথ্য সংশোধন/ঠিকানা পরিবর্তনের আবেদন করতে হয়। সড়ক পরিবহন আইন, ২০১৮-এর ধারা ৬ অনুযায়ী ঠিকানা পরিবর্তনের তিন মাসের মধ্যে কর্তৃপক্ষকে জানাতে হয়।\n১. BRTA Service Portal-এ Login করুন।\n২. Information Correction/ঠিকানা পরিবর্তন সেবা নির্বাচন করুন; অনলাইনে না থাকলে Form-8(খ) বা প্রযোজ্য Form-5 ব্যবহার করুন।\n৩. বর্তমান লাইসেন্সের তথ্য ও পুরোনো-নতুন ঠিকানা উল্লেখ করুন।\n৪. নতুন ঠিকানার প্রমাণপত্র সংযুক্ত করে ফি পরিশোধ করুন।\n৫. প্রয়োজনে সংশ্লিষ্ট BRTA সার্কেল অফিসে আবেদন জমা দিন; যাচাই শেষে ঠিকানা আপডেট হবে।\n**প্রয়োজনীয় কাগজপত্র:** বর্তমান লাইসেন্স, NID কপি, নতুন ঠিকানার প্রমাণপত্র (বিদ্যুৎ/গ্যাস/পানি/টেলিফোন বিল), নাগরিকত্ব/বসবাসের প্রমাণপত্র (যেখানে প্রযোজ্য), আবেদনপত্র, ফি পরিশোধের রসিদ।\nForm-8(খ)-তে ঠিকানা ছাড়াও নাম, পিতার নাম, মাতার নাম, স্বামী/স্ত্রীর নাম, জন্মতারিখ ও রক্তের গ্রুপ সংশোধনের জন্যও নির্দিষ্ট ঘর রয়েছে।",
+   "answer_source": "existing:address_update",
+   "match": {
+    "required": [
+     [
+      "ADDRESS",
+      "INFO",
+      "DOB"
+     ],
+     [
+      "CORRECT"
+     ]
+    ],
+    "optional": [
+     "NIDCARD"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I change my address on my driving license?"
+    ],
+    "bn": [
+     "লাইসেন্সে ঠিকানা পরিবর্তন করব কীভাবে?"
+    ],
+    "banglish": [
+     "license er address change korbo kivabe?"
+    ]
+   }
+  },
+  {
+   "id": 93,
+   "category": "10",
+   "category_en": "Correction, Rescheduling and Special Cases",
+   "category_bn": "তথ্য সংশোধন, পরীক্ষার তারিখ পরিবর্তন ও বিশেষ সমস্যা",
+   "intent": "permanent_present_address",
+   "question_en": "Can I change my permanent or present address on my driving license?",
+   "question_bn": "ড্রাইভিং লাইসেন্সে আমার স্থায়ী বা বর্তমান ঠিকানা কি পরিবর্তন করা যাবে?",
+   "answer_en": "**Can I change my permanent or present address on my driving license?**\n\nYes, you may apply to change your permanent or present address on your driving license through BRTA. You must submit the prescribed address change application and acceptable proof of your new address. Depending on the requirements, you may also need to provide your National Identity Card or other relevant documents.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্সে আমার স্থায়ী বা বর্তমান ঠিকানা কি পরিবর্তন করা যাবে?**\n\nহ্যাঁ, ড্রাইভিং লাইসেন্সে স্থায়ী বা বর্তমান ঠিকানা পরিবর্তনের জন্য BRTA-এর কাছে আবেদন করা যেতে পারে। এজন্য নির্ধারিত ঠিকানা পরিবর্তনের ফরম এবং নতুন ঠিকানার গ্রহণযোগ্য প্রমাণপত্র জমা দিতে হবে। প্রয়োজন অনুযায়ী জাতীয় পরিচয়পত্র বা অন্যান্য প্রাসঙ্গিক কাগজপত্রও দিতে হতে পারে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "PERM_PRES"
+     ]
+    ],
+    "optional": [
+     "ADDRESS",
+     "CORRECT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I update my permanent address on my license?"
+    ],
+    "bn": [
+     "লাইসেন্সে স্থায়ী ঠিকানা বদলানো যাবে?"
+    ],
+    "banglish": [
+     "license e sthayi thikana change kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 94,
+   "category": "10",
+   "category_en": "Correction, Rescheduling and Special Cases",
+   "category_bn": "তথ্য সংশোধন, পরীক্ষার তারিখ পরিবর্তন ও বিশেষ সমস্যা",
+   "intent": "mobile_number",
+   "question_en": "How can I change my mobile number linked to my driving license?",
+   "question_bn": "ড্রাইভিং লাইসেন্সের সঙ্গে যুক্ত মোবাইল নম্বর কীভাবে পরিবর্তন করব?",
+   "answer_en": "**How can I change my mobile number linked to my driving license?**\n\nTo change the mobile number linked to your driving license, log in to the BRTA Service Portal (BSP) and check whether your profile or personal information section provides a mobile number update option. If online updating is unavailable, contact the relevant BRTA Circle Office with your National Identity Card and required information. Make sure the new mobile number is correctly registered.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্সের সঙ্গে যুক্ত মোবাইল নম্বর কীভাবে পরিবর্তন করব?**\n\nড্রাইভিং লাইসেন্সের সঙ্গে যুক্ত মোবাইল নম্বর পরিবর্তন করতে BRTA Service Portal (BSP)-এ লগইন করে প্রোফাইল বা ব্যক্তিগত তথ্য পরিবর্তনের অপশন যাচাই করুন। অনলাইনে পরিবর্তনের সুযোগ না থাকলে জাতীয় পরিচয়পত্র ও প্রয়োজনীয় তথ্যসহ সংশ্লিষ্ট BRTA সার্কেল অফিসে যোগাযোগ করুন। নতুন নম্বরটি সঠিকভাবে নিবন্ধিত হয়েছে কি না নিশ্চিত হয়ে নিন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "MOBILE"
+     ]
+    ],
+    "optional": [
+     "ADD",
+     "CORRECT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I update the phone number on my driving license?"
+    ],
+    "bn": [
+     "লাইসেন্সের মোবাইল নম্বর বদলাব কীভাবে?"
+    ],
+    "banglish": [
+     "license er mobile number change korbo kivabe?"
+    ]
+   }
+  },
+  {
+   "id": 95,
+   "category": "10",
+   "category_en": "Correction, Rescheduling and Special Cases",
+   "category_bn": "তথ্য সংশোধন, পরীক্ষার তারিখ পরিবর্তন ও বিশেষ সমস্যা",
+   "intent": "suspended",
+   "question_en": "What should I do if my driving license is suspended?",
+   "question_bn": "আমার ড্রাইভিং লাইসেন্স স্থগিত করা হলে কী করব?",
+   "answer_en": "**What should I do if my driving license is suspended?**\n\nIf your driving license is suspended, first find out the reason for the suspension and review the instructions provided by the relevant authority. You must not drive while the suspension is in effect. If you have the right to challenge the decision, you may submit an appeal or application according to the prescribed procedure. Do not resume driving until the suspension has been officially withdrawn or your license has been reactivated.",
+   "answer_bn": "**আমার ড্রাইভিং লাইসেন্স স্থগিত করা হলে কী করব?**\n\nড্রাইভিং লাইসেন্স স্থগিত করা হলে প্রথমে স্থগিতের কারণ এবং সংশ্লিষ্ট কর্তৃপক্ষের নির্দেশনা জানতে হবে। স্থগিতাদেশ চলাকালে গাড়ি চালানো থেকে বিরত থাকতে হবে। যদি সিদ্ধান্তের বিরুদ্ধে আপত্তি জানানোর সুযোগ থাকে, তাহলে নির্ধারিত নিয়মে আপিল বা আবেদন করতে পারেন। স্থগিতাদেশ প্রত্যাহার বা লাইসেন্স পুনরায় কার্যকর না হওয়া পর্যন্ত গাড়ি চালানো উচিত নয়।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "SUSPENDED"
+     ]
+    ],
+    "optional": [
+     "REJECTED"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My driving license has been suspended"
+    ],
+    "bn": [
+     "আমার লাইসেন্স স্থগিত করা হয়েছে"
+    ],
+    "banglish": [
+     "amar license suspend kore diyeche"
+    ]
+   }
+  },
+  {
+   "id": 96,
+   "category": "10",
+   "category_en": "Correction, Rescheduling and Special Cases",
+   "category_bn": "তথ্য সংশোধন, পরীক্ষার তারিখ পরিবর্তন ও বিশেষ সমস্যা",
+   "intent": "missed_test",
+   "question_en": "What should I do if I miss my scheduled driving test?",
+   "question_bn": "নির্ধারিত ড্রাইভিং পরীক্ষার তারিখে উপস্থিত হতে না পারলে কী করব?",
+   "answer_en": "**What should I do if I miss my scheduled driving test?**\n\nIf you cannot attend your scheduled driving test, contact the relevant BRTA Circle Office as soon as possible. Ask whether the examination date can be changed or rescheduled. Depending on the circumstances, you may need to submit a written application and supporting documents. Do not assume that your test date has been changed until the authority approves a new date.",
+   "answer_bn": "**নির্ধারিত ড্রাইভিং পরীক্ষার তারিখে উপস্থিত হতে না পারলে কী করব?**\n\nনির্ধারিত ড্রাইভিং পরীক্ষার তারিখে উপস্থিত হতে না পারলে যত দ্রুত সম্ভব সংশ্লিষ্ট BRTA সার্কেল অফিসে যোগাযোগ করুন। পরীক্ষার তারিখ পরিবর্তন বা পুনর্নির্ধারণের সুযোগ আছে কি না জানতে হবে। প্রয়োজন অনুযায়ী লিখিত আবেদন ও প্রাসঙ্গিক প্রমাণপত্র জমা দিতে হতে পারে। নতুন তারিখ অনুমোদিত না হওয়া পর্যন্ত পরীক্ষার তারিখ পরিবর্তন হয়েছে বলে ধরে নেওয়া যাবে না।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "MISS"
+     ]
+    ],
+    "optional": [
+     "TEST"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I missed my driving test date"
+    ],
+    "bn": [
+     "পরীক্ষার দিন যেতে পারিনি, কী করব?"
+    ],
+    "banglish": [
+     "driving test miss kore felechi"
+    ]
+   }
+  },
+  {
+   "id": 97,
+   "category": "10",
+   "category_en": "Correction, Rescheduling and Special Cases",
+   "category_bn": "তথ্য সংশোধন, পরীক্ষার তারিখ পরিবর্তন ও বিশেষ সমস্যা",
+   "intent": "expedite",
+   "question_en": "I have already applied for a driving license, but I want to take the driving test sooner -- what should I do?",
+   "question_bn": "আমি ইতোমধ্যে ড্রাইভিং লাইসেন্সের জন্য আবেদন করেছি, কিন্তু নির্ধারিত সময়ের আগেই ড্রাইভিং পরীক্ষা দিতে চাই। এ ক্ষেত্রে কী করব?",
+   "answer_en": "**Taking the Driving Test Sooner**\n\nIf you've already applied for a Learner License but the exam date is taking long, contact your relevant BRTA circle office to ask about an earlier slot.\n1. Log in to your BSP account and confirm your Learner License has been issued.\n2. Keep your application number, Learner License, and payment receipt ready.\n3. Contact the BRTA circle office handling your application and ask whether an earlier exam slot is available.\n4. Follow any new date or instructions BRTA gives you.\n**Important:** BRTA's published rules don't guarantee an express exam service for everyone -- it depends on office approval and slot availability. Never pay unauthorized individuals or middlemen for a faster exam.",
+   "answer_bn": "**দ্রুত/তাড়াতাড়ি পরীক্ষা দেওয়ার সুযোগ**\n\nযদি আপনি ইতিমধ্যে Learner Driving License-এর আবেদন করে থাকেন কিন্তু পরীক্ষার তারিখ পেতে দেরি হচ্ছে, তাহলে দ্রুত পরীক্ষার সুযোগ জানতে সংশ্লিষ্ট BRTA সার্কেল অফিসে যোগাযোগ করতে হবে।\n১. BSP অ্যাকাউন্টে Login করে আবেদনের বর্তমান অবস্থা যাচাই করুন এবং Learner License ইস্যু হয়েছে কি না নিশ্চিত করুন।\n২. আবেদন নম্বর, Learner License ও পেমেন্ট রসিদ সংগ্রহ করুন।\n৩. আপনার আবেদন যে BRTA সার্কেলের অধীনে, সেই অফিসে যোগাযোগ করুন এবং দ্রুত পরীক্ষার সুযোগ বা আগে কোনো স্লট খালি আছে কি না জিজ্ঞাসা করুন।\n৪. BRTA থেকে নতুন তারিখ বা নির্দেশনা পেলে সেটি অনুসরণ করুন।\n**গুরুত্বপূর্ণ:** BRTA-এর প্রকাশিত নিয়মে সবার জন্য নিশ্চিত কোনো Express Driving Test সুবিধার তথ্য পাওয়া যায়নি -- এটি নির্ভর করে অফিসের অনুমোদন ও আসন খালি থাকার ওপর। দ্রুত পরীক্ষার জন্য কোনো অননুমোদিত ব্যক্তি বা দালালকে টাকা দেবেন না।",
+   "answer_source": "existing:expedite",
+   "match": {
+    "required": [
+     [
+      "EARLIER"
+     ],
+     [
+      "TEST"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "RESCHEDULE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I take the driving test earlier than scheduled?"
+    ],
+    "bn": [
+     "নির্ধারিত তারিখের আগে পরীক্ষা দেওয়া যাবে?"
+    ],
+    "banglish": [
+     "test ta agei dite chai, ki korbo?"
+    ]
+   }
+  },
+  {
+   "id": 98,
+   "category": "10",
+   "category_en": "Correction, Rescheduling and Special Cases",
+   "category_bn": "তথ্য সংশোধন, পরীক্ষার তারিখ পরিবর্তন ও বিশেষ সমস্যা",
+   "intent": "reschedule",
+   "question_en": "I want to know how to change or reschedule my driving test exam date",
+   "question_bn": "ড্রাইভিং পরীক্ষার তারিখ কীভাবে পরিবর্তন বা পুনর্নির্ধারণ করব?",
+   "answer_en": "**I want to know how to change or reschedule my driving test exam date**\n\nTo change your driving license examination date, log in to your BRTA Service Portal (BSP) account and check whether the relevant date-change or rescheduling option is available. If you cannot change the date online, contact your relevant BRTA Circle Office and request assistance.\n\nProvide your application number, learner driving license details, and currently scheduled examination date. The new date will depend on BRTA approval and examination slot availability.\n\nImportant: If you have failed the driving test and want to book a re-examination, BRTA allows applicants to apply through their BSP accounts and pay the applicable re-examination fee. This is a separate process from changing an already scheduled examination date.",
+   "answer_bn": "**ড্রাইভিং পরীক্ষার তারিখ কীভাবে পরিবর্তন বা পুনর্নির্ধারণ করব?**\n\nড্রাইভিং লাইসেন্সের পরীক্ষার তারিখ পরিবর্তন করতে হলে আপনার BRTA Service Portal (BSP) অ্যাকাউন্টে লগইন করে পরীক্ষার তারিখ পরিবর্তন বা পুনর্নির্ধারণের কোনো অপশন আছে কি না দেখুন। অনলাইনে অপশন না থাকলে সংশ্লিষ্ট BRTA সার্কেল অফিসে যোগাযোগ করে পরীক্ষার তারিখ পরিবর্তনের জন্য আবেদন করতে হবে।\n\nআবেদনের সময় আপনার আবেদন নম্বর, লার্নার ড্রাইভিং লাইসেন্সের তথ্য এবং পরীক্ষার বর্তমান তারিখ উল্লেখ করুন। BRTA কর্তৃপক্ষের অনুমোদন ও পরীক্ষার স্লটের প্রাপ্যতার ওপর নতুন তারিখ নির্ধারিত হবে।",
+   "answer_source": "replacement:2026-11-13",
+   "match": {
+    "required": [
+     [
+      "RESCHEDULE"
+     ]
+    ],
+    "optional": [
+     "CORRECT",
+     "MISS",
+     "TEST"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I change my driving test date?"
+    ],
+    "bn": [
+     "পরীক্ষার তারিখ পরিবর্তন করব কীভাবে?"
+    ],
+    "banglish": [
+     "test er date change korbo kivabe?"
+    ]
+   }
+  },
+  {
+   "id": 99,
+   "category": "10",
+   "category_en": "Correction, Rescheduling and Special Cases",
+   "category_bn": "তথ্য সংশোধন, পরীক্ষার তারিখ পরিবর্তন ও বিশেষ সমস্যা",
+   "intent": "wrong_info_application",
+   "question_en": "What should I do if I accidentally provide incorrect information during my driving license application?",
+   "question_bn": "ড্রাইভিং লাইসেন্সের আবেদনে ভুল তথ্য প্রদান করলে কী করব?",
+   "answer_en": "**What should I do if I accidentally provide incorrect information during my driving license application?**\n\nIf you accidentally provide incorrect information in your driving license application, contact the relevant BRTA Circle Office as soon as possible. Depending on the type of error, you may need to submit a correction application along with documents proving the correct information. If the BSP portal provides an online correction option, you may use it. Incorrect information may cause application rejection or processing delays if it is not corrected.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্সের আবেদনে ভুল তথ্য প্রদান করলে কী করব?**\n\nড্রাইভিং লাইসেন্সের আবেদনে ভুল তথ্য প্রদান করলে দ্রুত সংশ্লিষ্ট BRTA সার্কেল অফিসে যোগাযোগ করুন। ভুল তথ্যের ধরন অনুযায়ী সংশোধনের আবেদন এবং সঠিক তথ্যের প্রমাণপত্র জমা দিতে হবে। BSP পোর্টালে সংশোধনের সুযোগ থাকলে সেটি ব্যবহার করুন। ভুল তথ্যের ভিত্তিতে পরবর্তী কার্যক্রম সম্পন্ন করলে আবেদন বাতিল বা জটিলতা তৈরি হতে পারে।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "WRONG_INFO"
+     ]
+    ],
+    "optional": [
+     "ACCIDENT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I gave wrong information in my driving license application"
+    ],
+    "bn": [
+     "লাইসেন্সের আবেদনে ভুল তথ্য দিয়েছি"
+    ],
+    "banglish": [
+     "license application e vul tottho diyechi"
+    ]
+   }
+  },
+  {
+   "id": 100,
+   "category": "10",
+   "category_en": "Correction, Rescheduling and Special Cases",
+   "category_bn": "তথ্য সংশোধন, পরীক্ষার তারিখ পরিবর্তন ও বিশেষ সমস্যা",
+   "intent": "complaint",
+   "question_en": "Where can I complain if I face problems with BRTA driving license services?",
+   "question_bn": "BRTA-এর ড্রাইভিং লাইসেন্স সেবা গ্রহণের সময় কোনো সমস্যার সম্মুখীন হলে কোথায় অভিযোগ করব?",
+   "answer_en": "**Where can I complain if I face problems with BRTA driving license services?**\n\nIf you face problems while receiving BRTA driving license services, first contact the relevant BRTA Circle Office. If the issue remains unresolved, you may submit a complaint to the higher BRTA authority or through the Government's Grievance Redress System (GRS). Include your application number, payment receipt, relevant documents, and a detailed description of the problem when submitting your complaint.",
+   "answer_bn": "**BRTA-এর ড্রাইভিং লাইসেন্স সেবা গ্রহণের সময় কোনো সমস্যার সম্মুখীন হলে কোথায় অভিযোগ করব?**\n\nBRTA-এর ড্রাইভিং লাইসেন্স সেবা গ্রহণের সময় কোনো সমস্যার সম্মুখীন হলে প্রথমে সংশ্লিষ্ট BRTA সার্কেল অফিসে যোগাযোগ করুন। সমস্যার সমাধান না হলে BRTA-এর ঊর্ধ্বতন কর্তৃপক্ষ বা অভিযোগ প্রতিকার ব্যবস্থা (GRS)-এর মাধ্যমে অভিযোগ জানাতে পারেন। অভিযোগের সময় আবেদন নম্বর, পেমেন্ট রসিদ, প্রয়োজনীয় কাগজপত্র এবং সমস্যার বিস্তারিত বিবরণ জমা দিন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "COMPLAIN"
+     ]
+    ],
+    "optional": [
+     "PROBLEM"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I complain about BRTA?"
+    ],
+    "bn": [
+     "বিআরটিএর বিরুদ্ধে অভিযোগ কোথায় করব?"
+    ],
+    "banglish": [
+     "brta niye obhijog kothay korbo?"
+    ]
+   }
+  },
+  {
+   "id": 101,
+   "category": "10",
+   "category_en": "Correction, Rescheduling and Special Cases",
+   "category_bn": "তথ্য সংশোধন, পরীক্ষার তারিখ পরিবর্তন ও বিশেষ সমস্যা",
+   "intent": "portal_password",
+   "question_en": "What should I do if I forget my driving license portal password?",
+   "question_bn": "ড্রাইভিং লাইসেন্স পোর্টালের পাসওয়ার্ড ভুলে গেলে কী করব?",
+   "answer_en": "**What should I do if I forget my driving license portal password?**\n\nIf you forget your driving license portal password, visit the BRTA Service Portal (BSP) login page and click on the Forgot Password option. Enter your registered mobile number or email address and provide the required information. Follow the instructions to verify your identity using the OTP or password reset link and set a new password. Then log in using your new password.\n\nIf you do not receive the OTP or reset link, or cannot access your registered mobile number, contact the relevant BRTA office for assistance.\n\nPortal: https://bsp.brta.gov.bd/\n\nNote: The available password recovery options may depend on the portal's current system.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্স পোর্টালের পাসওয়ার্ড ভুলে গেলে কী করব?**\n\nড্রাইভিং লাইসেন্স পোর্টালের পাসওয়ার্ড ভুলে গেলে BRTA Service Portal (BSP)-এর লগইন পেজে গিয়ে Forgot Password অপশনে ক্লিক করুন। এরপর আপনার নিবন্ধিত মোবাইল নম্বর বা ইমেইল ঠিকানা দিয়ে প্রয়োজনীয় তথ্য প্রদান করুন। নির্দেশনা অনুযায়ী OTP বা রিসেট লিংক ব্যবহার করে নতুন পাসওয়ার্ড সেট করুন। নতুন পাসওয়ার্ড দিয়ে আবার লগইন করুন।\n\nযদি OTP বা রিসেট লিংক না পান, অথবা নিবন্ধিত মোবাইল নম্বর ব্যবহার করতে না পারেন, তাহলে সহায়তার জন্য সংশ্লিষ্ট BRTA অফিসে যোগাযোগ করুন।",
+   "answer_source": "answers_en.json/answers_bn.json",
+   "match": {
+    "required": [
+     [
+      "PASSWORD",
+      "LOGIN",
+      "OTP"
+     ]
+    ],
+    "optional": [
+     "FORGOT",
+     "MOBILE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I can't log in to the BSP portal, forgot my password"
+    ],
+    "bn": [
+     "বিআরটিএ পোর্টালের পাসওয়ার্ড মনে নেই"
+    ],
+    "banglish": [
+     "bsp er password vule gechi"
+    ]
+   }
+  }
+ ]
+}

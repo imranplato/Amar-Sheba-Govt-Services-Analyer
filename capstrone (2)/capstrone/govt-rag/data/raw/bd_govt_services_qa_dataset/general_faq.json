@@ -1,0 +1,101 @@
+[
+  {
+    "question_bn": "ভূমি উন্নয়ন কর কেন দিব?",
+    "answer_bn": "ভূমি উন্নয়ন কর দেয়ার পর দাতা দাখিলা লাভ করেন। এই দাখিলা জমির মালিকানা প্রমাণের গুরুত্বপূর্ণ দলিল যা জমির নামজারি বা কেনা-বেচা এমনকি আরও অনেক ক্ষেত্রে দরকার হতে পারে।",
+    "question_en": "Why should I pay land development tax?",
+    "answer_en": "After paying land development tax, the payer receives a Dakhila (tax receipt). This Dakhila is an important document that proves land ownership and may be required for land mutation, buying/selling, and many other purposes.",
+    "level": "faq",
+    "category": "general_faq",
+    "source": "Q&A Ld tax.txt"
+  },
+  {
+    "question_bn": "অগ্রিম ভূমি উন্নয়ন কর প্রদানের ক্ষেত্রে সর্বোচ্চ কত বছরের কর প্রদান করা যাবে?",
+    "answer_bn": "সর্বোচ্চ তিন বছরের অগ্রিম কর প্রদান করা যাবে।",
+    "question_en": "What is the maximum number of years of land development tax that can be paid in advance?",
+    "answer_en": "A maximum of three years of tax can be paid in advance.",
+    "level": "faq",
+    "category": "general_faq",
+    "source": "Q&A Ld tax.txt"
+  },
+  {
+    "question_bn": "নিবন্ধন করার জন্য কি কোনো নির্দিষ্ট সময়সীমা রয়েছে?",
+    "answer_bn": "না, যেকোনো সময়ই নিবন্ধন করা যাবে।",
+    "question_en": "Is there a specific deadline for registration?",
+    "answer_en": "No, registration can be done at any time.",
+    "level": "faq",
+    "category": "general_faq",
+    "source": "Q&A Ld tax.txt"
+  },
+  {
+    "question_bn": "নাগরিক অনলাইনে ভূমি উন্নয়ন কর কীভাবে দিবে?",
+    "answer_bn": "অনলাইনে কর দেয়ার জন্য নিবন্ধিত প্রোফাইল থেকে খতিয়ান সংযুক্ত করে অনুমোদিত হওয়ার পর অনলাইন পেমেন্টের মাধ্যমে কর দিতে পারবেন।",
+    "question_en": "How can a citizen pay land development tax online?",
+    "answer_en": "To pay tax online, you need to attach your Khatian from your registered profile; once it is approved, you can pay the tax through online payment.",
+    "level": "faq",
+    "category": "general_faq",
+    "source": "Q&A Ld tax.txt"
+  },
+  {
+    "question_bn": "সংস্থার ভূমি উন্নয়ন করের দাবি আংশিক আদায় করা যায় কি?",
+    "answer_bn": "হ্যাঁ, তবে শুধুমাত্র সরকারি সংস্থার ক্ষেত্রে ভূমি উন্নয়ন করের দাবি আংশিক আদায় করা যায়।",
+    "question_en": "Can an organization's land development tax claim be partially recovered/collected?",
+    "answer_en": "Yes, but partial recovery of a land development tax claim is only allowed in the case of government organizations.",
+    "level": "faq",
+    "category": "general_faq",
+    "source": "Q&A Ld tax.txt"
+  },
+  {
+    "question_bn": "সংস্থার প্রধান শাখা কি তার আঞ্চলিক শাখার খাজনা আদায় করতে পারবে?",
+    "answer_bn": "হ্যাঁ, পারবে। আঞ্চলিক সংস্থা প্যারেন্ট সংস্থা অপশন হতে প্রধান শাখাকে আবেদন পাঠাতে পারবে এবং আবেদন গ্রহণের মাধ্যমে প্রধান সংস্থা আঞ্চলিক সংস্থার খাজনা প্রদান করতে পারবে।",
+    "question_en": "Can the main (head) branch of an organization collect/pay the tax (khajna) of its regional branch?",
+    "answer_en": "Yes. The regional branch can send a request to the main branch using the 'Parent Organization' option, and once the main branch accepts the request, it can pay the tax on behalf of the regional branch.",
+    "level": "faq",
+    "category": "general_faq",
+    "source": "Q&A Ld tax.txt"
+  },
+  {
+    "question_bn": "পাসওয়ার্ড ভুলে গেলে কি নতুন করে রেজিস্ট্রেশন করতে হবে?",
+    "answer_bn": "না, নতুন করে রেজিস্ট্রেশন করতে হবে না। 'পাসওয়ার্ড ভুলে গেছেন?' অপশনে ক্লিক করে ওটিপি (OTP) যাচাইয়ের মাধ্যমে নতুন পাসওয়ার্ড সেট করে নিতে হবে।",
+    "question_en": "If I forget my password, do I need to register again?",
+    "answer_en": "No, you don't need to register again. Click on the 'Forgot Password?' option and set a new password after OTP verification.",
+    "level": "faq",
+    "category": "general_faq",
+    "source": "Q&A Ld tax.txt"
+  },
+  {
+    "question_bn": "ভূমি সেবা হটলাইন নম্বর কোনটি?",
+    "answer_bn": "১৬১২২। (প্রবাসী নাগরিকদের জন্য +৮৮ ০৯৬ ১২৩ ১৬১২২)",
+    "question_en": "What is the land service hotline number?",
+    "answer_en": "16122 (for expatriate/overseas citizens: +88 096 123 16122).",
+    "level": "faq",
+    "category": "general_faq",
+    "source": "Q&A Ld tax.txt"
+  },
+  {
+    "question_bn": "একটি নিবন্ধিত প্রোফাইল দিয়ে কি অনলাইন ভূমিসেবা সম্পর্কিত সকল সিস্টেমে কাজ করা যাবে?",
+    "answer_bn": "জি, land.gov.bd ওয়েবসাইটে একবার প্রোফাইল নিবন্ধন করে অনলাইন ভূমিসেবা সম্পর্কিত সকল সিস্টেমে (মিউটেশন, ভূমি উন্নয়ন কর, ভূমি রেকর্ড ও ম্যাপ, ভূমি অধিগ্রহণ ইত্যাদি) কাজ করা যাবে।",
+    "question_en": "Can I use all online land-service systems with a single registered profile?",
+    "answer_en": "Yes. Once you register a profile on the land.gov.bd website, you can use all related online land-service systems (mutation, land development tax, land record & map, land acquisition, etc.) with the same profile.",
+    "level": "faq",
+    "category": "general_faq",
+    "source": "Q&A Ld tax.txt"
+  },
+  {
+    "question_bn": "এলএসজি সিস্টেমে নিবন্ধন করে এনআইডি যাচাই করা কি আবশ্যক?",
+    "answer_bn": "হ্যাঁ, অবশ্যই এনআইডি (জাতীয় পরিচয়পত্র) যাচাই করতে হবে।",
+    "question_en": "Is NID verification mandatory after registering on the LSG (Land Service Gateway) system?",
+    "answer_en": "Yes, NID (National ID) verification is mandatory.",
+    "level": "faq",
+    "category": "general_faq",
+    "source": "Q&A Ld tax.txt"
+  },
+  {
+    "question_bn": "নিবন্ধন করার জন্য কি ইমেইল আবশ্যিক?",
+    "answer_bn": "না, শুধু মোবাইল নম্বর দিয়েও নিবন্ধন করা যাবে, অথবা শুধু ইমেইল দিয়েও নিবন্ধন করা যাবে।",
+    "question_en": "Is an email address mandatory for registration?",
+    "answer_en": "No, you can register with only a mobile number, or only an email — either one is enough.",
+    "level": "faq",
+    "category": "general_faq",
+    "source": "Q&A Ld tax.txt"
+  }
+]

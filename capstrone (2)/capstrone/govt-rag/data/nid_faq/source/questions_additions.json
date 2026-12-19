@@ -1,0 +1,9 @@
+{
+ "_note": "NID questions added by the project owner after the original 100. Each goes into the given category with its own number. answer_en is the owner's text verbatim; answer_bn writes the owner's romanized 'Jatio porichoy potro' in Bangla script.",
+ "questions": [
+  {"id": 101, "category": "1.1", "en": "What is the full form of NID?", "bn": "এনআইডির পূর্ণরূপ কী?",
+   "asked_as": ["NID full form ki?"],
+   "answer_en": "National ID card (Jatio porichoy potro)",
+   "answer_bn": "National ID card (জাতীয় পরিচয়পত্র)"}
+ ]
+}

@@ -1,0 +1,596 @@
+{
+ "description": "100 driving-license questions in 10 categories (Bangla + English), as supplied by the project owner. Answers are added separately; the 16 questions that already have answers are marked with existing_answer_key (a key of _DRIVING_LICENSE_GAP_ANSWERS in app/generation/direct.py).",
+ "categories": [
+  {
+   "code": "1",
+   "title_en": "Basic Knowledge",
+   "title_bn": "ড্রাইভিং লাইসেন্সের প্রাথমিক ধারণা",
+   "questions": [
+    {
+     "id": 1,
+     "existing_answer_key": "process",
+     "en": "I want to know the complete process for getting a driving license",
+     "bn": "আমি ড্রাইভিং লাইসেন্স পাওয়ার সম্পূর্ণ প্রক্রিয়া সম্পর্কে জানতে চাই।"
+    },
+    {
+     "id": 2,
+     "en": "What is a driving license?",
+     "bn": "ড্রাইভিং লাইসেন্স কী?"
+    },
+    {
+     "id": 3,
+     "en": "Why is a driving license required in Bangladesh?",
+     "bn": "বাংলাদেশে ড্রাইভিং লাইসেন্স কেন প্রয়োজন?"
+    },
+    {
+     "id": 4,
+     "en": "Which authority issues driving licenses in Bangladesh?",
+     "bn": "বাংলাদেশে কোন কর্তৃপক্ষ ড্রাইভিং লাইসেন্স প্রদান করে?"
+    },
+    {
+     "id": 5,
+     "en": "Can I drive a vehicle without a driving license?",
+     "bn": "ড্রাইভিং লাইসেন্স ছাড়া কি আমি কোনো যানবাহন চালাতে পারব?"
+    },
+    {
+     "id": 6,
+     "en": "What is the difference between a driving license and a learner driving license?",
+     "bn": "ড্রাইভিং লাইসেন্স এবং শিক্ষানবিশ ড্রাইভিং লাইসেন্সের মধ্যে পার্থক্য কী?"
+    },
+    {
+     "id": 7,
+     "en": "What is a digital driving license?",
+     "bn": "ডিজিটাল ড্রাইভিং লাইসেন্স কী?"
+    },
+    {
+     "id": 8,
+     "en": "Is a physical driving license card mandatory, or can I use a digital copy?",
+     "bn": "ড্রাইভিং লাইসেন্সের ফিজিক্যাল কার্ড কি বাধ্যতামূলক, নাকি ডিজিটাল কপি ব্যবহার করা যাবে?"
+    },
+    {
+     "id": 9,
+     "en": "How can I verify whether a driving license is genuine?",
+     "bn": "ড্রাইভিং লাইসেন্স আসল নাকি নকল, তা কীভাবে যাচাই করব?"
+    },
+    {
+     "id": 10,
+     "en": "Can one person have more than one driving license?",
+     "bn": "একজন ব্যক্তির কি একাধিক ড্রাইভিং লাইসেন্স থাকতে পারে?"
+    }
+   ]
+  },
+  {
+   "code": "2",
+   "title_en": "Learner Driving License",
+   "title_bn": "শিক্ষানবিশ ড্রাইভিং লাইসেন্স",
+   "questions": [
+    {
+     "id": 11,
+     "existing_answer_key": "learner",
+     "en": "I want to know the driving license learner application process",
+     "bn": "আমি ড্রাইভিং লাইসেন্সের শিক্ষানবিশ আবেদন প্রক্রিয়া সম্পর্কে জানতে চাই।"
+    },
+    {
+     "id": 12,
+     "en": "What is a learner driving license?",
+     "bn": "শিক্ষানবিশ ড্রাইভিং লাইসেন্স কী?"
+    },
+    {
+     "id": 13,
+     "en": "How can I download my learner driving license?",
+     "bn": "কীভাবে শিক্ষানবিশ ড্রাইভিং লাইসেন্স ডাউনলোড করব?"
+    },
+    {
+     "id": 14,
+     "en": "How long is a learner driving license valid?",
+     "bn": "শিক্ষানবিশ ড্রাইভিং লাইসেন্সের মেয়াদ কত দিন?"
+    },
+    {
+     "id": 15,
+     "en": "Can I drive on public roads with a learner driving license?",
+     "bn": "শিক্ষানবিশ ড্রাইভিং লাইসেন্স নিয়ে কি আমি জনসাধারণের ব্যবহৃত রাস্তায় গাড়ি চালাতে পারব?"
+    },
+    {
+     "id": 16,
+     "en": "Can I renew an expired learner driving license?",
+     "bn": "মেয়াদ শেষ হয়ে যাওয়া শিক্ষানবিশ ড্রাইভিং লাইসেন্স কি নবায়ন করা যায়?"
+    },
+    {
+     "id": 17,
+     "en": "What should I do if I lose my learner driving license?",
+     "bn": "শিক্ষানবিশ ড্রাইভিং লাইসেন্স হারিয়ে গেলে আমার কী করা উচিত?"
+    },
+    {
+     "id": 18,
+     "en": "Can I correct my name or date of birth on my learner driving license?",
+     "bn": "শিক্ষানবিশ ড্রাইভিং লাইসেন্সে নাম বা জন্মতারিখ সংশোধন করা যাবে কি?"
+    },
+    {
+     "id": 19,
+     "en": "Can I apply for a professional driving license directly?",
+     "bn": "আমি কি সরাসরি পেশাদার ড্রাইভিং লাইসেন্সের জন্য আবেদন করতে পারব?"
+    },
+    {
+     "id": 20,
+     "en": "What should I do if my learner driving license application is rejected?",
+     "bn": "আমার শিক্ষানবিশ ড্রাইভিং লাইসেন্সের আবেদন বাতিল হলে কী করব?"
+    }
+   ]
+  },
+  {
+   "code": "3",
+   "title_en": "Eligibility and Requirements",
+   "title_bn": "যোগ্যতা ও প্রয়োজনীয় শর্তাবলি",
+   "questions": [
+    {
+     "id": 21,
+     "existing_answer_key": "eligibility",
+     "en": "I want to know the driving license eligibility and age requirements",
+     "bn": "আমি ড্রাইভিং লাইসেন্স পাওয়ার যোগ্যতা ও বয়সের শর্ত সম্পর্কে জানতে চাই।"
+    },
+    {
+     "id": 22,
+     "en": "Can a student apply for a driving license?",
+     "bn": "একজন শিক্ষার্থী কি ড্রাইভিং লাইসেন্সের জন্য আবেদন করতে পারবে?"
+    },
+    {
+     "id": 23,
+     "en": "Can a foreign national apply for a driving license in Bangladesh?",
+     "bn": "একজন বিদেশি নাগরিক কি বাংলাদেশে ড্রাইভিং লাইসেন্সের জন্য আবেদন করতে পারবেন?"
+    },
+    {
+     "id": 24,
+     "en": "Can I apply for a driving license if I do not have an NID card?",
+     "bn": "জাতীয় পরিচয়পত্র (NID) না থাকলে কি ড্রাইভিং লাইসেন্সের জন্য আবেদন করতে পারব?"
+    },
+    {
+     "id": 25,
+     "en": "Can I apply for a driving license using my birth registration certificate?",
+     "bn": "জন্মনিবন্ধন সনদ ব্যবহার করে কি ড্রাইভিং লাইসেন্সের জন্য আবেদন করা যাবে?"
+    },
+    {
+     "id": 26,
+     "en": "Can I apply for a motorcycle and car driving license together?",
+     "bn": "আমি কি একই সঙ্গে মোটরসাইকেল ও গাড়ির ড্রাইভিং লাইসেন্সের জন্য আবেদন করতে পারব?"
+    },
+    {
+     "id": 27,
+     "en": "Can I apply for a driving license if I have a physical disability?",
+     "bn": "শারীরিক প্রতিবন্ধকতা থাকলে কি ড্রাইভিং লাইসেন্সের জন্য আবেদন করা যাবে?"
+    },
+    {
+     "id": 28,
+     "en": "Is a medical fitness certificate mandatory for a driving license?",
+     "bn": "ড্রাইভিং লাইসেন্সের জন্য কি মেডিকেল ফিটনেস সার্টিফিকেট বাধ্যতামূলক?"
+    },
+    {
+     "id": 29,
+     "en": "Do I need to know how to drive before applying for a learner license?",
+     "bn": "শিক্ষানবিশ ড্রাইভিং লাইসেন্সের জন্য আবেদন করার আগে কি গাড়ি চালানো জানতে হবে?"
+    },
+    {
+     "id": 30,
+     "en": "Can I apply for a driving license from a different district than my permanent address?",
+     "bn": "স্থায়ী ঠিকানার জেলা থেকে ভিন্ন কোনো জেলা থেকে কি ড্রাইভিং লাইসেন্সের জন্য আবেদন করতে পারব?"
+    }
+   ]
+  },
+  {
+   "code": "4",
+   "title_en": "Documents and Application Issues",
+   "title_bn": "প্রয়োজনীয় কাগজপত্র ও আবেদনসংক্রান্ত সমস্যা",
+   "questions": [
+    {
+     "id": 31,
+     "existing_answer_key": "documents",
+     "en": "What documents are needed for a driving license",
+     "bn": "ড্রাইভিং লাইসেন্সের জন্য কী কী কাগজপত্র প্রয়োজন?"
+    },
+    {
+     "id": 32,
+     "en": "What documents are required for a motorcycle driving license?",
+     "bn": "মোটরসাইকেলের ড্রাইভিং লাইসেন্সের জন্য কী কী কাগজপত্র প্রয়োজন?"
+    },
+    {
+     "id": 33,
+     "en": "What documents are required for a professional driving license?",
+     "bn": "পেশাদার ড্রাইভিং লাইসেন্সের জন্য কী কী কাগজপত্র প্রয়োজন?"
+    },
+    {
+     "id": 34,
+     "en": "Do I need to submit original documents during the driving license application?",
+     "bn": "ড্রাইভিং লাইসেন্সের আবেদনের সময় কি মূল কাগজপত্র জমা দিতে হবে?"
+    },
+    {
+     "id": 35,
+     "en": "What should I do if my NID information does not match my driving license application?",
+     "bn": "আমার NID-এর তথ্যের সঙ্গে ড্রাইভিং লাইসেন্সের আবেদনের তথ্য না মিললে কী করব?"
+    },
+    {
+     "id": 36,
+     "en": "Can I apply for a driving license if my NID is under correction?",
+     "bn": "আমার NID সংশোধনের প্রক্রিয়া চলমান থাকলে কি ড্রাইভিং লাইসেন্সের জন্য আবেদন করতে পারব?"
+    },
+    {
+     "id": 37,
+     "en": "What should I do if I upload the wrong document during my application?",
+     "bn": "আবেদনের সময় ভুল কাগজপত্র আপলোড করলে কী করব?"
+    },
+    {
+     "id": 38,
+     "en": "Can I change my uploaded photograph after submitting my application?",
+     "bn": "আবেদন জমা দেওয়ার পর কি আপলোড করা ছবি পরিবর্তন করা যাবে?"
+    },
+    {
+     "id": 39,
+     "en": "What should I do if my application contains incorrect personal information?",
+     "bn": "আমার আবেদনে ব্যক্তিগত তথ্য ভুল থাকলে কী করব?"
+    },
+    {
+     "id": 40,
+     "en": "Why is my driving license application showing incomplete?",
+     "bn": "আমার ড্রাইভিং লাইসেন্সের আবেদনে 'Incomplete' দেখালে কী করব?"
+    }
+   ]
+  },
+  {
+   "code": "5",
+   "title_en": "Fees and Payment",
+   "title_bn": "ফি ও পেমেন্ট",
+   "questions": [
+    {
+     "id": 41,
+     "existing_answer_key": "fee",
+     "en": "I want to know the driving license fee",
+     "bn": "আমি ড্রাইভিং লাইসেন্সের ফি সম্পর্কে জানতে চাই।"
+    },
+    {
+     "id": 42,
+     "en": "Can I pay my driving license application fee online?",
+     "bn": "ড্রাইভিং লাইসেন্সের আবেদন ফি কি অনলাইনে পরিশোধ করা যায়?"
+    },
+    {
+     "id": 43,
+     "en": "Can I pay the driving license fee through bKash?",
+     "bn": "বিকাশের মাধ্যমে কি ড্রাইভিং লাইসেন্সের ফি পরিশোধ করা যাবে?"
+    },
+    {
+     "id": 44,
+     "en": "Can I pay the driving license fee through Nagad?",
+     "bn": "নগদের মাধ্যমে কি ড্রাইভিং লাইসেন্সের ফি পরিশোধ করা যাবে?"
+    },
+    {
+     "id": 45,
+     "en": "What should I do if money is deducted but my driving license payment is not updated?",
+     "bn": "টাকা কেটে নেওয়া হয়েছে, কিন্তু ড্রাইভিং লাইসেন্সের পেমেন্ট আপডেট হয়নি। এখন কী করব?"
+    },
+    {
+     "id": 46,
+     "en": "How can I download my driving license payment receipt?",
+     "bn": "ড্রাইভিং লাইসেন্সের পেমেন্ট রসিদ কীভাবে ডাউনলোড করব?"
+    },
+    {
+     "id": 47,
+     "en": "Is the learner license fee included in the final driving license fee?",
+     "bn": "চূড়ান্ত ড্রাইভিং লাইসেন্সের ফির মধ্যে কি শিক্ষানবিশ লাইসেন্সের ফি অন্তর্ভুক্ত থাকে?"
+    },
+    {
+     "id": 48,
+     "en": "Are professional and non-professional driving license fees different?",
+     "bn": "পেশাদার ও অপেশাদার ড্রাইভিং লাইসেন্সের ফি কি আলাদা?"
+    },
+    {
+     "id": 49,
+     "en": "Do I need to pay an additional fee if I fail the driving test?",
+     "bn": "ড্রাইভিং পরীক্ষায় ফেল করলে কি অতিরিক্ত ফি দিতে হবে?"
+    },
+    {
+     "id": 50,
+     "en": "Can I get a refund if my driving license application is cancelled?",
+     "bn": "ড্রাইভিং লাইসেন্সের আবেদন বাতিল হলে কি ফি ফেরত পাওয়া যাবে?"
+    }
+   ]
+  },
+  {
+   "code": "6",
+   "title_en": "Driving Test and Examination",
+   "title_bn": "ড্রাইভিং পরীক্ষা ও মূল্যায়ন",
+   "questions": [
+    {
+     "id": 51,
+     "existing_answer_key": "test",
+     "en": "I want to know about the driving license test/exam",
+     "bn": "আমি ড্রাইভিং লাইসেন্সের পরীক্ষা বা পরীক্ষার প্রক্রিয়া সম্পর্কে জানতে চাই।"
+    },
+    {
+     "id": 52,
+     "en": "What types of questions are asked in the driving license written test?",
+     "bn": "ড্রাইভিং লাইসেন্সের লিখিত পরীক্ষায় কী ধরনের প্রশ্ন করা হয়?"
+    },
+    {
+     "id": 53,
+     "en": "What topics are covered in the driving license written examination?",
+     "bn": "ড্রাইভিং লাইসেন্সের লিখিত পরীক্ষায় কোন কোন বিষয় অন্তর্ভুক্ত থাকে?"
+    },
+    {
+     "id": 54,
+     "en": "Is the driving license written test conducted in Bangla or English?",
+     "bn": "ড্রাইভিং লাইসেন্সের লিখিত পরীক্ষা কি বাংলা নাকি ইংরেজিতে নেওয়া হয়?"
+    },
+    {
+     "id": 55,
+     "en": "What is the practical driving test?",
+     "bn": "ব্যবহারিক ড্রাইভিং পরীক্ষা কী?"
+    },
+    {
+     "id": 56,
+     "en": "What should I bring on the day of my driving test?",
+     "bn": "ড্রাইভিং পরীক্ষার দিন আমার সঙ্গে কী কী নিয়ে যেতে হবে?"
+    },
+    {
+     "id": 57,
+     "en": "What happens if I fail the written driving test?",
+     "bn": "লিখিত ড্রাইভিং পরীক্ষায় ফেল করলে কী হবে?"
+    },
+    {
+     "id": 58,
+     "en": "What happens if I fail the practical driving test?",
+     "bn": "ব্যবহারিক ড্রাইভিং পরীক্ষায় ফেল করলে কী হবে?"
+    },
+    {
+     "id": 59,
+     "en": "How can I check my driving test results?",
+     "bn": "ড্রাইভিং পরীক্ষার ফলাফল কীভাবে জানতে পারব?"
+    },
+    {
+     "id": 60,
+     "en": "Can I apply for another driving test after failing?",
+     "bn": "ড্রাইভিং পরীক্ষায় ফেল করার পর কি আবার পরীক্ষার জন্য আবেদন করতে পারব?"
+    }
+   ]
+  },
+  {
+   "code": "7",
+   "title_en": "Application Status and Card Delivery",
+   "title_bn": "আবেদনের অবস্থা ও লাইসেন্স কার্ড বিতরণ",
+   "questions": [
+    {
+     "id": 61,
+     "existing_answer_key": "status",
+     "en": "I want to know how to check my driving license application status",
+     "bn": "আমি কীভাবে আমার ড্রাইভিং লাইসেন্সের আবেদনের অবস্থা জানতে পারব?"
+    },
+    {
+     "id": 62,
+     "existing_answer_key": "time",
+     "en": "I want to know how long it takes to get a driving license",
+     "bn": "ড্রাইভিং লাইসেন্স পেতে কত দিন সময় লাগে?"
+    },
+    {
+     "id": 63,
+     "en": "How can I track my smart driving license card delivery?",
+     "bn": "স্মার্ট ড্রাইভিং লাইসেন্স কার্ডের ডেলিভারি কীভাবে ট্র্যাক করব?"
+    },
+    {
+     "id": 64,
+     "en": "What should I do if my driving license card has not arrived?",
+     "bn": "আমার ড্রাইভিং লাইসেন্স কার্ড না এলে কী করব?"
+    },
+    {
+     "id": 65,
+     "en": "Can I download a temporary driving license after passing the test?",
+     "bn": "পরীক্ষায় উত্তীর্ণ হওয়ার পর কি অস্থায়ী ড্রাইভিং লাইসেন্স ডাউনলোড করতে পারব?"
+    },
+    {
+     "id": 66,
+     "en": "What should I do if there is a spelling mistake on my printed driving license card?",
+     "bn": "প্রিন্ট করা ড্রাইভিং লাইসেন্স কার্ডে বানান ভুল থাকলে কী করব?"
+    },
+    {
+     "id": 67,
+     "en": "What should I do if my driving license card is damaged?",
+     "bn": "আমার ড্রাইভিং লাইসেন্স কার্ড নষ্ট হয়ে গেলে কী করব?"
+    },
+    {
+     "id": 68,
+     "en": "Can someone else collect my driving license card on my behalf?",
+     "bn": "আমার পরিবর্তে অন্য কেউ কি ড্রাইভিং লাইসেন্স কার্ড সংগ্রহ করতে পারবে?"
+    },
+    {
+     "id": 69,
+     "en": "How can I get a duplicate copy of my driving license card?",
+     "bn": "ড্রাইভিং লাইসেন্স কার্ডের ডুপ্লিকেট কপি কীভাবে পাব?"
+    },
+    {
+     "id": 70,
+     "en": "What should I do if I accidentally submit the same driving license application twice?",
+     "bn": "ভুলবশত একই ড্রাইভিং লাইসেন্সের আবেদন দুইবার জমা দিলে কী করব?"
+    }
+   ]
+  },
+  {
+   "code": "8",
+   "title_en": "Renewal and Lost License",
+   "title_bn": "নবায়ন ও হারানো লাইসেন্স",
+   "questions": [
+    {
+     "id": 71,
+     "existing_answer_key": "renewal",
+     "en": "I want to know the driving license renewal process",
+     "bn": "আমি ড্রাইভিং লাইসেন্স নবায়নের প্রক্রিয়া সম্পর্কে জানতে চাই।"
+    },
+    {
+     "id": 72,
+     "existing_answer_key": "lost",
+     "en": "I want to know what to do if my driving license is lost or damaged",
+     "bn": "আমার ড্রাইভিং লাইসেন্স হারিয়ে গেলে বা নষ্ট হয়ে গেলে কী করব?"
+    },
+    {
+     "id": 73,
+     "en": "How can I check the expiry date of my driving license?",
+     "bn": "আমার ড্রাইভিং লাইসেন্সের মেয়াদ শেষ হওয়ার তারিখ কীভাবে যাচাই করব?"
+    },
+    {
+     "id": 74,
+     "en": "Can I drive with an expired driving license?",
+     "bn": "মেয়াদ শেষ হয়ে যাওয়া ড্রাইভিং লাইসেন্স দিয়ে কি গাড়ি চালানো যাবে?"
+    },
+    {
+     "id": 75,
+     "en": "How early can I apply for driving license renewal?",
+     "bn": "ড্রাইভিং লাইসেন্সের মেয়াদ শেষ হওয়ার কত দিন আগে নবায়নের আবেদন করা যাবে?"
+    },
+    {
+     "id": 76,
+     "en": "What documents are required for driving license renewal?",
+     "bn": "ড্রাইভিং লাইসেন্স নবায়নের জন্য কী কী কাগজপত্র প্রয়োজন?"
+    },
+    {
+     "id": 77,
+     "en": "Do I need to take a driving test again during license renewal?",
+     "bn": "ড্রাইভিং লাইসেন্স নবায়নের সময় কি আবার ড্রাইভিং পরীক্ষা দিতে হবে?"
+    },
+    {
+     "id": 78,
+     "en": "Can I renew my driving license after several years of expiration?",
+     "bn": "কয়েক বছর আগে মেয়াদ শেষ হয়ে যাওয়া ড্রাইভিং লাইসেন্স কি নবায়ন করা যাবে?"
+    },
+    {
+     "id": 79,
+     "en": "What should I do if my driving license expires while I am abroad?",
+     "bn": "বিদেশে থাকা অবস্থায় আমার ড্রাইভিং লাইসেন্সের মেয়াদ শেষ হয়ে গেলে কী করব?"
+    },
+    {
+     "id": 80,
+     "en": "Can I renew my driving license online?",
+     "bn": "ড্রাইভিং লাইসেন্স কি অনলাইনে নবায়ন করা যায়?"
+    }
+   ]
+  },
+  {
+   "code": "9",
+   "title_en": "License Categories and Types",
+   "title_bn": "ড্রাইভিং লাইসেন্সের ক্যাটাগরি ও ধরন",
+   "questions": [
+    {
+     "id": 81,
+     "existing_answer_key": "category",
+     "en": "I want to know the driving license categories (motorcycle, light vehicle, heavy vehicle)",
+     "bn": "আমি ড্রাইভিং লাইসেন্সের ক্যাটাগরি (মোটরসাইকেল, হালকা যানবাহন, ভারী যানবাহন) সম্পর্কে জানতে চাই।"
+    },
+    {
+     "id": 82,
+     "existing_answer_key": "professional",
+     "en": "I want to know the difference between professional and non-professional driving licenses",
+     "bn": "পেশাদার ও অপেশাদার ড্রাইভিং লাইসেন্সের মধ্যে পার্থক্য কী?"
+    },
+    {
+     "id": 83,
+     "en": "Can I convert a non-professional driving license into a professional driving license?",
+     "bn": "অপেশাদার ড্রাইভিং লাইসেন্সকে কি পেশাদার ড্রাইভিং লাইসেন্সে পরিবর্তন করা যায়?"
+    },
+    {
+     "id": 84,
+     "en": "Can I upgrade my light vehicle driving license to a heavy vehicle driving license?",
+     "bn": "হালকা যানবাহনের ড্রাইভিং লাইসেন্স কি ভারী যানবাহনের ড্রাইভিং লাইসেন্সে উন্নীত করা যায়?"
+    },
+    {
+     "id": 85,
+     "en": "How can I add a new vehicle category to my existing driving license?",
+     "bn": "আমার বর্তমান ড্রাইভিং লাইসেন্সে নতুন গাড়ির ক্যাটাগরি কীভাবে যুক্ত করব?"
+    },
+    {
+     "id": 86,
+     "en": "Can I change my professional driving license to a non-professional license?",
+     "bn": "পেশাদার ড্রাইভিং লাইসেন্সকে কি অপেশাদার ড্রাইভিং লাইসেন্সে পরিবর্তন করা যায়?"
+    },
+    {
+     "id": 87,
+     "en": "Is a Bangladeshi driving license valid in other countries?",
+     "bn": "বাংলাদেশের ড্রাইভিং লাইসেন্স কি অন্য দেশে বৈধ?"
+    },
+    {
+     "id": 88,
+     "en": "Can I drive a motorcycle with a car driving license?",
+     "bn": "গাড়ির ড্রাইভিং লাইসেন্স দিয়ে কি মোটরসাইকেল চালানো যাবে?"
+    },
+    {
+     "id": 89,
+     "en": "Can I drive a private car with a professional driving license?",
+     "bn": "পেশাদার ড্রাইভিং লাইসেন্স দিয়ে কি ব্যক্তিগত গাড়ি চালানো যাবে?"
+    },
+    {
+     "id": 90,
+     "en": "What is the difference between a light and a heavy vehicle driving license?",
+     "bn": "হালকা ও ভারী যানবাহনের ড্রাইভিং লাইসেন্সের মধ্যে পার্থক্য কী?"
+    }
+   ]
+  },
+  {
+   "code": "10",
+   "title_en": "Correction, Rescheduling and Special Cases",
+   "title_bn": "তথ্য সংশোধন, পরীক্ষার তারিখ পরিবর্তন ও বিশেষ সমস্যা",
+   "questions": [
+    {
+     "id": 91,
+     "existing_answer_key": "name_change",
+     "en": "I want to know how to change or correct my name on my driving license",
+     "bn": "আমি আমার ড্রাইভিং লাইসেন্সের নাম কীভাবে পরিবর্তন বা সংশোধন করব?"
+    },
+    {
+     "id": 92,
+     "existing_answer_key": "address_update",
+     "en": "I want to know how to update my information or address on my driving license",
+     "bn": "আমি আমার ড্রাইভিং লাইসেন্সের তথ্য বা ঠিকানা কীভাবে আপডেট করব?"
+    },
+    {
+     "id": 93,
+     "en": "Can I change my permanent or present address on my driving license?",
+     "bn": "ড্রাইভিং লাইসেন্সে আমার স্থায়ী বা বর্তমান ঠিকানা কি পরিবর্তন করা যাবে?"
+    },
+    {
+     "id": 94,
+     "en": "How can I change my mobile number linked to my driving license?",
+     "bn": "ড্রাইভিং লাইসেন্সের সঙ্গে যুক্ত মোবাইল নম্বর কীভাবে পরিবর্তন করব?"
+    },
+    {
+     "id": 95,
+     "en": "What should I do if my driving license is suspended?",
+     "bn": "আমার ড্রাইভিং লাইসেন্স স্থগিত করা হলে কী করব?"
+    },
+    {
+     "id": 96,
+     "en": "What should I do if I miss my scheduled driving test?",
+     "bn": "নির্ধারিত ড্রাইভিং পরীক্ষার তারিখে উপস্থিত হতে না পারলে কী করব?"
+    },
+    {
+     "id": 97,
+     "existing_answer_key": "expedite",
+     "en": "I have already applied for a driving license, but I want to take the driving test sooner -- what should I do?",
+     "bn": "আমি ইতোমধ্যে ড্রাইভিং লাইসেন্সের জন্য আবেদন করেছি, কিন্তু নির্ধারিত সময়ের আগেই ড্রাইভিং পরীক্ষা দিতে চাই। এ ক্ষেত্রে কী করব?"
+    },
+    {
+     "id": 98,
+     "existing_answer_key": "reschedule",
+     "en": "I want to know how to change or reschedule my driving test exam date",
+     "bn": "ড্রাইভিং পরীক্ষার তারিখ কীভাবে পরিবর্তন বা পুনর্নির্ধারণ করব?"
+    },
+    {
+     "id": 99,
+     "en": "What should I do if I accidentally provide incorrect information during my driving license application?",
+     "bn": "ড্রাইভিং লাইসেন্সের আবেদনে ভুল তথ্য প্রদান করলে কী করব?"
+    },
+    {
+     "id": 100,
+     "en": "Where can I complain if I face problems with BRTA driving license services?",
+     "bn": "BRTA-এর ড্রাইভিং লাইসেন্স সেবা গ্রহণের সময় কোনো সমস্যার সম্মুখীন হলে কোথায় অভিযোগ করব?"
+    },
+    {
+     "id": 101,
+     "en": "What should I do if I forget my driving license portal password?",
+     "bn": "ড্রাইভিং লাইসেন্স পোর্টালের পাসওয়ার্ড ভুলে গেলে কী করব?"
+    }
+   ]
+  }
+ ]
+}

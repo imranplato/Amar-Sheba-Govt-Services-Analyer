@@ -1,0 +1,20 @@
+[
+  {
+    "question_bn": "নাগরিক হিসেবে আমি কীভাবে অনলাইনে একটি অভিযোগ দাখিল করব (ধাপে ধাপে)?",
+    "answer_bn": "অনলাইনে অভিযোগ দাখিলের ধাপগুলো:\n১. ভূমিসেবা পোর্টাল https://land.gov.bd এ লগইন করুন।\n২. 'কারিগরি ও অভিযোগ প্রতিকার ব্যবস্থাপনা' এর ড্যাশবোর্ডে প্রবেশ করুন।\n৩. অভিযোগ ব্যবস্থাপনার 'নতুন অভিযোগ দাখিল করুন' বোতাম চেপে ফর্মটি খুলুন।\n৪. প্রয়োজনীয় তথ্য প্রদান করুন এবং প্রয়োজনে সংশ্লিষ্ট নথি সংযুক্ত করে অনুরোধ ফর্মটি পূরণ করুন।\n৫. প্রদানকৃত তথ্য যাচাই করে ফর্মটি দাখিল করুন।\n৬. দাখিলের পর মোবাইল মেসেজ ও ড্যাশবোর্ডে আপনার অনুরোধের হালনাগাদ অবস্থা জানতে পারবেন।\n৭. ফলাফলে সন্তুষ্ট না হলে ৬.১ ধাপে অভিযোগের সিদ্ধান্তের বিরুদ্ধে আপিল দাখিল করুন এবং ৬.২ ধাপে যথাযথ কারণ ও প্রয়োজনীয় সংযুক্তি দিয়ে আপিলটি দাখিল করুন।\nবিকল্প হিসেবে ১৬১২২ নম্বরে কল করেও অভিযোগ দাখিল করা যায় — এক্ষেত্রে কল সেন্টার প্রতিনিধি প্রয়োজনীয় তথ্য নিয়ে ফর্ম পূরণ ও দাখিল করে দেবেন।",
+    "question_en": "How do I file a complaint online as a citizen, step by step?",
+    "answer_en": "Steps to file an online complaint:\n1. Log in to the land service portal at https://land.gov.bd.\n2. Enter the 'Technical & Complaint Redress Management' dashboard.\n3. Click 'File New Complaint' under Complaint Management to open the form.\n4. Fill in the required information, attaching relevant documents if needed.\n5. Verify the entered information and submit the form.\n6. After submission, you can track your request's updated status via mobile message and the dashboard.\n7. If you are not satisfied with the outcome, file an appeal against the complaint decision (step 6.1), providing proper justification and any necessary attachments (step 6.2).\nAlternatively, you can call 16122 to file a complaint — the call center representative will collect the necessary information and submit the form on your behalf.",
+    "level": "faq",
+    "category": "complaint_flowchart",
+    "source": "ফ্লোচার্ট: অভিযোগ প্রতিকার ব্যবস্থাপনা"
+  },
+  {
+    "question_bn": "প্রশাসনিক দিক থেকে (কর্মকর্তা হিসেবে) দাখিলকৃত অভিযোগের সাথে কী কী পদক্ষেপ নেওয়া যায়?",
+    "answer_bn": "অভিযোগ প্রতিকার ব্যবস্থাপনা ড্যাশবোর্ডে লগইন করার পর কর্মকর্তার ভূমিকা (সিসিএমও/সিএমও অথবা আপিল কর্মকর্তা) অনুযায়ী দাখিলকৃত অভিযোগ বা আপিলের তালিকা ও পদক্ষেপ (প্রেরণ, প্রক্রিয়াধীন/শুনানি, নিষ্পন্ন, আর্কাইভ) দেখা যায়। কর্মকর্তা অভিযোগটি প্রেরণ (অন্য দপ্তরে পাঠানো), শুনানির তারিখ ও সময় নির্ধারণ, নিষ্পত্তি করে 'তদন্ত রিপোর্ট' ইমেইলে/হার্ডকপি প্রেরণ, অথবা আর্কাইভ (ফাইল সংরক্ষণ) — এই পদক্ষেপগুলো নিতে পারেন।",
+    "question_en": "From an administrative (officer) perspective, what actions can be taken on a filed complaint?",
+    "answer_en": "After logging into the Complaint Redress Management dashboard, depending on the officer's role (CCMO/CMO or Appeal Officer), they can see the list of filed complaints/appeals and take actions such as: Forward (send to another office, selecting the receiving office and adding remarks if needed), Processing/Hearing (set hearing date and time, give remarks to the citizen and/or the officer), Resolve (settle the complaint, email the 'Investigation Report' to the receiving office/officer and send a hard copy), or Archive (give remarks to the citizen and attach a file if needed, then store the record).",
+    "level": "faq",
+    "category": "complaint_flowchart",
+    "source": "ফ্লোচার্ট: অভিযোগ প্রতিকার ব্যবস্থাপনা"
+  }
+]

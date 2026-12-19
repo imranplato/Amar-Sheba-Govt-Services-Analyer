@@ -1,0 +1,120 @@
+{
+ "_note": "Education FAQ questions that have no owner-written answer (answers_en/bn.json) take the answer of ONE existing knowledge-base record (data/processed/kb_chunks_all.json, service education_certificate_correction), chosen by meaning against the ENGLISH bank question. Value = that record's _orig_question_en (resolved to a chunk; 'eduqa_' records preferred over 'eduboard_' when the same question text occurs twice), or {\"chunk_id\": ...} when the text is ambiguous. The record's own content_en / content_bn is used verbatim. 'fit' marks records whose answer is only a general one for that question. A list value = several records shown one after another (Q68/69/72/73: the step-by-step process, then the documents paragraph).",
+ "map": {
+  "6": "What is an SSC registration card?",
+  "15": "What is the official website of my education board?",
+  "16": "How do you apply for an SSC certificate?",
+  "17": "How do you apply for an HSC certificate?",
+  "18": "Where can I collect my certificate?",
+  "19": "What documents are required to collect an SSC certificate?",
+  "20": "Can someone else collect it for me?",
+  "21": "How can a duplicate SSC certificate be obtained?",
+  "22": "How can a duplicate HSC certificate be obtained?",
+  "23": "I lost my certificate. What should I do?",
+  "24": "Is a GD required after losing an SSC certificate?",
+  "25": "What documents are required for a duplicate certificate?",
+  "26": "How much does a duplicate certificate cost?",
+  "27": {
+   "chunk_id": "eduboard_86441061035a"
+  },
+  "28": "How long does it take to issue a duplicate certificate?",
+  "29": "How can I check my certificate correction status?",
+  "30": "How can I get a duplicate marksheet?",
+  "32": "What happens if my school no longer exists?",
+  "34": "What if my certificate is damaged?",
+  "35": "Can I get a new certificate if the original is unreadable?",
+  "40": {
+   "chunk_id": "eduboard_6b5fd023033f"
+  },
+  "41": "How can I correct English spelling on my certificate?",
+  "42": "Can I change my entire name through certificate correction?",
+  "43": "Can I correct father's and mother's names together?",
+  "44": "Is a birth certificate required for name correction?",
+  "45": "Is an NID required for name correction?",
+  "46": "My certificate name and birth certificate name are different. What should I do?",
+  "47": "What should be done if the name on the SSC certificate differs from the NID?",
+  "48": {
+   "chunk_id": "eduboard_96b5d52e13ac"
+  },
+  "49": "How long does certificate correction take?",
+  "50": "How can I check my correction application status?",
+  "53": "Which document is accepted as proof of date of birth?",
+  "54": "Can date of birth be corrected after SSC?",
+  "55": "My certificate date of birth differs from my birth certificate. What should I do?",
+  "56": "My registration number is wrong. How can I correct it?",
+  "57": "My registration card has incorrect information. What should I do?",
+  "58": "My roll number is wrong on my certificate. Can it be corrected?",
+  "59": "My result is not showing online. What should I do?",
+  "60": {
+   "chunk_id": "eduboard_6cdbb22941b4"
+  },
+  "61": {
+   "chunk_id": "eduboard_6cdbb22941b4"
+  },
+  "62": "How can I apply for result re-scrutiny?",
+  "63": "How can I check my re-scrutiny result?",
+  "78": "How is the correction sequence from PSC through HSC determined?",
+  "79": "Does the name on the PSC certificate need to be correct before correcting the name on the JSC certificate?",
+  "80": "Does the name on the JSC certificate need to be correct before correcting the name on the SSC certificate?",
+  "81": "Does the name on the SSC certificate need to be correct before correcting the name on the HSC certificate?",
+  "82": "How should the correction process be determined when information is incorrect in certificates from PSC through JSC, SSC, and HSC?",
+  "83": {
+   "chunk_id": "eduboard_ed3997cef048"
+  },
+  "85": "My NID, birth certificate and education certificate have different names. What should I do?",
+  "86": "How can I verify an SSC certificate?",
+  "87": "How can I verify an HSC certificate?",
+  "88": "Can I verify my certificate online?",
+  "89": "What information is required for an SSC certificate verification?",
+  "90": "How can an employer verify my certificate?",
+  "91": "How can I get a certificate verification letter?",
+  "94": "How should an SSC certificate be prepared for use abroad?",
+  "95": "How should an HSC certificate be prepared for use abroad?",
+  "99": "How can a foreign university verify my certificate?",
+  "102": "What should be done if the date of birth on the PSC certificate differs from the birth registration?",
+  "103": "What should be done if the date of birth on the JSC certificate differs from the birth registration?",
+  "104": "What should be done if the date of birth on the SSC certificate differs from the birth registration?",
+  "105": "What should be done if the date of birth on the HSC certificate differs from the birth registration?",
+  "109": {
+   "chunk_id": "qa_74570f2b4b9f"
+  }
+ },
+ "general_fit": {
+  "_note": "answer is the record's general paragraph for that topic, not written for this exact question",
+  "ids": [
+   18,
+   23,
+   25,
+   26,
+   28,
+   29,
+   30,
+   34,
+   35,
+   42,
+   44,
+   45,
+   46,
+   53,
+   86,
+   87,
+   88,
+   90,
+   91,
+   99
+  ],
+  "why": {
+   "29": "record is about correction-application status",
+   "42": "own-name correction paragraph",
+   "44": "own-name correction paragraph",
+   "45": "own-name correction paragraph",
+   "46": "own-name correction paragraph"
+  }
+ },
+ "_rejected": {
+  "_note": "records NOT used because their text answers a different question",
+  "eduqa_3284826414cd etc.": "300-set 'father's/mother's name incorrect on PSC/JSC/SSC/HSC' records contain the OWN-name correction text",
+  "eduboard_81f8daf3151a": "'separate applications' record contains the mother's-name paragraph",
+  "eduboard_db20ae098f1a": "'result shows absent' record contains the roll/registration paragraph"
+ }
+}

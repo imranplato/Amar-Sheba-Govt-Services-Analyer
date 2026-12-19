@@ -1,0 +1,4347 @@
+{
+ "version": 1,
+ "description": "100 Income Tax FAQ questions (tax year 2025-2026) with the owner's answers and intent-matching specs. Built by scripts/build_tax_faq_dataset.py; concepts in app/retrieval/tax_lexicon.py.",
+ "categories": [
+  {
+   "code": "1",
+   "title_en": "Segment 1: Return Filing Basics (Q001–Q018)",
+   "title_bn": "বিভাগ ১: রিটার্ন দাখিলের প্রাথমিক বিষয়াবলি (Q001–Q018)",
+   "question_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "code": "2",
+   "title_en": "Segment 2: Tax Rates & Thresholds (Q019–Q026)",
+   "title_bn": "বিভাগ ২: আয়করের হার, করমুক্ত সীমা ও কর পরিগণনা (Q019–Q026)",
+   "question_ids": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ]
+  },
+  {
+   "code": "3",
+   "title_en": "Segment 3: Return Forms & Statements (Q027–Q034)",
+   "title_bn": "বিভাগ ৩: রিটার্ন ফরম, বিবরণী ও প্রয়োজনীয় কাগজপত্র (Q027–Q034)",
+   "question_ids": [
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+   ]
+  },
+  {
+   "code": "4",
+   "title_en": "Segment 4: Heads of Income (Q035–Q047)",
+   "title_bn": "বিভাগ ৪: আয়ের খাত ও বিভিন্ন উৎস থেকে আয় (Q035–Q047)",
+   "question_ids": [
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "code": "5",
+   "title_en": "Segment 5: Investment Tax Rebate (Q048–Q055)",
+   "title_bn": "বিভাগ ৫: বিনিয়োগজনিত কর রেয়াত (Q048–Q055)",
+   "question_ids": [
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55
+   ]
+  },
+  {
+   "code": "6",
+   "title_en": "Segment 6: Minimum & Final Tax (Q056–Q061)",
+   "title_bn": "বিভাগ ৬: ন্যূনতম ও চূড়ান্ত কর (Q056–Q061)",
+   "question_ids": [
+    56,
+    57,
+    58,
+    59,
+    60,
+    61
+   ]
+  },
+  {
+   "code": "7",
+   "title_en": "Segment 7: Surcharge & Vehicle Tax (Q062–Q068)",
+   "title_bn": "বিভাগ ৭: সারচার্জ ও গাড়িসংক্রান্ত কর (Q062–Q068)",
+   "question_ids": [
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68
+   ]
+  },
+  {
+   "code": "8",
+   "title_en": "Segment 8: Late Filing, Revision & Refund (Q069–Q076)",
+   "title_bn": "বিভাগ ৮: বিলম্বিত রিটার্ন, সংশোধন ও কর প্রত্যর্পণ (Q069–Q076)",
+   "question_ids": [
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76
+   ]
+  },
+  {
+   "code": "9",
+   "title_en": "Segment 9: Tax-Exempt Income (Q077–Q083)",
+   "title_bn": "বিভাগ ৯: কর অব্যাহতিপ্রাপ্ত আয় (Q077–Q083)",
+   "question_ids": [
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83
+   ]
+  },
+  {
+   "code": "10",
+   "title_en": "Segment 10: e-Return (Online Filing) (Q084–Q100)",
+   "title_bn": "বিভাগ ১০: ই-রিটার্ন (অনলাইনে রিটার্ন দাখিল) (Q084–Q100)",
+   "question_ids": [
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "id": 1,
+   "category": "1",
+   "category_en": "Segment 1: Return Filing Basics (Q001–Q018)",
+   "category_bn": "বিভাগ ১: রিটার্ন দাখিলের প্রাথমিক বিষয়াবলি (Q001–Q018)",
+   "intent": "what_is_return",
+   "question_en": "What is an income tax return?",
+   "question_bn": "আয়কর রিটার্ন কী?",
+   "answer_en": "**What is an income tax return?**\n\nAn income tax return is the prescribed form through which a taxpayer reports their annual income, expenses and assets to the income tax authority. For an individual, it contains a statement of all income, all assets and liabilities in and outside Bangladesh, and, where applicable, a statement of all living expenses. It must be filed in the form set by the National Board of Revenue (NBR).",
+   "answer_bn": "**আয়কর রিটার্ন কী?**\n\nআয়কর রিটার্ন হলো নির্ধারিত ফরম, যার মাধ্যমে একজন করদাতা তার বার্ষিক আয়, ব্যয় ও সম্পদের তথ্য আয়কর কর্তৃপক্ষের কাছে উপস্থাপন করেন। একজন স্বাভাবিক ব্যক্তির রিটার্নে সকল প্রকার আয়ের বিবরণী, বাংলাদেশে ও বাংলাদেশের বাইরে অবস্থিত সকল পরিসম্পদ ও দায়ের বিবরণী এবং ক্ষেত্রমত জীবনযাপন সংশ্লিষ্ট সকল ব্যয়ের বিবরণী থাকে। জাতীয় রাজস্ব বোর্ড (এনবিআর) নির্ধারিত ফরমে রিটার্ন দাখিল করতে হয়।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "RETURN"
+     ],
+     [
+      "DEFINITION"
+     ]
+    ],
+    "optional": [
+     "INCOME_TAX",
+     "TAX"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What does income tax return mean?",
+     "Tell me about the tax return"
+    ],
+    "bn": [
+     "আয়কর রিটার্ন মানে কী?",
+     "রিটার্ন কাকে বলে?"
+    ],
+    "banglish": [
+     "income tax return mane ki?",
+     "aykor return ki jinis?"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "category": "1",
+   "category_en": "Segment 1: Return Filing Basics (Q001–Q018)",
+   "category_bn": "বিভাগ ১: রিটার্ন দাখিলের প্রাথমিক বিষয়াবলি (Q001–Q018)",
+   "intent": "who_must_file",
+   "question_en": "Who has to file an income tax return in Bangladesh?",
+   "question_bn": "বাংলাদেশে কাদের আয়কর রিটার্ন দাখিল করতে হয়?",
+   "answer_en": "**Who has to file an income tax return in Bangladesh?**\n\nTwo groups must file: (a) people whose income is taxable, i.e. above the tax-free threshold, and (b) people who are required to file mandatorily for other reasons, such as holding certain positions, taking certain services or applying for certain licences.",
+   "answer_bn": "**বাংলাদেশে কাদের আয়কর রিটার্ন দাখিল করতে হয়?**\n\nদুই ধরনের ব্যক্তিকে রিটার্ন দাখিল করতে হয়: (ক) যাদের করযোগ্য আয় আছে, অর্থাৎ আয় করমুক্ত সীমার বেশি; এবং (খ) যাদের অন্য কারণে বাধ্যতামূলকভাবে রিটার্ন দাখিল করতে হয়, যেমন নির্দিষ্ট পদে থাকা, নির্দিষ্ট সেবা গ্রহণ বা নির্দিষ্ট লাইসেন্সের আবেদন করা।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "WHO",
+      "EVERYONE"
+     ],
+     [
+      "FILE",
+      "RETURN",
+      "NEED"
+     ]
+    ],
+    "optional": [
+     "AUTOFILL",
+     "BANGLADESH",
+     "INCOME_TAX",
+     "MANDATORY",
+     "TAX",
+     "TIN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Who needs to submit an income tax return?",
+     "Which people must file a tax return?"
+    ],
+    "bn": [
+     "কারা আয়কর রিটার্ন জমা দেবেন?",
+     "কাদের রিটার্ন দিতে হয়?"
+    ],
+    "banglish": [
+     "kader return dite hoy?",
+     "kara aykor return joma dibe?"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "category": "1",
+   "category_en": "Segment 1: Return Filing Basics (Q001–Q018)",
+   "category_bn": "বিভাগ ১: রিটার্ন দাখিলের প্রাথমিক বিষয়াবলি (Q001–Q018)",
+   "intent": "income_level_to_file",
+   "question_en": "At what income level must an individual file a return for tax year 2025-2026?",
+   "question_bn": "২০২৫-২০২৬ করবর্ষে কত টাকা আয় হলে একজন ব্যক্তিকে রিটার্ন দাখিল করতে হবে?",
+   "answer_en": "**At what income level must an individual file a return for tax year 2025-2026?**\n\nAn individual must file if annual income exceeds 3,50,000 Taka. The limit is 4,00,000 Taka for women and taxpayers aged 65 or above; 4,75,000 Taka for third-gender taxpayers and persons with disabilities; and 5,00,000 Taka for gazetted war-wounded freedom fighters.",
+   "answer_bn": "**২০২৫-২০২৬ করবর্ষে কত টাকা আয় হলে একজন ব্যক্তিকে রিটার্ন দাখিল করতে হবে?**\n\nবার্ষিক আয় ৩,৫০,০০০ টাকার বেশি হলে রিটার্ন দাখিল করতে হবে। মহিলা ও ৬৫ বছর বা তদূর্ধ্ব বয়সের করদাতার জন্য এই সীমা ৪,০০,০০০ টাকা; তৃতীয় লিঙ্গের করদাতা ও প্রতিবন্ধী ব্যক্তির জন্য ৪,৭৫,০০০ টাকা; এবং গেজেটভুক্ত যুদ্ধাহত মুক্তিযোদ্ধার জন্য ৫,০০,০০০ টাকা।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "INCOME_LEVEL",
+      "LIMIT",
+      "AMOUNT"
+     ],
+     [
+      "FILE",
+      "RETURN",
+      "TAXABILITY",
+      "LIMIT",
+      "INCOME_LEVEL"
+     ]
+    ],
+    "optional": [
+     "HOW_MUCH",
+     "INCOME",
+     "INDIVIDUAL",
+     "NEED",
+     "YEAR"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What is the minimum income for filing a return?",
+     "What is the tax-free income limit?"
+    ],
+    "bn": [
+     "কত আয় হলে রিটার্ন দিতে হয়?",
+     "করমুক্ত আয়ের সীমা কত?"
+    ],
+    "banglish": [
+     "koto taka ay hole return dite hobe?",
+     "tax free limit koto?"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "category": "1",
+   "category_en": "Segment 1: Return Filing Basics (Q001–Q018)",
+   "category_bn": "বিভাগ ১: রিটার্ন দাখিলের প্রাথমিক বিষয়াবলি (Q001–Q018)",
+   "intent": "mandatory_filers",
+   "question_en": "Who must file a tax return even if their income is below the taxable limit?",
+   "question_bn": "আয় করযোগ্য সীমার নিচে হলেও কাদের রিটার্ন দাখিল করতে হয়?",
+   "answer_en": "**Who must file a tax return even if their income is below the taxable limit?**\n\nMandatory filers include: anyone whose income exceeds the tax-free limit; anyone assessed or with taxable income in any of the previous three years; company shareholder directors or shareholder employees; firms, partners and associations of persons; salaried employees in executive or management positions; public servants (government employees); non-residents with a permanent establishment in Bangladesh; and anyone with tax-exempt or reduced-rate income.",
+   "answer_bn": "**আয় করযোগ্য সীমার নিচে হলেও কাদের রিটার্ন দাখিল করতে হয়?**\n\nবাধ্যতামূলক রিটার্ন দাখিলকারীদের মধ্যে রয়েছেন: যাদের আয় করমুক্ত সীমা অতিক্রম করে; পূর্ববর্তী তিন বছরের যেকোনো বছরে যাদের কর নির্ধারণ হয়েছে বা আয় করযোগ্য ছিল; কোম্পানির শেয়ারহোল্ডার পরিচালক বা শেয়ারহোল্ডার কর্মচারী; ফার্ম, অংশীদার ও ব্যক্তিসংঘ; নির্বাহী বা ব্যবস্থাপনা পদে বেতনভোগী কর্মী; গণকর্মচারী (সরকারি কর্মচারী); বাংলাদেশে স্থায়ী স্থাপনা থাকা অনিবাসী; এবং যাদের কর অব্যাহতিপ্রাপ্ত বা হ্রাসকৃত হারে করযোগ্য আয় আছে।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "BELOW_LIMIT",
+      "MANDATORY"
+     ],
+     [
+      "WHO",
+      "FILE",
+      "RETURN",
+      "NEED"
+     ]
+    ],
+    "optional": [
+     "AUTOFILL",
+     "INCOME",
+     "INCOME_TAX",
+     "LIMIT",
+     "TAX",
+     "TAXABILITY",
+     "TIN"
+    ],
+    "forbid": [
+     "EVERYONE"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Who has to file a return even without taxable income?",
+     "Who are the mandatory return filers?"
+    ],
+    "bn": [
+     "করযোগ্য আয় না থাকলেও কাদের রিটার্ন দিতে হয়?",
+     "বাধ্যতামূলকভাবে কাদের রিটার্ন দাখিল করতে হয়?"
+    ],
+    "banglish": [
+     "ay kom holeo kader return dite hoy?",
+     "badhyotamulok return kader dite hoy?"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "category": "1",
+   "category_en": "Segment 1: Return Filing Basics (Q001–Q018)",
+   "category_bn": "বিভাগ ১: রিটার্ন দাখিলের প্রাথমিক বিষয়াবলি (Q001–Q018)",
+   "intent": "return_for_loan",
+   "question_en": "Do I need to file a tax return to take a large loan?",
+   "question_bn": "বড় অঙ্কের ঋণ নিতে কি আয়কর রিটার্ন দাখিল করতে হয়?",
+   "answer_en": "**Do I need to file a tax return to take a large loan?**\n\nYes. Even without taxable income, a return is mandatory when taking a loan of more than 20 lakh Taka.",
+   "answer_bn": "**বড় অঙ্কের ঋণ নিতে কি আয়কর রিটার্ন দাখিল করতে হয়?**\n\nহ্যাঁ। করযোগ্য আয় না থাকলেও ২০ লক্ষ টাকার বেশি ঋণ গ্রহণের ক্ষেত্রে রিটার্ন দাখিল বাধ্যতামূলক।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "LOAN"
+     ],
+     [
+      "RETURN",
+      "FILE",
+      "NEED"
+     ]
+    ],
+    "optional": [
+     "AMOUNT",
+     "BANK",
+     "INCOME_TAX",
+     "MANDATORY",
+     "TAX"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is a return mandatory for a loan above 20 lakh?"
+    ],
+    "bn": [
+     "২০ লক্ষ টাকার বেশি ঋণ নিতে কি রিটার্ন লাগে?"
+    ],
+    "banglish": [
+     "loan nite ki return lagbe?",
+     "bank loan er jonno return lage?"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "category": "1",
+   "category_en": "Segment 1: Return Filing Basics (Q001–Q018)",
+   "category_bn": "বিভাগ ১: রিটার্ন দাখিলের প্রাথমিক বিষয়াবলি (Q001–Q018)",
+   "intent": "return_for_deposit_savings",
+   "question_en": "Is a tax return needed to open a fixed deposit or buy savings certificates?",
+   "question_bn": "স্থায়ী আমানত খুলতে বা সঞ্চয়পত্র কিনতে কি রিটার্ন লাগে?",
+   "answer_en": "**Is a tax return needed to open a fixed deposit or buy savings certificates?**\n\nYes. A return is mandatory to open and maintain a term deposit of more than 10 lakh Taka, and to buy savings certificates (Sanchayapatra) of more than 10 lakh Taka.",
+   "answer_bn": "**স্থায়ী আমানত খুলতে বা সঞ্চয়পত্র কিনতে কি রিটার্ন লাগে?**\n\nহ্যাঁ। ১০ লক্ষ টাকার বেশি মেয়াদি আমানত খোলা ও বহাল রাখতে এবং ১০ লক্ষ টাকার বেশি সঞ্চয়পত্র কিনতে রিটার্ন দাখিল বাধ্যতামূলক।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "SAVINGS_CERT",
+      "FIXED_DEPOSIT"
+     ],
+     [
+      "RETURN",
+      "FILE",
+      "NEED",
+      "BUY"
+     ]
+    ],
+    "optional": [
+     "AMOUNT",
+     "BANK",
+     "INCOME_TAX",
+     "MANDATORY",
+     "TAX"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Do I need a return to buy sanchayapatra?",
+     "Is a tax return needed for an FDR?"
+    ],
+    "bn": [
+     "সঞ্চয়পত্র কিনতে কি রিটার্ন দরকার?"
+    ],
+    "banglish": [
+     "sanchayapatra kinte return lagbe?",
+     "fdr khulte return lage?"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "category": "1",
+   "category_en": "Segment 1: Return Filing Basics (Q001–Q018)",
+   "category_bn": "বিভাগ ১: রিটার্ন দাখিলের প্রাথমিক বিষয়াবলি (Q001–Q018)",
+   "intent": "return_for_property",
+   "question_en": "Is a tax return required for property transactions in city areas?",
+   "question_bn": "শহর এলাকায় জমি বা ফ্ল্যাট লেনদেনে কি রিটার্ন লাগে?",
+   "answer_en": "**Is a tax return required for property transactions in city areas?**\n\nYes. A return is mandatory to register the sale, lease, transfer, baynanama (sale agreement) or power of attorney of land, buildings or apartments in City Corporation, Pourashava (municipality) and Cantonment Board areas.",
+   "answer_bn": "**শহর এলাকায় জমি বা ফ্ল্যাট লেনদেনে কি রিটার্ন লাগে?**\n\nহ্যাঁ। সিটি কর্পোরেশন, পৌরসভা ও ক্যান্টনমেন্ট বোর্ড এলাকায় জমি, বিল্ডিং বা অ্যাপার্টমেন্ট বিক্রয়, লিজ, হস্তান্তর, বায়নানামা বা আমমোক্তারনামা নিবন্ধন করতে রিটার্ন দাখিল বাধ্যতামূলক।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "PROPERTY"
+     ],
+     [
+      "RETURN",
+      "FILE",
+      "NEED",
+      "REGISTER"
+     ]
+    ],
+    "optional": [
+     "AMOUNT",
+     "BUY",
+     "CITY_CORP",
+     "INCOME_TAX",
+     "LOCATION",
+     "MANDATORY",
+     "TAX"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Do I need a tax return to register a flat or land?"
+    ],
+    "bn": [
+     "জমি রেজিস্ট্রি করতে কি রিটার্ন লাগে?"
+    ],
+    "banglish": [
+     "jomi kinte return lagbe?",
+     "flat registration e return lage?"
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "category": "1",
+   "category_en": "Segment 1: Return Filing Basics (Q001–Q018)",
+   "category_bn": "বিভাগ ১: রিটার্ন দাখিলের প্রাথমিক বিষয়াবলি (Q001–Q018)",
+   "intent": "return_for_school_admission",
+   "question_en": "Do I need to file a tax return to admit my child to an English-medium school?",
+   "question_bn": "ইংরেজি মাধ্যম স্কুলে সন্তান ভর্তি করাতে কি রিটার্ন লাগে?",
+   "answer_en": "**Do I need to file a tax return to admit my child to an English-medium school?**\n\nYes. A return is mandatory to admit a child or ward to an English-medium school located in a City Corporation, district headquarters or Pourashava.",
+   "answer_bn": "**ইংরেজি মাধ্যম স্কুলে সন্তান ভর্তি করাতে কি রিটার্ন লাগে?**\n\nহ্যাঁ। সিটি কর্পোরেশন, জেলা সদর বা পৌরসভায় অবস্থিত ইংরেজি মাধ্যম স্কুলে শিশু বা পোষ্য ভর্তি করাতে রিটার্ন দাখিল বাধ্যতামূলক।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "SCHOOL"
+     ],
+     [
+      "RETURN",
+      "FILE",
+      "NEED"
+     ]
+    ],
+    "optional": [
+     "AMOUNT",
+     "CHILD",
+     "CITY_CORP",
+     "GET",
+     "INCOME_TAX",
+     "MANDATORY",
+     "PARENT",
+     "TAX"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is a return needed for English medium school admission?"
+    ],
+    "bn": [
+     "ইংলিশ মিডিয়াম স্কুলে ভর্তিতে কি রিটার্ন লাগে?"
+    ],
+    "banglish": [
+     "english medium school e bhorti korte return lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 9,
+   "category": "1",
+   "category_en": "Segment 1: Return Filing Basics (Q001–Q018)",
+   "category_bn": "বিভাগ ১: রিটার্ন দাখিলের প্রাথমিক বিষয়াবলি (Q001–Q018)",
+   "intent": "return_for_licences_utilities",
+   "question_en": "Which licences and utility services require a tax return?",
+   "question_bn": "কোন কোন লাইসেন্স ও ইউটিলিটি সেবার জন্য রিটার্ন লাগে?",
+   "answer_en": "**Which licences and utility services require a tax return?**\n\nExamples include: renewing a trade licence in City Corporation or Pourashava areas; getting or renewing import/export registration certificates; drug, fire, environment clearance, BSTI, bonded warehouse, customs agent and freight forwarding licences; a firearms licence; commercial/industrial gas connections and residential gas connections in City Corporation areas; and electricity connections in City Corporation or Cantonment Board areas.",
+   "answer_bn": "**কোন কোন লাইসেন্স ও ইউটিলিটি সেবার জন্য রিটার্ন লাগে?**\n\nউদাহরণ: সিটি কর্পোরেশন বা পৌরসভা এলাকায় ট্রেড লাইসেন্স নবায়ন; আমদানি/রপ্তানি নিবন্ধন সনদ প্রাপ্তি ও নবায়ন; ড্রাগ, ফায়ার, পরিবেশ ছাড়পত্র, বিএসটিআই, বন্ডেড ওয়্যারহাউস, কাস্টমস এজেন্ট ও ফ্রেইট ফরওয়ার্ডিং লাইসেন্স; আগ্নেয়াস্ত্রের লাইসেন্স; বাণিজ্যিক ও শিল্প গ্যাস সংযোগ এবং সিটি কর্পোরেশন এলাকায় আবাসিক গ্যাস সংযোগ; এবং সিটি কর্পোরেশন বা ক্যান্টনমেন্ট বোর্ড এলাকায় বিদ্যুৎ সংযোগ।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "LICENCE",
+      "UTILITY"
+     ],
+     [
+      "RETURN",
+      "FILE",
+      "NEED",
+      "WHICH"
+     ]
+    ],
+    "optional": [
+     "AMOUNT",
+     "CITY_CORP",
+     "INCOME_TAX",
+     "MANDATORY",
+     "REGISTER",
+     "TAX"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Do I need a tax return for a trade licence or gas connection?"
+    ],
+    "bn": [
+     "ট্রেড লাইসেন্স বা গ্যাস সংযোগে কি রিটার্ন লাগে?"
+    ],
+    "banglish": [
+     "trade license renew korte return lage?",
+     "gas line nite return lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 10,
+   "category": "1",
+   "category_en": "Segment 1: Return Filing Basics (Q001–Q018)",
+   "category_bn": "বিভাগ ১: রিটার্ন দাখিলের প্রাথমিক বিষয়াবলি (Q001–Q018)",
+   "intent": "where_return_form",
+   "question_en": "Where can I get the income tax return form?",
+   "question_bn": "আয়কর রিটার্ন ফরম কোথায় পাওয়া যায়?",
+   "answer_en": "**Where can I get the income tax return form?**\n\nReturn forms are available free of charge all year round at every income tax office, and can be downloaded from the NBR website (nbr.gov.bd). A photocopy of the return form is acceptable.",
+   "answer_bn": "**আয়কর রিটার্ন ফরম কোথায় পাওয়া যায়?**\n\nসকল আয়কর অফিসে সারা বছর বিনামূল্যে রিটার্ন ফরম পাওয়া যায়। এছাড়া জাতীয় রাজস্ব বোর্ডের ওয়েবসাইট (nbr.gov.bd) থেকে ডাউনলোড করা যায়। রিটার্নের ফটোকপিও গ্রহণযোগ্য।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "FORM"
+     ],
+     [
+      "WHERE",
+      "GET",
+      "DOWNLOAD"
+     ]
+    ],
+    "optional": [
+     "INCOME_TAX",
+     "NBR",
+     "RETURN",
+     "TAX",
+     "WEBSITE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Where do I get the return form?",
+     "Can I download the tax return form?"
+    ],
+    "bn": [
+     "রিটার্ন ফরম কোথা থেকে পাব?"
+    ],
+    "banglish": [
+     "return form kothay pabo?",
+     "return form download korbo kothay?"
+    ]
+   }
+  },
+  {
+   "id": 11,
+   "category": "1",
+   "category_en": "Segment 1: Return Filing Basics (Q001–Q018)",
+   "category_bn": "বিভাগ ১: রিটার্ন দাখিলের প্রাথমিক বিষয়াবলি (Q001–Q018)",
+   "intent": "filing_deadline",
+   "question_en": "What is the return filing deadline (Tax Day) for individuals?",
+   "question_bn": "ব্যক্তি করদাতার রিটার্ন দাখিলের নির্দিষ্ট তারিখ (ট্যাক্স ডে) কবে?",
+   "answer_en": "**What is the return filing deadline (Tax Day) for individuals?**\n\nFor individuals and Hindu undivided families, the deadline is the 30th day of November following the end of the income year. For tax year 2025-2026, that is 30 November 2025.",
+   "answer_bn": "**ব্যক্তি করদাতার রিটার্ন দাখিলের নির্দিষ্ট তারিখ (ট্যাক্স ডে) কবে?**\n\nস্বাভাবিক ব্যক্তি ও হিন্দু অবিভক্ত পরিবারের ক্ষেত্রে আয়বর্ষ সমাপ্তির পরবর্তী নভেম্বর মাসের ৩০তম দিন। ২০২৫-২০২৬ করবর্ষের জন্য এটি ৩০ নভেম্বর ২০২৫।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "DEADLINE",
+      "WHEN"
+     ],
+     [
+      "FILE",
+      "RETURN",
+      "DEADLINE"
+     ]
+    ],
+    "optional": [
+     "INCOME_TAX",
+     "INDIVIDUAL",
+     "SALARY",
+     "TAX",
+     "TAXPAYER",
+     "YEAR"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "When is the last date to file a tax return?",
+     "When is Tax Day?"
+    ],
+    "bn": [
+     "রিটার্ন জমার শেষ তারিখ কবে?",
+     "ট্যাক্স ডে কবে?"
+    ],
+    "banglish": [
+     "return jomar sesh tarikh kobe?",
+     "tax day kobe?"
+    ]
+   }
+  },
+  {
+   "id": 12,
+   "category": "1",
+   "category_en": "Segment 1: Return Filing Basics (Q001–Q018)",
+   "category_bn": "বিভাগ ১: রিটার্ন দাখিলের প্রাথমিক বিষয়াবলি (Q001–Q018)",
+   "intent": "first_time_deadline",
+   "question_en": "What is the filing deadline for someone filing a return for the first time?",
+   "question_bn": "যিনি প্রথমবার রিটার্ন দাখিল করছেন, তার শেষ তারিখ কবে?",
+   "answer_en": "**What is the filing deadline for someone filing a return for the first time?**\n\nFor an individual who has never filed a return before, the deadline is 30 June following the end of the income year.",
+   "answer_bn": "**যিনি প্রথমবার রিটার্ন দাখিল করছেন, তার শেষ তারিখ কবে?**\n\nযে স্বাভাবিক ব্যক্তি আগে কখনো রিটার্ন দাখিল করেননি, তার ক্ষেত্রে আয়বর্ষ শেষ হওয়ার পরবর্তী ৩০ জুন তারিখ।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "FIRST_TIME"
+     ],
+     [
+      "DEADLINE",
+      "WHEN"
+     ]
+    ],
+    "optional": [
+     "FILE",
+     "RETURN",
+     "SALARY",
+     "TAXPAYER"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What is the last date for a first-time taxpayer?"
+    ],
+    "bn": [
+     "নতুন করদাতার রিটার্ন দাখিলের শেষ তারিখ কবে?"
+    ],
+    "banglish": [
+     "prothombar return dile sesh tarikh kobe?"
+    ]
+   }
+  },
+  {
+   "id": 13,
+   "category": "1",
+   "category_en": "Segment 1: Return Filing Basics (Q001–Q018)",
+   "category_bn": "বিভাগ ১: রিটার্ন দাখিলের প্রাথমিক বিষয়াবলি (Q001–Q018)",
+   "intent": "abroad_deadline",
+   "question_en": "What is the filing deadline for a taxpayer living abroad?",
+   "question_bn": "বিদেশে অবস্থানরত করদাতার রিটার্ন দাখিলের শেষ তারিখ কবে?",
+   "answer_en": "**What is the filing deadline for a taxpayer living abroad?**\n\nFor an individual staying abroad on leave for higher education, on deputation or lien for a job, or with a valid visa and permit to earn money, the deadline is the 90th day from the date of returning to Bangladesh.",
+   "answer_bn": "**বিদেশে অবস্থানরত করদাতার রিটার্ন দাখিলের শেষ তারিখ কবে?**\n\nউচ্চশিক্ষার জন্য ছুটিতে, চাকরির জন্য প্রেষণে বা লিয়েনে, অথবা অর্থ উপার্জনের উদ্দেশ্যে বৈধ ভিসা ও পারমিট নিয়ে বিদেশে অবস্থানরত ব্যক্তির ক্ষেত্রে বাংলাদেশে প্রত্যাবর্তনের দিন থেকে ৯০তম দিন।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ABROAD"
+     ],
+     [
+      "DEADLINE",
+      "WHEN"
+     ]
+    ],
+    "optional": [
+     "FILE",
+     "RETURN",
+     "TAXPAYER"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "When must a taxpayer living abroad file the return?"
+    ],
+    "bn": [
+     "বিদেশে থাকলে রিটার্ন কবে দাখিল করতে হয়?"
+    ],
+    "banglish": [
+     "bideshe thakle return kobe dite hobe?"
+    ]
+   }
+  },
+  {
+   "id": 14,
+   "category": "1",
+   "category_en": "Segment 1: Return Filing Basics (Q001–Q018)",
+   "category_bn": "বিভাগ ১: রিটার্ন দাখিলের প্রাথমিক বিষয়াবলি (Q001–Q018)",
+   "intent": "extend_deadline",
+   "question_en": "Can the return filing deadline be extended?",
+   "question_bn": "রিটার্ন দাখিলের সময় কি বাড়ানো যায়?",
+   "answer_en": "**Can the return filing deadline be extended?**\n\nYes. If an individual applies in writing before the deadline, the Tax Commissioner may extend the deadline by up to 90 days for unavoidable reasons. Also, if the deadline falls on a public holiday, the next working day becomes the deadline.",
+   "answer_bn": "**রিটার্ন দাখিলের সময় কি বাড়ানো যায়?**\n\nহ্যাঁ। নির্দিষ্ট তারিখের আগে লিখিত আবেদন করলে অনিবার্য কারণ বিবেচনায় কর কমিশনার নির্দিষ্ট তারিখ থেকে সর্বোচ্চ ৯০ দিন পর্যন্ত সময় বাড়াতে পারেন। এছাড়া নির্দিষ্ট তারিখ সরকারি ছুটির দিন হলে তার পরবর্তী কর্মদিবসই শেষ তারিখ হবে।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "EXTEND"
+     ]
+    ],
+    "optional": [
+     "CAN",
+     "DEADLINE",
+     "FILE",
+     "RETURN",
+     "WHEN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I get more time to file my return?"
+    ],
+    "bn": [
+     "রিটার্ন জমার সময় কি বাড়ানো যাবে?"
+    ],
+    "banglish": [
+     "return dewar time barano jabe?",
+     "somoy baranor abedon kora jay?"
+    ]
+   }
+  },
+  {
+   "id": 15,
+   "category": "1",
+   "category_en": "Segment 1: Return Filing Basics (Q001–Q018)",
+   "category_bn": "বিভাগ ১: রিটার্ন দাখিলের প্রাথমিক বিষয়াবলি (Q001–Q018)",
+   "intent": "file_after_deadline",
+   "question_en": "Can I file my return after the deadline?",
+   "question_bn": "নির্দিষ্ট তারিখের পরে কি রিটার্ন দাখিল করা যায়?",
+   "answer_en": "**Can I file my return after the deadline?**\n\nYes. A return can be filed after the deadline, but tax must then be paid under section 174 of the Income Tax Act, which adds extra tax, and investment rebate and many exemptions are lost.",
+   "answer_bn": "**নির্দিষ্ট তারিখের পরে কি রিটার্ন দাখিল করা যায়?**\n\nহ্যাঁ। নির্দিষ্ট তারিখের পরেও রিটার্ন দাখিল করা যায়, তবে তখন আয়কর আইনের ধারা ১৭৪ অনুযায়ী কর পরিশোধ করতে হয়, যাতে অতিরিক্ত কর যোগ হয় এবং বিনিয়োগজনিত কর রেয়াত ও অনেক কর অব্যাহতির সুবিধা পাওয়া যায় না।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "LATE"
+     ]
+    ],
+    "optional": [
+     "CAN",
+     "FILE",
+     "RETURN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is it possible to submit a return after the due date?"
+    ],
+    "bn": [
+     "সময় পার হলে কি রিটার্ন দেওয়া যায়?"
+    ],
+    "banglish": [
+     "deadline er pore return dewa jabe?"
+    ]
+   }
+  },
+  {
+   "id": 16,
+   "category": "1",
+   "category_en": "Segment 1: Return Filing Basics (Q001–Q018)",
+   "category_bn": "বিভাগ ১: রিটার্ন দাখিলের প্রাথমিক বিষয়াবলি (Q001–Q018)",
+   "intent": "where_to_file",
+   "question_en": "Where should I file my income tax return?",
+   "question_bn": "আয়কর রিটার্ন কোথায় দাখিল করতে হয়?",
+   "answer_en": "**Where should I file my income tax return?**\n\nFile according to the jurisdiction or circle shown on your TIN certificate. If you are abroad, you can file at a Bangladesh embassy. You can also file online at https://etaxnbr.gov.bd.",
+   "answer_bn": "**আয়কর রিটার্ন কোথায় দাখিল করতে হয়?**\n\nটিআইএন সনদে উল্লিখিত অধিক্ষেত্র বা সার্কেল অনুযায়ী রিটার্ন দাখিল করতে হবে। বিদেশে থাকলে বিদেশে অবস্থিত বাংলাদেশ দূতাবাসেও দাখিল করা যায়। এছাড়া https://etaxnbr.gov.bd ওয়েবসাইটে অনলাইনেও দাখিল করা যায়।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "FILE",
+      "RETURN"
+     ],
+     [
+      "WHERE",
+      "HOW"
+     ]
+    ],
+    "optional": [
+     "ABROAD",
+     "CIRCLE",
+     "EMBASSY",
+     "INCOME_TAX",
+     "TAX",
+     "TIN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Where do I submit my tax return?",
+     "How do I file my income tax return?"
+    ],
+    "bn": [
+     "আয়কর রিটার্ন কোথায় জমা দেব?",
+     "রিটার্ন কীভাবে জমা দেব?"
+    ],
+    "banglish": [
+     "return kothay joma dibo?",
+     "return joma dibo kivabe?"
+    ]
+   }
+  },
+  {
+   "id": 17,
+   "category": "1",
+   "category_en": "Segment 1: Return Filing Basics (Q001–Q018)",
+   "category_bn": "বিভাগ ১: রিটার্ন দাখিলের প্রাথমিক বিষয়াবলি (Q001–Q018)",
+   "intent": "not_filing_consequence",
+   "question_en": "What happens if I do not file my tax return on time?",
+   "question_bn": "সময়মতো রিটার্ন দাখিল না করলে কী হয়?",
+   "answer_en": "**What happens if I do not file my tax return on time?**\n\nYou may face: a penalty under section 266; reduced tax exemptions under section 174; additional tax at 2% per month; disconnection of utility services; and complications in receiving salary and allowances.",
+   "answer_bn": "**সময়মতো রিটার্ন দাখিল না করলে কী হয়?**\n\nএর ফলে হতে পারে: ধারা ২৬৬ অনুযায়ী জরিমানা; ধারা ১৭৪ অনুযায়ী কর অব্যাহতির ক্ষেত্র সংকোচন; মাসিক ২% হারে অতিরিক্ত কর পরিশোধ; ইউটিলিটি সার্ভিসের সংযোগ বিচ্ছিন্ন হওয়া; এবং বেতন-ভাতাদি প্রাপ্তিতে জটিলতা।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "LATE",
+      "NOT_FILE"
+     ],
+     [
+      "CONSEQUENCE",
+      "PENALTY"
+     ]
+    ],
+    "optional": [
+     "FILE",
+     "HOW_MUCH",
+     "RETURN",
+     "SALARY",
+     "TAX",
+     "UTILITY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What is the penalty for not filing a tax return?"
+    ],
+    "bn": [
+     "রিটার্ন না দিলে কী শাস্তি হয়?"
+    ],
+    "banglish": [
+     "return na dile ki hoy?",
+     "return na dile jorimana koto?"
+    ]
+   }
+  },
+  {
+   "id": 18,
+   "category": "1",
+   "category_en": "Segment 1: Return Filing Basics (Q001–Q018)",
+   "category_bn": "বিভাগ ১: রিটার্ন দাখিলের প্রাথমিক বিষয়াবলি (Q001–Q018)",
+   "intent": "two_filing_methods",
+   "question_en": "What are the two methods of filing a return for individuals?",
+   "question_bn": "ব্যক্তি করদাতার রিটার্ন দাখিলের দুটি পদ্ধতি কী কী?",
+   "answer_en": "**What are the two methods of filing a return for individuals?**\n\nThere are two methods: universal self-assessment and the normal method. Any return filed between 1 July and 30 June of the tax year must be filed under self-assessment. After 30 June, i.e. from the next 1 July, the return must be filed under the normal method, and self-assessment is no longer available.",
+   "answer_bn": "**ব্যক্তি করদাতার রিটার্ন দাখিলের দুটি পদ্ধতি কী কী?**\n\nদুটি পদ্ধতি: সার্বজনীন স্বনির্ধারণী পদ্ধতি ও সাধারণ পদ্ধতি। সংশ্লিষ্ট করবর্ষের ১ জুলাই থেকে ৩০ জুনের মধ্যে যখনই রিটার্ন দাখিল করা হোক না কেন, স্বনির্ধারণী পদ্ধতিতে দাখিল করতে হবে। ৩০ জুনের পর অর্থাৎ পরবর্তী ১ জুলাই থেকে সাধারণ পদ্ধতিতে রিটার্ন দাখিল করতে হবে; তখন স্বনির্ধারণী পদ্ধতির সুযোগ থাকে না।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "SELF_ASSESS"
+     ]
+    ],
+    "optional": [
+     "FILE",
+     "INDIVIDUAL",
+     "RETURN",
+     "STEPS",
+     "WHICH"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What is self-assessment in return filing?"
+    ],
+    "bn": [
+     "স্বনির্ধারণী পদ্ধতি কী?"
+    ],
+    "banglish": [
+     "return dakhiler duti poddhoti ki?"
+    ]
+   }
+  },
+  {
+   "id": 19,
+   "category": "2",
+   "category_en": "Segment 2: Tax Rates & Thresholds (Q019–Q026)",
+   "category_bn": "বিভাগ ২: আয়করের হার, করমুক্ত সীমা ও কর পরিগণনা (Q019–Q026)",
+   "intent": "tax_rates",
+   "question_en": "What are the individual income tax rates for tax year 2025-2026?",
+   "question_bn": "২০২৫-২০২৬ করবর্ষে ব্যক্তি করদাতার আয়কর হার কত?",
+   "answer_en": "**What are the individual income tax rates for tax year 2025-2026?**\n\nFirst 3,50,000 Taka: 0%; next 1,00,000: 5%; next 4,00,000: 10%; next 5,00,000: 15%; next 5,00,000: 20%; next 20,00,000: 25%; remaining income: 30%.",
+   "answer_bn": "**২০২৫-২০২৬ করবর্ষে ব্যক্তি করদাতার আয়কর হার কত?**\n\nপ্রথম ৩,৫০,০০০ টাকা পর্যন্ত: শূন্য; পরবর্তী ১,০০,০০০ টাকা: ৫%; পরবর্তী ৪,০০,০০০ টাকা: ১০%; পরবর্তী ৫,০০,০০০ টাকা: ১৫%; পরবর্তী ৫,০০,০০০ টাকা: ২০%; পরবর্তী ২০,০০,০০০ টাকা: ২৫%; অবশিষ্ট আয়ের উপর: ৩০%।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "RATE"
+     ]
+    ],
+    "optional": [
+     "HOW_MUCH",
+     "INCOME_TAX",
+     "INDIVIDUAL",
+     "TAX",
+     "TAXPAYER",
+     "YEAR"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What are the income tax slabs?",
+     "Income tax rate for 2025-26"
+    ],
+    "bn": [
+     "আয়করের হার কত?",
+     "করহার কত?"
+    ],
+    "banglish": [
+     "tax rate koto?",
+     "aykor er slab koto?"
+    ]
+   }
+  },
+  {
+   "id": 20,
+   "category": "2",
+   "category_en": "Segment 2: Tax Rates & Thresholds (Q019–Q026)",
+   "category_bn": "বিভাগ ২: আয়করের হার, করমুক্ত সীমা ও কর পরিগণনা (Q019–Q026)",
+   "intent": "tax_free_women_senior",
+   "question_en": "What is the tax-free income limit for women and senior citizens?",
+   "question_bn": "মহিলা ও প্রবীণ করদাতাদের করমুক্ত আয়ের সীমা কত?",
+   "answer_en": "**What is the tax-free income limit for women and senior citizens?**\n\nFor female taxpayers and taxpayers aged 65 or above, the tax-free income limit is 4,00,000 Taka.",
+   "answer_bn": "**মহিলা ও প্রবীণ করদাতাদের করমুক্ত আয়ের সীমা কত?**\n\nমহিলা করদাতা এবং ৬৫ বছর বা তদূর্ধ্ব বয়সের করদাতার করমুক্ত আয়ের সীমা ৪,০০,০০০ টাকা।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "WOMEN",
+      "SENIOR"
+     ],
+     [
+      "TAXABILITY",
+      "LIMIT",
+      "INCOME_LEVEL"
+     ]
+    ],
+    "optional": [
+     "AMOUNT",
+     "HOW_MUCH",
+     "INCOME",
+     "TAXPAYER"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Tax-free limit for female taxpayers"
+    ],
+    "bn": [
+     "মহিলাদের করমুক্ত আয়সীমা কত?"
+    ],
+    "banglish": [
+     "mohilader tax free limit koto?"
+    ]
+   }
+  },
+  {
+   "id": 21,
+   "category": "2",
+   "category_en": "Segment 2: Tax Rates & Thresholds (Q019–Q026)",
+   "category_bn": "বিভাগ ২: আয়করের হার, করমুক্ত সীমা ও কর পরিগণনা (Q019–Q026)",
+   "intent": "tax_free_disabled_third_gender",
+   "question_en": "What is the tax-free income limit for persons with disabilities and third-gender taxpayers?",
+   "question_bn": "প্রতিবন্ধী ও তৃতীয় লিঙ্গের করদাতাদের করমুক্ত আয়ের সীমা কত?",
+   "answer_en": "**What is the tax-free income limit for persons with disabilities and third-gender taxpayers?**\n\nFor third-gender taxpayers and persons with disabilities, the tax-free income limit is 4,75,000 Taka.",
+   "answer_bn": "**প্রতিবন্ধী ও তৃতীয় লিঙ্গের করদাতাদের করমুক্ত আয়ের সীমা কত?**\n\nতৃতীয় লিঙ্গের করদাতা এবং প্রতিবন্ধী স্বাভাবিক ব্যক্তি করদাতার করমুক্ত আয়ের সীমা ৪,৭৫,০০০ টাকা।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "DISABILITY",
+      "THIRD_GENDER"
+     ],
+     [
+      "TAXABILITY",
+      "LIMIT",
+      "INCOME_LEVEL"
+     ]
+    ],
+    "optional": [
+     "AMOUNT",
+     "HOW_MUCH",
+     "INCOME",
+     "TAXPAYER"
+    ],
+    "forbid": [
+     "CHILD",
+     "PARENT"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Tax-free limit for a disabled person"
+    ],
+    "bn": [
+     "প্রতিবন্ধীদের করমুক্ত সীমা কত?"
+    ],
+    "banglish": [
+     "protibondhi der kormukto shima koto?"
+    ]
+   }
+  },
+  {
+   "id": 22,
+   "category": "2",
+   "category_en": "Segment 2: Tax Rates & Thresholds (Q019–Q026)",
+   "category_bn": "বিভাগ ২: আয়করের হার, করমুক্ত সীমা ও কর পরিগণনা (Q019–Q026)",
+   "intent": "tax_free_freedom_fighter",
+   "question_en": "What is the tax-free income limit for war-wounded freedom fighters?",
+   "question_bn": "যুদ্ধাহত মুক্তিযোদ্ধাদের করমুক্ত আয়ের সীমা কত?",
+   "answer_en": "**What is the tax-free income limit for war-wounded freedom fighters?**\n\nFor gazetted war-wounded freedom fighters, the tax-free income limit is 5,00,000 Taka.",
+   "answer_bn": "**যুদ্ধাহত মুক্তিযোদ্ধাদের করমুক্ত আয়ের সীমা কত?**\n\nগেজেটভুক্ত যুদ্ধাহত মুক্তিযোদ্ধা করদাতার করমুক্ত আয়ের সীমা ৫,০০,০০০ টাকা।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "FREEDOM_FIGHTER"
+     ]
+    ],
+    "optional": [
+     "AMOUNT",
+     "HOW_MUCH",
+     "INCOME",
+     "INCOME_LEVEL",
+     "LIMIT",
+     "TAXABILITY",
+     "TAXPAYER"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Tax-free limit for freedom fighters"
+    ],
+    "bn": [
+     "মুক্তিযোদ্ধাদের করমুক্ত সীমা কত?"
+    ],
+    "banglish": [
+     "muktijoddhader tax free limit koto?"
+    ]
+   }
+  },
+  {
+   "id": 23,
+   "category": "2",
+   "category_en": "Segment 2: Tax Rates & Thresholds (Q019–Q026)",
+   "category_bn": "বিভাগ ২: আয়করের হার, করমুক্ত সীমা ও কর পরিগণনা (Q019–Q026)",
+   "intent": "disabled_child_allowance",
+   "question_en": "Is there any extra tax-free allowance for parents of a child with a disability?",
+   "question_bn": "প্রতিবন্ধী সন্তানের পিতামাতার জন্য কি অতিরিক্ত করমুক্ত সুবিধা আছে?",
+   "answer_en": "**Is there any extra tax-free allowance for parents of a child with a disability?**\n\nYes. A parent or legal guardian of a person with a disability gets an extra 50,000 Taka on the tax-free limit for each such child or dependant. If both parents are taxpayers, only one of them can take this benefit.",
+   "answer_bn": "**প্রতিবন্ধী সন্তানের পিতামাতার জন্য কি অতিরিক্ত করমুক্ত সুবিধা আছে?**\n\nহ্যাঁ। প্রতিবন্ধী ব্যক্তির পিতামাতা বা আইনানুগ অভিভাবকের প্রত্যেক প্রতিবন্ধী সন্তান বা পোষ্যের জন্য করমুক্ত আয়ের সীমা ৫০,০০০ টাকা বেশি হবে। পিতা ও মাতা উভয়েই করদাতা হলে যেকোনো একজন এই সুবিধা পাবেন।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "DISABILITY"
+     ],
+     [
+      "CHILD",
+      "PARENT"
+     ]
+    ],
+    "optional": [
+     "ALLOWANCE",
+     "BENEFIT",
+     "EXCESS",
+     "HOW_MUCH",
+     "INCOME",
+     "LIMIT",
+     "TAXABILITY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Extra tax-free amount for a disabled child"
+    ],
+    "bn": [
+     "প্রতিবন্ধী সন্তান থাকলে কি করমুক্ত সীমা বাড়ে?"
+    ],
+    "banglish": [
+     "protibondhi sontan thakle kormukto sima barbe?"
+    ]
+   }
+  },
+  {
+   "id": 24,
+   "category": "2",
+   "category_en": "Segment 2: Tax Rates & Thresholds (Q019–Q026)",
+   "category_bn": "বিভাগ ২: আয়করের হার, করমুক্ত সীমা ও কর পরিগণনা (Q019–Q026)",
+   "intent": "tax_on_50_lakh_male",
+   "question_en": "How much tax does a male taxpayer pay on a total income of 50 lakh Taka in 2025-2026?",
+   "question_bn": "২০২৫-২০২৬ করবর্ষে ৫০ লক্ষ টাকা মোট আয়ে একজন পুরুষ করদাতার কত কর হবে?",
+   "answer_en": "**How much tax does a male taxpayer pay on a total income of 50 lakh Taka in 2025-2026?**\n\n10,65,000 Taka: 0 on the first 3,50,000; 5,000 on the next 1,00,000; 40,000 on the next 4,00,000; 75,000 on the next 5,00,000; 1,00,000 on the next 5,00,000; 5,00,000 on the next 20,00,000; and 3,45,000 on the remaining 11,50,000 at 30%.",
+   "answer_bn": "**২০২৫-২০২৬ করবর্ষে ৫০ লক্ষ টাকা মোট আয়ে একজন পুরুষ করদাতার কত কর হবে?**\n\n১০,৬৫,০০০ টাকা: প্রথম ৩,৫০,০০০ টাকায় শূন্য; পরবর্তী ১,০০,০০০ টাকায় ৫,০০০; পরবর্তী ৪,০০,০০০ টাকায় ৪০,০০০; পরবর্তী ৫,০০,০০০ টাকায় ৭৫,০০০; পরবর্তী ৫,০০,০০০ টাকায় ১,০০,০০০; পরবর্তী ২০,০০,০০০ টাকায় ৫,০০,০০০; এবং অবশিষ্ট ১১,৫০,০০০ টাকায় ৩০% হারে ৩,৪৫,০০০।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "AMT_50L"
+     ],
+     [
+      "MALE"
+     ]
+    ],
+    "optional": [
+     "CALC",
+     "HOW_MUCH",
+     "INCOME",
+     "PAY",
+     "TAXPAYER",
+     "TAX_DUE",
+     "YEAR"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Tax on 50 lakh income for a man"
+    ],
+    "bn": [
+     "৫০ লক্ষ টাকা আয়ে পুরুষের কত কর?"
+    ],
+    "banglish": [
+     "50 lakh income e purush er tax koto?"
+    ]
+   }
+  },
+  {
+   "id": 25,
+   "category": "2",
+   "category_en": "Segment 2: Tax Rates & Thresholds (Q019–Q026)",
+   "category_bn": "বিভাগ ২: আয়করের হার, করমুক্ত সীমা ও কর পরিগণনা (Q019–Q026)",
+   "intent": "tax_on_50_lakh_female",
+   "question_en": "How much tax does a female or 65+ taxpayer pay on 50 lakh Taka income in 2025-2026?",
+   "question_bn": "২০২৫-২০২৬ করবর্ষে ৫০ লক্ষ টাকা আয়ে মহিলা বা ৬৫+ বয়সী করদাতার কত কর হবে?",
+   "answer_en": "**How much tax does a female or 65+ taxpayer pay on 50 lakh Taka income in 2025-2026?**\n\n10,50,000 Taka, because the first 4,00,000 Taka is tax-free. The remaining slabs are the same, and the last 11,00,000 Taka is taxed at 30% (3,30,000 Taka).",
+   "answer_bn": "**২০২৫-২০২৬ করবর্ষে ৫০ লক্ষ টাকা আয়ে মহিলা বা ৬৫+ বয়সী করদাতার কত কর হবে?**\n\n১০,৫০,০০০ টাকা, কারণ প্রথম ৪,০০,০০০ টাকা করমুক্ত। বাকি ধাপগুলো একই, এবং শেষ ১১,০০,০০০ টাকায় ৩০% হারে ৩,৩০,০০০ টাকা কর হয়।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "AMT_50L"
+     ],
+     [
+      "WOMEN",
+      "SENIOR"
+     ]
+    ],
+    "optional": [
+     "CALC",
+     "HOW_MUCH",
+     "INCOME",
+     "PAY",
+     "TAXPAYER",
+     "TAX_DUE",
+     "YEAR"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Tax on 50 lakh income for a woman"
+    ],
+    "bn": [
+     "৫০ লক্ষ টাকা আয়ে মহিলার কত কর?"
+    ],
+    "banglish": [
+     "50 lakh income e mohilar tax koto?"
+    ]
+   }
+  },
+  {
+   "id": 26,
+   "category": "2",
+   "category_en": "Segment 2: Tax Rates & Thresholds (Q019–Q026)",
+   "category_bn": "বিভাগ ২: আয়করের হার, করমুক্ত সীমা ও কর পরিগণনা (Q019–Q026)",
+   "intent": "tax_calculation_steps",
+   "question_en": "What are the steps to calculate income tax?",
+   "question_bn": "আয়কর পরিগণনার ধাপগুলো কী কী?",
+   "answer_en": "**What are the steps to calculate income tax?**\n\nFirst determine total income by adding income from all heads. Then apply the tax slabs to find the gross tax. Subtract the investment tax rebate from the gross tax to get the net tax payable. The payable tax is the higher of this net tax and the minimum tax. Then add any surcharge, environmental surcharge and penalties.",
+   "answer_bn": "**আয়কর পরিগণনার ধাপগুলো কী কী?**\n\nপ্রথমে সব খাতের আয় যোগ করে মোট আয় নির্ধারণ করতে হয়। এরপর করহারের ধাপ প্রয়োগ করে মোট করদায় বের করতে হয়। মোট করদায় থেকে বিনিয়োগজনিত কর রেয়াত বাদ দিয়ে নিট প্রদেয় কর নির্ধারণ করতে হয়। এই নিট কর ও ন্যূনতম করের মধ্যে যেটি বেশি, সেটি প্রদেয় কর। এরপর প্রযোজ্য সারচার্জ, পরিবেশ সারচার্জ ও জরিমানা যোগ করতে হয়।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "CALC"
+     ]
+    ],
+    "optional": [
+     "HOW",
+     "INCOME",
+     "INCOME_TAX",
+     "STEPS",
+     "TAX",
+     "TAX_DUE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How is income tax calculated?",
+     "How do I calculate my tax?"
+    ],
+    "bn": [
+     "আয়কর কীভাবে হিসাব করব?"
+    ],
+    "banglish": [
+     "tax kivabe hisab korbo?",
+     "aykor hisab er niyom ki?"
+    ]
+   }
+  },
+  {
+   "id": 27,
+   "category": "3",
+   "category_en": "Segment 3: Return Forms & Statements (Q027–Q034)",
+   "category_bn": "বিভাগ ৩: রিটার্ন ফরম, বিবরণী ও প্রয়োজনীয় কাগজপত্র (Q027–Q034)",
+   "intent": "return_form_types",
+   "question_en": "Which return forms are available for individual taxpayers?",
+   "question_bn": "ব্যক্তি করদাতাদের জন্য কোন কোন রিটার্ন ফরম আছে?",
+   "answer_en": "**Which return forms are available for individual taxpayers?**\n\nTwo returns: IT-GHA (2023), a one-page return, and IT-11GA (2023). Taxpayers may also file using the older forms under the Income Tax Rules 1984 with necessary amendments, such as IT-11GA or IT-11GA 2016.",
+   "answer_bn": "**ব্যক্তি করদাতাদের জন্য কোন কোন রিটার্ন ফরম আছে?**\n\nদুটি রিটার্ন: আইটি-ঘ (২০২৩), যা এক পাতার রিটার্ন, এবং আইটি-১১গ (২০২৩)। এছাড়া আয়কর বিধিমালা ১৯৮৪-এর অধীন প্রচলিত রিটার্নে (যেমন আইটি-১১গ বা আইটি-১১গ ২০১৬) প্রয়োজনীয় সংশোধনী এনে রিটার্ন দাখিল করা যায়।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "FORM"
+     ],
+     [
+      "WHICH",
+      "INDIVIDUAL",
+      "TAXPAYER"
+     ]
+    ],
+    "optional": [
+     "GET",
+     "HOW_MUCH",
+     "INCOME_TAX",
+     "IT11GA",
+     "ITGHA",
+     "RETURN",
+     "TAX"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What types of return forms are there?"
+    ],
+    "bn": [
+     "কত ধরনের রিটার্ন ফরম আছে?"
+    ],
+    "banglish": [
+     "return form koto dhoroner?",
+     "kon kon return form ache?"
+    ]
+   }
+  },
+  {
+   "id": 28,
+   "category": "3",
+   "category_en": "Segment 3: Return Forms & Statements (Q027–Q034)",
+   "category_bn": "বিভাগ ৩: রিটার্ন ফরম, বিবরণী ও প্রয়োজনীয় কাগজপত্র (Q027–Q034)",
+   "intent": "who_can_use_itgha",
+   "question_en": "Who can use the one-page return IT-GHA (2023)?",
+   "question_bn": "এক পাতার রিটার্ন আইটি-ঘ (২০২৩) কে ব্যবহার করতে পারবেন?",
+   "answer_en": "**Who can use the one-page return IT-GHA (2023)?**\n\nA taxpayer who meets all of these conditions: taxable income not over 5,00,000 Taka; total assets not over 50,00,000 Taka; does not own a motor vehicle; does not own a house or apartment in a City Corporation area; owns no assets outside Bangladesh; and is not a shareholder director of any company.",
+   "answer_bn": "**এক পাতার রিটার্ন আইটি-ঘ (২০২৩) কে ব্যবহার করতে পারবেন?**\n\nযে করদাতা নিচের সকল শর্ত পূরণ করেন: করযোগ্য আয় ৫,০০,০০০ টাকার বেশি নয়; মোট পরিসম্পদ ৫০,০০,০০০ টাকার বেশি নয়; কোনো মোটরযানের মালিক নন; সিটি কর্পোরেশন এলাকায় কোনো গৃহ-সম্পত্তি বা অ্যাপার্টমেন্টের মালিক নন; বাংলাদেশের বাইরে কোনো পরিসম্পদের মালিক নন; এবং কোনো কোম্পানির শেয়ারহোল্ডার পরিচালক নন।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ITGHA"
+     ],
+     [
+      "WHO",
+      "ELIGIBLE",
+      "CAN",
+      "NEED"
+     ]
+    ],
+    "optional": [
+     "FORM",
+     "RETURN",
+     "TAXPAYER"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Am I eligible for the one-page return?"
+    ],
+    "bn": [
+     "কারা এক পাতার রিটার্ন দিতে পারবেন?"
+    ],
+    "banglish": [
+     "ek patar return ke dite parbe?"
+    ]
+   }
+  },
+  {
+   "id": 29,
+   "category": "3",
+   "category_en": "Segment 3: Return Forms & Statements (Q027–Q034)",
+   "category_bn": "বিভাগ ৩: রিটার্ন ফরম, বিবরণী ও প্রয়োজনীয় কাগজপত্র (Q027–Q034)",
+   "intent": "itgha_information",
+   "question_en": "What information is needed in the one-page IT-GHA return?",
+   "question_bn": "এক পাতার আইটি-ঘ রিটার্নে কী কী তথ্য দিতে হয়?",
+   "answer_en": "**What information is needed in the one-page IT-GHA return?**\n\nOnly: source of income, total assets, total income, tax on income, tax rebate, tax payable, tax deducted at source, tax paid with the return, and living expenses.",
+   "answer_bn": "**এক পাতার আইটি-ঘ রিটার্নে কী কী তথ্য দিতে হয়?**\n\nশুধু: আয়ের উৎস, মোট পরিসম্পদ, মোট আয়, আরোপযোগ্য কর, কর রেয়াত, প্রদেয় কর, উৎসে পরিশোধিত কর, রিটার্নের সাথে পরিশোধিত কর এবং জীবনযাপন সংশ্লিষ্ট ব্যয়।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ITGHA"
+     ],
+     [
+      "INFO"
+     ]
+    ],
+    "optional": [
+     "FORM",
+     "NEED",
+     "RETURN",
+     "WHICH"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What details go into IT-GHA?"
+    ],
+    "bn": [
+     "আইটি-ঘ রিটার্নে কী তথ্য লাগে?"
+    ],
+    "banglish": [
+     "it gha return e ki tottho dite hoy?"
+    ]
+   }
+  },
+  {
+   "id": 30,
+   "category": "3",
+   "category_en": "Segment 3: Return Forms & Statements (Q027–Q034)",
+   "category_bn": "বিভাগ ৩: রিটার্ন ফরম, বিবরণী ও প্রয়োজনীয় কাগজপত্র (Q027–Q034)",
+   "intent": "what_is_it11ga",
+   "question_en": "What is the IT-11GA (2023) return?",
+   "question_bn": "আইটি-১১গ (২০২৩) রিটার্ন কী?",
+   "answer_en": "**What is the IT-11GA (2023) return?**\n\nIT-11GA (2023) is for individual taxpayers only. When it is filed, the tax assessment is considered automatically completed. It shows income by head and total income, the tax and refund calculation, all living expenses, and full details of all assets in and outside Bangladesh.",
+   "answer_bn": "**আইটি-১১গ (২০২৩) রিটার্ন কী?**\n\nআইটি-১১গ (২০২৩) শুধুমাত্র স্বাভাবিক ব্যক্তি করদাতাদের জন্য। এটি দাখিল করলে কর নির্ধারণ স্বয়ংক্রিয়ভাবে সম্পন্ন হয়েছে বলে গণ্য হয়। এতে খাতভিত্তিক আয় ও মোট আয়, আয়কর ও প্রত্যর্পণ নির্ধারণ, জীবনযাপন সংক্রান্ত সকল ব্যয় এবং বাংলাদেশে ও বাংলাদেশের বাইরে অবস্থিত সকল পরিসম্পদের বিস্তারিত বিবরণ থাকে।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "IT11GA"
+     ]
+    ],
+    "optional": [
+     "DEFINITION",
+     "FORM",
+     "RETURN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Explain the IT-11GA return form"
+    ],
+    "bn": [
+     "আইটি-১১গ কী?"
+    ],
+    "banglish": [
+     "it 11ga return ki?"
+    ]
+   }
+  },
+  {
+   "id": 31,
+   "category": "3",
+   "category_en": "Segment 3: Return Forms & Statements (Q027–Q034)",
+   "category_bn": "বিভাগ ৩: রিটার্ন ফরম, বিবরণী ও প্রয়োজনীয় কাগজপত্র (Q027–Q034)",
+   "intent": "living_expense_statement",
+   "question_en": "What is the statement of living expenses (IT-10BB)?",
+   "question_bn": "জীবনযাপন সংশ্লিষ্ট ব্যয়ের বিবরণী (আইটি-১০বিবি) কী?",
+   "answer_en": "**What is the statement of living expenses (IT-10BB)?**\n\nIt is a part of the IT-11GA return where the taxpayer lists annual living expenses by head: personal and family maintenance, housing, personal transport, utilities (electricity, gas, water, phone, mobile, internet), education, travel and holidays at own cost, festivals and special expenses, tax deducted at source and tax paid in the previous year, and interest paid on personal loans. If another family member bears part of an expense, it can be noted in the remarks column.",
+   "answer_bn": "**জীবনযাপন সংশ্লিষ্ট ব্যয়ের বিবরণী (আইটি-১০বিবি) কী?**\n\nএটি আইটি-১১গ রিটার্নের একটি অংশ, যেখানে করদাতা খাতভিত্তিক বার্ষিক ব্যয় উল্লেখ করেন: ব্যক্তিগত ও পরিবারের ভরণপোষণ, আবাসন, ব্যক্তিগত যানবাহন, ইউটিলিটি (বিদ্যুৎ, গ্যাস, পানি, টেলিফোন, মোবাইল, ইন্টারনেট), শিক্ষা, নিজ খরচে দেশ-বিদেশ ভ্রমণ ও অবকাশ, উৎসব ও বিশেষ ব্যয়, উৎসে কর্তিত কর ও বিগত বছরে প্রদত্ত কর, এবং ব্যক্তিগত ঋণের সুদ পরিশোধ। ব্যয়ের কোনো অংশ পরিবারের অন্য কেউ বহন করলে মন্তব্যের কলামে তা উল্লেখ করা যায়।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "IT10BB"
+     ]
+    ],
+    "optional": [
+     "DEFINITION",
+     "FORM",
+     "IT11GA",
+     "RETURN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What is IT-10BB?"
+    ],
+    "bn": [
+     "জীবনযাপন ব্যয়ের বিবরণী কী?"
+    ],
+    "banglish": [
+     "it 10bb ki?",
+     "jibonjapon khoroch er bibroni ki?"
+    ]
+   }
+  },
+  {
+   "id": 32,
+   "category": "3",
+   "category_en": "Segment 3: Return Forms & Statements (Q027–Q034)",
+   "category_bn": "বিভাগ ৩: রিটার্ন ফরম, বিবরণী ও প্রয়োজনীয় কাগজপত্র (Q027–Q034)",
+   "intent": "asset_statement_it10b",
+   "question_en": "Who must submit the statement of assets, liabilities and expenses (IT-10B)?",
+   "question_bn": "পরিসম্পদ, দায় ও ব্যয় বিবরণী (আইটি-১০বি) কাদের দাখিল করতে হয়?",
+   "answer_en": "**Who must submit the statement of assets, liabilities and expenses (IT-10B)?**\n\nIt is mandatory if: (a) the taxpayer is a public servant; (b) total assets in and outside Bangladesh exceed 50,00,000 Taka; or (c) total assets are below 50,00,000 Taka but during the income year the taxpayer owned a motor vehicle, invested in a house or apartment in a City Corporation area, owned assets abroad, or was a shareholder director of a company.",
+   "answer_bn": "**পরিসম্পদ, দায় ও ব্যয় বিবরণী (আইটি-১০বি) কাদের দাখিল করতে হয়?**\n\nযাদের জন্য বাধ্যতামূলক: (ক) করদাতা গণকর্মচারী হলে; (খ) দেশে ও বিদেশে অবস্থিত মোট পরিসম্পদের মূল্য ৫০,০০,০০০ টাকার বেশি হলে; অথবা (গ) মোট পরিসম্পদ ৫০,০০,০০০ টাকার কম হলেও আয়বর্ষের কোনো সময় মোটরযানের মালিক থাকলে, সিটি কর্পোরেশন এলাকায় গৃহ-সম্পত্তি বা অ্যাপার্টমেন্টে বিনিয়োগ করলে, বিদেশে কোনো পরিসম্পদের মালিক হলে, অথবা কোনো কোম্পানির শেয়ারহোল্ডার পরিচালক হলে।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "IT10B"
+     ]
+    ],
+    "optional": [
+     "ASSET",
+     "DEFINITION",
+     "FILE",
+     "MANDATORY",
+     "NEED",
+     "WHO"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Who has to give the IT-10B statement?"
+    ],
+    "bn": [
+     "সম্পদ বিবরণী কাদের জমা দিতে হয়?"
+    ],
+    "banglish": [
+     "it 10b kader dite hoy?",
+     "sompod bibroni ke dibe?"
+    ]
+   }
+  },
+  {
+   "id": 33,
+   "category": "3",
+   "category_en": "Segment 3: Return Forms & Statements (Q027–Q034)",
+   "category_bn": "বিভাগ ৩: রিটার্ন ফরম, বিবরণী ও প্রয়োজনীয় কাগজপত্র (Q027–Q034)",
+   "intent": "documents_salary",
+   "question_en": "What documents do I need to prepare a return if I have salary income?",
+   "question_bn": "চাকরির আয় থাকলে রিটার্ন প্রস্তুতে কী কী কাগজ লাগে?",
+   "answer_en": "**What documents do I need to prepare a return if I have salary income?**\n\nYour salary statement; a bank statement or bank certificate if you have a bank account or bank interest income; and proof supporting any investment rebate claim, such as proof of life insurance premium payment.",
+   "answer_bn": "**চাকরির আয় থাকলে রিটার্ন প্রস্তুতে কী কী কাগজ লাগে?**\n\nবেতন বিবরণী; ব্যাংক হিসাব বা ব্যাংক সুদ আয় থাকলে ব্যাংক বিবরণী বা ব্যাংক সার্টিফিকেট; এবং বিনিয়োগ রেয়াত দাবি করলে তার সমর্থনে প্রমাণ, যেমন জীবন বীমার প্রিমিয়াম পরিশোধের প্রমাণ।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "DOCUMENTS"
+     ],
+     [
+      "SALARY"
+     ]
+    ],
+    "optional": [
+     "BANK",
+     "FILE",
+     "INCOME",
+     "NEED",
+     "RETURN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Papers needed for a salaried person's return"
+    ],
+    "bn": [
+     "চাকরিজীবীদের রিটার্নে কী কী কাগজ লাগে?"
+    ],
+    "banglish": [
+     "chakrijibi der return e ki ki kagoj lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 34,
+   "category": "3",
+   "category_en": "Segment 3: Return Forms & Statements (Q027–Q034)",
+   "category_bn": "বিভাগ ৩: রিটার্ন ফরম, বিবরণী ও প্রয়োজনীয় কাগজপত্র (Q027–Q034)",
+   "intent": "documents_rent",
+   "question_en": "What documents are needed for house rent income in the tax return?",
+   "question_bn": "রিটার্নে বাড়িভাড়া আয়ের জন্য কী কী কাগজ লাগে?",
+   "answer_en": "**What documents are needed for house rent income in the tax return?**\n\nRental agreement or copies of rent receipts, monthly rent details and the bank statement where the rent was deposited; receipts for municipal tax, City Corporation tax and land revenue; bank statement and certificate for interest on a house loan; insurance premium receipts if the property is insured; electricity bills if claiming vacancy allowance; and documents supporting other rental receipts and expenses.",
+   "answer_bn": "**রিটার্নে বাড়িভাড়া আয়ের জন্য কী কী কাগজ লাগে?**\n\nভাড়ার চুক্তিনামা বা ভাড়ার রশিদের কপি, মাসভিত্তিক ভাড়া প্রাপ্তির বিবরণ ও ভাড়া জমার ব্যাংক বিবরণী; পৌর কর, সিটি কর্পোরেশন কর ও ভূমি রাজস্বের রশিদ; গৃহঋণের সুদের জন্য ব্যাংক বিবরণী ও সার্টিফিকেট; গৃহ-সম্পত্তি বীমাকৃত হলে প্রিমিয়ামের রশিদ; শূন্যতা ভাতা দাবি করলে বিদ্যুৎ বিলের কপি; এবং অন্যান্য ভাড়ার প্রাপ্তি ও ব্যয়ের সমর্থনে দলিল।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "DOCUMENTS"
+     ],
+     [
+      "RENT"
+     ]
+    ],
+    "optional": [
+     "FILE",
+     "INCOME",
+     "NEED",
+     "PROPERTY",
+     "RETURN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Papers needed for rental income in the return"
+    ],
+    "bn": [
+     "বাড়িভাড়ার আয়ের জন্য রিটার্নে কী কাগজ লাগে?"
+    ],
+    "banglish": [
+     "bari vara income er jonno ki kagoj lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 35,
+   "category": "4",
+   "category_en": "Segment 4: Heads of Income (Q035–Q047)",
+   "category_bn": "বিভাগ ৪: আয়ের খাত ও বিভিন্ন উৎস থেকে আয় (Q035–Q047)",
+   "intent": "heads_of_income",
+   "question_en": "What are the heads of income under Bangladesh income tax law?",
+   "question_bn": "বাংলাদেশের আয়কর আইনে আয়ের খাতগুলো কী কী?",
+   "answer_en": "**What are the heads of income under Bangladesh income tax law?**\n\nThere are seven heads: (a) income from employment, (b) income from rent, (c) income from agriculture, (d) income from business, (e) capital gains, (f) income from financial assets, and (g) income from other sources.",
+   "answer_bn": "**বাংলাদেশের আয়কর আইনে আয়ের খাতগুলো কী কী?**\n\nসাতটি খাত: (ক) চাকরি হইতে আয়, (খ) ভাড়া হইতে আয়, (গ) কৃষি হইতে আয়, (ঘ) ব্যবসা হইতে আয়, (ঙ) মূলধনি আয়, (চ) আর্থিক পরিসম্পদ হইতে আয় এবং (ছ) অন্যান্য উৎস হইতে আয়।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "HEADS"
+     ]
+    ],
+    "optional": [
+     "BANGLADESH",
+     "DEFINITION",
+     "INCOME_TAX",
+     "TAX",
+     "WHICH"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What are the sources of income in tax law?"
+    ],
+    "bn": [
+     "আয়ের খাত কয়টি?"
+    ],
+    "banglish": [
+     "ayer khat koyta?",
+     "income er khat gulo ki ki?"
+    ]
+   }
+  },
+  {
+   "id": 36,
+   "category": "4",
+   "category_en": "Segment 4: Heads of Income (Q035–Q047)",
+   "category_bn": "বিভাগ ৪: আয়ের খাত ও বিভিন্ন উৎস থেকে আয় (Q035–Q047)",
+   "intent": "financial_asset_income",
+   "question_en": "What does 'income from financial assets' include?",
+   "question_bn": "‘আর্থিক পরিসম্পদ হইতে আয়’-এর মধ্যে কী কী পড়ে?",
+   "answer_en": "**What does 'income from financial assets' include?**\n\nIt includes bank interest or profit, dividends, interest on savings certificates (Sanchayapatra) and income from securities.",
+   "answer_bn": "**‘আর্থিক পরিসম্পদ হইতে আয়’-এর মধ্যে কী কী পড়ে?**\n\nএর মধ্যে আছে ব্যাংক সুদ বা মুনাফা, লভ্যাংশ, সঞ্চয়পত্রের মুনাফা এবং সিকিউরিটিজ থেকে আয়।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "FINANCIAL_ASSET"
+     ]
+    ],
+    "optional": [
+     "DEFINITION",
+     "INCLUDE",
+     "INCOME",
+     "INTEREST",
+     "WHICH"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What is income from financial assets?"
+    ],
+    "bn": [
+     "আর্থিক পরিসম্পদ থেকে আয় কী?"
+    ],
+    "banglish": [
+     "arthik porisompod theke ay ki?"
+    ]
+   }
+  },
+  {
+   "id": 37,
+   "category": "4",
+   "category_en": "Segment 4: Heads of Income (Q035–Q047)",
+   "category_bn": "বিভাগ ৪: আয়ের খাত ও বিভিন্ন উৎস থেকে আয় (Q035–Q047)",
+   "intent": "spouse_child_income",
+   "question_en": "Is the income of my spouse or minor child included in my tax return?",
+   "question_bn": "স্বামী/স্ত্রী বা অপ্রাপ্তবয়স্ক সন্তানের আয় কি আমার রিটার্নে অন্তর্ভুক্ত হবে?",
+   "answer_en": "**Is the income of my spouse or minor child included in my tax return?**\n\nIf your spouse or minor child has income but no separate tax file, their income is included in your return under section 31(1), provided they depend on you, you have reasonable control over that income, or you choose to combine it. This does not apply if they are assessed separately.",
+   "answer_bn": "**স্বামী/স্ত্রী বা অপ্রাপ্তবয়স্ক সন্তানের আয় কি আমার রিটার্নে অন্তর্ভুক্ত হবে?**\n\nস্বামী/স্ত্রী বা অপ্রাপ্তবয়স্ক সন্তানের আয় থাকলে কিন্তু তাদের পৃথক আয়কর নথি না থাকলে, ধারা ৩১(১) অনুযায়ী তাদের আয় আপনার রিটার্নে অন্তর্ভুক্ত হবে, যদি তারা আপনার উপর নির্ভরশীল হন, ওই আয়ের উপর আপনার যুক্তিসঙ্গত নিয়ন্ত্রণ থাকে, অথবা আপনি একত্রীকরণে ইচ্ছুক হন। তাদের পৃথক কর নির্ধারণ হলে এই বিধান প্রযোজ্য হবে না।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "SPOUSE",
+      "CHILD"
+     ]
+    ],
+    "optional": [
+     "INCLUDE",
+     "INCOME",
+     "MINOR",
+     "RETURN",
+     "TAX"
+    ],
+    "forbid": [
+     "SCHOOL",
+     "DISABILITY",
+     "PARENT"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Do I show my wife's income in my return?"
+    ],
+    "bn": [
+     "স্ত্রীর আয় কি আমার রিটার্নে দেখাতে হবে?"
+    ],
+    "banglish": [
+     "bou er income ki amar return e dekhabo?"
+    ]
+   }
+  },
+  {
+   "id": 38,
+   "category": "4",
+   "category_en": "Segment 4: Heads of Income (Q035–Q047)",
+   "category_bn": "বিভাগ ৪: আয়ের খাত ও বিভিন্ন উৎস থেকে আয় (Q035–Q047)",
+   "intent": "employment_income_items",
+   "question_en": "What is included in income from employment (salary)?",
+   "question_bn": "চাকরি হইতে আয়ের মধ্যে কী কী অন্তর্ভুক্ত?",
+   "answer_en": "**What is included in income from employment (salary)?**\n\nAny monetary receipt, salary and benefits received or receivable from employment; income from an employee share scheme; untaxed arrear salary; and any amount or benefit received from a past or future employer. Salary includes wages, allowances, leave encashment, bonus, fees, commission, overtime, advance salary, gratuity, annuity, pension and perquisites.",
+   "answer_bn": "**চাকরি হইতে আয়ের মধ্যে কী কী অন্তর্ভুক্ত?**\n\nচাকরি থেকে প্রাপ্ত বা প্রাপ্য যেকোনো আর্থিক প্রাপ্তি, বেতন ও সুযোগ-সুবিধা; কর্মচারী শেয়ার স্কিম থেকে অর্জিত আয়; কর অনারোপিত বকেয়া বেতন; এবং অতীত বা ভবিষ্যতের কোনো নিয়োগকর্তা থেকে প্রাপ্ত যেকোনো অঙ্ক বা সুবিধা। বেতনের মধ্যে আছে মজুরি, ভাতা, ছুটি নগদায়ন, বোনাস, ফি, কমিশন, ওভারটাইম, অগ্রিম বেতন, আনুতোষিক, অ্যানুইটি, পেনশন ও পারকুইজিট।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "SALARY"
+     ],
+     [
+      "INCLUDE",
+      "DEFINITION",
+      "WHICH"
+     ]
+    ],
+    "optional": [
+     "ALLOWANCE",
+     "BONUS",
+     "EMPLOYER",
+     "INCOME"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What counts as salary income?"
+    ],
+    "bn": [
+     "বেতনের আয়ের মধ্যে কী কী পড়ে?"
+    ],
+    "banglish": [
+     "salary income e ki ki pore?"
+    ]
+   }
+  },
+  {
+   "id": 39,
+   "category": "4",
+   "category_en": "Segment 4: Heads of Income (Q035–Q047)",
+   "category_bn": "বিভাগ ৪: আয়ের খাত ও বিভিন্ন উৎস থেকে আয় (Q035–Q047)",
+   "intent": "salary_tax_free_part",
+   "question_en": "How much of salary income is tax-free?",
+   "question_bn": "চাকরির আয়ের কতটুকু করমুক্ত?",
+   "answer_en": "**How much of salary income is tax-free?**\n\nOne-third of income from employment or 5 lakh Taka, whichever is lower, is excluded from total income.",
+   "answer_bn": "**চাকরির আয়ের কতটুকু করমুক্ত?**\n\nচাকরি হইতে আয়ের এক-তৃতীয়াংশ অথবা ৫ লক্ষ টাকা, যেটি কম, তা মোট আয় থেকে বাদ যাবে।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "SALARY"
+     ],
+     [
+      "TAXABILITY",
+      "EXEMPT"
+     ]
+    ],
+    "optional": [
+     "AMOUNT",
+     "HOW_MUCH",
+     "INCLUDE",
+     "INCOME",
+     "LIMIT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is any part of my salary tax-free?"
+    ],
+    "bn": [
+     "বেতনের কত অংশ করমুক্ত?"
+    ],
+    "banglish": [
+     "salary er koto tuku kormukto?"
+    ]
+   }
+  },
+  {
+   "id": 40,
+   "category": "4",
+   "category_en": "Segment 4: Heads of Income (Q035–Q047)",
+   "category_bn": "বিভাগ ৪: আয়ের খাত ও বিভিন্ন উৎস থেকে আয় (Q035–Q047)",
+   "intent": "not_salary_payments",
+   "question_en": "Which employer payments are not counted as salary income?",
+   "question_bn": "নিয়োগকর্তার কোন পরিশোধ চাকরির আয় হিসেবে গণ্য হয় না?",
+   "answer_en": "**Which employer payments are not counted as salary income?**\n\nThese are not salary income: medical expenses an employer pays for an employee (not a shareholder director) for heart, kidney, eye, liver or brain operations, artificial organ transplants or cancer treatment; conveyance, travel and daily allowances received and spent wholly for official duties; and group insurance premiums the company pays on the employee's behalf. Any unspent part of the duty allowances is taxed as salary.",
+   "answer_bn": "**নিয়োগকর্তার কোন পরিশোধ চাকরির আয় হিসেবে গণ্য হয় না?**\n\nযা চাকরির আয় নয়: শেয়ারহোল্ডার পরিচালক নন এমন কর্মচারীর হৃদযন্ত্র, বৃক্ক, চক্ষু, যকৃত ও মস্তিষ্ক সংক্রান্ত অপারেশন, কৃত্রিম অঙ্গ প্রতিস্থাপন ও ক্যান্সার চিকিৎসার জন্য নিয়োগকর্তার দেওয়া অর্থ; শুধুমাত্র চাকরির দায়িত্ব পালনে প্রাপ্ত ও ব্যয়িত যাতায়াত, ভ্রমণ ও দৈনিক ভাতা; এবং কোম্পানি কর্তৃক কর্মচারীর পক্ষে পরিশোধিত গোষ্ঠী বীমার প্রিমিয়াম। দায়িত্ব পালনের ভাতার অব্যয়িত অংশ চাকরির আয় হিসেবে গণ্য হবে।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "EXCLUDED",
+      "MEDICAL",
+      "ALLOWANCE"
+     ]
+    ],
+    "optional": [
+     "EMPLOYER",
+     "INCLUDE",
+     "INCOME",
+     "PAY",
+     "SALARY",
+     "TAXABILITY",
+     "WHICH"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is medical treatment paid by my employer taxable?"
+    ],
+    "bn": [
+     "অফিস চিকিৎসার খরচ দিলে কি তা বেতন আয়?"
+    ],
+    "banglish": [
+     "office er deya chikitsa khoroch ki salary hisebe dhora hoy?"
+    ]
+   }
+  },
+  {
+   "id": 41,
+   "category": "4",
+   "category_en": "Segment 4: Heads of Income (Q035–Q047)",
+   "category_bn": "বিভাগ ৪: আয়ের খাত ও বিভিন্ন উৎস থেকে আয় (Q035–Q047)",
+   "intent": "company_car_value",
+   "question_en": "How is a company car provided by the employer valued for tax?",
+   "question_bn": "নিয়োগকর্তার দেওয়া গাড়ির সুবিধা করের জন্য কীভাবে মূল্যায়ন হয়?",
+   "answer_en": "**How is a company car provided by the employer valued for tax?**\n\nThe monthly taxable value is: up to 1500 cc: 15,000 Taka; above 1500 cc up to 2000 cc: 20,000 Taka; above 2000 cc up to 2500 cc: 30,000 Taka; above 2500 cc: 50,000 Taka.",
+   "answer_bn": "**নিয়োগকর্তার দেওয়া গাড়ির সুবিধা করের জন্য কীভাবে মূল্যায়ন হয়?**\n\nমাসিক করযোগ্য মূল্য: ১৫০০ সিসি পর্যন্ত: ১৫,০০০ টাকা; ১৫০০ সিসির বেশি কিন্তু ২০০০ সিসি পর্যন্ত: ২০,০০০ টাকা; ২০০০ সিসির বেশি কিন্তু ২৫০০ সিসি পর্যন্ত: ৩০,০০০ টাকা; ২৫০০ সিসির বেশি: ৫০,০০০ টাকা।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "COMPANY_CAR"
+     ]
+    ],
+    "optional": [
+     "BENEFIT",
+     "CAR",
+     "CC",
+     "EMPLOYER",
+     "HOW_MUCH",
+     "SALARY",
+     "TAX",
+     "TAXABILITY",
+     "VALUE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Tax on a car given by my office"
+    ],
+    "bn": [
+     "অফিসের গাড়ির সুবিধা কীভাবে করযোগ্য হয়?"
+    ],
+    "banglish": [
+     "office er gari r jonno tax koto?"
+    ]
+   }
+  },
+  {
+   "id": 42,
+   "category": "4",
+   "category_en": "Segment 4: Heads of Income (Q035–Q047)",
+   "category_bn": "বিভাগ ৪: আয়ের খাত ও বিভিন্ন উৎস থেকে আয় (Q035–Q047)",
+   "intent": "govt_employee_taxable_salary",
+   "question_en": "What part of a government employee's salary is taxable?",
+   "question_bn": "সরকারি বেতন আদেশভুক্ত কর্মচারীর বেতনের কোন অংশ করযোগ্য?",
+   "answer_en": "**What part of a government employee's salary is taxable?**\n\nUnder SRO No. 225-Law/Income Tax-07/2023 (13 July 2023), for employees under the government pay scale, the basic salary, festival allowance and bonus (by whatever name) paid by the government are treated as taxable income.",
+   "answer_bn": "**সরকারি বেতন আদেশভুক্ত কর্মচারীর বেতনের কোন অংশ করযোগ্য?**\n\nএস.আর.ও. নং ২২৫-আইন/আয়কর-০৭/২০২৩ (১৩ জুলাই ২০২৩) অনুযায়ী সরকারি বেতন আদেশভুক্ত কর্মচারীর সরকার প্রদত্ত মূল বেতন, উৎসব ভাতা ও বোনাস (যে নামেই অভিহিত হোক) করযোগ্য আয় হিসেবে বিবেচিত হবে।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "GOVT_EMPLOYEE"
+     ]
+    ],
+    "optional": [
+     "ALLOWANCE",
+     "BONUS",
+     "GOVT",
+     "INCLUDE",
+     "INCOME",
+     "SALARY",
+     "TAXABILITY",
+     "WHICH"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is a government employee's salary taxable?"
+    ],
+    "bn": [
+     "সরকারি কর্মচারীর বেতনের কোন অংশে কর হয়?"
+    ],
+    "banglish": [
+     "sorkari chakrir beton e ki tax ache?"
+    ]
+   }
+  },
+  {
+   "id": 43,
+   "category": "4",
+   "category_en": "Segment 4: Heads of Income (Q035–Q047)",
+   "category_bn": "বিভাগ ৪: আয়ের খাত ও বিভিন্ন উৎস থেকে আয় (Q035–Q047)",
+   "intent": "rent_income_calculation",
+   "question_en": "How is income from house rent calculated?",
+   "question_bn": "বাড়িভাড়া থেকে আয় কীভাবে পরিগণনা করা হয়?",
+   "answer_en": "**How is income from house rent calculated?**\n\nRental income = total rental value − allowable deductions. For a house, total rental value = annual value + any salami, premium or non-refundable amount received + any service, repair or maintenance charges paid by the tenant − vacancy allowance (allowed only if proven with electricity bills).",
+   "answer_bn": "**বাড়িভাড়া থেকে আয় কীভাবে পরিগণনা করা হয়?**\n\nভাড়া হইতে আয় = মোট ভাড়ামূল্য − অনুমোদনযোগ্য খরচ। গৃহসম্পত্তির ক্ষেত্রে মোট ভাড়ামূল্য = বার্ষিক মূল্য + প্রাপ্ত সেলামি, প্রিমিয়াম বা অফেরতযোগ্য অঙ্ক + ভাড়াটিয়া কর্তৃক পরিশোধিত সার্ভিস চার্জ, মেরামত ও রক্ষণাবেক্ষণ চার্জ − শূন্যতা ভাতা (কেবল বিদ্যুৎ বিল দিয়ে প্রমাণিত হলে অনুমোদনযোগ্য)।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "RENT"
+     ],
+     [
+      "CALC"
+     ]
+    ],
+    "optional": [
+     "HOW",
+     "INCOME",
+     "PROPERTY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I calculate rental income?"
+    ],
+    "bn": [
+     "ভাড়ার আয় কীভাবে হিসাব করব?"
+    ],
+    "banglish": [
+     "bari vara income kivabe hisab korbo?"
+    ]
+   }
+  },
+  {
+   "id": 44,
+   "category": "4",
+   "category_en": "Segment 4: Heads of Income (Q035–Q047)",
+   "category_bn": "বিভাগ ৪: আয়ের খাত ও বিভিন্ন উৎস থেকে আয় (Q035–Q047)",
+   "intent": "rent_deductions",
+   "question_en": "What expenses can be deducted from house rent income?",
+   "question_bn": "বাড়িভাড়ার আয় থেকে কোন কোন খরচ বাদ দেওয়া যায়?",
+   "answer_en": "**What expenses can be deducted from house rent income?**\n\nAllowable deductions include: insurance premium against damage to the house; interest on a loan from a bank or finance company to buy, build, renovate or rebuild the house; non-capital taxes, fees or annual charges on the house; pre-letting interest spread equally over three years; and a fixed allowance for rent collection, utilities, repair and maintenance of 30% of rental value for commercial property and 25% for non-commercial property.",
+   "answer_bn": "**বাড়িভাড়ার আয় থেকে কোন কোন খরচ বাদ দেওয়া যায়?**\n\nঅনুমোদনযোগ্য খরচ: গৃহসম্পত্তির ক্ষতির বিপরীতে বীমার প্রিমিয়াম; গৃহ অর্জন, নির্মাণ, সংস্কার বা পুনর্নির্মাণে ব্যাংক বা ফাইন্যান্স কোম্পানির ঋণের সুদ; গৃহসম্পত্তির উপর মূলধনি প্রকৃতির নয় এমন কর, ফি বা বার্ষিক চার্জ; ভাড়াপূর্ব সময়ের সুদ তিন বছরে সমকিস্তিতে; এবং ভাড়া সংগ্রহ, ইউটিলিটি, মেরামত ও রক্ষণাবেক্ষণের জন্য নির্দিষ্ট হারে খরচ — বাণিজ্যিক সম্পত্তিতে ভাড়ামূল্যের ৩০% এবং অবাণিজ্যিক সম্পত্তিতে ২৫%।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "RENT"
+     ],
+     [
+      "DEDUCT"
+     ]
+    ],
+    "optional": [
+     "ALLOWANCE",
+     "INCOME",
+     "LOAN",
+     "PROPERTY",
+     "WHICH"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Which costs can I deduct from rent income?"
+    ],
+    "bn": [
+     "ভাড়ার আয় থেকে কী কী খরচ বাদ দেওয়া যায়?"
+    ],
+    "banglish": [
+     "vara income theke ki ki khoroch bad dewa jay?"
+    ]
+   }
+  },
+  {
+   "id": 45,
+   "category": "4",
+   "category_en": "Segment 4: Heads of Income (Q035–Q047)",
+   "category_bn": "বিভাগ ৪: আয়ের খাত ও বিভিন্ন উৎস থেকে আয় (Q035–Q047)",
+   "intent": "rent_bank_deposit",
+   "question_en": "Do I need to deposit house rent in a bank account?",
+   "question_bn": "বাড়িভাড়ার টাকা কি ব্যাংক হিসাবে জমা দিতে হয়?",
+   "answer_en": "**Do I need to deposit house rent in a bank account?**\n\nYes. If total monthly rent from one or more tenants exceeds 25,000 Taka, the owner must deposit the rent in a bank account. Otherwise, a penalty of 50% of the tax payable on the house property income or 5,000 Taka, whichever is higher, may be imposed.",
+   "answer_bn": "**বাড়িভাড়ার টাকা কি ব্যাংক হিসাবে জমা দিতে হয়?**\n\nহ্যাঁ। এক বা একাধিক ভাড়াটিয়ার কাছ থেকে মাসিক মোট ভাড়া ২৫,০০০ টাকার বেশি হলে বাড়ির মালিককে ভাড়া ব্যাংক হিসাবে জমা করতে হবে। অন্যথায় গৃহসম্পত্তি থেকে আয়ের উপর প্রদেয় করের ৫০% অথবা ৫,০০০ টাকা, যেটি বেশি, জরিমানা আরোপ হতে পারে।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "RENT"
+     ],
+     [
+      "BANK"
+     ]
+    ],
+    "optional": [
+     "AMOUNT",
+     "INCOME",
+     "NEED",
+     "PENALTY",
+     "PROPERTY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Must rent be received through a bank?"
+    ],
+    "bn": [
+     "বাড়িভাড়া কি ব্যাংকে জমা করতে হবে?"
+    ],
+    "banglish": [
+     "bari vara ki bank e joma dite hobe?"
+    ]
+   }
+  },
+  {
+   "id": 46,
+   "category": "4",
+   "category_en": "Segment 4: Heads of Income (Q035–Q047)",
+   "category_bn": "বিভাগ ৪: আয়ের খাত ও বিভিন্ন উৎস থেকে আয় (Q035–Q047)",
+   "intent": "agricultural_income_meaning",
+   "question_en": "What counts as agricultural income for tax purposes?",
+   "question_bn": "করের ক্ষেত্রে কৃষি আয় কী?",
+   "answer_en": "**What counts as agricultural income for tax purposes?**\n\nIncome from agricultural activities, including horticulture, livestock and bird rearing, natural use of land, poultry and fish farming, reptile farming, nurseries, cultivation on land or in water, egg and milk production, timber, grass and shrub production, fruit, flower and honey production, and seed production.",
+   "answer_bn": "**করের ক্ষেত্রে কৃষি আয় কী?**\n\nকৃষি সম্পর্কিত কার্যাবলি থেকে অর্জিত আয়, যার মধ্যে আছে উদ্যান পালন, পশু-পাখি পালন, ভূমির প্রাকৃতিক ব্যবহার, হাঁস-মুরগি ও মাছের খামার, সরীসৃপ জাতীয় প্রাণীর খামার, নার্সারি, ভূমিতে বা জলে চাষাবাদ, ডিম-দুধ উৎপাদন, কাঠ, তৃণ ও গুল্ম উৎপাদন, ফল, ফুল ও মধু উৎপাদন এবং বীজ উৎপাদন।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "AGRI"
+     ]
+    ],
+    "optional": [
+     "DEFINITION",
+     "INCLUDE",
+     "INCOME",
+     "TAX",
+     "WHICH"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What is agricultural income?"
+    ],
+    "bn": [
+     "কৃষি আয় বলতে কী বোঝায়?"
+    ],
+    "banglish": [
+     "krishi ay ki?"
+    ]
+   }
+  },
+  {
+   "id": 47,
+   "category": "4",
+   "category_en": "Segment 4: Heads of Income (Q035–Q047)",
+   "category_bn": "বিভাগ ৪: আয়ের খাত ও বিভিন্ন উৎস থেকে আয় (Q035–Q047)",
+   "intent": "agricultural_income_tax_free",
+   "question_en": "Is agricultural income tax-free in Bangladesh?",
+   "question_bn": "বাংলাদেশে কৃষি আয় কি করমুক্ত?",
+   "answer_en": "**Is agricultural income tax-free in Bangladesh?**\n\nAn individual's agricultural income up to 5 lakh Taka is tax-free, provided the person has no income other than agricultural income and income from financial assets.",
+   "answer_bn": "**বাংলাদেশে কৃষি আয় কি করমুক্ত?**\n\nকোনো ব্যক্তির কৃষি হইতে আয় ৫ লক্ষ টাকা পর্যন্ত করমুক্ত, যদি তার কৃষি আয় ও আর্থিক পরিসম্পদ থেকে আয় ছাড়া অন্য কোনো আয় না থাকে।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "AGRI"
+     ],
+     [
+      "TAXABILITY",
+      "EXEMPT"
+     ]
+    ],
+    "optional": [
+     "AMOUNT",
+     "BANGLADESH",
+     "HOW_MUCH",
+     "INCOME",
+     "LIMIT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Do I pay tax on farming income?"
+    ],
+    "bn": [
+     "কৃষি আয়ে কি কর দিতে হয়?"
+    ],
+    "banglish": [
+     "krishi income e ki tax lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 48,
+   "category": "5",
+   "category_en": "Segment 5: Investment Tax Rebate (Q048–Q055)",
+   "category_bn": "বিভাগ ৫: বিনিয়োগজনিত কর রেয়াত (Q048–Q055)",
+   "intent": "what_is_rebate",
+   "question_en": "What is a tax rebate?",
+   "question_bn": "কর রেয়াত কী?",
+   "answer_en": "**What is a tax rebate?**\n\nA tax rebate is a kind of tax relief: a legal reduction against a taxpayer's gross tax. It is only available if the taxpayer has a tax liability; with no tax liability, no rebate is given. If the rebate claimed is more than the tax, the minimum tax must still be paid.",
+   "answer_bn": "**কর রেয়াত কী?**\n\nকর রেয়াত এক ধরনের কর অব্যাহতি — করদাতার মোট করদায়ের বিপরীতে আইনানুযায়ী ছাড়। করদায় থাকলেই কেবল রেয়াত পাওয়া যায়; কোনো করদায় না থাকলে রেয়াত পাওয়া যাবে না। দাবিকৃত রেয়াত করদায়ের চেয়ে বেশি হলে ন্যূনতম কর পরিশোধ করতেই হবে।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "REBATE"
+     ],
+     [
+      "DEFINITION"
+     ]
+    ],
+    "optional": [
+     "INCOME_TAX",
+     "TAX"
+    ],
+    "forbid": [
+     "CALC"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Explain tax rebate"
+    ],
+    "bn": [
+     "রেয়াত মানে কী?"
+    ],
+    "banglish": [
+     "tax rebate ki?",
+     "kor reyat mane ki?"
+    ]
+   }
+  },
+  {
+   "id": 49,
+   "category": "5",
+   "category_en": "Segment 5: Investment Tax Rebate (Q048–Q055)",
+   "category_bn": "বিভাগ ৫: বিনিয়োগজনিত কর রেয়াত (Q048–Q055)",
+   "intent": "rebate_calculation",
+   "question_en": "How is the investment tax rebate calculated?",
+   "question_bn": "বিনিয়োগজনিত কর রেয়াত কীভাবে পরিগণনা করা হয়?",
+   "answer_en": "**How is the investment tax rebate calculated?**\n\nUnder section 78, the rebate is the lowest of: (a) 3% of total income (excluding tax-exempt income, reduced-rate income, share income from a firm or AOP, and final-tax income); (b) 15% of total eligible investment; or (c) 10 lakh Taka.",
+   "answer_bn": "**বিনিয়োগজনিত কর রেয়াত কীভাবে পরিগণনা করা হয়?**\n\nধারা ৭৮ অনুযায়ী রেয়াত হবে নিচের তিনটির মধ্যে যেটি কম: (ক) মোট আয়ের ৩% (কর অব্যাহতিপ্রাপ্ত আয়, হ্রাসকৃত করহারের আয়, অংশীদারি ফার্ম বা ব্যক্তিসংঘ থেকে প্রাপ্ত শেয়ার আয় এবং চূড়ান্ত করদায়ের আয় বাদ দিয়ে); (খ) মোট অনুমোদনযোগ্য বিনিয়োগের ১৫%; অথবা (গ) ১০ লক্ষ টাকা।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "REBATE"
+     ],
+     [
+      "CALC",
+      "HOW_MUCH"
+     ]
+    ],
+    "optional": [
+     "AMOUNT",
+     "HOW",
+     "INCOME",
+     "INVESTMENT",
+     "TAX"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How much rebate can I get?",
+     "How is rebate computed?"
+    ],
+    "bn": [
+     "কর রেয়াত কীভাবে হিসাব হয়?"
+    ],
+    "banglish": [
+     "rebate kivabe hisab hoy?",
+     "reyat koto pabo?"
+    ]
+   }
+  },
+  {
+   "id": 50,
+   "category": "5",
+   "category_en": "Segment 5: Investment Tax Rebate (Q048–Q055)",
+   "category_bn": "বিভাগ ৫: বিনিয়োগজনিত কর রেয়াত (Q048–Q055)",
+   "intent": "rebate_eligible_investments",
+   "question_en": "Which investments qualify for tax rebate?",
+   "question_bn": "কোন কোন বিনিয়োগে কর রেয়াত পাওয়া যায়?",
+   "answer_en": "**Which investments qualify for tax rebate?**\n\nEligible investments include: life insurance premium or deferred annuity; contributions to provident funds (under the Provident Fund Act 1925 and recognised funds); approved superannuation fund contributions; up to 5 lakh Taka in government securities; up to 5 lakh Taka in unit certificates, mutual funds or ETFs; deposit pension or monthly savings schemes up to 1,20,000 Taka a year; any amount in the Universal Pension Scheme; new investment in listed securities; and contributions to welfare or group insurance funds.",
+   "answer_bn": "**কোন কোন বিনিয়োগে কর রেয়াত পাওয়া যায়?**\n\nরেয়াতযোগ্য বিনিয়োগ: জীবন বীমার প্রিমিয়াম বা ডেফার্ড অ্যানুইটি; ভবিষ্য তহবিলে চাঁদা (ভবিষ্য তহবিল আইন ১৯২৫ প্রযোজ্য ও স্বীকৃত তহবিল); অনুমোদিত বার্ধক্য তহবিলে চাঁদা; সরকারি সিকিউরিটিজে সর্বোচ্চ ৫ লক্ষ টাকা; ইউনিট সার্টিফিকেট, মিউচুয়াল ফান্ড বা ইটিএফ-এ সর্বোচ্চ ৫ লক্ষ টাকা; ডিপোজিট পেনশন বা মাসিক সঞ্চয় স্কিমে বছরে সর্বোচ্চ ১,২০,০০০ টাকা; সর্বজনীন পেনশন স্কিমে যেকোনো পরিমাণ চাঁদা; তালিকাভুক্ত সিকিউরিটিজে নতুন বিনিয়োগ; এবং কল্যাণ তহবিল বা গোষ্ঠী বীমা তহবিলে চাঁদা।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "INVESTMENT"
+     ]
+    ],
+    "optional": [
+     "ELIGIBLE",
+     "GET",
+     "REBATE",
+     "TAX",
+     "WHICH"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Where should I invest to get a tax rebate?"
+    ],
+    "bn": [
+     "কোথায় বিনিয়োগ করলে কর রেয়াত পাওয়া যায়?"
+    ],
+    "banglish": [
+     "kothay binyog korle rebate pabo?",
+     "kon kon binyog e reyat pawa jay?"
+    ]
+   }
+  },
+  {
+   "id": 51,
+   "category": "5",
+   "category_en": "Segment 5: Investment Tax Rebate (Q048–Q055)",
+   "category_bn": "বিভাগ ৫: বিনিয়োগজনিত কর রেয়াত (Q048–Q055)",
+   "intent": "dps_rebate_limit",
+   "question_en": "What is the maximum DPS investment allowed for tax rebate?",
+   "question_bn": "ডিপিএস-এ সর্বোচ্চ কত টাকা বিনিয়োগ কর রেয়াতের জন্য গ্রহণযোগ্য?",
+   "answer_en": "**What is the maximum DPS investment allowed for tax rebate?**\n\nContributions to a deposit pension or monthly savings scheme at a scheduled bank or financial institution qualify up to 1,20,000 Taka per year. Anything above that is not counted.",
+   "answer_bn": "**ডিপিএস-এ সর্বোচ্চ কত টাকা বিনিয়োগ কর রেয়াতের জন্য গ্রহণযোগ্য?**\n\nতফসিলি ব্যাংক বা আর্থিক প্রতিষ্ঠানের ডিপোজিট পেনশন বা মাসিক সঞ্চয় স্কিমে বছরে সর্বোচ্চ ১,২০,০০০ টাকা পর্যন্ত রেয়াতযোগ্য। এর বেশি অংশ বিবেচিত হবে না।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "DPS"
+     ]
+    ],
+    "optional": [
+     "AMOUNT",
+     "ELIGIBLE",
+     "HOW_MUCH",
+     "INVESTMENT",
+     "LIMIT",
+     "REBATE",
+     "TAX"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How much DPS is allowed for rebate?"
+    ],
+    "bn": [
+     "ডিপিএসে কত টাকা পর্যন্ত রেয়াত পাওয়া যায়?"
+    ],
+    "banglish": [
+     "dps e koto taka porjonto rebate pabo?"
+    ]
+   }
+  },
+  {
+   "id": 52,
+   "category": "5",
+   "category_en": "Segment 5: Investment Tax Rebate (Q048–Q055)",
+   "category_bn": "বিভাগ ৫: বিনিয়োগজনিত কর রেয়াত (Q048–Q055)",
+   "intent": "donation_rebate",
+   "question_en": "Do donations qualify for tax rebate?",
+   "question_bn": "দান কি কর রেয়াতের জন্য গ্রহণযোগ্য?",
+   "answer_en": "**Do donations qualify for tax rebate?**\n\nYes. Eligible donations include: to approved charitable hospitals outside City Corporation areas; to Zakat funds; to organisations for the welfare of persons with disabilities; to the Liberation War Museum, icddr,b and CRP Savar; to government-approved public welfare or educational institutions; to listed foundations such as Bangladesh Thalassemia Foundation, SOS Children's Villages, Ahsania Mission and Gonoshasthaya Kendra; and to national institutions preserving the memory of the Liberation War.",
+   "answer_bn": "**দান কি কর রেয়াতের জন্য গ্রহণযোগ্য?**\n\nহ্যাঁ। রেয়াতযোগ্য দানের মধ্যে আছে: সিটি কর্পোরেশনের বাইরে অনুমোদিত দাতব্য হাসপাতালে দান; যাকাত তহবিলে দান; প্রতিবন্ধীদের কল্যাণে প্রতিষ্ঠানে দান; মুক্তিযুদ্ধ জাদুঘর, আইসিডিডিআর,বি ও সিআরপি সাভারে দান; সরকার অনুমোদিত জনকল্যাণমূলক বা শিক্ষা প্রতিষ্ঠানে দান; বাংলাদেশ থ্যালাসেমিয়া ফাউন্ডেশন, এসওএস চিলড্রেনস ভিলেজ, আহ্ছানিয়া মিশন ও গণস্বাস্থ্য কেন্দ্রের মতো তালিকাভুক্ত প্রতিষ্ঠানে দান; এবং মুক্তিযুদ্ধের স্মৃতি রক্ষার্থে জাতীয় পর্যায়ের প্রতিষ্ঠানে অনুদান।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "DONATION"
+     ]
+    ],
+    "optional": [
+     "ELIGIBLE",
+     "REBATE",
+     "TAX",
+     "WHICH"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I get rebate for zakat?"
+    ],
+    "bn": [
+     "যাকাত দিলে কি রেয়াত পাওয়া যায়?"
+    ],
+    "banglish": [
+     "dan korle ki tax rebate pabo?"
+    ]
+   }
+  },
+  {
+   "id": 53,
+   "category": "5",
+   "category_en": "Segment 5: Investment Tax Rebate (Q048–Q055)",
+   "category_bn": "বিভাগ ৫: বিনিয়োগজনিত কর রেয়াত (Q048–Q055)",
+   "intent": "laptop_rebate",
+   "question_en": "Can I claim tax rebate for buying a laptop?",
+   "question_bn": "ল্যাপটপ কেনার জন্য কি কর রেয়াত পাওয়া যায়?",
+   "answer_en": "**Can I claim tax rebate for buying a laptop?**\n\nNo. Buying a laptop is not an eligible investment for tax rebate. The guide's example excludes a 1,00,000 Taka laptop purchase from the eligible investment amount.",
+   "answer_bn": "**ল্যাপটপ কেনার জন্য কি কর রেয়াত পাওয়া যায়?**\n\nনা। ল্যাপটপ ক্রয় কর রেয়াতের জন্য অনুমোদনযোগ্য বিনিয়োগ নয়। নির্দেশিকার উদাহরণে ১,০০,০০০ টাকার ল্যাপটপ ক্রয় অনুমোদনযোগ্য বিনিয়োগ থেকে বাদ দেওয়া হয়েছে।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "LAPTOP"
+     ]
+    ],
+    "optional": [
+     "BUY",
+     "ELIGIBLE",
+     "INVESTMENT",
+     "REBATE",
+     "TAX"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is a laptop purchase eligible for rebate?"
+    ],
+    "bn": [
+     "ল্যাপটপ কিনলে কি রেয়াত পাব?"
+    ],
+    "banglish": [
+     "laptop kinle rebate pabo?"
+    ]
+   }
+  },
+  {
+   "id": 54,
+   "category": "5",
+   "category_en": "Segment 5: Investment Tax Rebate (Q048–Q055)",
+   "category_bn": "বিভাগ ৫: বিনিয়োগজনিত কর রেয়াত (Q048–Q055)",
+   "intent": "rebate_example_17_lakh",
+   "question_en": "Example: income 17 lakh, eligible investment 4.3 lakh — how much is the rebate?",
+   "question_bn": "উদাহরণ: আয় ১৭ লক্ষ, অনুমোদনযোগ্য বিনিয়োগ ৪.৩ লক্ষ — রেয়াত কত হবে?",
+   "answer_en": "**Example: income 17 lakh, eligible investment 4.3 lakh — how much is the rebate?**\n\nThe rebate is the lowest of: 3% of 17,00,000 = 51,000; 15% of 4,30,000 = 64,500; or 10,00,000. So the rebate is 51,000 Taka. With gross tax of 1,90,000 Taka, the net tax payable is 1,39,000 Taka.",
+   "answer_bn": "**উদাহরণ: আয় ১৭ লক্ষ, অনুমোদনযোগ্য বিনিয়োগ ৪.৩ লক্ষ — রেয়াত কত হবে?**\n\nরেয়াত হবে এগুলোর মধ্যে সবচেয়ে কম: ১৭,০০,০০০ টাকার ৩% = ৫১,০০০; ৪,৩০,০০০ টাকার ১৫% = ৬৪,৫০০; অথবা ১০,০০,০০০। তাই রেয়াত ৫১,০০০ টাকা। মোট করদায় ১,৯০,০০০ টাকা হলে নিট প্রদেয় কর ১,৩৯,০০০ টাকা।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "AMT_17L"
+     ],
+     [
+      "AMT_4_3L"
+     ]
+    ],
+    "optional": [
+     "CALC",
+     "ELIGIBLE",
+     "HOW_MUCH",
+     "INCOME",
+     "INVESTMENT",
+     "REBATE",
+     "TAX_DUE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Income 17 lakh and investment 4.3 lakh, what is my rebate?"
+    ],
+    "bn": [
+     "১৭ লক্ষ আয় ও ৪.৩ লক্ষ বিনিয়োগে রেয়াত কত?"
+    ],
+    "banglish": [
+     "17 lakh income, 4.3 lakh binyog, rebate koto?"
+    ]
+   }
+  },
+  {
+   "id": 55,
+   "category": "5",
+   "category_en": "Segment 5: Investment Tax Rebate (Q048–Q055)",
+   "category_bn": "বিভাগ ৫: বিনিয়োগজনিত কর রেয়াত (Q048–Q055)",
+   "intent": "late_filing_rebate_loss",
+   "question_en": "Do I lose the tax rebate if I file my return late?",
+   "question_bn": "দেরিতে রিটার্ন দাখিল করলে কি কর রেয়াত হারাতে হয়?",
+   "answer_en": "**Do I lose the tax rebate if I file my return late?**\n\nYes. A taxpayer who has filed returns before but fails to file the 2025-2026 return by 30 November 2025 loses the investment tax rebate. Tax is then calculated on total income without deducting any rebate.",
+   "answer_bn": "**দেরিতে রিটার্ন দাখিল করলে কি কর রেয়াত হারাতে হয়?**\n\nহ্যাঁ। যে করদাতা আগে রিটার্ন দাখিল করেছেন, তিনি ৩০ নভেম্বর ২০২৫-এর মধ্যে ২০২৫-২০২৬ করবর্ষের রিটার্ন দাখিল করতে ব্যর্থ হলে বিনিয়োগজনিত কর রেয়াত পাবেন না। তখন কোনো রেয়াত বাদ না দিয়ে মোট আয়ের উপর কর পরিগণনা করতে হবে।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "REBATE"
+     ],
+     [
+      "LATE",
+      "NOT_FILE"
+     ]
+    ],
+    "optional": [
+     "CANNOT",
+     "FILE",
+     "GET",
+     "INVESTMENT",
+     "RETURN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I get rebate after the deadline?"
+    ],
+    "bn": [
+     "সময়ের পরে রিটার্ন দিলে কি রেয়াত পাব?"
+    ],
+    "banglish": [
+     "deri kore return dile rebate pabo?"
+    ]
+   }
+  },
+  {
+   "id": 56,
+   "category": "6",
+   "category_en": "Segment 6: Minimum & Final Tax (Q056–Q061)",
+   "category_bn": "বিভাগ ৬: ন্যূনতম ও চূড়ান্ত কর (Q056–Q061)",
+   "intent": "minimum_tax_by_location",
+   "question_en": "What is the minimum tax for individuals based on location?",
+   "question_bn": "এলাকাভেদে ব্যক্তি করদাতার ন্যূনতম কর কত?",
+   "answer_en": "**What is the minimum tax for individuals based on location?**\n\nFor taxpayers with income above the tax-free limit: 5,000 Taka in Dhaka North, Dhaka South and Chattogram City Corporation areas; 4,000 Taka in other City Corporation areas; and 3,000 Taka in areas outside City Corporations.",
+   "answer_bn": "**এলাকাভেদে ব্যক্তি করদাতার ন্যূনতম কর কত?**\n\nকরমুক্ত সীমার বেশি আয় থাকা করদাতাদের জন্য: ঢাকা উত্তর, ঢাকা দক্ষিণ ও চট্টগ্রাম সিটি কর্পোরেশন এলাকায় ৫,০০০ টাকা; অন্যান্য সিটি কর্পোরেশন এলাকায় ৪,০০০ টাকা; এবং সিটি কর্পোরেশনের বাইরের এলাকায় ৩,০০০ টাকা।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "MIN_TAX"
+     ]
+    ],
+    "optional": [
+     "CITY_CORP",
+     "DEFINITION",
+     "DNCC",
+     "HOW_MUCH",
+     "INDIVIDUAL",
+     "LOCATION",
+     "TAXPAYER"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How much is the minimum tax?"
+    ],
+    "bn": [
+     "ন্যূনতম কর কত টাকা?"
+    ],
+    "banglish": [
+     "minimum tax koto?",
+     "nunnotomo kor koto taka?"
+    ]
+   }
+  },
+  {
+   "id": 57,
+   "category": "6",
+   "category_en": "Segment 6: Minimum & Final Tax (Q056–Q061)",
+   "category_bn": "বিভাগ ৬: ন্যূনতম ও চূড়ান্ত কর (Q056–Q061)",
+   "intent": "minimum_tax_if_zero",
+   "question_en": "Do I have to pay minimum tax if my tax after rebate is zero?",
+   "question_bn": "রেয়াতের পর কর শূন্য হলে কি ন্যূনতম কর দিতে হবে?",
+   "answer_en": "**Do I have to pay minimum tax if my tax after rebate is zero?**\n\nYes. If your income is above the tax-free limit and your tax, before or after the investment rebate, is below the minimum tax, zero or negative, you must still pay the minimum tax for your area.",
+   "answer_bn": "**রেয়াতের পর কর শূন্য হলে কি ন্যূনতম কর দিতে হবে?**\n\nহ্যাঁ। আয় করমুক্ত সীমার বেশি হলে এবং রেয়াতের আগে বা পরে প্রদেয় কর ন্যূনতম করের চেয়ে কম, শূন্য বা ঋণাত্মক হলেও এলাকার জন্য প্রযোজ্য ন্যূনতম কর পরিশোধ করতে হবে।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "MIN_TAX"
+     ],
+     [
+      "ZERO",
+      "REBATE"
+     ]
+    ],
+    "optional": [
+     "NEED",
+     "PAY",
+     "TAX"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is minimum tax payable when tax is zero?"
+    ],
+    "bn": [
+     "কর শূন্য হলে কি ন্যূনতম কর দিতে হয়?"
+    ],
+    "banglish": [
+     "tax zero hole o ki minimum tax dite hobe?"
+    ]
+   }
+  },
+  {
+   "id": 58,
+   "category": "6",
+   "category_en": "Segment 6: Minimum & Final Tax (Q056–Q061)",
+   "category_bn": "বিভাগ ৬: ন্যূনতম ও চূড়ান্ত কর (Q056–Q061)",
+   "intent": "minimum_tax_location_rule",
+   "question_en": "How is my location decided for minimum tax?",
+   "question_bn": "ন্যূনতম করের জন্য আমার অবস্থান কীভাবে নির্ধারিত হয়?",
+   "answer_en": "**How is my location decided for minimum tax?**\n\nIt is based on where you live, not where you earn. If you lived in more than one place in the year, the place where you stayed longest applies. For business income, the main place of business applies. For a salaried person who worked in several places, the place where they worked longest applies. For a non-resident, the address used in Bangladesh applies.",
+   "answer_bn": "**ন্যূনতম করের জন্য আমার অবস্থান কীভাবে নির্ধারিত হয়?**\n\nআয় যেখানেই অর্জিত হোক, আপনি যেখানে অবস্থান করেন তার ভিত্তিতে নির্ধারিত হয়। একই বছরে একাধিক স্থানে থাকলে যেখানে সবচেয়ে বেশি সময় থেকেছেন সেটি প্রযোজ্য। ব্যবসা আয়ের ক্ষেত্রে ব্যবসার মুখ্য স্থান প্রযোজ্য। চাকরিজীবী একাধিক স্থানে কর্মরত থাকলে যেখানে বেশি সময় কর্মরত ছিলেন সেটি প্রযোজ্য। অনিবাসীর ক্ষেত্রে বাংলাদেশে ব্যবহৃত ঠিকানা প্রযোজ্য।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "LOCATION",
+      "MIN_TAX"
+     ],
+     [
+      "DECIDE"
+     ]
+    ],
+    "optional": [
+     "CITY_CORP",
+     "MONTHS",
+     "SALARY",
+     "WHERE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How is the area for minimum tax determined?"
+    ],
+    "bn": [
+     "ন্যূনতম করের এলাকা কীভাবে ঠিক হয়?"
+    ],
+    "banglish": [
+     "minimum tax er location kivabe nirdharon hoy?"
+    ]
+   }
+  },
+  {
+   "id": 59,
+   "category": "6",
+   "category_en": "Segment 6: Minimum & Final Tax (Q056–Q061)",
+   "category_bn": "বিভাগ ৬: ন্যূনতম ও চূড়ান্ত কর (Q056–Q061)",
+   "intent": "minimum_tax_location_example",
+   "question_en": "I worked 8 months in Dhaka North City Corporation and 4 months in Savar. Which location should I select?",
+   "question_bn": "আমি ৮ মাস ঢাকা উত্তর সিটি কর্পোরেশন ও ৪ মাস সাভারে চাকরি করেছি। কোন লোকেশন সিলেক্ট করব?",
+   "answer_en": "**I worked 8 months in Dhaka North City Corporation and 4 months in Savar. Which location should I select?**\n\nSelect Dhaka North City Corporation, because that is where you worked longer.",
+   "answer_bn": "**আমি ৮ মাস ঢাকা উত্তর সিটি কর্পোরেশন ও ৪ মাস সাভারে চাকরি করেছি। কোন লোকেশন সিলেক্ট করব?**\n\nঢাকা উত্তর সিটি কর্পোরেশন সিলেক্ট করবেন, কারণ সেখানে বেশি সময় কর্মরত ছিলেন।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "DNCC",
+      "SAVAR"
+     ]
+    ],
+    "optional": [
+     "CITY_CORP",
+     "DECIDE",
+     "LOCATION",
+     "MIN_TAX",
+     "MONTHS",
+     "SALARY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Dhaka North 8 months and Savar 4 months, which location?"
+    ],
+    "bn": [
+     "ঢাকা উত্তর ৮ মাস আর সাভার ৪ মাস, কোন লোকেশন দেব?"
+    ],
+    "banglish": [
+     "dhaka north e 8 mash ar savar e 4 mash, kon location dibo?"
+    ]
+   }
+  },
+  {
+   "id": 60,
+   "category": "6",
+   "category_en": "Segment 6: Minimum & Final Tax (Q056–Q061)",
+   "category_bn": "বিভাগ ৬: ন্যূনতম ও চূড়ান্ত কর (Q056–Q061)",
+   "intent": "final_tax_incomes",
+   "question_en": "Which incomes are subject to final tax?",
+   "question_bn": "কোন কোন আয়ের উপর চূড়ান্ত কর প্রযোজ্য?",
+   "answer_en": "**Which incomes are subject to final tax?**\n\nFinal tax applies to: tax deducted from savings certificate (Sanchayapatra) interest (section 105); compensation for property acquisition (section 111); cash export subsidy (section 112); and tax collected on property transfer (section 125).",
+   "answer_bn": "**কোন কোন আয়ের উপর চূড়ান্ত কর প্রযোজ্য?**\n\nচূড়ান্ত কর প্রযোজ্য: সঞ্চয়পত্রের মুনাফা থেকে কর্তিত কর (ধারা ১০৫); সম্পত্তি অধিগ্রহণের ক্ষতিপূরণ (ধারা ১১১); নগদ রপ্তানি ভর্তুকি (ধারা ১১২); এবং সম্পত্তি হস্তান্তর থেকে সংগৃহীত কর (ধারা ১২৫)।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "FINAL_TAX"
+     ]
+    ],
+    "optional": [
+     "DEFINITION",
+     "INCOME",
+     "SAVINGS_CERT",
+     "WHICH"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What is final tax?"
+    ],
+    "bn": [
+     "চূড়ান্ত কর কী?"
+    ],
+    "banglish": [
+     "final tax ki?"
+    ]
+   }
+  },
+  {
+   "id": 61,
+   "category": "6",
+   "category_en": "Segment 6: Minimum & Final Tax (Q056–Q061)",
+   "category_bn": "বিভাগ ৬: ন্যূনতম ও চূড়ান্ত কর (Q056–Q061)",
+   "intent": "excess_minimum_tax",
+   "question_en": "What happens if I paid more minimum tax than regular tax in a year?",
+   "question_bn": "কোনো বছরে নিয়মিত করের চেয়ে বেশি ন্যূনতম কর দিলে কী হয়?",
+   "answer_en": "**What happens if I paid more minimum tax than regular tax in a year?**\n\nThe extra amount paid because minimum tax was higher can be adjusted in a later year when regular tax is higher than minimum tax. Any part not fully adjusted can be carried forward to following years.",
+   "answer_bn": "**কোনো বছরে নিয়মিত করের চেয়ে বেশি ন্যূনতম কর দিলে কী হয়?**\n\nন্যূনতম কর বেশি হওয়ার কারণে যে অতিরিক্ত কর দেওয়া হয়েছে, তা পরবর্তী যে বছরে নিয়মিত কর ন্যূনতম করের চেয়ে বেশি হবে সে বছরে সমন্বয় করা যাবে। সম্পূর্ণ সমন্বয় না হলে অসমন্বিত অংশ পরবর্তী বছরগুলোতে জের টানা যাবে।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "MIN_TAX"
+     ],
+     [
+      "EXCESS",
+      "ADJUST",
+      "REFUND"
+     ]
+    ],
+    "optional": [
+     "PAY",
+     "TAX"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can extra minimum tax be adjusted later?"
+    ],
+    "bn": [
+     "বেশি ন্যূনতম কর দিলে কি পরে সমন্বয় হয়?"
+    ],
+    "banglish": [
+     "minimum tax beshi dile ki adjust hobe?"
+    ]
+   }
+  },
+  {
+   "id": 62,
+   "category": "7",
+   "category_en": "Segment 7: Surcharge & Vehicle Tax (Q062–Q068)",
+   "category_bn": "বিভাগ ৭: সারচার্জ ও গাড়িসংক্রান্ত কর (Q062–Q068)",
+   "intent": "wealth_surcharge_rates",
+   "question_en": "What are the wealth surcharge rates for individuals?",
+   "question_bn": "ব্যক্তি করদাতার সম্পদের উপর সারচার্জের হার কত?",
+   "answer_en": "**What are the wealth surcharge rates for individuals?**\n\nSurcharge is charged on tax payable (excluding environmental surcharge) based on net assets: up to 4 crore Taka: nil; above 4 crore up to 10 crore, or owning more than one car in own name, or house property totalling over 8,000 sq ft: 10%; above 10 crore up to 20 crore: 20%; above 20 crore up to 50 crore: 30%; above 50 crore: 35%.",
+   "answer_bn": "**ব্যক্তি করদাতার সম্পদের উপর সারচার্জের হার কত?**\n\nনিট পরিসম্পদের ভিত্তিতে প্রদেয় করের উপর (পরিবেশ সারচার্জ ছাড়া) সারচার্জ: ৪ কোটি টাকা পর্যন্ত: শূন্য; ৪ কোটির বেশি কিন্তু ১০ কোটি পর্যন্ত, অথবা নিজ নামে একাধিক মোটর গাড়ি, অথবা মোট ৮,০০০ বর্গফুটের বেশি গৃহ-সম্পত্তি: ১০%; ১০ কোটির বেশি কিন্তু ২০ কোটি পর্যন্ত: ২০%; ২০ কোটির বেশি কিন্তু ৫০ কোটি পর্যন্ত: ৩০%; ৫০ কোটির বেশি: ৩৫%।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "SURCHARGE"
+     ]
+    ],
+    "optional": [
+     "AMOUNT",
+     "ASSET",
+     "HOW_MUCH",
+     "INDIVIDUAL",
+     "RATE",
+     "TAX",
+     "TAXPAYER"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What is the surcharge on wealth?"
+    ],
+    "bn": [
+     "সম্পদের উপর সারচার্জ কত?"
+    ],
+    "banglish": [
+     "surcharge koto?",
+     "sompod er upor surcharge er har koto?"
+    ]
+   }
+  },
+  {
+   "id": 63,
+   "category": "7",
+   "category_en": "Segment 7: Surcharge & Vehicle Tax (Q062–Q068)",
+   "category_bn": "বিভাগ ৭: সারচার্জ ও গাড়িসংক্রান্ত কর (Q062–Q068)",
+   "intent": "surcharge_two_cars",
+   "question_en": "If my net assets are below 4 crore but I own two cars, do I pay surcharge?",
+   "question_bn": "নিট সম্পদ ৪ কোটির কম কিন্তু দুটি গাড়ি থাকলে কি সারচার্জ দিতে হবে?",
+   "answer_en": "**If my net assets are below 4 crore but I own two cars, do I pay surcharge?**\n\nYes. Owning more than one motor car in your own name triggers a 10% surcharge even if net assets are below 4 crore Taka. Example: net assets 1.3 crore, two cars, tax 30,000 Taka → surcharge 3,000 Taka.",
+   "answer_bn": "**নিট সম্পদ ৪ কোটির কম কিন্তু দুটি গাড়ি থাকলে কি সারচার্জ দিতে হবে?**\n\nহ্যাঁ। নিজ নামে একাধিক মোটর গাড়ি থাকলে নিট সম্পদ ৪ কোটি টাকার কম হলেও ১০% সারচার্জ প্রযোজ্য। উদাহরণ: নিট সম্পদ ১.৩ কোটি, দুটি গাড়ি, কর ৩০,০০০ টাকা → সারচার্জ ৩,০০০ টাকা।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "SURCHARGE"
+     ],
+     [
+      "TWO_CARS",
+      "CAR"
+     ]
+    ],
+    "optional": [
+     "AMOUNT",
+     "ASSET",
+     "NEED",
+     "PAY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Do I pay surcharge for owning two cars?"
+    ],
+    "bn": [
+     "দুটি গাড়ি থাকলে কি সারচার্জ দিতে হয়?"
+    ],
+    "banglish": [
+     "2 ta gari thakle surcharge dite hobe?"
+    ]
+   }
+  },
+  {
+   "id": 64,
+   "category": "7",
+   "category_en": "Segment 7: Surcharge & Vehicle Tax (Q062–Q068)",
+   "category_bn": "বিভাগ ৭: সারচার্জ ও গাড়িসংক্রান্ত কর (Q062–Q068)",
+   "intent": "surcharge_motorcycle_car",
+   "question_en": "I have assets under 4 crore, no house over 8,000 sq ft, one motorcycle and one car. Do I pay surcharge?",
+   "question_bn": "আমার সম্পদ ৪ কোটির কম, ৮,০০০ বর্গফুটের বাড়ি নেই, একটি মোটরসাইকেল ও একটি গাড়ি আছে। সারচার্জ কি দিতে হবে?",
+   "answer_en": "**I have assets under 4 crore, no house over 8,000 sq ft, one motorcycle and one car. Do I pay surcharge?**\n\nNo. Surcharge does not apply in this case. Motorcycles are not counted as 'motor cars' for surcharge, so you own only one car.",
+   "answer_bn": "**আমার সম্পদ ৪ কোটির কম, ৮,০০০ বর্গফুটের বাড়ি নেই, একটি মোটরসাইকেল ও একটি গাড়ি আছে। সারচার্জ কি দিতে হবে?**\n\nনা, এক্ষেত্রে সারচার্জ প্রযোজ্য নয়। সারচার্জের ক্ষেত্রে মোটরসাইকেল ‘মোটর গাড়ি’ হিসেবে গণ্য হয় না, তাই আপনার গাড়ি একটিই।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "SURCHARGE"
+     ],
+     [
+      "MOTORCYCLE"
+     ]
+    ],
+    "optional": [
+     "AMOUNT",
+     "ASSET",
+     "CAR",
+     "NEED",
+     "PAY",
+     "SQFT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is a motorcycle counted for surcharge?"
+    ],
+    "bn": [
+     "মোটরসাইকেল আর একটি গাড়ি থাকলে কি সারচার্জ লাগবে?"
+    ],
+    "banglish": [
+     "bike ar ekta gari thakle surcharge lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 65,
+   "category": "7",
+   "category_en": "Segment 7: Surcharge & Vehicle Tax (Q062–Q068)",
+   "category_bn": "বিভাগ ৭: সারচার্জ ও গাড়িসংক্রান্ত কর (Q062–Q068)",
+   "intent": "car_advance_tax",
+   "question_en": "How much advance income tax do car owners pay at registration or fitness renewal?",
+   "question_bn": "গাড়ির নিবন্ধন বা ফিটনেস নবায়নের সময় মালিককে কত অগ্রিম আয়কর দিতে হয়?",
+   "answer_en": "**How much advance income tax do car owners pay at registration or fitness renewal?**\n\nPer vehicle: up to 1500 cc (75 kW): 25,000 Taka; above 1500 up to 2000 cc: 50,000; above 2000 up to 2500 cc: 75,000; above 2500 up to 3000 cc: 1,25,000; above 3000 up to 3500 cc: 1,50,000; above 3500 cc: 2,00,000; microbus: 30,000. For every vehicle beyond the first, the rate is 50% higher.",
+   "answer_bn": "**গাড়ির নিবন্ধন বা ফিটনেস নবায়নের সময় মালিককে কত অগ্রিম আয়কর দিতে হয়?**\n\nপ্রতিটি গাড়ির জন্য: ১৫০০ সিসি (৭৫ কিলোওয়াট) পর্যন্ত: ২৫,০০০ টাকা; ১৫০০-এর বেশি ২০০০ সিসি পর্যন্ত: ৫০,০০০; ২০০০-এর বেশি ২৫০০ সিসি পর্যন্ত: ৭৫,০০০; ২৫০০-এর বেশি ৩০০০ সিসি পর্যন্ত: ১,২৫,০০০; ৩০০০-এর বেশি ৩৫০০ সিসি পর্যন্ত: ১,৫০,০০০; ৩৫০০ সিসির বেশি: ২,০০,০০০; মাইক্রোবাস: ৩০,০০০। প্রথমটির পর প্রতিটি অতিরিক্ত গাড়ির জন্য ৫০% বেশি হারে কর দিতে হবে।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ADVANCE_TAX",
+      "CAR_REG"
+     ],
+     [
+      "CAR",
+      "CAR_REG"
+     ]
+    ],
+    "optional": [
+     "CC",
+     "DEFINITION",
+     "HOW_MUCH",
+     "PAY",
+     "REGISTER",
+     "TAX",
+     "TAX_DUE",
+     "TWO_CARS"
+    ],
+    "forbid": [
+     "REFUND",
+     "ADJUST"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Advance tax on a car at fitness renewal"
+    ],
+    "bn": [
+     "গাড়ির অগ্রিম আয়কর কত?"
+    ],
+    "banglish": [
+     "gari r ogrim kor koto?",
+     "car registration e advance tax koto?"
+    ]
+   }
+  },
+  {
+   "id": 66,
+   "category": "7",
+   "category_en": "Segment 7: Surcharge & Vehicle Tax (Q062–Q068)",
+   "category_bn": "বিভাগ ৭: সারচার্জ ও গাড়িসংক্রান্ত কর (Q062–Q068)",
+   "intent": "environmental_surcharge",
+   "question_en": "What is the environmental surcharge on cars?",
+   "question_bn": "গাড়ির উপর পরিবেশ সারচার্জ কত?",
+   "answer_en": "**What is the environmental surcharge on cars?**\n\nAn individual with more than one car pays environmental surcharge for each car except the one with the lowest rate: up to 1500 cc: 25,000 Taka; above 1500 up to 2000 cc: 50,000; above 2000 up to 2500 cc: 75,000; above 2500 up to 3000 cc: 1,50,000; above 3000 up to 3500 cc: 2,00,000; above 3500 cc: 3,50,000.",
+   "answer_bn": "**গাড়ির উপর পরিবেশ সারচার্জ কত?**\n\nএকাধিক গাড়ির মালিক ব্যক্তিকে সর্বনিম্ন হারের গাড়িটি বাদে প্রতিটি গাড়ির জন্য পরিবেশ সারচার্জ দিতে হয়: ১৫০০ সিসি পর্যন্ত: ২৫,০০০ টাকা; ১৫০০-এর বেশি ২০০০ সিসি পর্যন্ত: ৫০,০০০; ২০০০-এর বেশি ২৫০০ সিসি পর্যন্ত: ৭৫,০০০; ২৫০০-এর বেশি ৩০০০ সিসি পর্যন্ত: ১,৫০,০০০; ৩০০০-এর বেশি ৩৫০০ সিসি পর্যন্ত: ২,০০,০০০; ৩৫০০ সিসির বেশি: ৩,৫০,০০০।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ENV_SURCHARGE"
+     ]
+    ],
+    "optional": [
+     "CAR",
+     "CC",
+     "HOW_MUCH",
+     "PAY",
+     "RATE",
+     "TWO_CARS"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How much is the environment surcharge?"
+    ],
+    "bn": [
+     "পরিবেশ সারচার্জ কত?"
+    ],
+    "banglish": [
+     "poribesh surcharge koto?"
+    ]
+   }
+  },
+  {
+   "id": 67,
+   "category": "7",
+   "category_en": "Segment 7: Surcharge & Vehicle Tax (Q062–Q068)",
+   "category_bn": "বিভাগ ৭: সারচার্জ ও গাড়িসংক্রান্ত কর (Q062–Q068)",
+   "intent": "electric_car_env_surcharge",
+   "question_en": "Is environmental surcharge payable on electric cars?",
+   "question_bn": "ইলেকট্রিক গাড়ির উপর কি পরিবেশ সারচার্জ দিতে হয়?",
+   "answer_en": "**Is environmental surcharge payable on electric cars?**\n\nNo. From 1 July 2025, environmental surcharge does not apply to electric cars for tax year 2026-2027.",
+   "answer_bn": "**ইলেকট্রিক গাড়ির উপর কি পরিবেশ সারচার্জ দিতে হয়?**\n\nনা। ১ জুলাই ২০২৫ থেকে ২০২৬-২০২৭ করবর্ষের জন্য ইলেকট্রিক গাড়ির উপর পরিবেশ সারচার্জ প্রযোজ্য হবে না।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ELECTRIC"
+     ]
+    ],
+    "optional": [
+     "CAR",
+     "ENV_SURCHARGE",
+     "NEED",
+     "PAY",
+     "SURCHARGE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Do electric vehicles pay environmental surcharge?"
+    ],
+    "bn": [
+     "ইলেকট্রিক গাড়িতে কি পরিবেশ সারচার্জ লাগে?"
+    ],
+    "banglish": [
+     "electric gari te poribesh surcharge lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 68,
+   "category": "7",
+   "category_en": "Segment 7: Surcharge & Vehicle Tax (Q062–Q068)",
+   "category_bn": "বিভাগ ৭: সারচার্জ ও গাড়িসংক্রান্ত কর (Q062–Q068)",
+   "intent": "car_advance_tax_refund",
+   "question_en": "Is advance tax paid on a car refundable if it is more than my regular tax?",
+   "question_bn": "গাড়ির অগ্রিম কর নিয়মিত করের চেয়ে বেশি হলে কি তা ফেরত পাওয়া যায়?",
+   "answer_en": "**Is advance tax paid on a car refundable if it is more than my regular tax?**\n\nNo. If the advance tax paid on a car is more than the tax payable at regular rates, no further tax is due, but the excess advance tax is not refundable.",
+   "answer_bn": "**গাড়ির অগ্রিম কর নিয়মিত করের চেয়ে বেশি হলে কি তা ফেরত পাওয়া যায়?**\n\nনা। গাড়ির জন্য পরিশোধিত অগ্রিম কর নিয়মিত হারে প্রদেয় করের চেয়ে বেশি হলে আর কোনো কর দিতে হয় না, তবে অতিরিক্ত অগ্রিম কর ফেরতযোগ্য নয়।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ADVANCE_TAX"
+     ],
+     [
+      "REFUND",
+      "EXCESS"
+     ]
+    ],
+    "optional": [
+     "CAR",
+     "PAY",
+     "TAX"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I get back extra advance tax paid on my car?"
+    ],
+    "bn": [
+     "গাড়ির অতিরিক্ত অগ্রিম কর কি ফেরত পাব?"
+    ],
+    "banglish": [
+     "gari r advance tax ferot pabo?"
+    ]
+   }
+  },
+  {
+   "id": 69,
+   "category": "8",
+   "category_en": "Segment 8: Late Filing, Revision & Refund (Q069–Q076)",
+   "category_bn": "বিভাগ ৮: বিলম্বিত রিটার্ন, সংশোধন ও কর প্রত্যর্পণ (Q069–Q076)",
+   "intent": "late_filing_tax_calculation",
+   "question_en": "How is tax calculated if I file my return after the deadline?",
+   "question_bn": "নির্দিষ্ট তারিখের পরে রিটার্ন দাখিল করলে কর কীভাবে হিসাব হয়?",
+   "answer_en": "**How is tax calculated if I file my return after the deadline?**\n\nUnder section 174: A = B + (B − C) × D × 0.02, where A is total tax payable; B is the tax that would have been payable without most exemptions and rebates; C is advance tax plus tax deducted at source; and D is the number of months after the deadline (maximum 24, with part of a month counted as a full month).",
+   "answer_bn": "**নির্দিষ্ট তারিখের পরে রিটার্ন দাখিল করলে কর কীভাবে হিসাব হয়?**\n\nধারা ১৭৪ অনুযায়ী: ক = খ + (খ − গ) × ঘ × ০.০২, যেখানে ক = মোট প্রদেয় কর; খ = অধিকাংশ কর অব্যাহতি ও রেয়াত ছাড়া যে কর হতো; গ = অগ্রিম কর ও উৎসে করের সমষ্টি; ঘ = নির্দিষ্ট তারিখ অতিক্রান্ত হওয়ার পর মাসের সংখ্যা (সর্বোচ্চ ২৪; মাসের ভগ্নাংশও পূর্ণ মাস হিসেবে গণ্য)।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "LATE"
+     ],
+     [
+      "CALC",
+      "TAX_DUE",
+      "DECIDE"
+     ]
+    ],
+    "optional": [
+     "FILE",
+     "HOW",
+     "RETURN",
+     "TAX"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How much tax if I file late?"
+    ],
+    "bn": [
+     "দেরিতে রিটার্ন দিলে কর কীভাবে হিসাব হয়?"
+    ],
+    "banglish": [
+     "deri kore return dile tax kivabe hisab hoy?"
+    ]
+   }
+  },
+  {
+   "id": 70,
+   "category": "8",
+   "category_en": "Segment 8: Late Filing, Revision & Refund (Q069–Q076)",
+   "category_bn": "বিভাগ ৮: বিলম্বিত রিটার্ন, সংশোধন ও কর প্রত্যর্পণ (Q069–Q076)",
+   "intent": "late_filing_exemptions",
+   "question_en": "Which exemptions remain available even if I file after the deadline?",
+   "question_bn": "নির্দিষ্ট তারিখের পরে রিটার্ন দিলেও কোন কোন কর অব্যাহতি পাওয়া যায়?",
+   "answer_en": "**Which exemptions remain available even if I file after the deadline?**\n\nThese remain tax-free: government pension; gratuity from a government gratuity fund up to 2.5 crore Taka; contributions to and income from recognised provident, superannuation, pension and approved gratuity funds; income from provident funds under the Provident Fund Act 1925; voluntary retirement money under government-approved schemes; foreign income brought in through legal remittance channels; gifts from a spouse, parent or child shown in both returns; and exemptions in calculating salary income.",
+   "answer_bn": "**নির্দিষ্ট তারিখের পরে রিটার্ন দিলেও কোন কোন কর অব্যাহতি পাওয়া যায়?**\n\nযা করমুক্ত থাকবে: সরকারি পেনশন; সরকারি আনুতোষিক তহবিল থেকে সর্বোচ্চ ২ কোটি ৫০ লক্ষ টাকা আনুতোষিক; স্বীকৃত ভবিষ্য তহবিল, বার্ধক্য তহবিল, পেনশন তহবিল ও অনুমোদিত আনুতোষিক তহবিলের চাঁদা ও আয়; ভবিষ্য তহবিল আইন ১৯২৫ প্রযোজ্য তহবিলের আয়; সরকার অনুমোদিত পরিকল্প অনুযায়ী স্বেচ্ছায় অবসরের অর্থ; বৈধ পথে আনা বিদেশে উপার্জিত আয়; উভয়ের রিটার্নে প্রদর্শিত স্বামী-স্ত্রী, মাতা-পিতা বা সন্তানের কাছ থেকে প্রাপ্ত দান; এবং চাকরির আয় পরিগণনায় কর অব্যাহতি।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "LATE"
+     ],
+     [
+      "TAXABILITY",
+      "EXEMPT"
+     ]
+    ],
+    "optional": [
+     "FILE",
+     "GET",
+     "GRATUITY",
+     "PENSION",
+     "REMITTANCE",
+     "RETURN",
+     "WHICH"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Which incomes stay tax-free if I file late?"
+    ],
+    "bn": [
+     "দেরিতে রিটার্ন দিলে কোন কোন আয় করমুক্ত থাকে?"
+    ],
+    "banglish": [
+     "deri kore return dile kon kon obbahoti pabo?"
+    ]
+   }
+  },
+  {
+   "id": 71,
+   "category": "8",
+   "category_en": "Segment 8: Late Filing, Revision & Refund (Q069–Q076)",
+   "category_bn": "বিভাগ ৮: বিলম্বিত রিটার্ন, সংশোধন ও কর প্রত্যর্পণ (Q069–Q076)",
+   "intent": "what_is_refund",
+   "question_en": "What is a tax refund?",
+   "question_bn": "কর প্রত্যর্পণ (রিফান্ড) কী?",
+   "answer_en": "**What is a tax refund?**\n\nIf the tax a taxpayer paid in a tax year is more than the tax payable, they can claim the excess back from the government. This is called a tax refund. The Deputy Commissioner of Taxes finalises it after processing the return, and it is either paid back or, at the taxpayer's request, adjusted against next year's tax.",
+   "answer_bn": "**কর প্রত্যর্পণ (রিফান্ড) কী?**\n\nকোনো করবর্ষে করদাতার পরিশোধিত কর প্রদেয় করের চেয়ে বেশি হলে তিনি অতিরিক্ত কর রাষ্ট্রের কাছ থেকে ফেরত দাবি করতে পারেন। একে কর প্রত্যর্পণ বলে। উপ কর কমিশনার রিটার্ন প্রসেস করে তা চূড়ান্ত করেন, এবং তা করদাতাকে ফেরত দেওয়া হয় অথবা করদাতার চাহিদা অনুযায়ী পরবর্তী করবর্ষের করের সাথে সমন্বয় করা হয়।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "REFUND"
+     ]
+    ],
+    "optional": [
+     "ADJUST",
+     "DEFINITION",
+     "EXCESS",
+     "GET",
+     "HOW",
+     "PAY",
+     "TAX"
+    ],
+    "forbid": [
+     "CAR",
+     "ADVANCE_TAX"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I get a tax refund?",
+     "Explain tax refund"
+    ],
+    "bn": [
+     "কর ফেরত কীভাবে পাব?",
+     "রিফান্ড কী?"
+    ],
+    "banglish": [
+     "tax refund ki?",
+     "kor ferot kivabe pabo?"
+    ]
+   }
+  },
+  {
+   "id": 72,
+   "category": "8",
+   "category_en": "Segment 8: Late Filing, Revision & Refund (Q069–Q076)",
+   "category_bn": "বিভাগ ৮: বিলম্বিত রিটার্ন, সংশোধন ও কর প্রত্যর্পণ (Q069–Q076)",
+   "intent": "how_to_pay_tax",
+   "question_en": "How do I pay income tax?",
+   "question_bn": "আয়কর কীভাবে পরিশোধ করতে হয়?",
+   "answer_en": "**How do I pay income tax?**\n\nPay through the automated challan (A-Challan) or e-payment, using the code set for the tax zone you belong to. Tax deducted at source also counts where applicable. The balance tax shown in the return (after deducting tax at source and advance tax) must be paid by A-Challan, and a copy attached to the return.",
+   "answer_bn": "**আয়কর কীভাবে পরিশোধ করতে হয়?**\n\nঅটোমেটেড চালান (এ-চালান) বা ই-পেমেন্টের মাধ্যমে কর পরিশোধ করতে হয়, আপনার কর অঞ্চলের জন্য নির্ধারিত কোড ব্যবহার করে। প্রযোজ্য ক্ষেত্রে উৎসে কর্তিত করও গণ্য হয়। রিটার্নে প্রদর্শিত অবশিষ্ট কর (উৎসে কর ও অগ্রিম কর বাদ দিয়ে) এ-চালানে পরিশোধ করে তার কপি রিটার্নের সাথে জমা দিতে হয়।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "PAY"
+     ]
+    ],
+    "optional": [
+     "CHALLAN",
+     "HOW",
+     "INCOME_TAX",
+     "TAX",
+     "WHERE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How can I pay my tax?",
+     "What is the way to pay income tax?"
+    ],
+    "bn": [
+     "কর কীভাবে পরিশোধ করব?"
+    ],
+    "banglish": [
+     "tax kivabe pay korbo?",
+     "aykor kivabe porishodh korbo?"
+    ]
+   }
+  },
+  {
+   "id": 73,
+   "category": "8",
+   "category_en": "Segment 8: Late Filing, Revision & Refund (Q069–Q076)",
+   "category_bn": "বিভাগ ৮: বিলম্বিত রিটার্ন, সংশোধন ও কর প্রত্যর্পণ (Q069–Q076)",
+   "intent": "tds_credit",
+   "question_en": "How do I get credit for tax deducted at source?",
+   "question_bn": "উৎসে কর্তিত করের ক্রেডিট কীভাবে পাব?",
+   "answer_en": "**How do I get credit for tax deducted at source?**\n\nShow the tax deducted at source in your return and submit the certificate from the deducting or collecting authority with it. The deducting authority must give each taxpayer an e-payment challan or A-Challan along with a certificate.",
+   "answer_bn": "**উৎসে কর্তিত করের ক্রেডিট কীভাবে পাব?**\n\nউৎসে কর্তিত কর রিটার্নে প্রদর্শন করুন এবং কর কর্তনকারী বা সংগ্রহকারী কর্তৃপক্ষের সার্টিফিকেট রিটার্নের সাথে দাখিল করুন। কর কর্তনকারী কর্তৃপক্ষ প্রত্যেক করদাতাকে ই-পেমেন্ট চালান বা এ-চালানসহ প্রত্যয়নপত্র দেবেন।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "TDS"
+     ]
+    ],
+    "optional": [
+     "CLAIM",
+     "GET",
+     "HOW",
+     "SALARY",
+     "TAX",
+     "TAX_CERT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I adjust tax already deducted from my salary?"
+    ],
+    "bn": [
+     "উৎসে কাটা করের ক্রেডিট কীভাবে নেব?"
+    ],
+    "banglish": [
+     "utse kor er credit kivabe pabo?"
+    ]
+   }
+  },
+  {
+   "id": 74,
+   "category": "8",
+   "category_en": "Segment 8: Late Filing, Revision & Refund (Q069–Q076)",
+   "category_bn": "বিভাগ ৮: বিলম্বিত রিটার্ন, সংশোধন ও কর প্রত্যর্পণ (Q069–Q076)",
+   "intent": "revised_return_if_mistake",
+   "question_en": "Can I file a revised return if I made a mistake?",
+   "question_bn": "ভুল হলে কি সংশোধিত রিটার্ন দাখিল করা যায়?",
+   "answer_en": "**Can I file a revised return if I made a mistake?**\n\nYes. After filing a self-assessed return, if you find that tax was not calculated or paid correctly, or some information was wrong (income shown, exemption or credit claimed, or any other reason), you can file a revised return with a written statement of the reasons.",
+   "answer_bn": "**ভুল হলে কি সংশোধিত রিটার্ন দাখিল করা যায়?**\n\nহ্যাঁ। স্বনির্ধারণী রিটার্ন দাখিলের পর যদি দেখেন প্রদেয় কর সঠিকভাবে পরিগণিত বা পরিশোধিত হয়নি, অথবা কোনো তথ্য সঠিক ছিল না (প্রদর্শিত আয়, দাবিকৃত কর অব্যাহতি বা ক্রেডিট, বা অন্য কোনো কারণে), তাহলে লিখিত বিবৃতিতে কারণ উল্লেখ করে সংশোধিত রিটার্ন দাখিল করতে পারবেন।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "REVISED",
+      "MISTAKE"
+     ],
+     [
+      "RETURN",
+      "REVISED",
+      "FILE"
+     ]
+    ],
+    "optional": [
+     "CAN",
+     "SELF_ASSESS",
+     "TAX"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I correct a mistake in my filed return?"
+    ],
+    "bn": [
+     "রিটার্নে ভুল হলে কী করব?"
+    ],
+    "banglish": [
+     "return e vul hole ki korbo?",
+     "revised return dewa jay?"
+    ]
+   }
+  },
+  {
+   "id": 75,
+   "category": "8",
+   "category_en": "Segment 8: Late Filing, Revision & Refund (Q069–Q076)",
+   "category_bn": "বিভাগ ৮: বিলম্বিত রিটার্ন, সংশোধন ও কর প্রত্যর্পণ (Q069–Q076)",
+   "intent": "revised_return_not_allowed",
+   "question_en": "When can a revised return not be filed?",
+   "question_bn": "কখন সংশোধিত রিটার্ন দাখিল করা যায় না?",
+   "answer_en": "**When can a revised return not be filed?**\n\nA revised return cannot be filed: (a) after 180 days from the date of filing the original return; (b) after a revised return has already been filed once; or (c) after the original return has been selected for audit under section 182.",
+   "answer_bn": "**কখন সংশোধিত রিটার্ন দাখিল করা যায় না?**\n\nসংশোধিত রিটার্ন দাখিল করা যাবে না: (ক) মূল রিটার্ন দাখিলের তারিখ থেকে ১৮০ দিন পার হওয়ার পর; (খ) একবার সংশোধিত রিটার্ন দাখিলের পর; অথবা (গ) মূল রিটার্ন ধারা ১৮২-এর অধীনে অডিটের জন্য নির্বাচিত হওয়ার পর।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "REVISED"
+     ],
+     [
+      "CANNOT",
+      "DEADLINE",
+      "TIMES"
+     ]
+    ],
+    "optional": [
+     "CAN",
+     "FILE",
+     "HOW_MUCH",
+     "WHEN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What is the time limit for a revised return?"
+    ],
+    "bn": [
+     "কোন অবস্থায় সংশোধিত রিটার্ন দেওয়া যায় না?"
+    ],
+    "banglish": [
+     "kokhon revised return dewa jabe na?"
+    ]
+   }
+  },
+  {
+   "id": 76,
+   "category": "8",
+   "category_en": "Segment 8: Late Filing, Revision & Refund (Q069–Q076)",
+   "category_bn": "বিভাগ ৮: বিলম্বিত রিটার্ন, সংশোধন ও কর প্রত্যর্পণ (Q069–Q076)",
+   "intent": "revised_return_exempt_income",
+   "question_en": "What happens to newly shown tax-exempt income in a revised return?",
+   "question_bn": "সংশোধিত রিটার্নে নতুন করে কর অব্যাহতিপ্রাপ্ত আয় দেখালে কী হয়?",
+   "answer_en": "**What happens to newly shown tax-exempt income in a revised return?**\n\nTax-exempt or reduced-rate income shown for the first time in a revised return is treated as 'income from other sources' and taxed. This does not apply to government pension, gratuity up to 2.5 crore Taka, provident fund income, voluntary retirement money, legal foreign remittance, gifts from close relatives shown in both returns, or salary exemptions.",
+   "answer_bn": "**সংশোধিত রিটার্নে নতুন করে কর অব্যাহতিপ্রাপ্ত আয় দেখালে কী হয়?**\n\nসংশোধিত রিটার্নে প্রথমবার প্রদর্শিত কর অব্যাহতিপ্রাপ্ত বা হ্রাসকৃত করহারের আয় ‘অন্যান্য উৎস হইতে আয়’ হিসেবে করযোগ্য হবে। তবে সরকারি পেনশন, সর্বোচ্চ ২ কোটি ৫০ লক্ষ টাকা আনুতোষিক, ভবিষ্য তহবিলের আয়, স্বেচ্ছায় অবসরের অর্থ, বৈধ ফরেন রেমিট্যান্স, উভয়ের রিটার্নে প্রদর্শিত নিকটাত্মীয়ের দান এবং চাকরির আয়ের অব্যাহতির ক্ষেত্রে এ বিধান প্রযোজ্য নয়।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "REVISED"
+     ],
+     [
+      "TAXABILITY",
+      "EXEMPT"
+     ]
+    ],
+    "optional": [
+     "CONSEQUENCE",
+     "FIRST_TIME",
+     "INCOME"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is tax-exempt income shown in a revised return taxed?"
+    ],
+    "bn": [
+     "সংশোধিত রিটার্নে করমুক্ত আয় দেখালে কী হয়?"
+    ],
+    "banglish": [
+     "revised return e kormukto ay dekhale ki hoy?"
+    ]
+   }
+  },
+  {
+   "id": 77,
+   "category": "9",
+   "category_en": "Segment 9: Tax-Exempt Income (Q077–Q083)",
+   "category_bn": "বিভাগ ৯: কর অব্যাহতিপ্রাপ্ত আয় (Q077–Q083)",
+   "intent": "govt_pension_taxable",
+   "question_en": "Is government pension taxable?",
+   "question_bn": "সরকারি পেনশন কি করযোগ্য?",
+   "answer_en": "**Is government pension taxable?**\n\nNo. Pension received from a government pension fund, including arrear pension, is tax-exempt.",
+   "answer_bn": "**সরকারি পেনশন কি করযোগ্য?**\n\nনা। সরকারি পেনশন তহবিল থেকে প্রাপ্ত পেনশন বা বকেয়া পেনশন করমুক্ত।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "PENSION"
+     ]
+    ],
+    "optional": [
+     "EXEMPT",
+     "GOVT",
+     "INCOME",
+     "INCOME_TAX",
+     "TAX",
+     "TAXABILITY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Do I pay tax on my pension?"
+    ],
+    "bn": [
+     "পেনশনে কি কর দিতে হয়?"
+    ],
+    "banglish": [
+     "pension e tax lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 78,
+   "category": "9",
+   "category_en": "Segment 9: Tax-Exempt Income (Q077–Q083)",
+   "category_bn": "বিভাগ ৯: কর অব্যাহতিপ্রাপ্ত আয় (Q077–Q083)",
+   "intent": "gratuity_tax_free",
+   "question_en": "How much gratuity is tax-free?",
+   "question_bn": "কত টাকা পর্যন্ত আনুতোষিক (গ্র্যাচুইটি) করমুক্ত?",
+   "answer_en": "**How much gratuity is tax-free?**\n\nGratuity received from a government gratuity fund, or from an approved gratuity fund, is tax-free up to 2 crore 50 lakh Taka.",
+   "answer_bn": "**কত টাকা পর্যন্ত আনুতোষিক (গ্র্যাচুইটি) করমুক্ত?**\n\nসরকারি আনুতোষিক তহবিল বা অনুমোদিত আনুতোষিক তহবিল থেকে প্রাপ্ত সর্বোচ্চ ২ কোটি ৫০ লক্ষ টাকা পর্যন্ত আনুতোষিক করমুক্ত।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "GRATUITY"
+     ]
+    ],
+    "optional": [
+     "AMOUNT",
+     "EXEMPT",
+     "HOW_MUCH",
+     "INCOME",
+     "INCOME_TAX",
+     "LIMIT",
+     "TAX",
+     "TAXABILITY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is gratuity taxable?"
+    ],
+    "bn": [
+     "আনুতোষিক কি করমুক্ত?"
+    ],
+    "banglish": [
+     "gratuity koto porjonto kormukto?"
+    ]
+   }
+  },
+  {
+   "id": 79,
+   "category": "9",
+   "category_en": "Segment 9: Tax-Exempt Income (Q077–Q083)",
+   "category_bn": "বিভাগ ৯: কর অব্যাহতিপ্রাপ্ত আয় (Q077–Q083)",
+   "intent": "remittance_tax_free",
+   "question_en": "Is foreign income sent home as remittance taxable?",
+   "question_bn": "বিদেশ থেকে পাঠানো রেমিট্যান্স আয় কি করযোগ্য?",
+   "answer_en": "**Is foreign income sent home as remittance taxable?**\n\nNo. Income earned abroad by a Bangladeshi individual and brought into Bangladesh under the foreign remittance laws is tax-exempt.",
+   "answer_bn": "**বিদেশ থেকে পাঠানো রেমিট্যান্স আয় কি করযোগ্য?**\n\nনা। বাংলাদেশি কোনো ব্যক্তি বিদেশে উপার্জিত আয় বৈদেশিক রেমিট্যান্স সম্পর্কিত বিদ্যমান আইন অনুসারে বাংলাদেশে আনলে তা করমুক্ত।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "REMITTANCE",
+      "ABROAD"
+     ],
+     [
+      "REMITTANCE",
+      "TAXABILITY",
+      "EXEMPT"
+     ]
+    ],
+    "optional": [
+     "INCOME",
+     "INCOME_TAX",
+     "TAX"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Do I pay tax on remittance?"
+    ],
+    "bn": [
+     "রেমিট্যান্সে কি কর লাগে?"
+    ],
+    "banglish": [
+     "remittance e tax lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 80,
+   "category": "9",
+   "category_en": "Segment 9: Tax-Exempt Income (Q077–Q083)",
+   "category_bn": "বিভাগ ৯: কর অব্যাহতিপ্রাপ্ত আয় (Q077–Q083)",
+   "intent": "pensioner_savings_tax_free",
+   "question_en": "Is interest from Pensioners' Savings Certificates tax-free?",
+   "question_bn": "পেনশনার সঞ্চয়পত্রের মুনাফা কি করমুক্ত?",
+   "answer_en": "**Is interest from Pensioners' Savings Certificates tax-free?**\n\nYes, if the total investment in Pensioners' Savings Certificates at the end of the income year is not more than 5 lakh Taka.",
+   "answer_bn": "**পেনশনার সঞ্চয়পত্রের মুনাফা কি করমুক্ত?**\n\nহ্যাঁ, যদি আয়বর্ষের শেষে পেনশনার সঞ্চয়পত্রে মোট বিনিয়োগ ৫ লক্ষ টাকার বেশি না হয়।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "PENSIONER_SAVINGS"
+     ]
+    ],
+    "optional": [
+     "AMOUNT",
+     "EXEMPT",
+     "FINANCIAL_ASSET",
+     "INCOME",
+     "INCOME_TAX",
+     "INTEREST",
+     "TAX",
+     "TAXABILITY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is pensioner sanchayapatra profit taxable?"
+    ],
+    "bn": [
+     "পেনশনার সঞ্চয়পত্রের মুনাফায় কি কর লাগে?"
+    ],
+    "banglish": [
+     "pensioner sanchayapatra r munafa kormukto?"
+    ]
+   }
+  },
+  {
+   "id": 81,
+   "category": "9",
+   "category_en": "Segment 9: Tax-Exempt Income (Q077–Q083)",
+   "category_bn": "বিভাগ ৯: কর অব্যাহতিপ্রাপ্ত আয় (Q077–Q083)",
+   "intent": "bonds_tax_free",
+   "question_en": "Is income from Wage Earners' Development Bonds and dollar bonds tax-free?",
+   "question_bn": "ওয়েজ আর্নার্স ডেভেলপমেন্ট বন্ড ও ডলার বন্ডের আয় কি করমুক্ত?",
+   "answer_en": "**Is income from Wage Earners' Development Bonds and dollar bonds tax-free?**\n\nYes. Income from Wage Earners' Development Bonds, US Dollar Premium Bonds, US Dollar Investment Bonds, Euro Premium and Investment Bonds, and Pound Sterling Premium and Investment Bonds is tax-free.",
+   "answer_bn": "**ওয়েজ আর্নার্স ডেভেলপমেন্ট বন্ড ও ডলার বন্ডের আয় কি করমুক্ত?**\n\nহ্যাঁ। ওয়েজ আর্নার্স ডেভেলপমেন্ট বন্ড, ইউএস ডলার প্রিমিয়াম বন্ড, ইউএস ডলার ইনভেস্টমেন্ট বন্ড, ইউরো প্রিমিয়াম ও ইনভেস্টমেন্ট বন্ড এবং পাউন্ড স্টার্লিং প্রিমিয়াম ও ইনভেস্টমেন্ট বন্ড থেকে আয় করমুক্ত।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "BONDS"
+     ]
+    ],
+    "optional": [
+     "EXEMPT",
+     "INCOME",
+     "INCOME_TAX",
+     "INTEREST",
+     "TAX",
+     "TAXABILITY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is income from dollar bonds taxable?"
+    ],
+    "bn": [
+     "ওয়েজ আর্নার্স বন্ডের মুনাফা কি করমুক্ত?"
+    ],
+    "banglish": [
+     "wage earners bond er income e tax lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 82,
+   "category": "9",
+   "category_en": "Segment 9: Tax-Exempt Income (Q077–Q083)",
+   "category_bn": "বিভাগ ৯: কর অব্যাহতিপ্রাপ্ত আয় (Q077–Q083)",
+   "intent": "it_freelancing_tax_free",
+   "question_en": "Is income from IT freelancing and software services tax-free?",
+   "question_bn": "আইটি ফ্রিল্যান্সিং ও সফটওয়্যার সেবার আয় কি করমুক্ত?",
+   "answer_en": "**Is income from IT freelancing and software services tax-free?**\n\nYes. From 1 July 2024 to 30 June 2027, income of resident individuals and non-resident Bangladeshis from listed IT businesses is tax-free, provided all income is received entirely through bank transfer. These include IT freelancing, software development and customisation, SaaS, mobile app development, AI and blockchain solutions, cyber security, data analytics, web development, digital graphics design, digital animation, data entry, e-learning and e-publication, call centres and digital archiving.",
+   "answer_bn": "**আইটি ফ্রিল্যান্সিং ও সফটওয়্যার সেবার আয় কি করমুক্ত?**\n\nহ্যাঁ। ১ জুলাই ২০২৪ থেকে ৩০ জুন ২০২৭ পর্যন্ত নিবাসী ব্যক্তি ও অনিবাসী বাংলাদেশির তালিকাভুক্ত আইটি ব্যবসার আয় করমুক্ত, যদি সকল আয় শতভাগ ব্যাংক ট্রান্সফারের মাধ্যমে আসে। এর মধ্যে আছে আইটি ফ্রিল্যান্সিং, সফটওয়্যার ডেভেলপমেন্ট ও কাস্টমাইজেশন, সফটওয়্যার অ্যাজ এ সার্ভিস, মোবাইল অ্যাপ ডেভেলপমেন্ট, এআই ও ব্লকচেইন সলিউশন, সাইবার সিকিউরিটি, ডেটা অ্যানালিটিক্স, ওয়েব ডেভেলপমেন্ট, ডিজিটাল গ্রাফিক্স ডিজাইন, ডিজিটাল অ্যানিমেশন, ডেটা এন্ট্রি, ই-লার্নিং ও ই-পাবলিকেশন, কল সেন্টার ও ডিজিটাল আর্কাইভিং।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "FREELANCE"
+     ]
+    ],
+    "optional": [
+     "EXEMPT",
+     "INCOME",
+     "INCOME_TAX",
+     "TAX",
+     "TAXABILITY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Do freelancers pay income tax?"
+    ],
+    "bn": [
+     "ফ্রিল্যান্সিং আয়ে কি কর দিতে হয়?"
+    ],
+    "banglish": [
+     "freelancing income e tax lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 83,
+   "category": "9",
+   "category_en": "Segment 9: Tax-Exempt Income (Q077–Q083)",
+   "category_bn": "বিভাগ ৯: কর অব্যাহতিপ্রাপ্ত আয় (Q077–Q083)",
+   "intent": "small_manufacturing_tax_free",
+   "question_en": "Is income from small manufacturing businesses tax-free?",
+   "question_bn": "ছোট উৎপাদনমুখী শিল্পের আয় কি করমুক্ত?",
+   "answer_en": "**Is income from small manufacturing businesses tax-free?**\n\nYes. Income from a small or medium manufacturing industry is tax-free if annual turnover is not more than 70 lakh Taka for a woman-owned industry, or 50 lakh Taka in other cases.",
+   "answer_bn": "**ছোট উৎপাদনমুখী শিল্পের আয় কি করমুক্ত?**\n\nহ্যাঁ। পণ্য উৎপাদনে জড়িত ক্ষুদ্র বা মাঝারি শিল্পের আয় করমুক্ত, যদি বার্ষিক টার্নওভার নারী মালিকানাধীন শিল্পের ক্ষেত্রে ৭০ লক্ষ টাকা এবং অন্যান্য ক্ষেত্রে ৫০ লক্ষ টাকার বেশি না হয়।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "SME"
+     ]
+    ],
+    "optional": [
+     "AMOUNT",
+     "EXEMPT",
+     "INCOME",
+     "INCOME_TAX",
+     "TAX",
+     "TAXABILITY",
+     "WOMEN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is small industry income tax-free?"
+    ],
+    "bn": [
+     "ক্ষুদ্র শিল্পের আয় কি করমুক্ত?"
+    ],
+    "banglish": [
+     "choto karkhana r income e tax lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 84,
+   "category": "10",
+   "category_en": "Segment 10: e-Return (Online Filing) (Q084–Q100)",
+   "category_bn": "বিভাগ ১০: ই-রিটার্ন (অনলাইনে রিটার্ন দাখিল) (Q084–Q100)",
+   "intent": "online_filing_mandatory",
+   "question_en": "Is online return filing mandatory for tax year 2025-2026?",
+   "question_bn": "২০২৫–২০২৬ করবর্ষে কি অনলাইনে রিটার্ন দাখিল বাধ্যতামূলক?",
+   "answer_en": "**Is online return filing mandatory for tax year 2025-2026?**\n\nYes. Online filing is mandatory for all individual taxpayers in 2025-2026, except: senior taxpayers aged 65 or above; taxpayers with physical disabilities or special needs (with supporting documents); Bangladeshi taxpayers living abroad; legal representatives of deceased taxpayers; and foreign nationals working in Bangladesh. These people may still file online if they wish.",
+   "answer_bn": "**২০২৫–২০২৬ করবর্ষে কি অনলাইনে রিটার্ন দাখিল বাধ্যতামূলক?**\n\nহ্যাঁ। ২০২৫-২০২৬ করবর্ষে সকল ব্যক্তি করদাতার জন্য অনলাইনে রিটার্ন দাখিল বাধ্যতামূলক, তবে এর আওতামুক্ত: ৬৫ বছর বা তদূর্ধ্ব বয়সের প্রবীণ করদাতা; শারীরিকভাবে অসমর্থ বা বিশেষ চাহিদাসম্পন্ন করদাতা (সনদপত্র দাখিল সাপেক্ষে); বিদেশে অবস্থানরত বাংলাদেশি করদাতা; মৃত করদাতার পক্ষে আইনগত প্রতিনিধি; এবং বাংলাদেশে কর্মরত বিদেশি নাগরিক। তারা চাইলে অনলাইনে রিটার্ন দাখিল করতে পারবেন।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ONLINE",
+      "E_RETURN"
+     ],
+     [
+      "MANDATORY",
+      "NEED"
+     ]
+    ],
+    "optional": [
+     "ABROAD",
+     "DISABILITY",
+     "FILE",
+     "RETURN",
+     "SENIOR",
+     "TAX",
+     "YEAR"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Do I have to file my return online?",
+     "Is e-Return compulsory?"
+    ],
+    "bn": [
+     "অনলাইনে রিটার্ন দেওয়া কি বাধ্যতামূলক?"
+    ],
+    "banglish": [
+     "online e return dewa ki badhyotamulok?"
+    ]
+   }
+  },
+  {
+   "id": 85,
+   "category": "10",
+   "category_en": "Segment 10: e-Return (Online Filing) (Q084–Q100)",
+   "category_bn": "বিভাগ ১০: ই-রিটার্ন (অনলাইনে রিটার্ন দাখিল) (Q084–Q100)",
+   "intent": "cannot_file_online",
+   "question_en": "What if I cannot file online because of e-Return registration problems?",
+   "question_bn": "ই-রিটার্ন নিবন্ধনে সমস্যার কারণে অনলাইনে দাখিল করতে না পারলে কী করব?",
+   "answer_en": "**What if I cannot file online because of e-Return registration problems?**\n\nIf you cannot file online because of registration problems on the e-Return system, apply with reasons to your Deputy Commissioner of Taxes by 31 October 2025. With approval from the Additional or Joint Commissioner of Taxes, you can then file a paper return.",
+   "answer_bn": "**ই-রিটার্ন নিবন্ধনে সমস্যার কারণে অনলাইনে দাখিল করতে না পারলে কী করব?**\n\nই-রিটার্ন সিস্টেমে নিবন্ধন সংক্রান্ত সমস্যার কারণে অনলাইনে দাখিল করতে না পারলে ৩১ অক্টোবর ২০২৫-এর মধ্যে যৌক্তিক কারণসহ সংশ্লিষ্ট উপ কর কমিশনারের কাছে আবেদন করুন। অতিরিক্ত বা যুগ্ম কর কমিশনারের অনুমোদনক্রমে পেপার রিটার্ন দাখিল করতে পারবেন।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ONLINE",
+      "E_RETURN"
+     ],
+     [
+      "CANNOT",
+      "PROBLEM"
+     ],
+     [
+      "REGISTER",
+      "CANNOT",
+      "PAPER"
+     ]
+    ],
+    "optional": [
+     "FILE",
+     "RETURN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I can't register on e-Return, can I file a paper return?"
+    ],
+    "bn": [
+     "ই-রিটার্নে নিবন্ধন করতে না পারলে কী করব?"
+    ],
+    "banglish": [
+     "e return e register korte na parle ki korbo?"
+    ]
+   }
+  },
+  {
+   "id": 86,
+   "category": "10",
+   "category_en": "Segment 10: e-Return (Online Filing) (Q084–Q100)",
+   "category_bn": "বিভাগ ১০: ই-রিটার্ন (অনলাইনে রিটার্ন দাখিল) (Q084–Q100)",
+   "intent": "ereturn_registration_needs",
+   "question_en": "What do I need to register on the e-Return system?",
+   "question_bn": "ই-রিটার্ন সিস্টেমে নিবন্ধনের জন্য কী লাগে?",
+   "answer_en": "**What do I need to register on the e-Return system?**\n\nA TIN and a mobile phone number registered biometrically in your own name using your National ID (NID). To check whether a mobile number is registered in your name, dial *16001# and enter the last 4 digits of your NID.",
+   "answer_bn": "**ই-রিটার্ন সিস্টেমে নিবন্ধনের জন্য কী লাগে?**\n\nএকটি টিআইএন এবং জাতীয় পরিচয়পত্র (এনআইডি) ব্যবহার করে বায়োমেট্রিক পদ্ধতিতে নিজের নামে নিবন্ধিত মোবাইল ফোন নম্বর। মোবাইল নম্বরটি আপনার নামে নিবন্ধিত কিনা জানতে *১৬০০১# ডায়াল করে এনআইডি নম্বরের শেষ ৪ ডিজিট দিন।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "REGISTER"
+     ],
+     [
+      "DOCUMENTS",
+      "NEED"
+     ]
+    ],
+    "optional": [
+     "E_RETURN",
+     "MOBILE",
+     "ONLINE",
+     "TIN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What is required for e-Return registration?"
+    ],
+    "bn": [
+     "ই-রিটার্ন রেজিস্ট্রেশনে কী লাগে?"
+    ],
+    "banglish": [
+     "e return registration e ki lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 87,
+   "category": "10",
+   "category_en": "Segment 10: e-Return (Online Filing) (Q084–Q100)",
+   "category_bn": "বিভাগ ১০: ই-রিটার্ন (অনলাইনে রিটার্ন দাখিল) (Q084–Q100)",
+   "intent": "ereturn_registration_steps",
+   "question_en": "How do I register on the e-Return website?",
+   "question_bn": "ই-রিটার্ন ওয়েবসাইটে কীভাবে নিবন্ধন করব?",
+   "answer_en": "**How do I register on the e-Return website?**\n\nGo to www.etaxnbr.gov.bd and click 'I am not registered yet'. Enter your TIN and mobile number and click Verify. A 6-digit OTP will be sent to your mobile; enter it, set a password and click Register to finish.",
+   "answer_bn": "**ই-রিটার্ন ওয়েবসাইটে কীভাবে নিবন্ধন করব?**\n\nwww.etaxnbr.gov.bd ওয়েবসাইটে গিয়ে 'I am not registered yet' বাটনে ক্লিক করুন। টিআইএন ও মোবাইল নম্বর দিয়ে Verify বাটনে ক্লিক করুন। মোবাইলে ৬ ডিজিটের একটি ওটিপি আসবে; সেটি দিয়ে পাসওয়ার্ড সেট করে Register বাটনে ক্লিক করলে নিবন্ধন সম্পন্ন হবে।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "REGISTER"
+     ],
+     [
+      "HOW",
+      "STEPS",
+      "WEBSITE"
+     ]
+    ],
+    "optional": [
+     "E_RETURN",
+     "ONLINE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How can I sign up on e-Return?"
+    ],
+    "bn": [
+     "ই-রিটার্নে কীভাবে নিবন্ধন করব?"
+    ],
+    "banglish": [
+     "e return e kivabe register korbo?"
+    ]
+   }
+  },
+  {
+   "id": 88,
+   "category": "10",
+   "category_en": "Segment 10: e-Return (Online Filing) (Q084–Q100)",
+   "category_bn": "বিভাগ ১০: ই-রিটার্ন (অনলাইনে রিটার্ন দাখিল) (Q084–Q100)",
+   "intent": "ereturn_old_mobile_number",
+   "question_en": "Can I register on e-Return if I no longer have the mobile number I used for my TIN?",
+   "question_bn": "টিআইএন খোলার সময়ের মোবাইল নম্বর এখন না থাকলে কি ই-রিটার্নে নিবন্ধন করা যাবে?",
+   "answer_en": "**Can I register on e-Return if I no longer have the mobile number I used for my TIN?**\n\nYes. The number used when opening the TIN does not matter. You can register with any mobile number biometrically registered in your name with your NID, and you can change the mobile number after registering.",
+   "answer_bn": "**টিআইএন খোলার সময়ের মোবাইল নম্বর এখন না থাকলে কি ই-রিটার্নে নিবন্ধন করা যাবে?**\n\nহ্যাঁ। টিআইএন খোলার সময় কোন নম্বর ব্যবহার করেছিলেন তা গুরুত্বপূর্ণ নয়। এনআইডি দিয়ে বায়োমেট্রিক পদ্ধতিতে নিজের নামে নিবন্ধিত যেকোনো মোবাইল নম্বর দিয়ে নিবন্ধন করা যায়, এবং নিবন্ধনের পর মোবাইল নম্বর পরিবর্তনের সুবিধাও আছে।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "MOBILE"
+     ]
+    ],
+    "optional": [
+     "CAN",
+     "E_RETURN",
+     "NO_LONGER",
+     "ONLINE",
+     "REGISTER",
+     "TIN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My TIN mobile number is lost, can I still register?"
+    ],
+    "bn": [
+     "পুরাতন মোবাইল নম্বর না থাকলে কি ই-রিটার্নে নিবন্ধন করা যাবে?"
+    ],
+    "banglish": [
+     "tin er mobile number nai, e return e register korte parbo?"
+    ]
+   }
+  },
+  {
+   "id": 89,
+   "category": "10",
+   "category_en": "Segment 10: e-Return (Online Filing) (Q084–Q100)",
+   "category_bn": "বিভাগ ১০: ই-রিটার্ন (অনলাইনে রিটার্ন দাখিল) (Q084–Q100)",
+   "intent": "ereturn_password",
+   "question_en": "What are the password rules for the e-Return system, and how do I reset it?",
+   "question_bn": "ই-রিটার্নের পাসওয়ার্ডের নিয়ম কী এবং ভুলে গেলে কীভাবে রিসেট করব?",
+   "answer_en": "**What are the password rules for the e-Return system, and how do I reset it?**\n\nThe password must be at least 8 characters, with at least one lowercase letter, one uppercase letter, one digit (0-9) and one special character (such as @, #, $, %, *, &, !). If you forget it, click 'Forget password' and an OTP will be sent to your mobile so you can reset it.",
+   "answer_bn": "**ই-রিটার্নের পাসওয়ার্ডের নিয়ম কী এবং ভুলে গেলে কীভাবে রিসেট করব?**\n\nপাসওয়ার্ড কমপক্ষে ৮ অক্ষরের হতে হবে, এবং এতে অন্তত একটি ছোট হাতের অক্ষর, একটি বড় হাতের অক্ষর, একটি সংখ্যা (০-৯) ও একটি বিশেষ চিহ্ন (যেমন @, #, $, %, *, &, !) থাকতে হবে। ভুলে গেলে 'Forget password'-এ ক্লিক করুন; মোবাইলে একটি ওটিপি আসবে, যা দিয়ে পাসওয়ার্ড রিসেট করা যাবে।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "PASSWORD"
+     ]
+    ],
+    "optional": [
+     "CALC",
+     "DOCUMENTS",
+     "E_RETURN",
+     "HOW",
+     "ONLINE",
+     "STEPS"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I forgot my e-Return password"
+    ],
+    "bn": [
+     "ই-রিটার্নের পাসওয়ার্ড ভুলে গেলে কী করব?"
+    ],
+    "banglish": [
+     "e return password vule gechi"
+    ]
+   }
+  },
+  {
+   "id": 90,
+   "category": "10",
+   "category_en": "Segment 10: e-Return (Online Filing) (Q084–Q100)",
+   "category_bn": "বিভাগ ১০: ই-রিটার্ন (অনলাইনে রিটার্ন দাখিল) (Q084–Q100)",
+   "intent": "online_submission_steps",
+   "question_en": "What are the steps to submit a return online?",
+   "question_bn": "অনলাইনে রিটার্ন জমা দেওয়ার ধাপগুলো কী?",
+   "answer_en": "**What are the steps to submit a return online?**\n\nThere are 7 steps: (1) Assessment: assessment year, income year, heads of income, additional information and IT-10B requirements; (2) Income: details for each head of income; (3) Rebate: eligible investments like life insurance, DPS, savings certificates and GPF; (4) Expenditure: annual expenses; (5) Assets & liabilities; (6) Tax & payment: tax calculation, source tax, advance tax and payment; (7) Return view: review, save and submit.",
+   "answer_bn": "**অনলাইনে রিটার্ন জমা দেওয়ার ধাপগুলো কী?**\n\n৭টি ধাপ: (১) Assessment: করবর্ষ, আয়বর্ষ, আয়ের খাত, অতিরিক্ত তথ্য ও আইটি-১০বি সংক্রান্ত তথ্য; (২) Income: প্রতিটি খাতের আয়ের বিবরণ; (৩) Rebate: জীবন বীমা, ডিপিএস, সঞ্চয়পত্র, জিপিএফ-এর মতো রেয়াতযোগ্য বিনিয়োগ; (৪) Expenditure: বার্ষিক ব্যয়; (৫) Asset & liabilities: সম্পদ ও দায়; (৬) Tax & payment: কর পরিগণনা, উৎসে কর, অগ্রিম কর ও পরিশোধ; (৭) Return view: পর্যালোচনা, সেভ ও সাবমিট।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ONLINE",
+      "E_RETURN"
+     ],
+     [
+      "FILE",
+      "STEPS",
+      "HOW"
+     ]
+    ],
+    "optional": [
+     "RETURN",
+     "TAX"
+    ],
+    "forbid": [
+     "PAY",
+     "MANDATORY",
+     "NEED"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I submit my return through e-Return?"
+    ],
+    "bn": [
+     "অনলাইনে রিটার্ন কীভাবে জমা দেব?"
+    ],
+    "banglish": [
+     "online e return submit korbo kivabe?"
+    ]
+   }
+  },
+  {
+   "id": 91,
+   "category": "10",
+   "category_en": "Segment 10: e-Return (Online Filing) (Q084–Q100)",
+   "category_bn": "বিভাগ ১০: ই-রিটার্ন (অনলাইনে রিটার্ন দাখিল) (Q084–Q100)",
+   "intent": "upload_documents_online",
+   "question_en": "Do I need to upload supporting documents when filing online?",
+   "question_bn": "অনলাইনে রিটার্ন দাখিলের সময় কি সাপোর্টিং কাগজপত্র আপলোড করতে হয়?",
+   "answer_en": "**Do I need to upload supporting documents when filing online?**\n\nNo. This year, no documents need to be uploaded with an online return. Keep your documents with you and enter the information correctly in the required fields. Your assessment is completed on submission, and you get an acknowledgement slip and tax certificate immediately.",
+   "answer_bn": "**অনলাইনে রিটার্ন দাখিলের সময় কি সাপোর্টিং কাগজপত্র আপলোড করতে হয়?**\n\nনা। এ বছর অনলাইন রিটার্নের সাথে কোনো ডকুমেন্ট আপলোড করতে হবে না। কাগজপত্র সাথে রেখে প্রয়োজনীয় ঘরে নির্ভুলভাবে তথ্য এন্ট্রি দিন। সাবমিট করার সাথে সাথে কর নির্ধারণ সম্পন্ন হয় এবং তাৎক্ষণিকভাবে প্রাপ্তি স্বীকারপত্র ও ট্যাক্স সার্টিফিকেট পাওয়া যায়।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "UPLOAD",
+      "DOCUMENTS"
+     ],
+     [
+      "ONLINE",
+      "E_RETURN"
+     ]
+    ],
+    "optional": [
+     "FILE",
+     "NEED",
+     "RETURN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Do I have to upload papers in e-Return?"
+    ],
+    "bn": [
+     "ই-রিটার্নে কি কাগজপত্র আপলোড করতে হয়?"
+    ],
+    "banglish": [
+     "e return e document upload korte hobe?"
+    ]
+   }
+  },
+  {
+   "id": 92,
+   "category": "10",
+   "category_en": "Segment 10: e-Return (Online Filing) (Q084–Q100)",
+   "category_bn": "বিভাগ ১০: ই-রিটার্ন (অনলাইনে রিটার্ন দাখিল) (Q084–Q100)",
+   "intent": "ereturn_benefits",
+   "question_en": "What are the benefits of filing tax returns through e-Return?",
+   "question_bn": "ই-রিটার্নে আয়কর রিটার্ন দাখিলের সুবিধা কী?",
+   "answer_en": "**What are the benefits of filing tax returns through e-Return?**\n\nYou can file from home without visiting the tax office; print or download your TIN certificate, return and tax certificate; download the acknowledgement slip as proof of filing; download and print payment challans; and print records of returns filed in previous years through the system.",
+   "answer_bn": "**ই-রিটার্নে আয়কর রিটার্ন দাখিলের সুবিধা কী?**\n\nঘরে বসে আয়কর অফিসে না গিয়ে রিটার্ন দাখিল করা যায়; টিআইএন সার্টিফিকেট, রিটার্ন ও ট্যাক্স সার্টিফিকেট প্রিন্ট/ডাউনলোড করা যায়; দাখিলের প্রমাণ হিসেবে প্রাপ্তি স্বীকারপত্র ডাউনলোড করা যায়; পরিশোধিত করের চালান ডাউনলোড ও প্রিন্ট করা যায়; এবং এই সিস্টেমে আগের বছরগুলোতে দাখিলকৃত রিটার্নের রেকর্ড প্রিন্ট করা যায়।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "BENEFIT"
+     ],
+     [
+      "E_RETURN",
+      "ONLINE",
+      "RETURN",
+      "FILE"
+     ]
+    ],
+    "optional": [
+     "TAX"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Why should I use e-Return?"
+    ],
+    "bn": [
+     "অনলাইনে রিটার্ন দেওয়ার সুবিধা কী?"
+    ],
+    "banglish": [
+     "e return er subidha ki?"
+    ]
+   }
+  },
+  {
+   "id": 93,
+   "category": "10",
+   "category_en": "Segment 10: e-Return (Online Filing) (Q084–Q100)",
+   "category_bn": "বিভাগ ১০: ই-রিটার্ন (অনলাইনে রিটার্ন দাখিল) (Q084–Q100)",
+   "intent": "ereturn_tax_payment",
+   "question_en": "How do I pay tax through the e-Return system?",
+   "question_bn": "ই-রিটার্ন সিস্টেমে কীভাবে কর পরিশোধ করব?",
+   "answer_en": "**How do I pay tax through the e-Return system?**\n\nIn the Tax & Payment section you can pay the tax due through A-Challan or the Sonali Bank gateway, using mobile banking (bKash, Rocket, Nagad, etc.), internet banking, or debit and credit cards.",
+   "answer_bn": "**ই-রিটার্ন সিস্টেমে কীভাবে কর পরিশোধ করব?**\n\nTax & Payment সেকশন থেকে এ-চালান বা সোনালী ব্যাংক গেটওয়ে ব্যবহার করে মোবাইল ব্যাংকিং (বিকাশ, রকেট, নগদ ইত্যাদি), ইন্টারনেট ব্যাংকিং অথবা ডেবিট ও ক্রেডিট কার্ডের মাধ্যমে প্রদেয় কর পরিশোধ করা যায়।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "PAY"
+     ],
+     [
+      "E_RETURN",
+      "ONLINE",
+      "MOBILE_BANK"
+     ]
+    ],
+    "optional": [
+     "CHALLAN",
+     "HOW",
+     "TAX"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I pay tax by bKash?"
+    ],
+    "bn": [
+     "বিকাশে কি কর পরিশোধ করা যায়?"
+    ],
+    "banglish": [
+     "bkash diye tax pay kora jabe?",
+     "online e tax pay korbo kivabe?"
+    ]
+   }
+  },
+  {
+   "id": 94,
+   "category": "10",
+   "category_en": "Segment 10: e-Return (Online Filing) (Q084–Q100)",
+   "category_bn": "বিভাগ ১০: ই-রিটার্ন (অনলাইনে রিটার্ন দাখিল) (Q084–Q100)",
+   "intent": "ereturn_claim_tds_ait",
+   "question_en": "How do I claim tax deducted at source and advance tax in e-Return?",
+   "question_bn": "ই-রিটার্নে উৎসে কর ও অগ্রিম করের ক্রেডিট কীভাবে দাবি করব?",
+   "answer_en": "**How do I claim tax deducted at source and advance tax in e-Return?**\n\nIn Tax & Payment, click 'Update Tax Payment Status' under Total Amount Payable to open the e-Return Ledger. Use Claim source tax for TDS, Claim AIT for advance tax, Tax paid with return for tax paid with the return, and Adjustment of tax refund for excess tax paid in previous years. Enter the challan or certificate number, date, bank and branch, the total amount and the amount claimed for yourself.",
+   "answer_bn": "**ই-রিটার্নে উৎসে কর ও অগ্রিম করের ক্রেডিট কীভাবে দাবি করব?**\n\nTax & Payment সেকশনে Total Amount Payable-এর নিচে 'Update Tax Payment Status' বাটনে ক্লিক করে e-Return Ledger খুলুন। উৎসে করের জন্য Claim source tax, অগ্রিম করের জন্য Claim AIT, রিটার্নের সাথে পরিশোধিত করের জন্য Tax paid with return, এবং আগের বছরের অতিরিক্ত পরিশোধিত করের জন্য Adjustment of tax refund ব্যবহার করুন। চালান বা সার্টিফিকেট নম্বর, তারিখ, ব্যাংক ও শাখার নাম, মোট অঙ্ক এবং নিজের জন্য দাবিকৃত অঙ্ক এন্ট্রি দিন।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "CLAIM",
+      "TDS",
+      "ADVANCE_TAX"
+     ],
+     [
+      "E_RETURN",
+      "ONLINE"
+     ]
+    ],
+    "optional": [
+     "HOW"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How to add source tax in e-Return?"
+    ],
+    "bn": [
+     "ই-রিটার্নে উৎসে কর কীভাবে দাবি করব?"
+    ],
+    "banglish": [
+     "e return e utse kor kivabe claim korbo?"
+    ]
+   }
+  },
+  {
+   "id": 95,
+   "category": "10",
+   "category_en": "Segment 10: e-Return (Online Filing) (Q084–Q100)",
+   "category_bn": "বিভাগ ১০: ই-রিটার্ন (অনলাইনে রিটার্ন দাখিল) (Q084–Q100)",
+   "intent": "ereturn_car_tax_not_adjusted",
+   "question_en": "My car's advance tax is not being adjusted in e-Return. What should I do?",
+   "question_bn": "ই-রিটার্নে গাড়ির অগ্রিম কর সমন্বয় হচ্ছে না। কী করব?",
+   "answer_en": "**My car's advance tax is not being adjusted in e-Return. What should I do?**\n\nUse the transaction ID from the bank slip for car tax paid between 01-07-2024 and 30-06-2025. Tax paid before 01-07-2024 or after 30-06-2025 will not be adjusted in this year's return. If the problem continues, contact the call centre.",
+   "answer_bn": "**ই-রিটার্নে গাড়ির অগ্রিম কর সমন্বয় হচ্ছে না। কী করব?**\n\n০১-০৭-২০২৪ থেকে ৩০-০৬-২০২৫ সময়ের মধ্যে পরিশোধিত গাড়ির করের ব্যাংক স্লিপে উল্লিখিত ট্রানজেকশন আইডি ব্যবহার করুন। ০১-০৭-২০২৪-এর আগে বা ৩০-০৬-২০২৫-এর পরে পরিশোধিত কর এ বছরের রিটার্নে সমন্বয় হবে না। সমস্যা থাকলে কল সেন্টারের সহায়তা নিন।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ADVANCE_TAX",
+      "CAR"
+     ],
+     [
+      "ADJUST",
+      "PROBLEM",
+      "CANNOT"
+     ]
+    ],
+    "optional": [
+     "CALL_CENTER",
+     "E_RETURN",
+     "ONLINE",
+     "WHAT_DO"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Car tax not showing in e-Return"
+    ],
+    "bn": [
+     "ই-রিটার্নে গাড়ির কর সমন্বয় হচ্ছে না"
+    ],
+    "banglish": [
+     "e return e garir tax adjust hocche na"
+    ]
+   }
+  },
+  {
+   "id": 96,
+   "category": "10",
+   "category_en": "Segment 10: e-Return (Online Filing) (Q084–Q100)",
+   "category_bn": "বিভাগ ১০: ই-রিটার্ন (অনলাইনে রিটার্ন দাখিল) (Q084–Q100)",
+   "intent": "ereturn_gender_wrong",
+   "question_en": "I am a woman but e-Return calculates my tax as a man. What should I do?",
+   "question_bn": "আমি মহিলা, কিন্তু ই-রিটার্নে পুরুষ হিসেবে কর পরিগণনা হচ্ছে। কী করব?",
+   "answer_en": "**I am a woman but e-Return calculates my tax as a man. What should I do?**\n\nThis happens because Gender was mistakenly set to Male during TIN registration. Change it using the Edit/Correct/Update option in the TIN system, then click 'Sync with TIN' under Profile in the e-Return system. Contact the call centre if needed.",
+   "answer_bn": "**আমি মহিলা, কিন্তু ই-রিটার্নে পুরুষ হিসেবে কর পরিগণনা হচ্ছে। কী করব?**\n\nটিআইএন নিবন্ধনের সময় Gender ভুলবশত Male সিলেক্ট হওয়ায় এই সমস্যা হচ্ছে। টিআইএন সিস্টেমের Edit/Correct/Update অপশন থেকে এটি পরিবর্তন করে ই-রিটার্ন সিস্টেমের Profile থেকে 'Sync with TIN' অপশনে ক্লিক করে আপডেট করুন। প্রয়োজনে কল সেন্টারের সহায়তা নিন।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "WOMEN",
+      "GENDER"
+     ],
+     [
+      "MALE",
+      "GENDER",
+      "CALC",
+      "MISTAKE"
+     ]
+    ],
+    "optional": [
+     "E_RETURN",
+     "ONLINE",
+     "TAX",
+     "TIN",
+     "WHAT_DO"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "e-Return shows my gender wrong"
+    ],
+    "bn": [
+     "ই-রিটার্নে আমাকে পুরুষ দেখাচ্ছে, আমি মহিলা"
+    ],
+    "banglish": [
+     "ami mohila kintu e return e male hisebe tax hisab hocche"
+    ]
+   }
+  },
+  {
+   "id": 97,
+   "category": "10",
+   "category_en": "Segment 10: e-Return (Online Filing) (Q084–Q100)",
+   "category_bn": "বিভাগ ১০: ই-রিটার্ন (অনলাইনে রিটার্ন দাখিল) (Q084–Q100)",
+   "intent": "ereturn_assets_every_year",
+   "question_en": "Do I need to re-enter my assets every year in e-Return?",
+   "question_bn": "ই-রিটার্নে কি প্রতি বছর সম্পদের তথ্য নতুন করে দিতে হয়?",
+   "answer_en": "**Do I need to re-enter my assets every year in e-Return?**\n\nNo. Click the Autofill option in the assets and liabilities section and last year's information will appear; then edit, delete, add or update as needed. Show all assets except those that were cashed or transferred during the year.",
+   "answer_bn": "**ই-রিটার্নে কি প্রতি বছর সম্পদের তথ্য নতুন করে দিতে হয়?**\n\nনা। সম্পদ-দায় অংশে Autofill অপশনে ক্লিক করলে আগের বছরের তথ্য চলে আসবে; প্রয়োজনমতো এডিট, ডিলিট, অ্যাড বা আপডেট করুন। বছরের মধ্যে নগদায়ন বা হস্তান্তর হওয়া সম্পদ বাদে বাকি সকল সম্পদ প্রদর্শন করতে হবে।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "ASSET",
+      "IT10B"
+     ],
+     [
+      "AUTOFILL"
+     ]
+    ],
+    "optional": [
+     "E_RETURN",
+     "NEED",
+     "ONLINE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Do I have to give asset details every year in e-Return?"
+    ],
+    "bn": [
+     "প্রতি বছর কি সম্পদের তথ্য নতুন করে দিতে হয়?"
+    ],
+    "banglish": [
+     "proti bochor ki sompod er tottho abar dite hobe?"
+    ]
+   }
+  },
+  {
+   "id": 98,
+   "category": "10",
+   "category_en": "Segment 10: e-Return (Online Filing) (Q084–Q100)",
+   "category_bn": "বিভাগ ১০: ই-রিটার্ন (অনলাইনে রিটার্ন দাখিল) (Q084–Q100)",
+   "intent": "asset_value_market_price",
+   "question_en": "Should I show gold and other assets at market value?",
+   "question_bn": "স্বর্ণ ও অন্যান্য সম্পদ কি বাজার মূল্যে দেখাতে হবে?",
+   "answer_en": "**Should I show gold and other assets at market value?**\n\nNo. Show them at the value shown in the previous year's return. For newly acquired assets, show the actual purchase price.",
+   "answer_bn": "**স্বর্ণ ও অন্যান্য সম্পদ কি বাজার মূল্যে দেখাতে হবে?**\n\nনা। আগের বছরের রিটার্নে প্রদর্শিত মূল্যে দেখাতে হবে। নতুন কেনা সম্পদের ক্ষেত্রে প্রকৃত ক্রয়মূল্য দেখাতে হবে।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "GOLD",
+      "MARKET_VALUE"
+     ]
+    ],
+    "optional": [
+     "ASSET",
+     "E_RETURN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What value should I show for my gold?"
+    ],
+    "bn": [
+     "স্বর্ণের মূল্য কীভাবে দেখাব?"
+    ],
+    "banglish": [
+     "sona bazar mullo te dekhabo?"
+    ]
+   }
+  },
+  {
+   "id": 99,
+   "category": "10",
+   "category_en": "Segment 10: e-Return (Online Filing) (Q084–Q100)",
+   "category_bn": "বিভাগ ১০: ই-রিটার্ন (অনলাইনে রিটার্ন দাখিল) (Q084–Q100)",
+   "intent": "doctor_lawyer_income",
+   "question_en": "Where do doctors and lawyers show their income in e-Return?",
+   "question_bn": "চিকিৎসক বা আইনজীবী হিসেবে ই-রিটার্নে আয় কোথায় দেখাব?",
+   "answer_en": "**Where do doctors and lawyers show their income in e-Return?**\n\nAs business income. Regular income goes under Regular Business Income. If tax was deducted at source from receipts, enter it under Business Subject to Minimum Tax >> Profession/Consultancy/Other Services.",
+   "answer_bn": "**চিকিৎসক বা আইনজীবী হিসেবে ই-রিটার্নে আয় কোথায় দেখাব?**\n\nব্যবসা আয় হিসেবে। নিয়মিত আয় Regular Business Income-এ দেখাতে হবে। প্রাপ্তি থেকে উৎসে কর কর্তন করা হলে Business Subject to Minimum Tax >> Profession/Consultancy/Other Services-এ আয়ের তথ্য দিতে হবে।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "DOCTOR_LAWYER"
+     ]
+    ],
+    "optional": [
+     "E_RETURN",
+     "INCOME",
+     "ONLINE",
+     "WHERE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How does a doctor show income in e-Return?"
+    ],
+    "bn": [
+     "ডাক্তারের আয় ই-রিটার্নে কোথায় দেখাব?"
+    ],
+    "banglish": [
+     "doctor der income e return e kothay dekhabo?"
+    ]
+   }
+  },
+  {
+   "id": 100,
+   "category": "10",
+   "category_en": "Segment 10: e-Return (Online Filing) (Q084–Q100)",
+   "category_bn": "বিভাগ ১০: ই-রিটার্ন (অনলাইনে রিটার্ন দাখিল) (Q084–Q100)",
+   "intent": "ereturn_help",
+   "question_en": "Where can I get help with e-Return problems?",
+   "question_bn": "ই-রিটার্নের সমস্যায় কোথায় সহায়তা পাব?",
+   "answer_en": "**Where can I get help with e-Return problems?**\n\nCall the NBR call centre at 09643 717171 from 9:00 am to 5:00 pm, except on holidays, where tax officials answer e-Return questions. You can also email through the eTax service centre portal, and every tax zone provides e-Return help at tax service centres.",
+   "answer_bn": "**ই-রিটার্নের সমস্যায় কোথায় সহায়তা পাব?**\n\nজাতীয় রাজস্ব বোর্ডের কল সেন্টারে ০৯৬৪৩ ৭১৭১৭১ নম্বরে ছুটির দিন ছাড়া সকাল ৯টা থেকে বিকাল ৫টা পর্যন্ত ফোন করলে আয়কর কর্মকর্তারা ই-রিটার্ন সংক্রান্ত প্রশ্নের উত্তর দেন। Etax service center পোর্টালে ইমেইল করেও সহায়তা চাওয়া যায়, এবং প্রতিটি কর অঞ্চল কর সেবা কেন্দ্রে ই-রিটার্ন সংক্রান্ত সহায়তা দিচ্ছে।",
+   "answer_source": "data/income_tax_faq/answers.json (owner)",
+   "match": {
+    "required": [
+     [
+      "HELP",
+      "CALL_CENTER"
+     ],
+     [
+      "E_RETURN",
+      "ONLINE",
+      "PROBLEM",
+      "WHERE",
+      "CALL_CENTER"
+     ]
+    ],
+    "optional": [
+     "NBR"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What is the e-Return call centre number?"
+    ],
+    "bn": [
+     "ই-রিটার্নের হেল্পলাইন নম্বর কত?"
+    ],
+    "banglish": [
+     "e return er call center number koto?"
+    ]
+   }
+  }
+ ]
+}

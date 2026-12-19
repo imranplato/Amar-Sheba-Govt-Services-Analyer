@@ -1,0 +1,313 @@
+{
+ "description": "Land Service answers supplied by the project owner, verbatim. question_<lang> is the owner's own question line above each answer (some are worded differently from the question list).",
+ "num_answers": {
+  "en": 50,
+  "bn": 50
+ },
+ "note": {
+  "en": "Note: The fees, tax rates, and registration rules in the source may change. The source also identifies Questions 30, 33, and 47 as general legal guidance, not formal legal advice. Always verify current rates and legal requirements with the relevant office.",
+  "bn": "গুরুত্বপূর্ণ নোট: সরকারি ফি, করের হার ও রেজিস্ট্রেশন-সংক্রান্ত নিয়ম পরিবর্তিত হতে পারে। তাই আবেদন বা পেমেন্টের আগে সংশ্লিষ্ট সরকারি অফিসে সর্বশেষ তথ্য যাচাই করবেন। বিশেষ করে প্রশ্ন ৩০, ৩৩ ও ৪৭-এর উত্তর সাধারণ নির্দেশনা; এগুলো ব্যক্তিগত আইনি পরামর্শ নয়।"
+ },
+ "answers": {
+  "1": {
+   "en": "You need to apply for e-Mutation online. Follow these steps:\n1. Register once at land.gov.bd or ldtax.gov.bd using your mobile number or email. Verify your account through OTP and NID.\n2. From the dashboard, select “Land Services” → “Mutation” or visit mutation.land.gov.bd.\n3. Select how you acquired the land (purchase, inheritance, gift, court decree, or auction). Enter the division, district, upazila, mouza, khatian number, dag number, and land area.\n4. Upload scanned copies of your photograph, signature, NID, deed, and other required documents.\n5. Pay the court fee of Tk. 20 and notice fee of Tk. 50 online. After submitting the application, you will receive a tracking number.\n6. After the Union Land Office submits its report and the hearing is completed, the Assistant Commissioner (Land) may approve your application. Then pay the DCR fee of Tk. 1,100 to receive the online DCR and mutation khatian.\nAfter mutation, a holding is automatically created in the system. You can then pay land development tax. If you need help, visit a Union Digital Center (UDC) or call 16122.",
+   "question_en": "How can I mutate land in my own name after purchasing it?",
+   "bn": "অনলাইনে ই-নামজারির মাধ্যমে করতে হয়। ধাপগুলো:\n\n1. land.gov.bd অথবা ldtax.gov.bd-তে একবার নিবন্ধন করুন। মোবাইল/ইমেইল, OTP, পাসওয়ার্ড এবং NID যাচাই সম্পন্ন করুন। একই প্রোফাইল থেকে সব ভূমিসেবা নেওয়া যায়।\n\n2. ড্যাশবোর্ডের “ভূমিসেবা সমূহ” থেকে “মিউটেশন/নামজারি” নির্বাচন করুন। অথবা mutation.land.gov.bd-এ প্রবেশ করুন।\n\n3. জমি কীভাবে পেয়েছেন তা উল্লেখ করুন—ক্রয়, ওয়ারিশ, হেবা, ডিক্রি বা নিলাম। এরপর বিভাগ, জেলা, উপজেলা, মৌজা, খতিয়ান নম্বর, দাগ নম্বর ও জমির পরিমাণ দিন।\n\n4. আবেদনকারীর ছবি, স্বাক্ষর, NID এবং দলিলসহ প্রয়োজনীয় কাগজপত্রের স্ক্যান কপি আপলোড করুন।\n\n5. আবেদনের সময় ২০ টাকা কোর্ট ফি এবং ৫০ টাকা নোটিশ জারি ফি অনলাইনে পরিশোধ করুন। আবেদন জমা দিলে একটি ট্র্যাকিং নম্বর পাবেন।\n\n6. ইউনিয়ন ভূমি অফিসের প্রতিবেদন ও শুনানির পর সহকারী কমিশনার (ভূমি) আবেদন অনুমোদন করলে ১,১০০ টাকা DCR ফি দিয়ে অনলাইন DCR ও নামজারি খতিয়ান সংগ্রহ করুন।\n\nনামজারি সম্পন্ন হলে সিস্টেমে স্বয়ংক্রিয়ভাবে হোল্ডিং তৈরি হয়। এরপর ভূমি উন্নয়ন কর দিতে পারবেন। নিজে আবেদন করতে না পারলে ইউনিয়ন ডিজিটাল সেন্টার (UDC) অথবা ১৬১২২ নম্বরে সহায়তা নিতে পারেন।",
+   "question_bn": "জমি ক্রয় করার পর নিজের নামে নামজারি কীভাবে করব?"
+  },
+  "2": {
+   "en": "Land Mutation, also called Kharij, means updating the land record by removing the previous owner's name and adding the new owner's name and land information.\n\nWhen ownership changes between two surveys, the mutation khatian becomes the updated ownership record.\n\nIt is necessary because:\n- You can create a holding in your name and pay land development tax.\n- You need an updated khatian to sell, gift, or mortgage the land later.\n- It can be used as evidence in ownership disputes and for receiving compensation for acquired land.\n- It helps ensure the correct ownership shares of legal heirs.",
+   "question_en": "What is Land Mutation and why is it necessary?",
+   "bn": "নামজারি বা খারিজ হলো খতিয়ানে আগের মালিকের নাম বাদ দিয়ে নতুন মালিকের নাম ও জমির বিবরণ হালনাগাদ করার প্রক্রিয়া।\n\nনামজারি করা প্রয়োজন কারণ:\n- নিজের নামে হোল্ডিং খোলা এবং ভূমি উন্নয়ন কর দিয়ে দাখিলা পাওয়া যায়।\n- জমি বিক্রি, হেবা বা বন্ধক দিতে হালনাগাদ খতিয়ান প্রয়োজন হয়।\n- জমি অধিগ্রহণের ক্ষতিপূরণ পেতে এবং মালিকানা বিরোধে প্রমাণ হিসেবে কাজে লাগে।\n- উত্তরাধিকার সূত্রে পাওয়া জমিতে প্রত্যেক ওয়ারিশের অংশ নিশ্চিত করতে সাহায্য করে।",
+   "question_bn": "নামজারি (Mutation) কী এবং কেন এটি করা প্রয়োজন?"
+  },
+  "3": {
+   "en": "You generally need to upload scanned copies of the following documents:\n- Applicant's photograph and signature.\n- National Identity Card (NID). If unavailable, a passport or birth certificate may be used.\n- Original purchase deed and previous ownership deeds (Baya Deed).\n- Latest survey khatian (CS/SA/RS/BS) and previous mutation khatian, if available.\n- Latest land development tax receipt (Dakhila).\n- For inherited land: Warish Certificate and Death Certificate. If ownership comes through a court, submit the judgment or decree.\n- For an organization: Registration Certificate (RJSC).\nNot every document is mandatory for every application. Requirements may vary depending on the land records and ownership history.",
+   "question_en": "What documents are required for online Land Mutation?",
+   "bn": "প্রয়োজনীয় কাগজপত্রের স্ক্যান কপি আপলোড করতে হয়:\n- আবেদনকারীর ছবি ও স্বাক্ষর।\n- জাতীয় পরিচয়পত্র (NID)। NID না থাকলে পাসপোর্ট বা জন্মনিবন্ধন।\n- জমি ক্রয়ের মূল দলিল ও বায়া দলিল।\n- সর্বশেষ জরিপের খতিয়ান (CS/SA/RS/BS) এবং আগের নামজারি খতিয়ান, যদি থাকে।\n- সর্বশেষ ভূমি উন্নয়ন করের দাখিলা।\n- উত্তরাধিকার সূত্রে জমি পেলে ওয়ারিশ সনদ ও মৃত্যুসনদ।\n- আদালতের মাধ্যমে জমি পেলে রায় বা ডিক্রির কপি।\n- প্রতিষ্ঠান হলে RJSC নিবন্ধন সনদ।\nসব আবেদনে প্রতিটি কাগজ বাধ্যতামূলক নয়। জমির রেকর্ড ও মালিকানার ইতিহাস অনুযায়ী কাগজপত্র ভিন্ন হতে পারে।",
+   "question_bn": "অনলাইনে নামজারির জন্য কী কী কাগজপত্র লাগে?"
+  },
+  "4": {
+   "en": "The total government fee is Tk. 1,170, which must be paid online through mobile banking or internet banking. Cash payments are not accepted.\nFee type\tAmount\tWhen to pay\nApplication court fee\tTk. 20\tDuring application\nNotice issuance fee\tTk. 50\tDuring application\nDCR fee\tTk. 1,100\tAfter approval\nReview application fee (court + notice)\tTk. 70\tWhen applying for review\nReview DCR fee\tTk. 1,100\tAfter review approval",
+   "question_en": "How much is the government fee for Land Mutation?",
+   "bn": "নামজারির মোট সরকারি ফি ১,১৭০ টাকা। সব ফি অনলাইনে পরিশোধ করতে হয়।\nফি-এর ধরন\tপরিমাণ\nআবেদনের কোর্ট ফি\t২০ টাকা\nআবেদন নোটিশ জারি ফি\t৫০ টাকা\nDCR ফি\t১,১০০ টাকা\nরিভিউ আবেদন (কোর্ট ফি + নোটিশ)\t৭০ টাকা\nরিভিউ DCR ফি\t১,১০০ টাকা\n\nপ্রথম ১,১৭০ টাকা দিতে হয় আবেদন ও অনুমোদনের ধাপে। রিভিউ করলে অতিরিক্ত ফি প্রযোজ্য হবে।",
+   "question_bn": "নামজারি করতে কত টাকা সরকারি ফি দিতে হয়?"
+  },
+  "5": {
+   "en": "According to the Ministry of Land's instructions, e-Mutation applications should be completed within 28 days.\n\nThe Union Land Office is expected to submit its report within 7 days.\n\nHowever, the actual processing time may be longer. You can check the district-wise average processing time at land.gov.bd.",
+   "question_en": "How long does Land Mutation usually take?",
+   "bn": "ভূমি মন্ত্রণালয়ের নির্দেশনা অনুযায়ী, ই-নামজারি ২৮ দিনের মধ্যে নিষ্পত্তি করার কথা। ইউনিয়ন ভূমি অফিসকে ৭ দিনের মধ্যে প্রতিবেদন পাঠাতে হয়।\n\nতবে বাস্তবে এর চেয়ে বেশি সময় লাগতে পারে। land.gov.bd-তে জেলাভিত্তিক গড় নিষ্পত্তির সময় দেখা যায়।",
+   "question_bn": "নামজারি সম্পন্ন হতে সাধারণত কতদিন সময় লাগে?"
+  },
+  "6": {
+   "en": "You can check your application status in the following ways:\n- Log in to land.gov.bd or ldtax.gov.bd and check the progress from your dashboard.\n- Visit mutation.land.gov.bd/search-application and search using your tracking number.\n- Application updates and payment confirmations are sent through SMS or email.\n- You can also call 16122 and provide your tracking number.",
+   "question_en": "How can I check the current status of my Mutation application?",
+   "bn": "নামজারি আবেদনের অবস্থা জানার উপায়:\n- land.gov.bd অথবা ldtax.gov.bd-তে লগইন করে ড্যাশবোর্ডে আবেদনের অগ্রগতি দেখুন।\n- mutation.land.gov.bd/search-application পেজে ট্র্যাকিং নম্বর দিয়ে অনুসন্ধান করুন।\n- প্রতিটি ধাপের আপডেট ও পেমেন্টের নিশ্চয়তা SMS বা ইমেইলে পাওয়া যায়।\n- অথবা ১৬১২২ নম্বরে কল করে ট্র্যাকিং নম্বর জানান।",
+   "question_bn": "আমার নামজারি আবেদনের বর্তমান অবস্থা কীভাবে চেক করব?"
+  },
+  "7": {
+   "en": "You have two options:\n- If documents are missing: Check the rejection reason, prepare the correct documents, and submit a new application. You must pay the fees again.\n- If you believe the decision was incorrect: Apply for a review. The court fee and notice fee are Tk. 70. If the review is approved, you must pay the review DCR fee of Tk. 1,100.",
+   "question_en": "What should I do if my Mutation application is rejected?",
+   "bn": "এক্ষেত্রে দুটি উপায় রয়েছে:\n- কাগজপত্রের ঘাটতির কারণে বাতিল হলে: বাতিলের কারণ দেখে প্রয়োজনীয় কাগজপত্র ঠিক করে নতুন আবেদন করুন। নতুন আবেদনে আবার ফি দিতে হবে।\n- সিদ্ধান্ত ভুল মনে হলে: রিভিউ আবেদন করতে পারেন। রিভিউ আবেদনের কোর্ট ফি ও নোটিশ ফি মোট ৭০ টাকা। রিভিউ অনুমোদিত হলে ১,১০০ টাকা DCR ফি দিতে হবে।",
+   "question_bn": "নামজারি আবেদন বাতিল হলে পুনরায় কীভাবে আবেদন করব?"
+  },
+  "8": {
+   "en": "Select “Inheritance (Warish)” as the ownership source when applying for mutation. Provide the deceased owner's khatian.\n\nRequired documents include:\n- Warish Certificate issued by the Union Parishad Chairman, Municipality Mayor, or Ward Councillor.\n- Death Certificate.\n- Khatian.\n- Land tax receipt (Dakhila).\n- Applicant's NID.\nImportant points:\n- Under the Ministry of Land's new rules, all legal heirs are jointly recorded in the same khatian as co-sharers.\n- If any legal heir's information is missing, the application may be rejected.\n- If separate khatians are required, a registered Partition Deed (Bontonama) is needed.",
+   "question_en": "How can I mutate inherited land into my name?",
+   "bn": "আবেদনের সময় জমি পাওয়ার উৎস হিসেবে “ওয়ারিশ” নির্বাচন করে মৃত মালিকের খতিয়ানের তথ্য দিতে হবে।\n\nপ্রয়োজনীয় কাগজপত্র:\n- ওয়ারিশ সনদ (ইউপি চেয়ারম্যান, পৌর মেয়র বা ওয়ার্ড কাউন্সিলরের কাছ থেকে)।\n- মৃত্যুসনদ।\n- জমির খতিয়ান।\n- ভূমি উন্নয়ন করের দাখিলা।\n- আবেদনকারীর NID।\nভূমি মন্ত্রণালয়ের নতুন নিয়ম অনুযায়ী, সব ওয়ারিশের নাম একই খতিয়ানে যৌথভাবে বা “Co-sharer” হিসেবে নামজারি হয়।\n- কোনো ওয়ারিশের তথ্য বাদ পড়লে আবেদন বাতিল হতে পারে।\n- আলাদা আলাদা খতিয়ান করতে চাইলে রেজিস্টার্ড বণ্টননামা দলিল প্রয়োজন।",
+   "question_bn": "উত্তরাধিকার সূত্রে পাওয়া জমির নামজারি কীভাবে করব?"
+  },
+  "9": {
+   "en": "Yes. All owners' names and ownership shares can be included in one joint mutation application.\n\nEach owner receives ownership according to their respective share.\n\nFor inherited land, joint mutation is the normal process when the heirs have not agreed on a partition.\n\nIf they want separate khatians later, they can apply for land partition using a registered Partition Deed.",
+   "question_en": "Can multiple owners apply for Joint Mutation of the same land?",
+   "bn": "হ্যাঁ, একাধিক মালিকের নামে যৌথ নামজারি করা যায়।\n\nএকই আবেদনে সব মালিকের নাম ও জমির অংশ উল্লেখ করতে হবে। প্রত্যেকে নিজের অংশ অনুযায়ী মালিকানা পাবেন।\n\nউত্তরাধিকার সূত্রে পাওয়া জমি আপোষে ভাগ না হলে যৌথ নামজারিই সাধারণ পদ্ধতি। পরে আলাদা খতিয়ান করতে চাইলে বণ্টননামা দলিলের মাধ্যমে জমাভাগের আবেদন করতে হবে।",
+   "question_bn": "জমির একাধিক মালিক থাকলে যৌথ নামজারি করা যাবে কি?"
+  },
+  "10": {
+   "en": "Subject\tOriginal (Survey) Khatian\tMutation Khatian\nPrepared by\tDirectorate of Land Records and Surveys during a survey\tAssistant Commissioner (Land) Office\nWhen created\tDuring CS, SA, RS, and BS surveys\tWhen ownership changes between two surveys\nShows\tOwner during the survey period\tOwner after the latest ownership transfer\nWhere to find it\tdlrms.land.gov.bd / eporcha.gov.bd\tMutation khatian section of DLRMS and the mutation dashboard\n\nUntil a new survey is published, the mutation khatian serves as the updated ownership record.",
+   "question_en": "What is the difference between a Mutation Khatian and an Original Khatian?",
+   "bn": "বিষয়\tমূল বা জরিপ খতিয়ান\tনামজারি খতিয়ান\nকে তৈরি করে\tভূমি রেকর্ড ও জরিপ অধিদপ্তর\tসহকারী কমিশনার (ভূমি) অফিস\nকখন তৈরি হয়\tCS, SA, RS, BS জরিপের সময়\tদুই জরিপের মাঝখানে মালিকানা পরিবর্তন হলে\nকী দেখায়\tজরিপের সময়কার মালিকের তথ্য\tসর্বশেষ হস্তান্তরের পরের মালিকের তথ্য\nকোথায় পাওয়া যায়\tDLRMS / ePorcha\tDLRMS-এর নামজারি খতিয়ান অংশ ও নামজারি ড্যাশবোর্ড\n\nনতুন জরিপ প্রকাশিত না হওয়া পর্যন্ত নামজারি খতিয়ানই মালিকানার হালনাগাদ রেকর্ড হিসেবে ব্যবহৃত হয়।",
+   "question_bn": "নামজারি খতিয়ান ও মূল খতিয়ানের মধ্যে পার্থক্য কী?"
+  },
+  "11": {
+   "en": "A Khatian (Porcha / Record of Rights) is an official land ownership record based on a mouza. It contains the owner's name, dag number, land area, land classification, and ownership share.\n\nIt is needed for land mutation, buying and selling land, bank loans, and inheritance distribution. You also need to add your khatian to your ldtax profile to pay land development tax.",
+   "question_en": "What is a Khatian and why is it necessary?",
+   "bn": "খতিয়ান বা পর্চা (Record of Rights) হলো মৌজাভিত্তিক সরকারি জমির মালিকানার রেকর্ড।\n\nএতে সাধারণত থাকে:\n- জমির মালিকের নাম।\n- দাগ নম্বর।\n- জমির পরিমাণ।\n- জমির শ্রেণি।\n- মালিকের জমির অংশ।\nনামজারি, জমি কেনা-বেচা, ব্যাংক ঋণ এবং উত্তরাধিকার সূত্রে জমি বণ্টনের জন্য খতিয়ান প্রয়োজন হয়। ভূমি উন্নয়ন কর দিতে ldtax প্রোফাইলেও খতিয়ান যুক্ত করতে হয়।",
+   "question_bn": "খতিয়ান কী এবং এটি কেন প্রয়োজন?"
+  },
+  "12": {
+   "en": "1. Visit dlrms.land.gov.bd or eporcha.gov.bd.\n2. Select your division, district, and upazila.\n3. Select the khatian type: CS, SA, RS, BS, or Mutation Khatian.\n4. Select the mouza. If you do not know its name, use the JL number.\n5. Search using the khatian number, dag number, or owner's name.\nViewing records is free. You can also use settlement.gov.bd/Khatian.",
+   "question_en": "How can I search for land Khatian online?",
+   "bn": "1. dlrms.land.gov.bd অথবা eporcha.gov.bd ওয়েবসাইটে প্রবেশ করুন।\n\n2. বিভাগ, জেলা ও উপজেলা নির্বাচন করুন।\n\n3. খতিয়ানের ধরন নির্বাচন করুন—CS, SA, RS, BS অথবা নামজারি খতিয়ান।\n\n4. মৌজা নির্বাচন করুন। মৌজার নাম না জানলে JL নম্বর ব্যবহার করতে পারেন।\n\n5. খতিয়ান নম্বর, দাগ নম্বর অথবা মালিকের নাম দিয়ে অনুসন্ধান করুন।\n\nখতিয়ান অনলাইনে দেখা বিনামূল্যে। বিকল্প হিসেবে settlement.gov.bd/Khatian ব্যবহার করা যায়।",
+   "question_bn": "অনলাইনে জমির খতিয়ান কীভাবে অনুসন্ধান করব?"
+  },
+  "13": {
+   "en": "After finding your khatian, click “Apply” to request an online copy and pay the Tk. 100 fee online.\n\nAfter approval, you can download the QR-code-enabled online copy from your dashboard. Viewing the record does not require any fee.",
+   "question_en": "How can I download my land Porcha online?",
+   "bn": "প্রথমে অনলাইনে জমির খতিয়ান খুঁজে বের করুন।\n\nএরপর:\n\n1. “আবেদন করুন” অপশনে ক্লিক করুন।\n\n2. অনলাইন কপির জন্য আবেদন করুন।\n\n3. ১০০ টাকা ফি অনলাইনে পরিশোধ করুন।\n\n4. আবেদন অনুমোদিত হলে ড্যাশবোর্ড থেকে QR কোডযুক্ত অনলাইন পর্চা ডাউনলোড করুন।\n\nশুধু খতিয়ান দেখা বা অনুসন্ধান করার জন্য কোনো ফি লাগে না।",
+   "question_bn": "অনলাইনে নিজের জমির পর্চা কীভাবে ডাউনলোড করব?"
+  },
+  "14": {
+   "en": "Apply for a certified copy through the same portal.\n\nThe fee is Tk. 100. If you want home delivery by post, an additional Tk. 40 postal charge applies. Therefore, the total cost is Tk. 140.\n\nYou can collect the copy by post or from the relevant office.",
+   "question_en": "How can I collect a certified copy of a Khatian?",
+   "bn": "dlrms.land.gov.bd পোর্টালে সার্টিফাইড কপির জন্য আবেদন করতে হবে।\n- সার্টিফাইড কপির ফি: ১০০ টাকা।\n- ডাকযোগে বাড়িতে নিতে ডাক মাশুল: ৪০ টাকা।\n- মোট খরচ: ১৪০ টাকা।\nডাকযোগে অথবা সংশ্লিষ্ট অফিস থেকে কপি সংগ্রহ করা যায়।",
+   "question_bn": "সার্টিফাইড খতিয়ানের কপি কীভাবে সংগ্রহ করব?"
+  },
+  "15": {
+   "en": "Khatian\tFull form\tDescription\nCS\tCadastral Survey\tThe first field survey during the British period under the Bengal Tenancy Act, 1885.\nSA\tState Acquisition\tUpdated after the abolition of the zamindari system under the State Acquisition and Tenancy Act, 1950.\nRS\tRevisional Survey\tA revised khatian prepared through a new field survey.\nBS / BRS\tBangladesh (Revisional) Survey\tA survey conducted after independence; it is generally the latest survey in many areas.\n\nDigital surveys (BDS) are also ongoing. You can check the latest survey of your mouza in the mouza list under “Name of the Latest Conducted Survey.”",
+   "question_en": "What is the difference between CS, SA, RS, and BS Khatian?",
+   "bn": "খতিয়ান\tপূর্ণরূপ\tবিবরণ\nCS\tCadastral Survey\tব্রিটিশ আমলে ১৮৮৫ সালের বঙ্গীয় প্রজাস্বত্ব আইনের অধীনে প্রথম মাঠ জরিপ। এটি সবচেয়ে পুরোনো জরিপ।\nSA\tState Acquisition\t১৯৫০ সালের রাষ্ট্রীয় অধিগ্রহণ ও প্রজাস্বত্ব আইনের পর জমিদারি উচ্ছেদের সময় তৈরি রেকর্ড। এতে নতুন করে মাঠ জরিপ করা হয়নি।\nRS\tRevisional Survey\tআগের রেকর্ড সংশোধনের জন্য নতুন করে মাঠ জরিপ করে তৈরি করা খতিয়ান।\nBS / BRS\tBangladesh (Revisional) Survey\tস্বাধীনতার পরের জরিপ। এটি অনেক এলাকায় সর্বশেষ জরিপ। ঢাকায় একে “সিটি জরিপ” বলা হয়।\n\nবর্তমানে ডিজিটাল জরিপ বা BDS চলছে। নিজের মৌজার সর্বশেষ জরিপ কোনটি তা মৌজা তালিকার “সর্বশেষ পরিচালিত জরিপের নাম” কলামে দেখা যায়।",
+   "question_bn": "CS, SA, RS ও BS খতিয়ানের মধ্যে পার্থক্য কী?"
+  },
+  "16": {
+   "en": "- Search by dag number or owner's name on DLRMS.\n- If you do not know the mouza name, search using the JL number.\n- Check old deeds, tax receipts (Dakhila), or previous Porcha copies.\n- Log in to ldtax and check your registered holding list or “Holding Tree.” It may show the mouza, holding number, khatian number, and land area.\n- If you still cannot find the record, contact the Union Land Office with the owner's name and mouza information, or call 16122.",
+   "question_en": "How can I find land records if I do not know the Khatian number?",
+   "bn": "খতিয়ান নম্বর জানা না থাকলেও কয়েকটি উপায়ে জমির খতিয়ান খুঁজে পাওয়া যায়:\n- দাগ নম্বর দিয়ে অনুসন্ধান করুন।\n- জমির মালিকের নাম দিয়ে অনুসন্ধান করুন।\n- মৌজার JL নম্বর ব্যবহার করুন।\n- পুরোনো দলিল বা ভূমি উন্নয়ন করের রসিদ দেখুন।\n- ldtax.gov.bd-তে হোল্ডিংয়ের তথ্য যাচাই করুন।\n- প্রয়োজন হলে ইউনিয়ন ভূমি অফিসে যোগাযোগ করুন অথবা ১৬১২২ নম্বরে কল করুন।",
+   "question_bn": "খতিয়ান নম্বর জানা না থাকলে জমির খতিয়ান কীভাবে খুঁজে বের করব?"
+  },
+  "17": {
+   "en": "There are different procedures depending on the type of mistake:\n- Mutation Khatian: Apply online for khatian correction to the Assistant Commissioner (Land). The application fee is Tk. 20. Attach the deed, previous khatian, and NID. This is handled as a miscellaneous case.\n- Office-related mistake: If the office itself made a mistake in the DCR or khatian, the correction is free.\n- Final Survey Khatian: Usually, you need to file a case with the Land Survey Tribunal. Consult a lawyer.\n- Record correction based on a court order is also an available land service.",
+   "question_en": "How can I correct an owner's name if it is wrong in the Khatian?",
+   "bn": "নামজারি খতিয়ানে ভুল থাকলে সহকারী কমিশনার (ভূমি) বা AC Land অফিসে সংশোধনের আবেদন করতে হবে।\n- নামজারি খতিয়ান সংশোধনের আবেদনের ফি ২০ টাকা।\n- অফিসের ভুল হলে সংশোধন বিনামূল্যে হওয়ার কথা।\n- চূড়ান্ত জরিপ খতিয়ানে ভুল থাকলে সংশ্লিষ্ট Land Survey Tribunal-এ যেতে হতে পারে।",
+   "question_bn": "খতিয়ানে ভুল থাকলে কীভাবে সংশোধন করব?"
+  },
+  "18": {
+   "en": "- Apply for a certified copy online. Even if the original record has not been digitized, the copy may be prepared from the record room.\n- Contact the District Commissioner's Office record room for CS/SA/RS records or the Zonal Settlement Office for BS and ongoing survey records.\n- You can check the mouza list's “All Zones” sheet to identify the relevant Zonal Settlement Office.\n- If you face problems, call 16122 or submit a complaint.",
+   "question_en": "What should I do if an old Khatian is not available online?",
+   "bn": "- অনলাইনে সার্টিফাইড কপির জন্য আবেদন করুন। মূল রেকর্ড ডিজিটাইজ না হলেও রেকর্ডরুম থেকে কপি প্রস্তুত করা হতে পারে।\n- CS/SA/RS রেকর্ডের জন্য জেলা প্রশাসকের কার্যালয়ের রেকর্ডরুমে যোগাযোগ করুন।\n- BS বা চলমান জরিপের রেকর্ডের জন্য জোনাল সেটেলমেন্ট অফিসে যোগাযোগ করুন।\n- প্রয়োজন হলে ১৬১২২ নম্বরে কল করুন।",
+   "question_bn": "পুরোনো খতিয়ান অনলাইনে পাওয়া না গেলে কী করণীয়?"
+  },
+  "19": {
+   "en": "You must add your khatian to your registered profile and receive approval before making an online payment.\n1. Log in to ldtax.gov.bd or land.gov.bd.\n2. Select “Land Development Tax” from the dashboard.\n3. Go to “Khatian” → “Click to Provide New Khatian Information.” Select the ownership type and submit your khatian application.\n4. After verification and approval by the Union Land Assistant Officer, your holding will appear in the “Holding List.”\n5. Open the holding details, click “Online Payment,” select a payment gateway, and complete the payment.\n6. Download your receipt from the “Dakhila” option.\nTo pay tax on someone else's holding, apply through the “Representative Payment” option. Payment will be possible after approval by the Union Land Assistant Officer.",
+   "question_en": "How can I pay land development tax online?",
+   "bn": "নিবন্ধিত প্রোফাইল থেকে খতিয়ান যুক্ত করে অনুমোদন পাওয়ার পর অনলাইনে খাজনা পরিশোধ করতে হয়।\n\n1. ldtax.gov.bd অথবা land.gov.bd-তে লগইন করুন।\n\n2. ড্যাশবোর্ড থেকে “ভূমি উন্নয়ন কর” অপশনে যান।\n\n3. “খতিয়ান” থেকে “নতুন খতিয়ান তথ্য প্রদান করতে ক্লিক করুন” নির্বাচন করে মালিকানার ধরন অনুযায়ী আবেদন করুন।\n\n4. ইউনিয়ন ভূমি সহকারী কর্মকর্তা যাচাই করে অনুমোদন দিলে “হোল্ডিং তালিকা”তে আপনার হোল্ডিং দেখা যাবে।\n\n5. হোল্ডিংয়ের “বিস্তারিত” অপশনে গিয়ে “অনলাইন পেমেন্ট” নির্বাচন করুন।\n\n6. পেমেন্ট গেটওয়ে বেছে নিয়ে টাকা পরিশোধ করুন।\n\n7. পেমেন্ট সম্পন্ন হলে “দাখিলা” অপশন থেকে রসিদ ডাউনলোড করুন।\n\nঅন্যের হোল্ডিংয়ের কর দিতে চাইলে “প্রতিনিধি পেমেন্ট” অপশনে আবেদন করতে হবে। ইউনিয়ন ভূমি সহকারী কর্মকর্তা অনুমোদন দিলে পেমেন্ট করা যাবে।",
+   "question_bn": "অনলাইনে জমির খাজনা কীভাবে পরিশোধ করব?"
+  },
+  "20": {
+   "en": "You need:\n- Registered mobile number or email and password.\n- Verified National Identity Card (NID) information.\n- Land division, district, upazila, mouza, khatian number, and khatian copy.\n- Ownership type (self-owned or inherited share).\n- A mobile banking, card, or internet banking account for payment.",
+   "question_en": "What information is required to pay land development tax?",
+   "bn": "প্রয়োজনীয় তথ্যগুলো হলো:\n- নিবন্ধিত মোবাইল নম্বর বা ইমেইল এবং পাসওয়ার্ড।\n- যাচাইকৃত জাতীয় পরিচয়পত্রের তথ্য (NID যাচাই বাধ্যতামূলক)।\n- জমির বিভাগ, জেলা, উপজেলা ও মৌজার তথ্য।\n- খতিয়ান নম্বর ও খতিয়ানের কপি।\n- মালিকানার ধরন—নিজের জমি অথবা ওয়ারিশ সূত্রে পাওয়া অংশ।\n- পেমেন্টের জন্য মোবাইল ব্যাংকিং, কার্ড অথবা ইন্টারনেট ব্যাংকিং অ্যাকাউন্ট।",
+   "question_bn": "ভূমি উন্নয়ন কর পরিশোধ করতে কী কী তথ্য প্রয়োজন?"
+  },
+  "21": {
+   "en": "1. Select either a mobile number or email address. Email is not mandatory.\n2. Enter your name in English.\n3. Enter your mobile number in English or provide your email.\n4. Enter the displayed verification code.\n5. Verify your account using the six-digit OTP sent to your mobile or email.\n6. Set your password.\n7. From the dashboard, click your name and go to “My Profile” → “Update Profile.”\n8. Verify your account using your NID information. Without NID verification, you cannot access the Ministry of Land's online services.\nThere is no registration deadline. If you were already registered in the old ldtax system, you do not need to register again. Log in using your previous mobile number and password.\n\nIf you do not have a smartphone, you can register through a Union Digital Center or call 16122.",
+   "question_en": "How can I register to pay land development tax online?",
+   "bn": "1. ldtax.gov.bd অথবা land.gov.bd ওয়েবসাইটে প্রবেশ করুন।\n\n2. নিবন্ধন অপশন নির্বাচন করুন।\n\n3. মোবাইল নম্বর বা ইমেইল দিয়ে অ্যাকাউন্ট তৈরি করুন।\n\n4. OTP দিয়ে মোবাইল নম্বর বা ইমেইল যাচাই করুন।\n\n5. নিজের নাম ইংরেজিতে লিখুন এবং পাসওয়ার্ড সেট করুন।\n\n6. NID-এর তথ্য দিয়ে পরিচয় যাচাই সম্পন্ন করুন।\n\nআগে থেকেই নিবন্ধিত থাকলে নতুন করে নিবন্ধন করার প্রয়োজন নেই। সমস্যা হলে ইউনিয়ন ডিজিটাল সেন্টার অথবা ১৬১২২ নম্বরে সহায়তা নিন।",
+   "question_bn": "অনলাইনে ভূমি উন্নয়ন কর দেওয়ার জন্য কীভাবে নিবন্ধন করব?"
+  },
+  "22": {
+   "en": "Yes. The online payment gateway supports mobile banking services such as bKash, Nagad, Rocket, and Upay, as well as cards and internet banking.\n\nYou will receive payment confirmation through SMS or email.\n\nTo pay cash at a bank:\n1. Select “Online Payment” → “e-Challan / OTC.”\n2. A tracking number will be generated.\n3. Use that number to pay at the bank.\n4. After payment, select “Challan Verification” to receive your Dakhila.",
+   "question_en": "Can I pay land development tax through mobile banking?",
+   "bn": "অনলাইনে সাধারণত নিচের পদ্ধতিগুলো ব্যবহার করা যায়:\n- বিকাশ (bKash)।\n- নগদ (Nagad)।\n- রকেট (Rocket)।\n- উপায় (Upay)।\n- ডেবিট বা ক্রেডিট কার্ড।\n- ইন্টারনেট ব্যাংকিং।\nএছাড়া ব্যাংকে OTC বা চালানের মাধ্যমেও নির্ধারিত পদ্ধতিতে পেমেন্ট করা যায়।",
+   "question_bn": "অনলাইনে খাজনা পরিশোধের জন্য কোন কোন পেমেন্ট পদ্ধতি ব্যবহার করা যায়?"
+  },
+  "23": {
+   "en": "A Dakhila is the official receipt for paying land development tax.\n\nIt is an important document used as evidence of land ownership and possession. It may also be required for mutation and land transactions.\n\nTo download it:\n- After payment, select “Dakhila” from the left-side menu.\n- Open the receipt for your paid holding.\n- Click “Details” to see the receipt information.\n- Click “Payment Details” to see the transaction ID, Dakhila number, and payment date.\n- You can download or print the receipt as a PDF.\nThe Dakhila contains a QR code.",
+   "question_en": "What is a Land Development Tax Dakhila and how can I download it?",
+   "bn": "দাখিলা হলো ভূমি উন্নয়ন কর পরিশোধের সরকারি রসিদ। এটি প্রমাণ করে যে নির্দিষ্ট জমির জন্য নির্দিষ্ট সময়ের কর পরিশোধ করা হয়েছে।\n\nদাখিলা সংগ্রহের জন্য:\n\n1. ldtax.gov.bd-তে লগইন করুন।\n\n2. হোল্ডিং তালিকা থেকে নিজের হোল্ডিং নির্বাচন করুন।\n\n3. কর পরিশোধ সম্পন্ন করুন।\n\n4. “দাখিলা” অপশন থেকে রসিদ ডাউনলোড করুন।\n\nদাখিলায় QR কোড থাকে, যার মাধ্যমে রসিদ যাচাই করা যায়।",
+   "question_bn": "দাখিলা কী এবং এটি কীভাবে সংগ্রহ করব?"
+  },
+  "24": {
+   "en": "The online system shows both outstanding and current tax together. It automatically calculates the applicable late fee or interest.\n- The tax year runs from 1 July to 30 June.\n- There is no penalty if payment is made by 30 June.\n- A yearly penalty of 6.25% applies to outstanding tax for the first three years.\n- If tax remains unpaid for more than three years, it is collected through a certificate case.\n- You can pay advance tax for up to three years.\nIf you think the outstanding year or amount is incorrect, submit an objection from the holding details.",
+   "question_en": "How can I pay previous years' unpaid land tax?",
+   "bn": "ভূমি উন্নয়ন করের করবছর জুলাই থেকে জুন পর্যন্ত।\n- ৩০ জুনের মধ্যে কর পরিশোধ করলে সাধারণত জরিমানা লাগে না।\n- প্রথম ৩ বছরের বকেয়া করের ওপর বছরে ৬.২৫% হারে জরিমানা প্রযোজ্য।\n- ৩ বছরের বেশি বকেয়া থাকলে সার্টিফিকেট মামলা হতে পারে।\n- সর্বোচ্চ ৩ বছরের অগ্রিম কর পরিশোধ করা যায়।",
+   "question_bn": "আগের বছরের বকেয়া ভূমি উন্নয়ন কর কীভাবে পরিশোধ করব?"
+  },
+  "25": {
+   "en": "- After logging in, the Land Development Tax dashboard shows your total holdings, Dakhilas, and total tax demand.\n- Before logging in, use the “Calculator” option. Enter the land area, land classification, and quantity to estimate the tax.\n- Tax depends on land use (agricultural, residential, industrial, or commercial), location, and land area.\n- A family dependent on agriculture does not have to pay tax on up to 25 bighas (8.25 acres) of agricultural land. If the land exceeds this limit, tax applies to the entire land.",
+   "question_en": "How can I know how much land development tax I need to pay?",
+   "bn": "খাজনার পরিমাণ জানার জন্য:\n- ldtax.gov.bd-তে লগইন করলে ড্যাশবোর্ডে মোট হোল্ডিং, দাখিলা ও মোট দাবির পরিমাণ দেখা যায়।\n- লগইন করার আগে “ক্যালকুলেটর” অপশনে জমির এলাকা, শ্রেণি ও পরিমাণ দিয়ে আনুমানিক কর হিসাব করা যায়।\nকর নির্ধারণের ক্ষেত্রে বিবেচনা করা হয়:\n- জমির ব্যবহার—কৃষি, আবাসিক, শিল্প বা বাণিজ্যিক।\n- জমির অবস্থান ও মৌজা।\n- জমির পরিমাণ।\nকৃষিকাজের ওপর নির্ভরশীল পরিবারের মোট কৃষিজমি ২৫ বিঘা বা ৮.২৫ একর পর্যন্ত হলে ভূমি উন্নয়ন কর দিতে হয় না। এর বেশি হলে পুরো জমির ওপর কর প্রযোজ্য হয়।",
+   "question_bn": "আমার জমির খাজনা কত টাকা দিতে হবে তা কীভাবে জানব?"
+  },
+  "26": {
+   "en": "Use the “Payment Reconciliation” option.\n1. Log in and select “Payment Reconciliation” from the left-side menu.\n2. Enter the holding number, transaction number, payment amount, and date.\n3. Click “Submit” to complete the process and retrieve the Dakhila.\nIf you paid through a bank challan, use “Challan Verification.”\n\nIf the problem continues, call 16122 with your transaction ID or submit an objection through the “Objection” option.",
+   "question_en": "What should I do if I do not receive a Dakhila after paying tax online?",
+   "bn": "এক্ষেত্রে “Payment Reconciliation” অপশন ব্যবহার করুন।\n\n1. ldtax.gov.bd-তে লগইন করুন।\n\n2. বাম পাশের মেনু থেকে “পেমেন্ট রিকন্সিলিয়েশন” নির্বাচন করুন।\n\n3. হোল্ডিং নম্বর, ট্রানজেকশন নম্বর, টাকার পরিমাণ ও পেমেন্টের তারিখ দিন।\n\n4. “প্রেরণ করুন” অপশনে ক্লিক করুন।\n\nব্যাংকে চালানের মাধ্যমে টাকা দিলে “চালান যাচাই” অপশন ব্যবহার করুন। এরপরও দাখিলা না পেলে ট্রানজেকশন আইডিসহ ১৬১২২ নম্বরে কল করুন অথবা “আপত্তি” অপশনে অভিযোগ জানান।",
+   "question_bn": "অনলাইনে খাজনা পরিশোধ করার পরও দাখিলা না পেলে কী করব?"
+  },
+  "27": {
+   "en": "Check and compare these three records. The owner's name and ownership share should match:\n1. Khatian: Check the latest survey and mutation khatian at dlrms.land.gov.bd.\n2. Deed: Check the seller's deed and previous ownership deeds. Collect certified copies from the Sub-Registry Office for verification.\n3. Dakhila: Check whose name appears on the latest land development tax receipt.\nThe online system also provides information about land ownership history and dag history. You should also visit the land and verify its actual possession.",
+   "question_en": "How can I verify the actual owner of a piece of land?",
+   "bn": "জমির প্রকৃত মালিকানা যাচাই করতে তিনটি বিষয় মিলিয়ে দেখতে হবে:\n\n1. খতিয়ান: dlrms.land.gov.bd-এ সর্বশেষ জরিপ ও নামজারি খতিয়ান যাচাই করুন।\n\n2. দলিল: জমির মূল দলিল এবং আগের মালিকদের বায়া দলিল পরীক্ষা করুন।\n\n3. দাখিলা: ভূমি উন্নয়ন করের সর্বশেষ দাখিলা যাচাই করুন।\n\nএছাড়া অনলাইনে জমির মালিকানার ইতিহাস এবং বাস্তবে জমির দখল কার কাছে আছে, সেটিও যাচাই করা উচিত।",
+   "question_bn": "কোনো জমির প্রকৃত মালিক কে তা কীভাবে যাচাই করব?"
+  },
+  "28": {
+   "en": "Before purchasing land, check the following:\n- The seller's latest survey khatian and mutation khatian.\n- The original deed and the chain of previous ownership deeds.\n- Land development tax receipts up to the current year.\n- The dag number and boundaries on the mouza map, along with actual possession of the land.\n- Whether the land is Khas, vested, or acquired by the government.\n- Whether the land is mortgaged to a bank.\n- Whether any civil or revenue case is pending regarding the land.\n- For inherited land, whether all legal heirs are included among the sellers and whether a registered Partition Deed exists.",
+   "question_en": "What documents should I check before buying land?",
+   "bn": "জমি কেনার আগে নিচের বিষয়গুলো ভালোভাবে যাচাই করুন:\n- সর্বশেষ খতিয়ান ও নামজারি খতিয়ান।\n- মূল দলিল এবং আগের মালিকদের বায়া দলিল।\n- ভূমি উন্নয়ন করের সর্বশেষ দাখিলা।\n- মৌজা ম্যাপ, দাগ নম্বর ও জমির পরিমাণ।\n- জমির বাস্তব দখল ও সীমানা।\n- জমি খাস, অর্পিত বা অধিগ্রহণকৃত কি না।\n- জমি ব্যাংকে বন্ধক আছে কি না।\n- জমি নিয়ে কোনো মামলা বা বিরোধ আছে কি না।\n- জমির অন্য ওয়ারিশ বা অংশীদার আছে কি না এবং বণ্টন সম্পন্ন হয়েছে কি না।\nপ্রয়োজনে আইনজীবী বা অভিজ্ঞ ভূমি বিশেষজ্ঞের সহায়তা নিন।",
+   "question_bn": "জমি কেনার আগে কী কী বিষয় যাচাই করা উচিত?"
+  },
+  "29": {
+   "en": "Subject\tDeed\tKhatian\nMeaning\tA legal document of land transfer, such as a sale deed, gift deed, or partition deed\tAn official government land ownership record\nWhere prepared\tSub-Registry Office under the Ministry of Law\tLand Records and Survey Department / AC Land Office\nWhat it proves\tWho transferred the land to whom\tWho is recorded as the owner in government records\nNext step\tMutation is required after the deed\tUpdated through mutation\n\nA deed is the source of ownership, while a khatian is the government's official record of that ownership. Both are important.",
+   "question_en": "What is the difference between a Deed and a Khatian?",
+   "bn": "বিষয়\tদলিল\tখতিয়ান\nঅর্থ\tজমির মালিকানা হস্তান্তরের লিখিত আইনি নথি\tজমির মালিকানা ও বিবরণের সরকারি রেকর্ড\nতৈরি হয়\tজমি ক্রয়, বিক্রয়, দান বা হস্তান্তরের সময়\tসরকারি জরিপ বা নামজারির সময়\nকী থাকে\tক্রেতা-বিক্রেতার তথ্য, জমির বিবরণ ও হস্তান্তরের শর্ত\tমালিকের নাম, দাগ নম্বর, জমির পরিমাণ ও অংশ\nকোথায় পাওয়া যায়\tসাব-রেজিস্ট্রি অফিস\tভূমি রেকর্ড ও জরিপের সরকারি পোর্টাল\n\nদলিল ও খতিয়ান দুটিই গুরুত্বপূর্ণ। জমির মালিকানা যাচাই করতে দুটির তথ্য মিলিয়ে দেখা উচিত।",
+   "question_bn": "দলিল ও খতিয়ানের মধ্যে পার্থক্য কী?"
+  },
+  "30": {
+   "en": "Inherited land is divided according to the inheritance laws applicable to the deceased person's religion.\n\nUnder the general Muslim inheritance rule (Faraid), a son usually receives twice the share of a daughter. However, the fixed shares of the wife, parents, and other eligible heirs must be considered first.\n\nHindu, Christian, and other communities follow different rules. The exact share depends on the family structure. Therefore, consult a lawyer or inheritance specialist.\n\nThe process is:\n1. Collect the Warish Certificate.\n2. Apply for joint mutation with all legal heirs.\n3. If separate possession and khatians are required, register a mutual Partition Deed and then apply for land partition.\n4. If the heirs cannot reach an agreement, file a partition case in a civil court.",
+   "question_en": "How is inherited land divided among brothers and sisters?",
+   "bn": "উত্তরাধিকার সূত্রে পাওয়া জমির ভাগ ব্যক্তির ধর্ম এবং প্রযোজ্য উত্তরাধিকার আইন অনুযায়ী নির্ধারিত হয়।\n\nমুসলিম উত্তরাধিকার আইনে সাধারণভাবে ছেলে মেয়ের দ্বিগুণ অংশ পায়। তবে নির্দিষ্ট উত্তরাধিকারীদের নির্ধারিত অংশ আগে হিসাব করতে হয়। অন্যান্য ধর্মীয় সম্প্রদায়ের ক্ষেত্রে উত্তরাধিকার বণ্টনের নিয়ম ভিন্ন হতে পারে।\n\nপ্রয়োজনীয় কাগজপত্র ও প্রক্রিয়া:\n- ওয়ারিশ সনদ সংগ্রহ করুন।\n- মৃত ব্যক্তির মৃত্যুসনদ সংগ্রহ করুন।\n- সব ওয়ারিশের তথ্য যাচাই করুন।\n- যৌথ নামজারির আবেদন করুন।\n- আলাদা অংশে জমি ভাগ করতে চাইলে রেজিস্টার্ড বণ্টননামা দলিল করুন অথবা প্রয়োজনে আদালতের সহায়তা নিন।",
+   "question_bn": "উত্তরাধিকার সূত্রে পাওয়া জমি কীভাবে ভাগ করা হয়?"
+  },
+  "31": {
+   "en": "You can use the following documents:\n- Warish Certificate issued by the Union Parishad, Municipality, or City Corporation. A court-issued Succession Certificate can provide stronger evidence.\n- Death Certificate of the deceased owner and the deceased owner's khatian or deed.\n- Mutation Khatian in your own name, which is one of the most effective official records.\n- Land development tax Dakhila in your own name.\n- Registered Partition Deed, if the land has already been divided.",
+   "question_en": "How can I prove ownership of land received through inheritance?",
+   "bn": "সাধারণত নিচের কাগজপত্র প্রয়োজন হয়:\n- ওয়ারিশ সনদ।\n- মৃত ব্যক্তির মৃত্যুসনদ।\n- মৃত ব্যক্তির জমির খতিয়ান বা দলিল।\n- নিজের নামে নামজারি খতিয়ান।\n- ভূমি উন্নয়ন করের দাখিলা।\n- আলাদা ভাগ হয়ে থাকলে রেজিস্টার্ড বণ্টননামা দলিল।",
+   "question_bn": "উত্তরাধিকার সূত্রে পাওয়া জমির মালিকানা প্রমাণ করতে কী কী কাগজ লাগে?"
+  },
+  "32": {
+   "en": "1. Collect the Death Certificate and Warish Certificate.\n2. Log in to your registered account at land.gov.bd and apply for mutation under “Inheritance (Warish).” Include information about all legal heirs.\n3. After approval, a new khatian and holding will be created.\n4. Add your share of the khatian to ldtax and pay the land development tax. Select “Inherited Ownership” when applying to add the khatian.\nA separate deed registration is not required for inheritance. Mutation serves as the official updated land record.",
+   "question_en": "How is land transferred to legal heirs after a person dies?",
+   "bn": "মালিক মারা গেলে উত্তরাধিকারীদের নামে নামজারি করতে হবে।\n\nপ্রক্রিয়া:\n\n1. মৃত ব্যক্তির মৃত্যুসনদ সংগ্রহ করুন।\n\n2. ওয়ারিশ সনদ সংগ্রহ করুন।\n\n3. ই-নামজারিতে “উত্তরাধিকার” বা “ওয়ারিশ” সূত্র নির্বাচন করে আবেদন করুন।\n\n4. মৃত মালিকের খতিয়ান ও প্রয়োজনীয় কাগজপত্র সংযুক্ত করুন।\n\n5. সব ওয়ারিশের নাম ও অংশ উল্লেখ করুন।\n\n6. আবেদন অনুমোদিত হলে নতুন নামজারি খতিয়ান ও হোল্ডিং তৈরি হবে।\n\n7. এরপর নতুন হোল্ডিংয়ের মাধ্যমে ভূমি উন্নয়ন কর পরিশোধ করা যাবে।\n\nউত্তরাধিকার সূত্রে নামজারির জন্য সাধারণত আলাদা ক্রয়-বিক্রয়ের দলিল রেজিস্ট্রি করতে হয় না।",
+   "question_bn": "জমির মালিক মারা গেলে উত্তরাধিকারীদের নামে জমি কীভাবে হস্তান্তর হবে?"
+  },
+  "33": {
+   "en": "- Collect certified copies of both deeds from the Sub-Registry Office. Generally, the deed registered earlier receives priority if it is legally valid.\n- Submit an objection during the mutation application and attend the hearing.\n- File a civil case for deed cancellation or declaration of ownership.\n- A criminal case may also be filed against the seller for fraud.\n- Consult a lawyer. If you cannot afford legal services, contact the District Legal Aid Office.",
+   "question_en": "What should I do if the same land is sold to multiple people?",
+   "bn": "একই জমি একাধিক ব্যক্তির কাছে বিক্রি করা হলে বিষয়টি আইনি জটিলতা তৈরি করতে পারে।\n\nকরণীয়:\n- সংশ্লিষ্ট দলিলগুলোর সার্টিফাইড কপি সংগ্রহ করুন।\n- দলিলের তারিখ ও রেজিস্ট্রেশনের তথ্য যাচাই করুন।\n- সাধারণভাবে আগে বৈধভাবে রেজিস্ট্রি হওয়া দলিল অগ্রাধিকার পেতে পারে।\n- নামজারি নিয়ে আপত্তি থাকলে সংশ্লিষ্ট ভূমি অফিসে আপত্তি জানান এবং শুনানিতে অংশ নিন।\n- প্রয়োজনে দেওয়ানি আদালতে মামলা করুন।\n- প্রতারণা বা জালিয়াতি থাকলে আইন অনুযায়ী ফৌজদারি অভিযোগও করা যেতে পারে।\nএ ধরনের বিষয়ে আইনজীবীর পরামর্শ নেওয়া উচিত।",
+   "question_bn": "একই জমি দুইজনের কাছে বিক্রি করা হলে কী করণীয়?"
+  },
+  "34": {
+   "en": "1. File a General Diary (GD) at the nearest police station.\n2. Collect the deed number, registration year, and name of the Sub-Registry Office. These details may be available in your khatian, mutation file, or Dakhila.\n3. Apply for a certified copy of the deed at the Sub-Registry Office where the original deed was registered. Pay the required fee.\nA certified copy is legally acceptable for official purposes, just like the original deed.\n\nDeed-related services are handled by the Registration Directorate under the Ministry of Law, not by ldtax or land.gov.bd.",
+   "question_en": "How can I collect a new copy if my land deed is lost?",
+   "bn": "জমির মূল দলিল হারিয়ে গেলে:\n\n1. নিকটস্থ থানায় সাধারণ ডায়েরি (GD) করুন।\n\n2. দলিল নম্বর, রেজিস্ট্রেশনের সাল এবং কোন সাব-রেজিস্ট্রি অফিসে দলিলটি রেজিস্ট্রি হয়েছিল তা সংগ্রহ করুন।\n\n3. সংশ্লিষ্ট সাব-রেজিস্ট্রি অফিসে সার্টিফাইড কপির জন্য আবেদন করুন।\n\n4. নির্ধারিত ফি পরিশোধ করে দলিলের সার্টিফাইড কপি সংগ্রহ করুন।\n\nসার্টিফাইড কপি আইনগতভাবে গ্রহণযোগ্য।",
+   "question_bn": "জমির মূল দলিল হারিয়ে গেলে কী করব?"
+  },
+  "35": {
+   "en": "A Dag Number is a unique number assigned to each land plot on a mouza map.\n\nOne khatian may contain multiple dag numbers, and one dag may have multiple owners.\n\nThe dag number may change between surveys. For example, a CS dag number may be different from an RS dag number.\n\nYou can find it in:\n- Khatian.\n- The land schedule in the deed.\n- Mouza map.\n- Online khatian search at dlrms.land.gov.bd.\nYou can also find dag-based information through the ldtax calculator. The system provides dag history, showing ownership information related to a particular dag.",
+   "question_en": "What is a Dag Number and how can I find it?",
+   "bn": "দাগ নম্বর হলো মৌজা ম্যাপে প্রতিটি জমির খণ্ড বা প্লটের একটি নির্দিষ্ট নম্বর।\n- একটি খতিয়ানে একাধিক দাগ থাকতে পারে।\n- একটি দাগে একাধিক মালিক থাকতে পারেন।\n- জরিপ পরিবর্তনের কারণে একই জমির দাগ নম্বর পরিবর্তিত হতে পারে। যেমন CS দাগ ও RS দাগ আলাদা হতে পারে।\nদাগ নম্বর খুঁজে পাওয়ার উপায়:\n- খতিয়ান দেখুন।\n- জমির দলিলের তফসিল দেখুন।\n- মৌজা ম্যাপ দেখুন।\n- dlrms.land.gov.bd-তে খতিয়ান অনুসন্ধান করুন।\nঅনলাইন সিস্টেমে দাগের ইতিবৃত্তও দেখা যায়, অর্থাৎ একটি দাগে কারা মালিক ছিলেন বা আছেন তা জানা যায়।",
+   "question_bn": "জমির দাগ নম্বর কী এবং এটি কীভাবে খুঁজে বের করব?"
+  },
+  "36": {
+   "en": "A Mouza is the smallest revenue unit used in land surveys. It usually consists of one or more villages.\n\nEach mouza has a unique Jurisdiction List (JL) number within its upazila. Khatian and maps are organized according to mouza.\n\nYou can find the mouza name and JL number in these ways:\n- Check the beginning of your khatian or deed.\n- Check the mouza list, which contains district-wise and upazila-wise mouza names, JL numbers, land area in acres, and the latest survey information.\n- Select your upazila at dlrms.land.gov.bd to see the mouza list and JL numbers.\n- Ask at your local Union Land Office.",
+   "question_en": "What is a Mouza and how can I find its number?",
+   "bn": "মৌজা হলো ভূমি জরিপের সবচেয়ে ছোট রাজস্ব একক। সাধারণত একটি মৌজার মধ্যে এক বা একাধিক গ্রাম থাকতে পারে।\n\nপ্রতিটি মৌজার একটি JL (Jurisdiction List) নম্বর থাকে। খতিয়ান ও মৌজা ম্যাপ মৌজাভিত্তিক তৈরি হয়।\n\nমৌজার নাম ও JL নম্বর জানার উপায়:\n- খতিয়ান বা দলিলের শুরুতে মৌজার নাম ও JL নম্বর লেখা থাকে।\n- মৌজা তালিকায় জেলা ও উপজেলাভিত্তিক মৌজার নাম, JL নম্বর, আয়তন এবং সর্বশেষ জরিপের তথ্য পাওয়া যায়।\n- dlrms.land.gov.bd-তে উপজেলা নির্বাচন করলে মৌজার তালিকা দেখা যায়।\n- প্রয়োজনে ইউনিয়ন ভূমি অফিসে যোগাযোগ করুন।",
+   "question_bn": "মৌজা কী এবং মৌজা নম্বর কীভাবে জানব?"
+  },
+  "37": {
+   "en": "- To view: Visit map.land.gov.bd or the map section of dlrms.land.gov.bd. Select your district, upazila, and mouza.\n- To collect an official copy: Apply online and pay Tk. 520 for the mouza map and Tk. 110 for postal delivery within Bangladesh.\nThe total cost is Tk. 630, and the map will be delivered to your home by post.",
+   "question_en": "How can I view a Mouza Map online?",
+   "bn": "মৌজা ম্যাপ অনলাইনে দেখতে:\n\n1. map.land.gov.bd অথবা dlrms.land.gov.bd ওয়েবসাইটে প্রবেশ করুন।\n\n2. বিভাগ, জেলা, উপজেলা ও মৌজা নির্বাচন করুন।\n\n3. ম্যাপ অপশন থেকে জমির মৌজা ম্যাপ দেখুন।\n\nসরকারি মৌজা ম্যাপের কপি সংগ্রহ করতে অনলাইনে আবেদন করা যায়।\nফি-এর ধরন\tপরিমাণ\nমৌজা ম্যাপের ফি\t৫২০ টাকা\nদেশের ভেতরে ডাক মাশুল\t১১০ টাকা\nমোট\t৬৩০ টাকা\n\nম্যাপটি ডাকযোগে বাড়িতে পাঠানো হয়।",
+   "question_bn": "অনলাইনে জমির মৌজা ম্যাপ কীভাবে দেখব?"
+  },
+  "38": {
+   "en": "The standard government measurement units are Shotangsho (Decimal) and Acre.\nUnit\tSquare feet\tShotangsho\n1 Shotangsho (Decimal)\t435.6\t1\n1 Katha\t720\t1.65\n1 Bigha (20 Katha)\t14,400\t33\n1 Acre\t43,560\t100\n\nImportant conversions:\n- 1 Acre = 100 Shotangsho.\n- 1 Acre ≈ 3.03 Bigha.\n- 1 Acre ≈ 60.5 Katha.\n- 25 Bigha = 8.25 Acres.\nThe size of a Bigha or Katha may vary by region. Therefore, always verify the land area in Shotangsho or Acre in the deed and khatian.",
+   "question_en": "How can I convert land measurements between Shotangsho, Katha, Bigha, and Acre?",
+   "bn": "জমির পরিমাণ হিসাব করার জন্য নিচের এককগুলো ব্যবহার করা হয়:\nএকক\tবর্গফুট\tশতাংশ\n১ শতাংশ (শতক)\t৪৩৫.৬\t১\n১ কাঠা\t৭২০\t১.৬৫\n১ বিঘা (২০ কাঠা)\t১৪,৪০০\t৩৩\n১ একর\t৪৩,৫৬০\t১০০\n\nআরও কিছু হিসাব:\n- ১ একর = ১০০ শতাংশ।\n- ১ একর ≈ ৩.০৩ বিঘা।\n- ১ একর ≈ ৬০.৫ কাঠা।\n- ২৫ বিঘা = ৮.২৫ একর।\nমনে রাখতে হবে, বিঘা ও কাঠার পরিমাণ অঞ্চলভেদে ভিন্ন হতে পারে। তাই দলিল ও খতিয়ানে জমির পরিমাণ শতাংশ বা একরে মিলিয়ে নেওয়া ভালো।",
+   "question_bn": "জমির পরিমাণ শতাংশ, কাঠা, বিঘা ও একরে কীভাবে হিসাব করব?"
+  },
+  "39": {
+   "en": "1. Compare the deed, khatian, and mouza map to check whether the dag number and ownership share match.\n2. Ask a government surveyor (Kanungo/Amin) to measure the land according to the mouza map.\n3. If the khatian contains an error, apply for correction. If the deed contains an error, a correction deed is required.\n4. If a neighboring landowner has occupied your land, try to resolve the matter through mutual agreement or file a civil case.\nYour legal ownership is based on the area recorded in the deed and khatian, not only on the land you physically possess.",
+   "question_en": "What should I do if the land area in the deed is different from the actual land area?",
+   "bn": "এক্ষেত্রে নিচের ধাপগুলো অনুসরণ করুন:\n\n1. দলিল, খতিয়ান ও মৌজা ম্যাপে একই দাগ এবং জমির অংশ উল্লেখ আছে কি না যাচাই করুন।\n\n2. সরকারি সার্ভেয়ার বা আমিন দিয়ে মৌজা ম্যাপ অনুযায়ী জমি পরিমাপ করান।\n\n3. খতিয়ানে ভুল থাকলে সংশোধনের আবেদন করুন। দলিলে ভুল থাকলে সংশোধনী দলিলের প্রয়োজন হতে পারে।\n\n4. পাশের জমির মালিক জমি দখল করে থাকলে আপোষের চেষ্টা করুন অথবা প্রয়োজনে দেওয়ানি আদালতে মামলা করুন।\n\nজমির মালিকানা নির্ধারণে দলিল ও খতিয়ানের তথ্য গুরুত্বপূর্ণ। শুধু বাস্তব দখলের ভিত্তিতে মালিকানা নির্ধারিত হয় না।",
+   "question_bn": "দলিলে উল্লেখিত জমির পরিমাণ ও বাস্তব জমির পরিমাণ আলাদা হলে কী করব?"
+  },
+  "40": {
+   "en": "1. Collect a certified copy of the mouza map. The cost is Tk. 630.\n2. Identify the dag number and ownership share from your khatian on the map.\n3. Ask a surveyor from the Upazila Land Office or a licensed Amin to measure the land. Keep neighboring landowners present during the measurement.\n4. Place boundary markers with everyone's agreement and keep a written record.\n5. If a dispute occurs, request official measurement through the Assistant Commissioner (Land) or a court order.",
+   "question_en": "How can I determine the boundaries of my land?",
+   "bn": "নিজের জমির সীমানা নির্ধারণের জন্য:\n\n1. মৌজা ম্যাপের সার্টিফাইড কপি সংগ্রহ করুন। এর ফি ও ডাক মাশুলসহ মোট ৬৩০ টাকা।\n\n2. খতিয়ানের দাগ নম্বর ও জমির অংশ অনুযায়ী ম্যাপে নিজের জমি চিহ্নিত করুন।\n\n3. উপজেলা ভূমি অফিসের সার্ভেয়ার অথবা লাইসেন্সধারী আমিন দিয়ে জমি পরিমাপ করান।\n\n4. সম্ভব হলে পাশের জমির মালিকদের উপস্থিত রাখুন।\n\n5. সবার সম্মতিতে জমির সীমানায় খুঁটি স্থাপন করুন এবং লিখিতভাবে বিষয়টি সংরক্ষণ করুন।\n\nসীমানা নিয়ে বিরোধ হলে সহকারী কমিশনার (ভূমি) অথবা আদালতের সহায়তা নেওয়া যেতে পারে।",
+   "question_bn": "নিজের জমির সীমানা কীভাবে নির্ধারণ করব?"
+  },
+  "41": {
+   "en": "The following documents are generally required:\n- National Identity Cards and photographs of the buyer and seller.\n- Seller's ownership deed and previous ownership deeds.\n- Latest survey khatian and mutation khatian in the seller's name, along with DCR.\n- Land development tax Dakhila up to the current year.\n- For inherited land: Warish Certificate and Partition Deed.\n- Proof of payment of the required stamp duty, fees, pay order/challan, and source tax.\n- Affidavit and TIN, where applicable.\nAccording to reports, a new Ministry of Land rule may require mutation in the seller's name before registration. Verify this requirement with the relevant Sub-Registry Office.",
+   "question_en": "What documents are required for land registration when buying land?",
+   "bn": "জমি রেজিস্ট্রেশনের সময় সাধারণত নিচের কাগজপত্র প্রয়োজন হয়:\n- ক্রেতা ও বিক্রেতার জাতীয় পরিচয়পত্র এবং ছবি।\n- বিক্রেতার মালিকানার দলিল ও বায়া দলিল।\n- বিক্রেতার নামে সর্বশেষ জরিপ ও নামজারি খতিয়ান এবং DCR।\n- হাল সন পর্যন্ত ভূমি উন্নয়ন করের দাখিলা।\n- উত্তরাধিকার সূত্রে পাওয়া জমি হলে ওয়ারিশ সনদ ও বণ্টননামা।\n- নির্ধারিত স্ট্যাম্প ও ফি পরিশোধের পে-অর্ডার বা চালান।\n- উৎস কর পরিশোধের প্রমাণ।\n- প্রয়োজন অনুযায়ী হলফনামা ও TIN।\nবিক্রেতার নামে নামজারি ছাড়া রেজিস্ট্রেশন করা যাবে না—এমন নতুন নিয়মের খবর এসেছে। তাই রেজিস্ট্রেশনের আগে সংশ্লিষ্ট সাব-রেজিস্ট্রি অফিসে সর্বশেষ নিয়ম যাচাই করুন।",
+   "question_bn": "জমি কেনার সময় রেজিস্ট্রেশনের জন্য কী কী কাগজপত্র লাগে?"
+  },
+  "42": {
+   "en": "Registration costs are calculated as a percentage of the deed value and vary by location.\n\nFor a sale deed (Saf-Kabla), the main costs include:\nCost type\tDescription\nRegistration fee\t1% of the deed value\nStamp duty\tA percentage of the deed value\nLocal government tax\tA percentage of the deed value\nSource income tax (Gain Tax)\tPercentage or fixed amount per Katha, depending on the area's category (A–E)\nOther costs\tVAT, where applicable, affidavit stamp, N fee, E fee, and court fee\n\nFor example, a report by Prothom Alo showed a total registration cost of Tk. 130,710 for a Tk. 20 lakh land purchase in Chitalmari, Bagerhat.\n\nYou should check the Registration Directorate's online cost calculator or contact the Sub-Registry Office for the exact cost. Rates may change with the national budget.",
+   "question_en": "What government costs are required for land registration?",
+   "bn": "জমি রেজিস্ট্রেশনের খরচ দলিলে উল্লেখিত জমির মূল্যের ওপর নির্ভর করে। এলাকাভেদেও খরচ ভিন্ন হয়।\n\nসাফকবলা দলিলের ক্ষেত্রে সাধারণত নিচের খরচগুলো থাকে:\nখরচের ধরন\tবিবরণ\nরেজিস্ট্রেশন ফি\tদলিল মূল্যের ১%\nস্ট্যাম্প শুল্ক\tদলিল মূল্যের নির্দিষ্ট শতাংশ\nস্থানীয় সরকার কর\tদলিল মূল্যের নির্দিষ্ট শতাংশ\nউৎসে আয়কর বা Gain Tax\tএলাকার শ্রেণি অনুযায়ী নির্দিষ্ট শতাংশ বা কাঠাপ্রতি টাকা\nঅন্যান্য খরচ\tপ্রযোজ্য VAT, হলফনামার স্ট্যাম্প, এন ফি, ই ফি ও কোর্ট ফি\n\nউদাহরণ হিসেবে, বাগেরহাটের চিতলমারীতে ২০ লাখ টাকার জমির সাফকবলা দলিল রেজিস্ট্রেশনের মোট খরচ ১,৩০,৭১০ টাকা দেখানো হয়েছে।\n\nনিজ এলাকার সঠিক খরচ জানতে নিবন্ধন অধিদপ্তরের অনলাইন খরচ ক্যালকুলেটর অথবা সাব-রেজিস্ট্রি অফিসে যোগাযোগ করুন। সরকারি হার পরিবর্তিত হতে পারে।",
+   "question_bn": "জমি রেজিস্ট্রেশন করতে কী কী সরকারি খরচ দিতে হয়?"
+  },
+  "43": {
+   "en": "The new owner (buyer) must apply for e-Mutation online using “Purchase” as the ownership source.\n\nFollow the process described in Question 1 and pay the total mutation fee of Tk. 1,170, as explained in Question 4.\n\nAttach the newly registered deed, seller's khatian, and land tax Dakhila.\n\nThe seller may receive a hearing notice. After approval, a holding is automatically created in the buyer's name. The buyer can then pay land development tax through ldtax.",
+   "question_en": "How will mutation be completed in the new owner's name after selling land?",
+   "bn": "জমি কেনার পর নতুন মালিক বা ক্রেতাকে নিজের নামে ই-নামজারির আবেদন করতে হবে।\n\nপ্রক্রিয়া:\n\n1. অনলাইনে নিবন্ধিত প্রোফাইল থেকে “ক্রয়” সূত্রে নামজারির আবেদন করুন।\n\n2. নতুন রেজিস্ট্রি দলিল সংযুক্ত করুন।\n\n3. বিক্রেতার খতিয়ান ও ভূমি উন্নয়ন করের দাখিলা সংযুক্ত করুন।\n\n4. আবেদন ও নোটিশ ফি এবং অনুমোদনের পর DCR ফিসহ মোট ১,১৭০ টাকা পরিশোধ করুন।\n\n5. আবেদন অনুমোদিত হলে ক্রেতার নামে নতুন নামজারি খতিয়ান ও হোল্ডিং তৈরি হবে।\n\nএরপর ক্রেতা ldtax.gov.bd থেকে ভূমি উন্নয়ন কর পরিশোধ করতে পারবেন।",
+   "question_bn": "জমি বিক্রি করার পর নতুন মালিকের নামে নামজারি কীভাবে হবে?"
+  },
+  "44": {
+   "en": "1. Prepare the Hiba Deed through a deed writer or lawyer. Include the donor, recipient, dag and khatian numbers, and land area.\n2. Prepare the donor's mutation khatian, Dakhila, and NIDs of both parties. An affidavit may be required to prove a close family relationship.\n3. Both the donor and recipient must appear at the Sub-Registry Office to register the deed.\n4. After registration, the recipient must apply for e-Mutation using “Hiba” as the ownership source.\nHiba between a husband and wife, parents and children, brothers and sisters, and grandparents and grandchildren generally requires a much lower fixed fee than a sale deed. Check the current fee at the Sub-Registry Office.",
+   "question_en": "How can I prepare and register a Gift Deed or Hiba Deed for land?",
+   "bn": "জমির দানপত্র বা হেবা দলিল তৈরি ও রেজিস্ট্রির ধাপগুলো হলো:\n\n1. দলিল লেখক বা আইনজীবীর মাধ্যমে হেবা দলিল প্রস্তুত করুন। এতে দাতা, গ্রহীতা, দাগ নম্বর, খতিয়ান নম্বর ও জমির পরিমাণ উল্লেখ করতে হবে।\n\n2. দাতার নামজারি খতিয়ান, দাখিলা এবং উভয় পক্ষের NID প্রস্তুত রাখুন। ঘনিষ্ঠ আত্মীয়তার প্রমাণের জন্য হলফনামা প্রয়োজন হতে পারে।\n\n3. দাতা ও গ্রহীতা উভয়কে সাব-রেজিস্ট্রি অফিসে উপস্থিত হয়ে দলিল রেজিস্ট্রি করতে হবে।\n\n4. রেজিস্ট্রির পর গ্রহীতা “হেবা” সূত্রে ই-নামজারির আবেদন করবেন।\n\nস্বামী-স্ত্রী, মা-বাবা-সন্তান, ভাই-বোন এবং দাদা-নানার মধ্যে হেবা দলিলের ফি সাফকবলা দলিলের তুলনায় অনেক কম হতে পারে। বর্তমান ফি সাব-রেজিস্ট্রি অফিস থেকে যাচাই করুন।",
+   "question_bn": "জমির দানপত্র বা হেবা দলিল কীভাবে তৈরি ও রেজিস্ট্রি করতে হয়?"
+  },
+  "45": {
+   "en": "Partially. The government is working to digitize registered deeds under the Registration Act, 1908, and include them in a central database. However, not all deeds are currently available online.\n\nYou can verify related information in these ways:\n- Compare the khatian and dag information in the deed with the online records at DLRMS.\n- Scan the QR code on the online mutation DCR and khatian.\n- Scan the QR code on the Dakhila to verify the land tax receipt.\n- Use the deed number, registration year, and office name to collect a certified copy from the Sub-Registry Office's Balam Book and compare it with the original.\nThe last method is the most reliable.",
+   "question_en": "Is there any way to verify a land deed online?",
+   "bn": "হ্যাঁ, তবে অনলাইনে দলিল যাচাইয়ের ব্যবস্থা এখনো সম্পূর্ণ নয়। সব পুরোনো দলিল এখনো অনলাইন ডাটাবেজে পাওয়া যায় না।\n\nযাচাই করার উপায়:\n- দলিলের খতিয়ান ও দাগ নম্বর dlrms.land.gov.bd-এর অনলাইন খতিয়ানের সঙ্গে মিলিয়ে দেখুন।\n- নামজারি DCR ও খতিয়ানের QR কোড স্ক্যান করে যাচাই করুন।\n- ভূমি উন্নয়ন করের দাখিলার QR কোড দিয়ে রসিদ যাচাই করুন।\n- দলিল নম্বর, সাল ও সাব-রেজিস্ট্রি অফিসের নাম দিয়ে সংশ্লিষ্ট অফিসের বালাম বই থেকে নকল সংগ্রহ করুন।\nবালাম বই থেকে সংগ্রহ করা সার্টিফাইড কপি দলিল যাচাইয়ের সবচেয়ে নির্ভরযোগ্য উপায়।",
+   "question_bn": "জমির দলিল অনলাইনে যাচাই করার কোনো ব্যবস্থা আছে কি?"
+  },
+  "46": {
+   "en": "Demanding illegal money in exchange for land services is a valid complaint under the Land Services Complaint Management Guidelines, 2026.\n\nYou can submit a complaint through the following methods:\n- Online: Log in to land.gov.bd, select “Grievance Redress System” → “Submit a New Complaint,” complete the form, and attach evidence such as scanned documents or photographs.\n- Hotline: Call 16122. Expatriates can call +88 096 123 16122. The call center can help complete the complaint form.\n- Other methods: Land services social media, email, chat board, signed written complaint, or assistance from a Union Digital Center.\nThe complaint is handled by the relevant authority depending on the accused official:\nAccused official/office\tComplaint authority\nUnion Land Office or Upazila Land Office\tAssistant Commissioner (Land)\nUpazila Nirbahi Officer's Office\tUpazila Nirbahi Officer\nAssistant Commissioner (Land) or District Commissioner's Office\tDCMO (Additional Deputy Commissioner, Revenue)\nUNO or Additional Deputy Commissioner\tDeputy Commissioner\nDivisional Commissioner's Office\tDVCMO\nDeputy Commissioner / Additional Divisional Commissioner\tDivisional Commissioner\nDirectorate of Land Records and Surveys\tLRCMO\nMinistry of Land\tCMO / CCMO\n\nTime limits:\n- A complaint should be resolved within 30 working days.\n- An additional 10 working days may be allowed for investigation.\n- If you are dissatisfied with the decision, you can appeal through the website within 15 working days.\n- The appeal should be resolved within 30 working days. The appeal authority's decision is final.\nYou can check the complaint status through your dashboard and mobile messages.\n\nIf the same complaint is submitted to both the GRS and the Ministry of Land, the second complaint will be archived.",
+   "question_en": "Where can I complain if a Land Office official demands extra money?",
+   "bn": "ভূমিসেবা দেওয়ার বিনিময়ে কোনো কর্মকর্তা অবৈধ টাকা দাবি করলে অভিযোগ করা যায়।\n\nঅভিযোগ জানানোর মাধ্যম:\n- অনলাইন: land.gov.bd-তে লগইন করে “অভিযোগ প্রতিকার ব্যবস্থাপনা” থেকে “নতুন অভিযোগ দাখিল করুন” নির্বাচন করুন। অভিযোগের প্রমাণ হিসেবে ছবি বা স্ক্যান কপি যুক্ত করুন।\n- হটলাইন: ১৬১২২ নম্বরে কল করুন। প্রবাসীদের জন্য নম্বর +৮৮ ০৯৬ ১২৩ ১৬১২২।\n- অন্যান্য মাধ্যম: ভূমিসেবার সোশ্যাল মিডিয়া, ইমেইল, চ্যাট বোর্ড, স্বাক্ষরিত লিখিত অভিযোগ অথবা ইউনিয়ন ডিজিটাল সেন্টারের সহায়তা নিতে পারেন।\nঅভিযোগ কোন কর্মকর্তা নিষ্পত্তি করবেন, তা অভিযুক্ত কর্মকর্তা বা কর্মচারীর পদ অনুযায়ী নির্ধারিত হয়।\n\nঅভিযোগ নিষ্পত্তির সময়সীমা:\n- সাধারণত সর্বোচ্চ ৩০ কার্যদিবস।\n- তদন্তের প্রয়োজন হলে আরও ১০ কার্যদিবস পর্যন্ত সময় লাগতে পারে।\n- অভিযোগের ফলাফলে অসন্তুষ্ট হলে ১৫ কার্যদিবসের মধ্যে আপিল করতে হবে।\n- আপিল নিষ্পত্তির সময়সীমা সর্বোচ্চ ৩০ কার্যদিবস।\nঅভিযোগের অবস্থা ড্যাশবোর্ড ও মোবাইল মেসেজের মাধ্যমে জানা যায়। একই অভিযোগ GRS ও ভূমি মন্ত্রণালয়ে আলাদাভাবে জমা দিলে দ্বিতীয় অভিযোগটি আর্কাইভ হতে পারে।",
+   "question_bn": "ভূমি অফিসের কোনো কর্মকর্তা অতিরিক্ত টাকা দাবি করলে কোথায় অভিযোগ করব?"
+  },
+  "47": {
+   "en": "You can seek help from the following places:\n- District Legal Aid Office: Financially disadvantaged people can receive free legal assistance. Land disputes may also be resolved through mediation. The toll-free helpline is 16699 (the previous number was 16430).\n- Police Station: File a General Diary (GD) or complaint if someone forcibly occupies your land or threatens you.\n- Court: If you are dispossessed, file a civil case for recovery of possession or declaration of ownership. If there is a risk of disturbing public peace, apply to the Executive Magistrate's Court.\n- Local authorities: Try to resolve the matter through the Union Parishad Chairman or Village Court.\n- Land complaint system: Illegal occupation of government land or manipulation of land records can also be reported through the land services complaint system.\nHowever, matters already under trial in court are not accepted through the land complaint system.",
+   "question_en": "Where can I get legal help for land disputes or possession problems?",
+   "bn": "জমি নিয়ে বিরোধ বা দখল সমস্যা হলে নিচের জায়গাগুলো থেকে সহায়তা নিতে পারেন:\n- জেলা লিগ্যাল এইড অফিস: আর্থিকভাবে অসচ্ছল ব্যক্তি বিনামূল্যে আইনজীবীর সহায়তা পেতে পারেন। জমির বিরোধে আপোষ-মীমাংসার ব্যবস্থাও রয়েছে। হেল্পলাইন ১৬৬৯৯।\n- থানা বা পুলিশ: কেউ জোরপূর্বক জমি দখল করলে বা হুমকি দিলে থানায় GD বা অভিযোগ করতে পারেন।\n- দেওয়ানি আদালত: জমির দখল হারালে দখল পুনরুদ্ধার বা মালিকানা ঘোষণার জন্য দেওয়ানি আদালতে মামলা করা যায়।\n- নির্বাহী ম্যাজিস্ট্রেট: জমি নিয়ে বিরোধের কারণে শান্তিভঙ্গের আশঙ্কা থাকলে নির্বাহী ম্যাজিস্ট্রেট আদালতে আবেদন করা যায়।\n- স্থানীয় পর্যায়: ইউনিয়ন পরিষদের চেয়ারম্যান বা গ্রাম আদালতের মাধ্যমে বিরোধ মীমাংসার চেষ্টা করা যায়।\nসরকারি জমি অবৈধভাবে দখল বা জমির রেকর্ড বিকৃত করার বিষয়েও ভূমিসেবার অভিযোগ ব্যবস্থায় অভিযোগ করা যায়। তবে আদালতে বিচারাধীন বিষয় এই অভিযোগ ব্যবস্থায় গ্রহণযোগ্য নয়।",
+   "question_bn": "জমি নিয়ে বিরোধ বা দখল সমস্যা হলে কোথায় আইনি সহায়তা পাব?"
+  },
+  "48": {
+   "en": "1. Try again after some time. You can also clear your browser cache or use another browser.\n2. If the process gets stuck during payment, save the transaction ID before paying again. Then use “Payment Reconciliation” to verify the payment.\n3. If you forget your password, do not create a new account. Use “Forgot Password” and verify your identity through OTP.\n4. If the problem continues, call 16122 or visit a Union Digital Center.\n5. If the problem continues for a long time, submit a complaint under “Technical Issues Related to Land Services.”",
+   "question_en": "What should I do if the server has problems while applying for online land services?",
+   "bn": "অনলাইনে ভূমিসেবা নিতে গিয়ে সার্ভার সমস্যা হলে:\n\n1. কিছুক্ষণ অপেক্ষা করে আবার চেষ্টা করুন।\n\n2. ব্রাউজারের Cache পরিষ্কার করুন অথবা অন্য ব্রাউজার ব্যবহার করুন।\n\n3. পেমেন্টের সময় সমস্যা হলে আবার টাকা দেওয়ার আগে Transaction ID সংরক্ষণ করুন এবং “Payment Reconciliation” অপশনে পেমেন্ট যাচাই করুন।\n\n4. পাসওয়ার্ড ভুলে গেলে নতুন অ্যাকাউন্ট তৈরি করবেন না। “পাসওয়ার্ড ভুলে গেছেন?” অপশন থেকে OTP যাচাই করে নতুন পাসওয়ার্ড সেট করুন।\n\n5. সমস্যা সমাধান না হলে ১৬১২২ নম্বরে কল করুন অথবা ইউনিয়ন ডিজিটাল সেন্টারে যান।\n\n6. দীর্ঘ সময় ধরে সমস্যা থাকলে ভূমিসেবা-সংশ্লিষ্ট প্রযুক্তিগত সমস্যা হিসেবে অভিযোগ জমা দিন।",
+   "question_bn": "অনলাইনে ভূমি সেবার আবেদন করতে গিয়ে সার্ভার সমস্যা হলে কী করব?"
+  },
+  "49": {
+   "en": "No. You can register through the Land Service Gateway (LSG) and receive many services online from home.\n\nA single profile provides access to:\n- Land Development Tax.\n- Land Mutation.\n- Land Revenue Cases.\n- Smart Land Records and Maps.\n- Lease Management.\n- Smart Land Design.\n- Smart Landpedia.\n- Land Acquisition.\nIf you do not have a smartphone, you can visit a Union Digital Center or call 16122.\n\nExceptions:\n- You may need to attend a mutation hearing if you receive a notice. You can also request an online hearing.\n- For deed registration, you must visit the Sub-Registry Office.",
+   "question_en": "Do I need to visit a Land Office directly to receive land services?",
+   "bn": "না। বর্তমানে অনেক ভূমিসেবা অনলাইনে পাওয়া যায়।\n\nland.gov.bd বা Land Service Gateway (LSG)-তে একটি প্রোফাইল তৈরি করে নিচের সেবাগুলো নেওয়া যায়:\n- ভূমি উন্নয়ন কর পরিশোধ।\n- নামজারি।\n- ভূমি রাজস্ব মামলা।\n- স্মার্ট ভূমি রেকর্ড ও ম্যাপ।\n- লিজ ব্যবস্থাপনা।\n- স্মার্ট ভূমি নকশা।\n- স্মার্ট ভূমিপিডিয়া।\n- ভূমি অধিগ্রহণ সংক্রান্ত সেবা।\nস্মার্টফোন বা ইন্টারনেট ব্যবহারে সমস্যা হলে ইউনিয়ন ডিজিটাল সেন্টার অথবা ১৬১২২ নম্বরে সহায়তা নিতে পারেন।\n\nতবে কিছু ক্ষেত্রে সরাসরি উপস্থিত হতে হয়:\n- নামজারির শুনানিতে ডাক পেলে উপস্থিত হতে হতে পারে। অনলাইন শুনানির অনুরোধও করা যায়।\n- জমির দলিল রেজিস্ট্রেশনের জন্য সাব-রেজিস্ট্রি অফিসে যেতে হয়।",
+   "question_bn": "ভূমি সেবা পেতে কি সরাসরি ভূমি অফিসে যেতে হবে?"
+  },
+  "50": {
+   "en": "The official Land Services Hotline is 16122.\n\nFrom abroad, call +88 096 123 16122.\n\nYou can use this hotline for:\n- Registration assistance.\n- Land service information.\n- Checking application status.\n- Submitting complaints.\nYou can also send messages to the official Facebook page: facebook.com/land.gov.bd.\n\nFor legal assistance, call the Legal Aid Helpline at 16699.",
+   "question_en": "What is the government helpline number for land-related problems?",
+   "bn": "ভূমিসেবা সংক্রান্ত সরকারি হটলাইন নম্বর হলো ১৬১২২।\n\nপ্রবাসীদের জন্য: +৮৮ ০৯৬ ১২৩ ১৬১২২।\n\nএই নম্বরে কল করে নিচের সেবাগুলো পাওয়া যায়:\n- ভূমিসেবায় নিবন্ধন সংক্রান্ত সহায়তা।\n- ভূমি সংক্রান্ত তথ্য।\n- আবেদনের বর্তমান অবস্থা জানা।\n- ভূমি অফিসের বিরুদ্ধে অভিযোগ দাখিল।\n- অনলাইন ভূমিসেবা ব্যবহারে সহায়তা।\nএছাড়া facebook.com/land.gov.bd পেজেও মেসেজ দেওয়া যায়।\n\nআইনি সহায়তার জন্য লিগ্যাল এইড হেল্পলাইন হলো ১৬৬৯৯।",
+   "question_bn": "ভূমি সংক্রান্ত যেকোনো সমস্যায় সরকারি হেল্পলাইন নম্বর কত?"
+  }
+ }
+}

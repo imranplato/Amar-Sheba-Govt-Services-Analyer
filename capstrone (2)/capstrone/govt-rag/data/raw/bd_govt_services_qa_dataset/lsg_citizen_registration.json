@@ -1,0 +1,74 @@
+[
+  {
+    "question_bn": "নাগরিক হিসেবে LSG (land.gov.bd) পোর্টালে কীভাবে প্রবেশ করব?",
+    "answer_bn": "ব্রাউজার খুলে https://land.gov.bd/ ঠিকানায় গিয়ে এলএসজি পোর্টালে প্রবেশ করুন। এরপর 'লগইন' এ ক্লিক করলে নাগরিক/সংস্থার লগইন ফর্ম আসবে। নতুন নাগরিক নিবন্ধনের জন্য লগইনে ক্লিক করে 'রেজিস্ট্রেশন' এ ক্লিক করলে রেজিস্ট্রেশন ফর্ম আসবে।",
+    "question_en": "How do I access the LSG (land.gov.bd) portal as a citizen?",
+    "answer_en": "Open your browser and go to https://land.gov.bd/ to enter the LSG portal. Click 'Login' — this brings up the citizen/organization login form. To register as a new citizen, click Login, then click 'Registration' to open the registration form.",
+    "level": "detail",
+    "category": "lsg_citizen_registration",
+    "source": "LSG_Registration_Manual.pdf (Citizen Panel)"
+  },
+  {
+    "question_bn": "LSG-তে নতুন নাগরিক নিবন্ধন ফর্মে কী কী তথ্য দিতে হয়?",
+    "answer_bn": "রেজিস্ট্রেশন ফর্মে মোবাইল অথবা ইমেইল নির্বাচন করে ইংরেজিতে নাগরিকের নাম, মোবাইল নম্বর (বা ইমেইল), অ্যাকাউন্টের ধরন এবং সঠিক ক্যাপচা প্রদান করে 'রেজিস্ট্রেশন করুন' অপশনে ক্লিক করতে হবে।",
+    "question_en": "What information is needed to fill in the new citizen registration form on LSG?",
+    "answer_en": "In the registration form, choose mobile or email, then enter the citizen's name in English, mobile number (or email), account type, and the correct captcha, then click 'Register'.",
+    "level": "detail",
+    "category": "lsg_citizen_registration",
+    "source": "LSG_Registration_Manual.pdf (Citizen Panel)"
+  },
+  {
+    "question_bn": "রেজিস্ট্রেশনের সময় ওটিপি (OTP) ভেরিফিকেশন কীভাবে কাজ করে?",
+    "answer_bn": "নিবন্ধনে ব্যবহৃত মোবাইল অথবা ইমেইলে একটি ওটিপি কোড পাঠানো হবে। উক্ত কোডটি লিখে 'সাবমিট করুন' বাটনে ক্লিক করতে হবে।",
+    "question_en": "How does OTP verification work during registration?",
+    "answer_en": "An OTP code will be sent to the mobile number or email used for registration. Enter that code and click the 'Submit' button.",
+    "level": "detail",
+    "category": "lsg_citizen_registration",
+    "source": "LSG_Registration_Manual.pdf (Citizen Panel)"
+  },
+  {
+    "question_bn": "LSG-তে নতুন পাসওয়ার্ড কীভাবে সেট করব?",
+    "answer_bn": "সর্বনিম্ন ৮ সংখ্যার একটি পাসওয়ার্ড দুইবার লিখে 'পাসওয়ার্ড হালনাগাদ করুন' অপশনে ক্লিক করতে হবে।",
+    "question_en": "How do I set a new password on LSG?",
+    "answer_en": "Enter a password of at least 8 characters twice, then click 'Update Password'.",
+    "level": "detail",
+    "category": "lsg_citizen_registration",
+    "source": "LSG_Registration_Manual.pdf (Citizen Panel)"
+  },
+  {
+    "question_bn": "পাসওয়ার্ড সেট করার পর কী দেখতে পাব?",
+    "answer_bn": "পাসওয়ার্ড হালনাগাদের পর এলএসজি ড্যাশবোর্ড চলে আসবে, যেখানে প্রোফাইলের অগ্রগতি (%), প্রোফাইল, সেবাসমূহ, জিজ্ঞাসিত প্রশ্নাবলী এবং নির্দেশিকা/ম্যানুয়াল অপশন দেখা যাবে।",
+    "question_en": "What do I see after setting the password?",
+    "answer_en": "After the password is updated, the LSG dashboard appears, showing profile completion progress (%), and options such as Profile, Services, FAQ, and Guidelines/Manual.",
+    "level": "detail",
+    "category": "lsg_citizen_registration",
+    "source": "LSG_Registration_Manual.pdf (Citizen Panel)"
+  },
+  {
+    "question_bn": "এনআইডি ভেরিফাই কীভাবে করব?",
+    "answer_bn": "ড্যাশবোর্ড থেকে 'প্রোফাইল' অপশনে ক্লিক করুন। এরপর নিচে স্ক্রল করে 'প্রোফাইল আপডেট করুন' অপশনে ক্লিক করে, 'জাতীয় পরিচয়পত্র যাচাই করুন' অপশনে গিয়ে এনআইডি নম্বর ও জন্ম তারিখ দিয়ে 'আপডেট করুন' বাটনে ক্লিক করলে এনআইডির তথ্য আপডেট/একাউন্ট ভেরিফাই হয়ে যাবে।",
+    "question_en": "How do I verify my NID (National ID) on LSG?",
+    "answer_en": "Click 'Profile' from the dashboard, scroll down and click 'Update Profile', go to 'Verify National ID', enter the NID number and date of birth, then click 'Update' — this verifies your NID information and account.",
+    "level": "detail",
+    "category": "lsg_citizen_registration",
+    "source": "LSG_Registration_Manual.pdf (Citizen Panel)"
+  },
+  {
+    "question_bn": "প্রোফাইলের অন্যান্য তথ্য (নাম, ঠিকানা ইত্যাদি) কীভাবে আপডেট করব?",
+    "answer_bn": "প্রোফাইল আপডেট করুন বাটনে ক্লিক করে প্রয়োজনীয় সকল তথ্য (স্থায়ী/বর্তমান ঠিকানা, লিঙ্গ, পিতা-মাতার নাম ইত্যাদি) দিয়ে 'হালনাগাদ করুন' বাটনে ক্লিক করলে প্রোফাইলের তথ্য আপডেট হয়ে যাবে।",
+    "question_en": "How do I update other profile details (name, address, etc.)?",
+    "answer_en": "Click 'Update Profile', fill in the required information (permanent/present address, gender, parents' names, etc.), then click 'Update' to save the changes.",
+    "level": "detail",
+    "category": "lsg_citizen_registration",
+    "source": "LSG_Registration_Manual.pdf (Citizen Panel)"
+  },
+  {
+    "question_bn": "LSG থেকে ভূমিসেবা সমূহ কীভাবে দেখব?",
+    "answer_bn": "'সেবা সমূহ' অপশনে ক্লিক করলে নাগরিক তার প্রয়োজনীয় সেবা গ্রহণের জন্য নির্দিষ্ট সেবা (যেমন: মিউটেশন, ভূমি উন্নয়ন কর, ভূমি ও রেকর্ড ম্যাপ, ভূমি অধিগ্রহণ ও হুকুমদখল) নির্বাচন করতে পারবে।",
+    "question_en": "How do I view the available land services on LSG?",
+    "answer_en": "Clicking 'Services' lets a citizen select the specific service they need (e.g., Mutation, Land Development Tax, Land & Record Map, Land Acquisition & Requisition).",
+    "level": "detail",
+    "category": "lsg_citizen_registration",
+    "source": "LSG_Registration_Manual.pdf (Citizen Panel)"
+  }
+]

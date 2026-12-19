@@ -1,0 +1,101 @@
+[
+  {
+    "question_bn": "ভূমি উন্নয়ন কর সিস্টেমে কীভাবে প্রবেশ করব?",
+    "answer_bn": "ড্যাশবোর্ড থেকে অথবা 'জনবান্ধব ভূমি সেবাসমূহ' অপশন থেকে 'ভূমি উন্নয়ন কর' অপশনে ক্লিক করে সিস্টেমে প্রবেশ করা যাবে।",
+    "question_en": "How do I access the Land Development Tax system?",
+    "answer_en": "Click on the 'Land Development Tax' option from the dashboard, or from the 'Citizen-friendly Land Services' menu.",
+    "level": "detail",
+    "category": "ldtax_citizen_manual",
+    "source": "ভূমি উন্নয়ন কর ব্যবস্থাপনা সিস্টেম - নাগরিক ব্যবহারকারী নির্দেশিকা"
+  },
+  {
+    "question_bn": "ভূমি উন্নয়ন কর ড্যাশবোর্ডে কী কী তথ্য দেখা যায়?",
+    "answer_bn": "ভূমি উন্নয়ন কর সিস্টেমে প্রবেশের পর ড্যাশবোর্ডে সিস্টেম সম্পর্কিত সকল অপশন এবং ভূমি মালিকের সর্বমোট হোল্ডিং, দাখিলা ও দাবির (বকেয়া) তথ্য দেখা যায়।",
+    "question_en": "What information can I see on the Land Development Tax dashboard?",
+    "answer_en": "After entering the system, the dashboard shows all system-related options along with the landowner's total number of holdings, Dakhila (receipts), and total claim/dues.",
+    "level": "detail",
+    "category": "ldtax_citizen_manual",
+    "source": "ভূমি উন্নয়ন কর ব্যবস্থাপনা সিস্টেম - নাগরিক ব্যবহারকারী নির্দেশিকা"
+  },
+  {
+    "question_bn": "খতিয়ানের আবেদন কীভাবে করব?",
+    "answer_bn": "'খতিয়ান' অপশনে ক্লিক করলে খতিয়ানের তালিকা দেখা যাবে। 'নতুন খতিয়ান তথ্য প্রদান করতে ক্লিক করুন' এ ক্লিক করে খতিয়ানের তথ্য দিয়ে, মালিকানার ধরন (নিজস্ব মালিকানা বা উত্তরাধিকার মালিকানা) নির্বাচন করে আবেদন সম্পন্ন করা যাবে। ওয়ারিশ হিসেবে আবেদনের জন্য উত্তরাধিকার মালিকানা নির্বাচন করে ওয়ারিশের তথ্য দিতে হবে।",
+    "question_en": "How do I apply to add a Khatian (land record)?",
+    "answer_en": "Click on 'Khatian' to see the list of Khatians. Click 'Click to enter new Khatian information', fill in the Khatian details, choose the ownership type (own ownership or inherited ownership), and submit. For an inheritance-based application, select 'inherited ownership' and provide the heir's information.",
+    "level": "detail",
+    "category": "ldtax_citizen_manual",
+    "source": "ভূমি উন্নয়ন কর ব্যবস্থাপনা সিস্টেম - নাগরিক ব্যবহারকারী নির্দেশিকা"
+  },
+  {
+    "question_bn": "আমার হোল্ডিং তালিকা কীভাবে দেখব?",
+    "answer_bn": "'হোল্ডিং তালিকা' মেনুতে ক্লিক করলে নাগরিকের এনআইডি দ্বারা নিবন্ধিত একাউন্টের সকল হোল্ডিংয়ের তালিকা দেখা যাবে।",
+    "question_en": "How do I view my list of holdings?",
+    "answer_en": "Clicking on 'Holding List' shows all holdings registered under the citizen's account (linked to their NID).",
+    "level": "detail",
+    "category": "ldtax_citizen_manual",
+    "source": "ভূমি উন্নয়ন কর ব্যবস্থাপনা সিস্টেম - নাগরিক ব্যবহারকারী নির্দেশিকা"
+  },
+  {
+    "question_bn": "অনলাইনে ভূমি উন্নয়ন কর কীভাবে পরিশোধ করব?",
+    "answer_bn": "হোল্ডিং তালিকা থেকে হোল্ডিংয়ের 'বিস্তারিত' অপশনে গিয়ে 'অনলাইন পেমেন্ট' বাটনে ক্লিক করতে হবে। এরপর টাকার পরিমাণ, জাতীয় পরিচয়পত্র নম্বর ও জন্ম তারিখ দিয়ে পেমেন্ট গেটওয়ে (নগদ, bKash, রকেট, OTC চালান, সোনালী ব্যাংক ইত্যাদি) নির্বাচন করে ভূমি উন্নয়ন কর পরিশোধ করা যাবে।",
+    "question_en": "How do I pay land development tax online?",
+    "answer_en": "From the holding list, open the holding's 'Details', then click the 'Online Payment' button. Enter the amount, NID number, and date of birth, then select a payment gateway (Nagad, bKash, Rocket, OTC Chalan, Sonali Bank, etc.) to complete the payment.",
+    "level": "detail",
+    "category": "ldtax_citizen_manual",
+    "source": "ভূমি উন্নয়ন কর ব্যবস্থাপনা সিস্টেম - নাগরিক ব্যবহারকারী নির্দেশিকা"
+  },
+  {
+    "question_bn": "পেমেন্ট শেষে দাখিলার (রসিদ) কপি কীভাবে পাব?",
+    "answer_bn": "ভূমি উন্নয়ন কর পরিশোধ সম্পন্ন হলে 'দাখিলা' অপশনে পেমেন্টকৃত হোল্ডিংয়ের দাখিলার রসিদ পাওয়া যাবে। 'বিবরণ' এ ক্লিক করলে দাখিলা দেখা যাবে, আর 'পেমেন্টের বিবরণ' এ ক্লিক করলে পেমেন্টের বিস্তারিত তথ্য (ট্রানজেকশন আইডি, তারিখ ইত্যাদি) দেখা যাবে।",
+    "question_en": "How do I get the Dakhila (payment receipt) copy after payment?",
+    "answer_en": "Once payment is complete, the Dakhila receipt for the paid holding appears under 'Dakhila'. Click 'Details' to view the Dakhila itself, and click 'Payment Details' to see transaction details (transaction ID, date, etc.).",
+    "level": "detail",
+    "category": "ldtax_citizen_manual",
+    "source": "ভূমি উন্নয়ন কর ব্যবস্থাপনা সিস্টেম - নাগরিক ব্যবহারকারী নির্দেশিকা"
+  },
+  {
+    "question_bn": "এ-চালান/ওটিসি (OTC) মাধ্যমে ব্যাংকে গিয়ে কর পরিশোধ করতে চাইলে কী করব?",
+    "answer_bn": "হোল্ডিংয়ের বিস্তারিতে গিয়ে অনলাইন পেমেন্ট অপশনে ক্লিক করে 'এ-চালান ওটিসি' অপশন নির্বাচন করে ই-পেমেন্টে ক্লিক করলে একটি ট্র্যাকিং নম্বর জেনারেট হবে। এই ট্র্যাকিং নম্বর ব্যবহার করে ব্যাংক থেকে ভূমি উন্নয়ন কর পরিশোধ করা যাবে। ব্যাংকে পেমেন্ট সম্পন্ন হলে 'চালান যাচাই' অপশনে ক্লিক করলেই দাখিলার রসিদ পাওয়া যাবে।",
+    "question_en": "What if I want to pay the tax at a bank via A-Challan/OTC?",
+    "answer_en": "Go to the holding's details, click Online Payment, select the 'A-Challan OTC' option, then click e-Payment — this generates a tracking number. Use this tracking number to pay the tax at the bank. Once the bank payment is complete, click 'Verify Chalan' to get the Dakhila receipt.",
+    "level": "detail",
+    "category": "ldtax_citizen_manual",
+    "source": "ভূমি উন্নয়ন কর ব্যবস্থাপনা সিস্টেম - নাগরিক ব্যবহারকারী নির্দেশিকা"
+  },
+  {
+    "question_bn": "হোল্ডিং ট্রি (Holding Tree) কী এবং এটি কীভাবে দেখব?",
+    "answer_bn": "হোল্ডিং ট্রি একটি হোল্ডিং কীভাবে ভাগ/বিভক্ত হয়ে বিভিন্ন মালিকের কাছে গিয়েছে তার বংশ-ধারার মতো চিত্র দেখায় (যেমন মূল মালিকের জমি ওয়ারিশদের মধ্যে ভাগ হওয়া)। এটি দেখতে হোল্ডিং তালিকা থেকে সংশ্লিষ্ট হোল্ডিংয়ের পাশে থাকা 'হোল্ডিং ট্রি' আইকনে ক্লিক করতে হবে।",
+    "question_en": "What is the Holding Tree and how do I view it?",
+    "answer_en": "The Holding Tree shows a family-tree-like diagram of how a holding has been divided/split among different owners over time (e.g. how the original owner's land was shared among heirs). To view it, click the 'Holding Tree' icon next to the relevant holding in the holding list.",
+    "level": "detail",
+    "category": "ldtax_citizen_manual",
+    "source": "ভূমি উন্নয়ন কর ব্যবস্থাপনা সিস্টেম - নাগরিক ব্যবহারকারী নির্দেশিকা"
+  },
+  {
+    "question_bn": "এলাকাভিত্তিক ভূমি উন্নয়ন করের পরিমাণ আগে থেকে জানার উপায় আছে কি?",
+    "answer_bn": "হ্যাঁ, 'ক্যালকুলেটর' অপশনে ক্লিক করে বিভাগ, জেলা, উপজেলা, অফিস ও মৌজা নির্বাচন করে এবং প্রয়োজনীয় তথ্য (জমির শ্রেণি, পরিমাণ ইত্যাদি) দিয়ে 'ফলাফল' বাটনে ক্লিক করলে প্রজ্ঞাপন অনুযায়ী কত ভূমি উন্নয়ন কর দিতে হবে তা আগে থেকেই দেখা যাবে।",
+    "question_en": "Is there a way to check the land development tax amount for an area in advance?",
+    "answer_en": "Yes, click the 'Calculator' option, select division, district, upazila, office and Mouza, enter the required details (land classification, area, etc.), then click 'Result' to see the tax amount according to the official gazette rate, before actually paying.",
+    "level": "detail",
+    "category": "ldtax_citizen_manual",
+    "source": "ভূমি উন্নয়ন কর ব্যবস্থাপনা সিস্টেম - নাগরিক ব্যবহারকারী নির্দেশিকা"
+  },
+  {
+    "question_bn": "ভুল পেমেন্ট বা পেমেন্ট হওয়া সত্ত্বেও দাখিলা না পেলে কী করব?",
+    "answer_bn": "'পেমেন্ট রিকনসিলেশন' অপশনে গিয়ে হোল্ডিং নম্বর, ট্রানজেকশন নম্বর, টাকার পরিমাণ ও তারিখ দিয়ে 'প্রেরণ' বাটনে ক্লিক করলে সংশ্লিষ্ট দাখিলা খুঁজে পাওয়া যাবে।",
+    "question_en": "What should I do if a payment succeeded but I did not receive the Dakhila?",
+    "answer_en": "Go to 'Payment Reconciliation', enter the holding number, transaction number, amount, and date, then click 'Submit' — this will retrieve the relevant Dakhila.",
+    "level": "detail",
+    "category": "ldtax_citizen_manual",
+    "source": "ভূমি উন্নয়ন কর ব্যবস্থাপনা সিস্টেম - নাগরিক ব্যবহারকারী নির্দেশিকা"
+  },
+  {
+    "question_bn": "হোল্ডিংয়ের তথ্যে ভুল থাকলে কীভাবে আপত্তি জানাব?",
+    "answer_bn": "হোল্ডিংয়ের তথ্য পাতায় 'আপত্তি প্রেরণ' বাটনে ক্লিক করে পরবর্তী পেইজে প্রয়োজনীয় সকল তথ্য (আপত্তির বিষয়, বিস্তারিত বিবরণ এবং প্রয়োজনে সংযুক্তি/প্রমাণক) দিয়ে আবেদন করলে একটি আপত্তি/অভিযোগ দাখিল হবে। এরপর প্রতিক্রিয়া এলে 'প্রতিক্রিয়া' অপশনে সেই বিস্তারিত দেখা যাবে।",
+    "question_en": "How do I raise an objection if information in my holding is incorrect?",
+    "answer_en": "On the holding information page, click the 'Send Objection' button, then on the next page provide all required information (subject of objection, detailed description, and supporting documents if needed) and submit — this files an objection/complaint. Once a response is given, you can view its details under the 'Response' option.",
+    "level": "detail",
+    "category": "ldtax_citizen_manual",
+    "source": "ভূমি উন্নয়ন কর ব্যবস্থাপনা সিস্টেম - নাগরিক ব্যবহারকারী নির্দেশিকা"
+  }
+]

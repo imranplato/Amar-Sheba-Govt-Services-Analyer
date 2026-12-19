@@ -1,0 +1,586 @@
+{
+ "description": "Bangladesh Passport question bank (100 questions, 11 segments), supplied by the project owner, verbatim. English questions: yes.",
+ "header_bn": "অনুগ্রহ করে পাসপোর্টের কোন বিষয়ে জানতে চান তা উল্লেখ করে আবার জিজ্ঞাসা করুন:",
+ "header_en": null,
+ "num_questions": 100,
+ "english_available": true,
+ "categories": [
+  {
+   "code": "1",
+   "title_bn": "সেগমেন্ট 1: আবেদনের প্রাথমিক বিষয় ও অনলাইন অ্যাকাউন্ট (Q001–Q011)",
+   "title_en": "Segment 1: Application basics and online account (Q001–Q011)",
+   "questions": [
+    {
+     "id": 1,
+     "bn": "বাংলাদেশের ই-পাসপোর্ট আবেদনের প্রধান পাঁচটি ধাপ কী কী?",
+     "en": "What are the five main steps to apply for a Bangladesh e-Passport?"
+    },
+    {
+     "id": 2,
+     "bn": "ই-পাসপোর্টের আবেদন ফরম কি কাগজে পূরণ করা যায়?",
+     "en": "Can I fill out the e-Passport application form on paper?"
+    },
+    {
+     "id": 3,
+     "bn": "অনলাইনে ই-পাসপোর্ট আবেদন শুরু করার সময় প্রথমে কী করতে হয়?",
+     "en": "What is the first thing I do when starting an e-Passport application online?"
+    },
+    {
+     "id": 4,
+     "bn": "ই-পাসপোর্ট পোর্টালে কেন জিজ্ঞাসা করা হয় আমি বাংলাদেশ থেকে আবেদন করছি কিনা?",
+     "en": "Why does the e-Passport portal ask whether I am applying from Bangladesh?"
+    },
+    {
+     "id": 5,
+     "bn": "ই-পাসপোর্ট আবেদনে আমার আঞ্চলিক পাসপোর্ট অফিস কীভাবে নির্ধারিত হয়?",
+     "en": "How is my Regional Passport Office decided for an e-Passport application?"
+    },
+    {
+     "id": 6,
+     "bn": "ই-পাসপোর্ট আবেদনে ইমেইল ঠিকানা কেন দিতে হয়?",
+     "en": "Why do I need to give an email address for the e-Passport application?"
+    },
+    {
+     "id": 7,
+     "bn": "ই-পাসপোর্ট অ্যাকাউন্ট তৈরি করতে কী কী তথ্য লাগে?",
+     "en": "What information is needed to create an e-Passport account?"
+    },
+    {
+     "id": 8,
+     "bn": "ই-পাসপোর্ট অ্যাকাউন্টের পাসওয়ার্ডের নিয়ম কী?",
+     "en": "What are the password rules for an e-Passport account?"
+    },
+    {
+     "id": 9,
+     "bn": "আমার ই-পাসপোর্ট অ্যাকাউন্ট কীভাবে সক্রিয় করব?",
+     "en": "How do I activate my e-Passport account?"
+    },
+    {
+     "id": 10,
+     "bn": "ই-পাসপোর্টের অ্যাক্টিভেশন ইমেইল না পেলে কী করব?",
+     "en": "What should I do if I don't receive the e-Passport activation email?"
+    },
+    {
+     "id": 11,
+     "bn": "ই-পাসপোর্ট অনলাইন রেজিস্ট্রেশন পোর্টালে কীভাবে লগইন করব?",
+     "en": "How do I log in to the e-Passport online registration portal?"
+    }
+   ]
+  },
+  {
+   "code": "2",
+   "title_bn": "সেগমেন্ট 2: পাসপোর্টের ধরন, ব্যক্তিগত তথ্য ও ঠিকানা (Q012–Q020)",
+   "title_en": "Segment 2: Passport type, personal information and address (Q012–Q020)",
+   "questions": [
+    {
+     "id": 12,
+     "bn": "ই-পাসপোর্ট আবেদনে কোন কোন ধরনের পাসপোর্ট নির্বাচন করা যায়?",
+     "en": "What passport types can I choose in the e-Passport application?"
+    },
+    {
+     "id": 13,
+     "bn": "কূটনৈতিক পাসপোর্টের আবেদন কোথায় করতে হয়?",
+     "en": "Where do I apply for a diplomatic passport?"
+    },
+    {
+     "id": 14,
+     "bn": "ই-পাসপোর্ট ফরমে ব্যক্তিগত তথ্য হিসেবে কী কী চাওয়া হয়?",
+     "en": "What personal information is asked in the e-Passport form?"
+    },
+    {
+     "id": 15,
+     "bn": "ই-পাসপোর্ট আবেদনে ঠিকানার কী কী তথ্য লাগে?",
+     "en": "What address details are needed in the e-Passport application?"
+    },
+    {
+     "id": 16,
+     "bn": "ই-পাসপোর্ট আবেদনে কি স্থায়ী ঠিকানার জেলা পরিবর্তন করা যায়?",
+     "en": "Can I change my permanent address district in the e-Passport application?"
+    },
+    {
+     "id": 17,
+     "bn": "আমার ঠিকানা পাসপোর্ট অফিসের এখতিয়ারের সাথে না মিললে কী হবে?",
+     "en": "What happens if my address does not match the passport office's jurisdiction?"
+    },
+    {
+     "id": 18,
+     "bn": "যে পাসপোর্ট অফিস দেখানো হয়েছে, তার বদলে অন্য অফিসে কি এনরোলমেন্ট করা যায়?",
+     "en": "Can I enrol my e-Passport application at a different passport office from the one shown?"
+    },
+    {
+     "id": 19,
+     "bn": "ই-পাসপোর্টের আবেদন কোন পাসপোর্ট অফিসে জমা দিতে হবে?",
+     "en": "Which passport office should I submit my e-Passport application to?"
+    },
+    {
+     "id": 20,
+     "bn": "বিদেশস্থ মিশন থেকে আবেদন করলে স্থায়ী ঠিকানার ঘরে কী লিখব?",
+     "en": "What do I write in the permanent address field if I apply from a foreign mission?"
+    }
+   ]
+  },
+  {
+   "code": "3",
+   "title_bn": "সেগমেন্ট 3: আইডি ডকুমেন্ট, পারিবারিক তথ্য ও জরুরি যোগাযোগ (Q021–Q032)",
+   "title_en": "Segment 3: ID documents, family information and emergency contact (Q021–Q032)",
+   "questions": [
+    {
+     "id": 21,
+     "bn": "ই-পাসপোর্ট ফরমের আইডি ডকুমেন্ট অংশে কী কী চাওয়া হয়?",
+     "en": "What is asked in the ID Documents section of the e-Passport form?"
+    },
+    {
+     "id": 22,
+     "bn": "ই-পাসপোর্ট আবেদনে 'Data not found in NID System' মানে কী?",
+     "en": "What does 'Data not found in NID System' mean in the e-Passport application?"
+    },
+    {
+     "id": 23,
+     "bn": "ই-পাসপোর্ট আবেদনের সময় পূর্ববর্তী পাসপোর্টের তথ্য গোপন করলে কী হবে?",
+     "en": "What happens if I hide my previous passport when applying for an e-Passport?"
+    },
+    {
+     "id": 24,
+     "bn": "ই-পাসপোর্ট আবেদনের Data Comparison টেবিল কী?",
+     "en": "What is the Data Comparison table in the e-Passport application?"
+    },
+    {
+     "id": 25,
+     "bn": "ই-পাসপোর্ট ফরমে পিতা-মাতার কী কী তথ্য লাগে?",
+     "en": "What parental information is needed in the e-Passport form?"
+    },
+    {
+     "id": 26,
+     "bn": "ই-পাসপোর্ট ফরমে পিতা বা মাতার NID নম্বর কি বাধ্যতামূলক?",
+     "en": "Is my father's or mother's NID number mandatory in the e-Passport form?"
+    },
+    {
+     "id": 27,
+     "bn": "পিতা বা মাতার তথ্য অজানা হলে কি ই-পাসপোর্টের আবেদন করা যায়?",
+     "en": "Can I apply for an e-Passport if my father's or mother's information is unknown?"
+    },
+    {
+     "id": 28,
+     "bn": "ই-পাসপোর্ট আবেদনে কখন আইনি অভিভাবক যুক্ত করা যায়?",
+     "en": "When can I add a legal guardian in the e-Passport application?"
+    },
+    {
+     "id": 29,
+     "bn": "ই-পাসপোর্ট আবেদনে দত্তক বা অভিভাবকত্বের ক্ষেত্রে কোন কাগজ লাগে?",
+     "en": "What document is needed for adoption or guardianship cases in an e-Passport application?"
+    },
+    {
+     "id": 30,
+     "bn": "ই-পাসপোর্ট ফরমের স্বামী/স্ত্রীর তথ্য অংশে কী চাওয়া হয়?",
+     "en": "What is asked in the spouse information section of the e-Passport form?"
+    },
+    {
+     "id": 31,
+     "bn": "ই-পাসপোর্টের জন্য জরুরি যোগাযোগের কী কী তথ্য লাগে?",
+     "en": "What emergency contact details are needed for an e-Passport?"
+    },
+    {
+     "id": 32,
+     "bn": "জরুরি যোগাযোগের তথ্য ই-পাসপোর্টের কোথায় থাকে?",
+     "en": "Where does the emergency contact information appear on the e-Passport?"
+    }
+   ]
+  },
+  {
+   "code": "4",
+   "title_bn": "সেগমেন্ট 4: পৃষ্ঠা সংখ্যা, মেয়াদ ও ডেলিভারির সময় (Q033–Q040)",
+   "title_en": "Segment 4: Page count, validity and delivery time (Q033–Q040)",
+   "questions": [
+    {
+     "id": 33,
+     "bn": "বাংলাদেশের ই-পাসপোর্ট কত পৃষ্ঠার হতে পারে?",
+     "en": "How many pages can a Bangladesh e-Passport have?"
+    },
+    {
+     "id": 34,
+     "bn": "বাংলাদেশের ই-পাসপোর্টের মেয়াদ কত বছর হতে পারে?",
+     "en": "What validity periods are available for a Bangladesh e-Passport?"
+    },
+    {
+     "id": 35,
+     "bn": "১৮ বছরের কম বয়সী আবেদনকারীর ই-পাসপোর্ট কত পৃষ্ঠার ও কত বছর মেয়াদের হবে?",
+     "en": "What page count and validity will an e-Passport have for an applicant under 18?"
+    },
+    {
+     "id": 36,
+     "bn": "অনলাইনে জমা দেওয়ার পর কি ই-পাসপোর্ট আবেদনের তথ্য অনলাইনে সংশোধন করা যায়?",
+     "en": "Can I correct my e-Passport application online after submitting it?"
+    },
+    {
+     "id": 37,
+     "bn": "বাংলাদেশের ই-পাসপোর্টে কোন কোন ডেলিভারির ধরন আছে?",
+     "en": "What delivery types are available for a Bangladesh e-Passport?"
+    },
+    {
+     "id": 38,
+     "bn": "নিয়মিত ই-পাসপোর্ট ডেলিভারিতে কত দিন লাগে?",
+     "en": "How long does regular e-Passport delivery take?"
+    },
+    {
+     "id": 39,
+     "bn": "জরুরী ই-পাসপোর্ট ডেলিভারিতে কত দিন লাগে?",
+     "en": "How long does urgent e-Passport delivery take?"
+    },
+    {
+     "id": 40,
+     "bn": "অতীব জরুরী ই-পাসপোর্ট ডেলিভারিতে কত দিন লাগে?",
+     "en": "How long does super urgent e-Passport delivery take?"
+    }
+   ]
+  },
+  {
+   "code": "5",
+   "title_bn": "সেগমেন্ট 5: ফি ও পরিশোধ (Q041–Q052)",
+   "title_en": "Segment 5: Fees and payment (Q041–Q052)",
+   "questions": [
+    {
+     "id": 41,
+     "bn": "বাংলাদেশে ৪৮ পৃষ্ঠা ও ৫ বছর মেয়াদি ই-পাসপোর্টের ফি কত?",
+     "en": "What is the fee for a 48-page, 5-year e-Passport in Bangladesh?"
+    },
+    {
+     "id": 42,
+     "bn": "বাংলাদেশে ৪৮ পৃষ্ঠা ও ১০ বছর মেয়াদি ই-পাসপোর্টের ফি কত?",
+     "en": "What is the fee for a 48-page, 10-year e-Passport in Bangladesh?"
+    },
+    {
+     "id": 43,
+     "bn": "বাংলাদেশে ৬৪ পৃষ্ঠা ও ৫ বছর মেয়াদি ই-পাসপোর্টের ফি কত?",
+     "en": "What is the fee for a 64-page, 5-year e-Passport in Bangladesh?"
+    },
+    {
+     "id": 44,
+     "bn": "বাংলাদেশে ৬৪ পৃষ্ঠা ও ১০ বছর মেয়াদি ই-পাসপোর্টের ফি কত?",
+     "en": "What is the fee for a 64-page, 10-year e-Passport in Bangladesh?"
+    },
+    {
+     "id": 45,
+     "bn": "বাংলাদেশের ই-পাসপোর্ট ফি-তে কি ভ্যাট অন্তর্ভুক্ত?",
+     "en": "Is VAT included in the Bangladesh e-Passport fee?"
+    },
+    {
+     "id": 46,
+     "bn": "বিদেশস্থ বাংলাদেশ মিশনে সাধারণ আবেদনকারীর ৪৮ পৃষ্ঠার ই-পাসপোর্টের ফি কত?",
+     "en": "What is the e-Passport fee at a Bangladesh mission abroad for a general applicant with 48 pages?"
+    },
+    {
+     "id": 47,
+     "bn": "বিদেশস্থ বাংলাদেশ মিশনে সাধারণ আবেদনকারীর ৬৪ পৃষ্ঠার ই-পাসপোর্টের ফি কত?",
+     "en": "What is the e-Passport fee at a Bangladesh mission abroad for a general applicant with 64 pages?"
+    },
+    {
+     "id": 48,
+     "bn": "বিদেশস্থ মিশনে শ্রমিক ও ছাত্রদের ৪৮ পৃষ্ঠার ই-পাসপোর্টের ফি কত?",
+     "en": "What is the e-Passport fee at a Bangladesh mission abroad for workers and students (48 pages)?"
+    },
+    {
+     "id": 49,
+     "bn": "বিদেশস্থ মিশনে শ্রমিক ও ছাত্রদের ৬৪ পৃষ্ঠার ই-পাসপোর্টের ফি কত?",
+     "en": "What is the e-Passport fee at a Bangladesh mission abroad for workers and students (64 pages)?"
+    },
+    {
+     "id": 50,
+     "bn": "অনলাইনে ই-পাসপোর্টের ফি কীভাবে পরিশোধ করা যায়?",
+     "en": "How can I pay the e-Passport fee online?"
+    },
+    {
+     "id": 51,
+     "bn": "ব্যাংকে গিয়ে কি ই-পাসপোর্টের ফি দেওয়া যায়?",
+     "en": "Can I pay the e-Passport fee at a bank?"
+    },
+    {
+     "id": 52,
+     "bn": "সরকারি চাকরিজীবীরা কি ই-পাসপোর্ট ডেলিভারিতে কোনো সুবিধা পান?",
+     "en": "Do government employees get any benefit on e-Passport delivery?"
+    }
+   ]
+  },
+  {
+   "code": "6",
+   "title_bn": "সেগমেন্ট 6: অতীব জরুরী সেবা ও পুলিশ ক্লিয়ারেন্স (Q053–Q058)",
+   "title_en": "Segment 6: Super urgent service and police clearance (Q053–Q058)",
+   "questions": [
+    {
+     "id": 53,
+     "bn": "অতীব জরুরী পাসপোর্ট সেবা কী?",
+     "en": "What is the super urgent (atibo joruri) passport service?"
+    },
+    {
+     "id": 54,
+     "bn": "অতীব জরুরী পাসপোর্ট সেবার জন্য কে আবেদন করতে পারবেন?",
+     "en": "Who can apply for the super urgent passport service?"
+    },
+    {
+     "id": 55,
+     "bn": "অতীব জরুরী পাসপোর্টের আবেদন কোথায় করা যায়? বিদেশস্থ মিশনে কি এই সেবা আছে?",
+     "en": "Where can I apply for a super urgent passport? Is it available at missions abroad?"
+    },
+    {
+     "id": 56,
+     "bn": "অতীব জরুরী পাসপোর্ট কোথা থেকে বিতরণ করা হয়?",
+     "en": "From where are super urgent passports delivered?"
+    },
+    {
+     "id": 57,
+     "bn": "জরুরী নতুন ই-পাসপোর্টের জন্য কি পুলিশ ক্লিয়ারেন্স সনদ লাগে?",
+     "en": "Do I need a police clearance certificate for an urgent new e-Passport?"
+    },
+    {
+     "id": 58,
+     "bn": "পুলিশ ক্লিয়ারেন্সসহ ই-পাসপোর্ট আবেদন করলে ডেলিভারিতে কত সময় লাগে?",
+     "en": "What are the delivery times if I submit a police clearance certificate with my e-Passport application?"
+    }
+   ]
+  },
+  {
+   "code": "7",
+   "title_bn": "সেগমেন্ট 7: প্রয়োজনীয় কাগজপত্র ও ছবি (Q059–Q070)",
+   "title_en": "Segment 7: Required documents and photos (Q059–Q070)",
+   "questions": [
+    {
+     "id": 59,
+     "bn": "ই-পাসপোর্ট আবেদনের জন্য কি কাগজপত্র সত্যায়ন করতে হয়?",
+     "en": "Do I need to attest or notarize documents for an e-Passport application?"
+    },
+    {
+     "id": 60,
+     "bn": "ই-পাসপোর্ট আবেদন ফরমে কি ছবি সংযুক্ত করতে হয়?",
+     "en": "Do I need to attach a photo to the e-Passport application form?"
+    },
+    {
+     "id": 61,
+     "bn": "৬ বছরের কম বয়সী শিশুর ই-পাসপোর্টের জন্য কেমন ছবি লাগে?",
+     "en": "What photo is needed for an e-Passport for a child under 6 years old?"
+    },
+    {
+     "id": 62,
+     "bn": "ই-পাসপোর্ট ফরম কোন ডকুমেন্ট অনুযায়ী পূরণ করতে হবে?",
+     "en": "Which document should the e-Passport form be filled according to?"
+    },
+    {
+     "id": 63,
+     "bn": "বয়স অনুযায়ী ই-পাসপোর্টের জন্য কোন পরিচয়পত্র লাগে?",
+     "en": "Which ID document is needed for an e-Passport based on age?"
+    },
+    {
+     "id": 64,
+     "bn": "২০ বছরের বেশি বয়সী কেউ কি শুধু জন্মনিবন্ধন দিয়ে ই-পাসপোর্টের আবেদন করতে পারবেন?",
+     "en": "Can a person over 20 apply for an e-Passport with only a birth certificate?"
+    },
+    {
+     "id": 65,
+     "bn": "আমার সন্তানের বয়স ১৮-এর কম এবং তার NID নেই। ই-পাসপোর্টের জন্য কী দিতে হবে?",
+     "en": "My child is under 18 and has no NID. What do I provide for the e-Passport?"
+    },
+    {
+     "id": 66,
+     "bn": "ই-পাসপোর্ট আবেদন ফরমের কোন ঘরগুলো বাধ্যতামূলক?",
+     "en": "Which fields are mandatory in the e-Passport application form?"
+    },
+    {
+     "id": 67,
+     "bn": "ডাক্তার, ইঞ্জিনিয়ার বা ড্রাইভারদের কি ই-পাসপোর্টের জন্য অতিরিক্ত কাগজ লাগে?",
+     "en": "Do professionals like doctors, engineers or drivers need extra documents for an e-Passport?"
+    },
+    {
+     "id": 68,
+     "bn": "সরকারি চাকরিজীবী বা অবসরপ্রাপ্তদের ই-পাসপোর্টের জন্য কী কাগজ লাগে?",
+     "en": "What documents do government employees or retirees need for an e-Passport?"
+    },
+    {
+     "id": 69,
+     "bn": "ই-পাসপোর্টের জন্য কি বিবাহ সনদ লাগে?",
+     "en": "Is a marriage certificate needed for an e-Passport?"
+    },
+    {
+     "id": 70,
+     "bn": "ই-পাসপোর্ট আবেদনের সময় কোন কোন মূল কাগজ দেখাতে হয়?",
+     "en": "Which original documents must I show when applying for an e-Passport?"
+    }
+   ]
+  },
+  {
+   "code": "8",
+   "title_bn": "সেগমেন্ট 8: রি-ইস্যু, হারানো পাসপোর্ট ও আবেদনের অবস্থা (Q071–Q076)",
+   "title_en": "Segment 8: Re-issue, lost passport and application status (Q071–Q076)",
+   "questions": [
+    {
+     "id": 71,
+     "bn": "পাসপোর্ট রি-ইস্যু (নবায়ন) করতে কী লাগে?",
+     "en": "What do I need to re-issue (renew) my passport?"
+    },
+    {
+     "id": 72,
+     "bn": "পাসপোর্ট হারিয়ে গেলে বা চুরি হলে কী করব?",
+     "en": "What should I do if my passport is lost or stolen?"
+    },
+    {
+     "id": 73,
+     "bn": "অনলাইনে আবেদন ও ফি দেওয়ার পর পাসপোর্ট অফিসে কী হয়?",
+     "en": "What happens at the passport office after I apply online and pay?"
+    },
+    {
+     "id": 74,
+     "bn": "আমার হয়ে অন্য কেউ কি ই-পাসপোর্ট সংগ্রহ করতে পারবেন?",
+     "en": "Can someone else collect my e-Passport for me?"
+    },
+    {
+     "id": 75,
+     "bn": "ই-পাসপোর্ট আবেদনের অবস্থা (স্ট্যাটাস) কীভাবে দেখব?",
+     "en": "How do I check my e-Passport application status?"
+    },
+    {
+     "id": 76,
+     "bn": "ই-পাসপোর্টের ফি কি ফেরতযোগ্য?",
+     "en": "Is the e-Passport fee refundable?"
+    }
+   ]
+  },
+  {
+   "code": "9",
+   "title_bn": "সেগমেন্ট 9: পাসপোর্ট সংশোধনের নিয়ম ও অঙ্গীকারনামা (Q077–Q086)",
+   "title_en": "Segment 9: Passport correction rules and undertaking (Ongikarnama) (Q077–Q086)",
+   "questions": [
+    {
+     "id": 77,
+     "bn": "বাংলাদেশের পাসপোর্টের তথ্য সংশোধনের ধাপগুলো কী কী?",
+     "en": "What are the steps to correct information in a Bangladesh passport?"
+    },
+    {
+     "id": 78,
+     "bn": "পাসপোর্টের তথ্য সংশোধনের মূল নিয়ম কী?",
+     "en": "What is the main rule for correcting passport information?"
+    },
+    {
+     "id": 79,
+     "bn": "পাসপোর্টে নামের বানান কখন সংশোধন করা যায়?",
+     "en": "When can I correct the spelling of my name in my passport?"
+    },
+    {
+     "id": 80,
+     "bn": "পাসপোর্টে কি জন্ম তারিখ সংশোধন করা যায়?",
+     "en": "Can I correct my date of birth in my passport?"
+    },
+    {
+     "id": 81,
+     "bn": "আমার এনআইডিতে পিতা-মাতার নাম বাংলায় আছে। পাসপোর্টে কীভাবে লিখতে হবে?",
+     "en": "My parents' names are in Bangla on my NID. How should they be written on my passport?"
+    },
+    {
+     "id": 82,
+     "bn": "কম বয়সী আবেদনকারী কি এনআইডির বদলে জন্মনিবন্ধন দিয়ে পাসপোর্ট সংশোধন করতে পারে?",
+     "en": "Can a young applicant correct passport information using a birth certificate instead of an NID?"
+    },
+    {
+     "id": 83,
+     "bn": "পাসপোর্ট সংশোধনের অঙ্গীকারনামা কী?",
+     "en": "What is the Ongikarnama (undertaking) for passport correction?"
+    },
+    {
+     "id": 84,
+     "bn": "পাসপোর্ট সংশোধনের অঙ্গীকারনামা ফরম কোথায় পাব?",
+     "en": "Where can I get the passport correction undertaking (Ongikarnama) form?"
+    },
+    {
+     "id": 85,
+     "bn": "পাসপোর্ট সংশোধনের অঙ্গীকারনামায় কী কী তথ্য লিখতে হয়?",
+     "en": "What information do I write in the passport correction undertaking?"
+    },
+    {
+     "id": 86,
+     "bn": "পাসপোর্ট সংশোধনের অঙ্গীকারনামায় অপ্রাপ্তবয়স্কদের কি জন্মনিবন্ধন নম্বর লিখতে হয়?",
+     "en": "Should a minor write a birth registration number in the passport correction undertaking?"
+    }
+   ]
+  },
+  {
+   "code": "10",
+   "title_bn": "সেগমেন্ট 10: পাসপোর্ট সংশোধনের কাগজপত্র (Q087–Q091)",
+   "title_en": "Segment 10: Passport correction documents (Q087–Q091)",
+   "questions": [
+    {
+     "id": 87,
+     "bn": "পাসপোর্টে নাম বা জন্ম তারিখ সংশোধনের জন্য কী কী কাগজ লাগে?",
+     "en": "What documents are needed to correct my name or date of birth in my passport?"
+    },
+    {
+     "id": 88,
+     "bn": "পাসপোর্টে পিতা-মাতার ইংরেজি নাম সংশোধনের জন্য কী কাগজ লাগে?",
+     "en": "What documents are needed to correct my parents' names in English on my passport?"
+    },
+    {
+     "id": 89,
+     "bn": "পাসপোর্টে বৈবাহিক অবস্থা পরিবর্তনের জন্য কোন কাগজ লাগে?",
+     "en": "What document is needed to change marital status in a passport?"
+    },
+    {
+     "id": 90,
+     "bn": "পাসপোর্টে পেশা পরিবর্তনের জন্য কোন কাগজ লাগে?",
+     "en": "What document is needed to change my occupation in my passport?"
+    },
+    {
+     "id": 91,
+     "bn": "অপ্রাপ্তবয়স্কদের পাসপোর্ট সংশোধনে কোন কাগজ লাগে?",
+     "en": "What document does a minor need for passport correction?"
+    }
+   ]
+  },
+  {
+   "code": "11",
+   "title_bn": "সেগমেন্ট 11: পাসপোর্ট সংশোধনের ফি, পরিশোধ ও জমাদান (Q092–Q100)",
+   "title_en": "Segment 11: Passport correction fee, payment and submission (Q092–Q100)",
+   "questions": [
+    {
+     "id": 92,
+     "bn": "বাংলাদেশে পাসপোর্ট সংশোধন করতে কত টাকা লাগে?",
+     "en": "How much does it cost to correct a passport in Bangladesh?"
+    },
+    {
+     "id": 93,
+     "bn": "পুরাতন পাসপোর্ট সংশোধনে কি অতিরিক্ত ফি লাগে?",
+     "en": "Do older passports need an extra fee for correction?"
+    },
+    {
+     "id": 94,
+     "bn": "অনলাইনে পাসপোর্ট সংশোধনের আবেদন কীভাবে জমা দেব?",
+     "en": "How do I submit a passport correction application online?"
+    },
+    {
+     "id": 95,
+     "bn": "পাসপোর্ট সংশোধনের আবেদনে কোন পেমেন্ট পদ্ধতি সুপারিশ করা হয়?",
+     "en": "Which payment method is recommended for a passport correction application?"
+    },
+    {
+     "id": 96,
+     "bn": "পাসপোর্ট সংশোধনে ইপে-এর চেয়ে এ চালান কেন ভালো?",
+     "en": "Why is A Chalan better than ePay for passport correction?"
+    },
+    {
+     "id": 97,
+     "bn": "পাসপোর্ট সংশোধনের এ চালান কি ঘরে বসে দেওয়া যায়?",
+     "en": "Can I pay the A Chalan for passport correction from home?"
+    },
+    {
+     "id": 98,
+     "bn": "পাসপোর্ট সংশোধনের জন্য পাসপোর্ট অফিসে কী নিয়ে যাব?",
+     "en": "What should I bring to the passport office for a passport correction?"
+    },
+    {
+     "id": 99,
+     "bn": "পাসপোর্ট সংশোধনে কি বায়োমেট্রিক এনরোলমেন্ট লাগে?",
+     "en": "Is biometric enrolment needed for passport correction?"
+    },
+    {
+     "id": 100,
+     "bn": "পাসপোর্টের তথ্য কি এনআইডি থেকে ভিন্ন কিছুতে পরিবর্তন করা যায়?",
+     "en": "Can I change my passport information to something different from my NID?"
+    }
+   ]
+  }
+ ]
+}

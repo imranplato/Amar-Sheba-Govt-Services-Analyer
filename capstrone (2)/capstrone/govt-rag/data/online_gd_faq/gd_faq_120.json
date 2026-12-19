@@ -1,0 +1,5011 @@
+{
+ "version": 1,
+ "description": "121 Online GD FAQ questions with active answers and intent-matching specs. Built by scripts/build_gd_faq_dataset.py; concepts in app/retrieval/gd_lexicon.py.",
+ "bn_missing": [
+  19,
+  101,
+  119
+ ],
+ "bn_paired_by_meaning": {
+  "40": 81,
+  "69": 91,
+  "72": 71,
+  "90": 19,
+  "94": 70
+ },
+ "unassigned_bn": {
+  "40": {
+   "question_bn": "Online GD জমা দেওয়ার পর কি ডকুমেন্ট পরিবর্তন করা যাবে?",
+   "answer_bn": "আবেদন জমা দেওয়ার পর ডকুমেন্ট পরিবর্তনের সুবিধা থাকবে কি না, তা পোর্টালের নিয়ম এবং আবেদনের বর্তমান অবস্থার ওপর নির্ভর করে। পরিবর্তন প্রয়োজন হলে সংশ্লিষ্ট থানায় বা Online GD সহায়তায় GD Reference Number-সহ যোগাযোগ করুন।"
+  },
+  "69": {
+   "question_bn": "Online GD করার পর পুলিশ যোগাযোগ না করলে কী করব?",
+   "answer_bn": "আবেদন জমা দেওয়ার পর যুক্তিসংগত সময় অপেক্ষা করুন। এরপরও কোনো যোগাযোগ বা অগ্রগতি না থাকলে GD Reference Number, আবেদনের তারিখ এবং প্রয়োজনীয় তথ্য নিয়ে সংশ্লিষ্ট থানায় যোগাযোগ করুন।"
+  },
+  "72": {
+   "question_bn": "Online GD-এর কপি ডাউনলোড করতে না পারলে কী করব?",
+   "answer_bn": "প্রথমে ইন্টারনেট সংযোগ, ব্রাউজার এবং আবেদনের Status পরীক্ষা করুন। এরপরও কপি ডাউনলোড করতে না পারলে GD Reference Number নিয়ে সংশ্লিষ্ট থানায় যোগাযোগ করুন। প্রয়োজনে Online GD সহায়তা নিন।"
+  },
+  "90": {
+   "question_bn": "Online GD অ্যাকাউন্টের ব্যক্তিগত তথ্য কীভাবে পরিবর্তন করব?",
+   "answer_bn": "অ্যাকাউন্টের Profile বা Settings-এ তথ্য পরিবর্তনের সুবিধা থাকলে সেখান থেকে প্রয়োজনীয় তথ্য সংশোধন করুন। পরিবর্তনের জন্য পরিচয় যাচাই প্রয়োজন হতে পারে। সরাসরি পরিবর্তনের অপশন না থাকলে Online GD সহায়তা বা সংশ্লিষ্ট থানায় যোগাযোগ করুন।"
+  },
+  "94": {
+   "question_bn": "Online GD করার পর পুলিশ অতিরিক্ত তথ্য চাইলে কী করব?",
+   "answer_bn": "পুলিশ অতিরিক্ত তথ্য চাইলে যথাসম্ভব দ্রুত এবং সঠিক তথ্য প্রদান করুন। প্রয়োজনীয় কাগজপত্র বা প্রমাণ থাকলে সেগুলো জমা দিন। তথ্য দেওয়ার সময় আপনার GD Reference Number উল্লেখ করুন।"
+  },
+  "101": {
+   "question_bn": "কোনো জিনিস হারিয়ে গেলে GD করার জন্য কী কী তথ্য দিতে হবে?",
+   "answer_bn": "কোনো জিনিস হারিয়ে গেলে GD করার সময় নিচের তথ্যগুলো উল্লেখ করুন:\n- হারানো জিনিসের নাম।\n- ব্র্যান্ড, মডেল ও রং।\n- Serial Number, IMEI বা Registration Number, যদি থাকে।\n- আনুমানিক মূল্য।\n- কোথায় এবং কখন হারিয়েছে।\n- কীভাবে হারিয়েছে তার বিবরণ।\n- জিনিসটির মালিকানার প্রমাণ বা ছবি, যদি থাকে।\n\nঘটনার বিস্তারিত ও সঠিক তথ্য প্রদান করুন এবং GD Reference Number সংরক্ষণ করুন।"
+  },
+  "119": {
+   "question_bn": "Online GD করার পাশাপাশি কি ৯৯৯ নম্বরে কল করা যাবে?",
+   "answer_bn": "হ্যাঁ। প্রয়োজন অনুযায়ী Online GD করার পাশাপাশি ৯৯৯ নম্বরে কল করা যায়। তবে ৯৯৯ মূলত জরুরি পরিস্থিতিতে দ্রুত সহায়তা পাওয়ার জন্য। কোনো তাৎক্ষণিক বিপদ, অপরাধ বা জীবননাশের হুমকি থাকলে Online GD করার অপেক্ষা না করে ৯৯৯ নম্বরে কল করুন।"
+  }
+ },
+ "categories": [
+  {
+   "code": "1",
+   "title_en": "Basic Knowledge",
+   "title_bn": "মৌলিক ধারণা ও সাধারণ তথ্য",
+   "question_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    121
+   ]
+  },
+  {
+   "code": "2",
+   "title_en": "Online GD Registration and Login",
+   "title_bn": "অ্যাকাউন্ট নিবন্ধন ও লগইন",
+   "question_ids": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "code": "3",
+   "title_en": "Eligibility and Requirements",
+   "title_bn": "যোগ্যতা ও প্রয়োজনীয় শর্ত",
+   "question_ids": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+   ]
+  },
+  {
+   "code": "4",
+   "title_en": "Documents and Information Required",
+   "title_bn": "প্রয়োজনীয় কাগজপত্র ও তথ্য",
+   "question_ids": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+   ]
+  },
+  {
+   "code": "5",
+   "title_en": "Online GD Application and Submission",
+   "title_bn": "আবেদন তৈরি ও জমা দেওয়া",
+   "question_ids": [
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+   ]
+  },
+  {
+   "code": "6",
+   "title_en": "Types of Online GD and Reportable Incidents",
+   "title_bn": "বিভিন্ন ঘটনা ও অভিযোগের জন্য জিডি",
+   "question_ids": [
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+   ]
+  },
+  {
+   "code": "7",
+   "title_en": "Application Status and Tracking",
+   "title_bn": "আবেদনের অবস্থা ও অনুসরণ",
+   "question_ids": [
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70
+   ]
+  },
+  {
+   "code": "8",
+   "title_en": "GD Copy, Download and Verification",
+   "title_bn": "জিডির কপি ডাউনলোড ও যাচাই",
+   "question_ids": [
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80
+   ]
+  },
+  {
+   "code": "9",
+   "title_en": "Correction, Cancellation and Special Cases",
+   "title_bn": "তথ্য সংশোধন, বাতিল ও বিশেষ পরিস্থিতি",
+   "question_ids": [
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90
+   ]
+  },
+  {
+   "code": "10",
+   "title_en": "Complaints, Police Assistance and Emergency Situations",
+   "title_bn": "অভিযোগ, পুলিশের সহায়তা ও জরুরি পরিস্থিতি",
+   "question_ids": [
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100
+   ]
+  },
+  {
+   "code": "11",
+   "title_en": "Lost Items and Belongings",
+   "title_bn": "হারানো জিনিসপত্র ও ব্যক্তিগত সম্পদ",
+   "question_ids": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110
+   ]
+  },
+  {
+   "code": "12",
+   "title_en": "Emergency Police Number and Assistance",
+   "title_bn": "জরুরি পুলিশ নম্বর ও সহায়তা",
+   "question_ids": [
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "id": 1,
+   "category": "1",
+   "category_en": "Basic Knowledge",
+   "category_bn": "মৌলিক ধারণা ও সাধারণ তথ্য",
+   "intent": "complete_process",
+   "question_en": "I want to know the complete process of filing an Online GD in Bangladesh.",
+   "question_bn": "বাংলাদেশে অনলাইনে জিডি করার সম্পূর্ণ প্রক্রিয়া জানতে চাই।",
+   "answer_en": "**I want to know the complete process of filing an Online GD in Bangladesh.**\n\nTo file an Online General Diary (GD) in Bangladesh, follow these steps:\n\nStep 1: Visit the Official Online GD Portal\n\nVisit the Bangladesh Police Online GD portal:\n\nhttps://gd.police.gov.bd/\n\nMake sure you are using the official website.\n\nStep 2: Register or Log In\n\n- If you are a new user, select the registration option.\n- Provide the required personal information.\n- Enter your mobile number and other requested identity details.\n- Complete the verification process.\n- If you already have an account, log in using your registered credentials.\n\nStep 3: Start a New GD Application\n\nAfter logging in, select the option to submit a new GD application. Choose the appropriate category or type of incident from the available options.\n\nStep 4: Select the Relevant Police Station\n\nSelect the police station responsible for the location where the incident occurred. If you are unsure which police station has jurisdiction, contact the nearest police station for assistance.\n\nStep 5: Provide Incident Information\n\nEnter the required information, including:\n- Date and approximate time of the incident.\n- Location where the incident happened.\n- Type of incident.\n- Detailed description of what happened.\n- Information about any missing person or lost property, if applicable.\n\nWrite the incident description clearly and truthfully. Do not provide incorrect or imaginary information.\n\nStep 6: Provide Details of Lost Items (If Applicable)\n\nIf you are reporting a lost item, provide as much identifying information as possible.\n\nFor example:\n- Mobile phone: Brand, model, colour and IMEI number.\n- Laptop: Brand, model, colour and serial number.\n- Motorcycle or vehicle: Registration number, model, colour, chassis number and engine number.\n- Jewellery: Type, design, approximate weight and identifying marks.\n- Documents: Document name and identification or registration number.\n\nStep 7: Upload Supporting Documents or Evidence\n\nIf the portal provides an attachment option, upload relevant documents or evidence, such as:\n- NID or other requested identity documents.\n- Photographs of lost items.\n- Purchase receipts or ownership documents.\n- Screenshots, messages or other relevant evidence.\n\nFollow the portal's file-format and size requirements. Upload only genuine and relevant documents.\n\nStep 8: Review the Application\n\nBefore submitting, carefully check:\n- Your personal information.\n- Selected police station.\n- Incident date and location.\n- Incident description.\n- Lost-item details.\n- Uploaded documents.\n\nCorrect any mistakes before proceeding.\n\nStep 9: Submit the Online GD Application\n\nAfter completing all required fields, submit the application through the portal. Wait for the submission confirmation and note your GD reference number.\n\nStep 10: Track the Application Status\n\nLog in to your Online GD account and check the application status. The police may review your application, request additional information, or contact you for verification.\n\nStep 11: Cooperate with the Police\n\nIf the police ask for additional documents, clarification, or an in-person visit, follow their instructions. For certain incidents, further police verification or investigation may be necessary.\n\nStep 12: Collect and Save the GD Copy\n\nWhen the GD record or downloadable copy becomes available, download and save it. Keep the reference number and a copy of the GD for future use.\n\nImportant Instructions:\n- Always provide accurate information.\n- Keep your registered mobile number active.\n- Save your GD reference number.\n- Do not submit duplicate applications for the same incident.\n- An Online GD does not automatically replace an FIR or other formal criminal complaint.\n- If your property has been stolen, clearly explain that it was stolen rather than simply lost.\n- If someone is in immediate danger, do not wait for an Online GD. Call 999 or contact the nearest police station immediately.\n\nOfficial Portal: https://gd.police.gov.bd/",
+   "answer_bn": "**বাংলাদেশে অনলাইনে জিডি করার সম্পূর্ণ প্রক্রিয়া জানতে চাই।**\n\nবাংলাদেশে অনলাইনে সাধারণ ডায়েরি (GD) করতে বাংলাদেশ পুলিশের অফিসিয়াল Online GD পোর্টাল ব্যবহার করতে হবে। নিচের ধাপগুলো অনুসরণ করুন।\n\nধাপ ১: অফিসিয়াল ওয়েবসাইটে প্রবেশ করুন\n\nবাংলাদেশ পুলিশের Online GD পোর্টালে প্রবেশ করুন:\n\nhttps://gd.police.gov.bd/\n\nধাপ ২: নিবন্ধন অথবা লগইন করুন\n\n- নতুন ব্যবহারকারী হলে Registration অপশন নির্বাচন করুন।\n- প্রয়োজনীয় ব্যক্তিগত তথ্য প্রদান করুন।\n- মোবাইল নম্বর এবং চাওয়া পরিচয়সংক্রান্ত তথ্য দিন।\n- নির্দেশনা অনুযায়ী যাচাইকরণ সম্পন্ন করুন।\n- আগে অ্যাকাউন্ট থাকলে নিবন্ধিত তথ্য দিয়ে লগইন করুন।\n\nধাপ ৩: নতুন GD আবেদন শুরু করুন\n\nলগইন করার পর নতুন GD আবেদন করার অপশন নির্বাচন করুন। এরপর ঘটনার সঙ্গে সম্পর্কিত উপযুক্ত ক্যাটাগরি নির্বাচন করুন।\n\nধাপ ৪: সংশ্লিষ্ট থানা নির্বাচন করুন\n\nযে এলাকায় ঘটনাটি ঘটেছে, সেই এলাকার দায়িত্বপ্রাপ্ত থানা নির্বাচন করুন। কোন থানার অধীনে ঘটনাটি পড়ে বুঝতে সমস্যা হলে নিকটস্থ থানার সঙ্গে যোগাযোগ করুন।\n\nধাপ ৫: ঘটনার বিস্তারিত তথ্য প্রদান করুন\n\nআবেদনে প্রয়োজনীয় তথ্য উল্লেখ করুন। যেমন:\n- ঘটনার তারিখ ও আনুমানিক সময়।\n- ঘটনা ঘটার স্থান।\n- ঘটনার ধরন।\n- কী ঘটেছে তার বিস্তারিত বিবরণ।\n- নিখোঁজ ব্যক্তি বা হারানো জিনিসের তথ্য, যদি প্রযোজ্য হয়।\n\nঘটনার বিবরণ পরিষ্কার ও সত্যভাবে লিখুন।\n\nধাপ ৬: হারানো জিনিসের তথ্য প্রদান করুন\n\nকোনো জিনিস হারিয়ে গেলে সেটি শনাক্ত করার জন্য প্রয়োজনীয় তথ্য দিন।\n\nউদাহরণ:\n- মোবাইল ফোন: ব্র্যান্ড, মডেল, রং ও IMEI নম্বর।\n- ল্যাপটপ: ব্র্যান্ড, মডেল, রং ও Serial Number।\n- মোটরসাইকেল বা গাড়ি: রেজিস্ট্রেশন নম্বর, মডেল, রং, চেসিস নম্বর ও ইঞ্জিন নম্বর।\n- স্বর্ণালংকার: ধরন, নকশা, আনুমানিক ওজন ও শনাক্তকারী চিহ্ন।\n- কাগজপত্র: ডকুমেন্টের নাম ও সংশ্লিষ্ট নিবন্ধন নম্বর।\n\nধাপ ৭: প্রয়োজনীয় ডকুমেন্ট বা প্রমাণ আপলোড করুন\n\nপোর্টালে সংযুক্তির অপশন থাকলে প্রয়োজনীয় ডকুমেন্ট বা প্রমাণ আপলোড করুন। যেমন:\n- NID অথবা চাওয়া পরিচয়পত্র।\n- হারানো জিনিসের ছবি।\n- ক্রয়ের রসিদ বা মালিকানার প্রমাণ।\n- প্রাসঙ্গিক স্ক্রিনশট বা মেসেজ।\n\nপোর্টালের নির্ধারিত ফাইল ফরম্যাট ও সাইজ অনুসরণ করুন।\n\nধাপ ৮: আবেদন যাচাই করুন\n\nআবেদন জমা দেওয়ার আগে ব্যক্তিগত তথ্য, থানার নাম, ঘটনার তারিখ, স্থান, বিবরণ এবং আপলোড করা ডকুমেন্ট ভালোভাবে পরীক্ষা করুন। ভুল থাকলে সংশোধন করুন।\n\nধাপ ৯: আবেদন Submit করুন\n\nসব প্রয়োজনীয় তথ্য পূরণ করার পর আবেদন Submit করুন। আবেদন জমা দেওয়ার Confirmation দেখুন এবং GD Reference Number সংরক্ষণ করুন।\n\nধাপ ১০: আবেদনের Status পরীক্ষা করুন\n\nআপনার অ্যাকাউন্টে লগইন করে আবেদনের Status পরীক্ষা করুন। পুলিশ আবেদনটি পর্যালোচনা করতে পারে এবং প্রয়োজন হলে অতিরিক্ত তথ্য চাইতে পারে।\n\nধাপ ১১: পুলিশের নির্দেশনা অনুসরণ করুন\n\nপুলিশ অতিরিক্ত তথ্য, কাগজপত্র বা সরাসরি থানায় উপস্থিত হওয়ার নির্দেশ দিলে তা অনুসরণ করুন। কিছু ঘটনার ক্ষেত্রে অতিরিক্ত যাচাই বা তদন্তের প্রয়োজন হতে পারে।\n\nধাপ ১২: GD-এর কপি সংগ্রহ ও সংরক্ষণ করুন\n\nGD-এর কপি ডাউনলোড করার সুযোগ পাওয়া গেলে সেটি ডাউনলোড করে সংরক্ষণ করুন। ভবিষ্যতে প্রয়োজনের জন্য Reference Number এবং GD-এর কপি নিজের কাছে রাখুন।\n\nগুরুত্বপূর্ণ নির্দেশনা:\n- সবসময় সঠিক ও সত্য তথ্য প্রদান করুন।\n- নিবন্ধিত মোবাইল নম্বর সচল রাখুন।\n- GD Reference Number সংরক্ষণ করুন।\n- একই ঘটনার জন্য অপ্রয়োজনীয় একাধিক আবেদন করবেন না।\n- Online GD সব ক্ষেত্রে FIR-এর বিকল্প নয়।\n- কোনো জিনিস চুরি হলে সেটিকে শুধু হারানো হিসেবে উল্লেখ না করে চুরির বিষয়টি স্পষ্টভাবে জানান।\n- তাৎক্ষণিক বিপদ বা জরুরি পরিস্থিতিতে Online GD করার জন্য অপেক্ষা করবেন না। ৯৯৯ নম্বরে কল করুন অথবা নিকটস্থ থানায় যোগাযোগ করুন।\n\nঅফিসিয়াল ওয়েবসাইট: https://gd.police.gov.bd/",
+   "answer_source": {
+    "en": "answers_en.json#1",
+    "bn": "answers_bn.json#1"
+   },
+   "match": {
+    "required": [
+     [
+      "PROCESS",
+      "HOW",
+      "MAKE",
+      "FILE"
+     ]
+    ],
+    "optional": [
+     "NEED",
+     "ONLINE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I file a GD online?",
+     "What is the process of filing a general diary online?"
+    ],
+    "bn": [
+     "আমি বাংলাদেশে অনলাইনে সাধারণ ডায়েরি (GD) করার সম্পূর্ণ প্রক্রিয়া জানতে চাই।"
+    ],
+    "banglish": [
+     "online gd kivabe korbo?"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "category": "1",
+   "category_en": "Basic Knowledge",
+   "category_bn": "মৌলিক ধারণা ও সাধারণ তথ্য",
+   "intent": "what_is_gd",
+   "question_en": "What is a General Diary (GD)?",
+   "question_bn": "সাধারণ ডায়েরি (জিডি) কী?",
+   "answer_en": "**What is a General Diary (GD)?**\n\nA General Diary (GD) is an official record maintained by a police station to document reported incidents, complaints, lost items, threats, and other relevant information. It helps create an official record of an incident.",
+   "answer_bn": "**সাধারণ ডায়েরি (জিডি) কী?**\n\nসাধারণ ডায়েরি বা General Diary (GD) হলো থানায় সংরক্ষিত একটি সরকারি নথি, যেখানে বিভিন্ন ঘটনা, অভিযোগ, হারানো জিনিস, হুমকি বা অন্যান্য গুরুত্বপূর্ণ বিষয় লিপিবদ্ধ করা হয়। কোনো ঘটনা ভবিষ্যতের প্রয়োজনে সরকারি রেকর্ড হিসেবে রাখার জন্য GD করা হয়।",
+   "answer_source": {
+    "en": "answers_en.json#2",
+    "bn": "answers_bn.json#2"
+   },
+   "match": {
+    "required": [
+     [
+      "DEFINITION"
+     ]
+    ],
+    "optional": [],
+    "forbid": [
+     "ONLINE",
+     "PORTAL",
+     "PROCESS",
+     "HOW",
+     "FULL_FORM"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "What is a general diary used for?"
+    ],
+    "bn": [
+     "সাধারণ ডায়েরি (GD) কী?"
+    ],
+    "banglish": [
+     "gd jinis ta ki?"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "category": "1",
+   "category_en": "Basic Knowledge",
+   "category_bn": "মৌলিক ধারণা ও সাধারণ তথ্য",
+   "intent": "what_is_online_gd",
+   "question_en": "What is an Online GD?",
+   "question_bn": "অনলাইন জিডি কী?",
+   "answer_en": "**What is an Online GD?**\n\nAn Online GD is a facility that allows people to submit eligible General Diary applications through the Bangladesh Police online portal instead of initially visiting a police station.",
+   "answer_bn": "**অনলাইন জিডি কী?**\n\nOnline GD হলো বাংলাদেশ পুলিশের একটি অনলাইন সেবা, যার মাধ্যমে নির্দিষ্ট ধরনের ঘটনা বা অভিযোগের জন্য থানায় না গিয়ে ইন্টারনেটের মাধ্যমে সাধারণ ডায়েরির আবেদন করা যায়। এই সেবাটি বাংলাদেশ পুলিশের অফিসিয়াল Online GD পোর্টালের মাধ্যমে পরিচালিত হয়।\n\nওয়েবসাইট: https://gd.police.gov.bd/",
+   "answer_source": {
+    "en": "answers_en.json#3",
+    "bn": "answers_bn.json#3"
+   },
+   "match": {
+    "required": [
+     [
+      "DEFINITION"
+     ],
+     [
+      "ONLINE"
+     ]
+    ],
+    "optional": [],
+    "forbid": [
+     "PROCESS",
+     "HOW",
+     "PORTAL"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "What does online GD mean?"
+    ],
+    "bn": [
+     "Online GD কী?"
+    ],
+    "banglish": [
+     "online gd jinis ta ki?"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "category": "1",
+   "category_en": "Basic Knowledge",
+   "category_bn": "মৌলিক ধারণা ও সাধারণ তথ্য",
+   "intent": "why_gd",
+   "question_en": "Why is a GD filed with the police?",
+   "question_bn": "পুলিশের কাছে জিডি কেন করা হয়?",
+   "answer_en": "**Why is a GD filed with the police?**\n\nA GD is filed to officially inform the police about an incident, such as losing important documents, receiving threats, or experiencing other reportable events. It creates an official record that may be useful for future reference or necessary action.",
+   "answer_bn": "**পুলিশের কাছে জিডি কেন করা হয়?**\n\nকোনো গুরুত্বপূর্ণ ঘটনা বা অভিযোগের সরকারি রেকর্ড রাখার জন্য থানায় GD করা হয়। যেমন:\n- NID, পাসপোর্ট বা গুরুত্বপূর্ণ কাগজপত্র হারানো।\n- মোবাইল ফোন বা অন্যান্য জিনিস হারানো।\n- হুমকি বা হয়রানির ঘটনা।\n- কোনো ব্যক্তি নিখোঁজ হওয়া।\n- ভবিষ্যতে প্রয়োজন হতে পারে এমন গুরুত্বপূর্ণ ঘটনা নথিভুক্ত করা।",
+   "answer_source": {
+    "en": "answers_en.json#4",
+    "bn": "answers_bn.json#4"
+   },
+   "match": {
+    "required": [
+     [
+      "WHY"
+     ]
+    ],
+    "optional": [
+     "POLICE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What is the purpose of a GD?"
+    ],
+    "bn": [
+     "পুলিশ থানায় GD কেন করা হয়?"
+    ],
+    "banglish": [
+     "gd keno kora hoy?"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "category": "1",
+   "category_en": "Basic Knowledge",
+   "category_bn": "মৌলিক ধারণা ও সাধারণ তথ্য",
+   "intent": "authority",
+   "question_en": "Which authority handles Online GD applications in Bangladesh?",
+   "question_bn": "বাংলাদেশে অনলাইন জিডির আবেদন কোন কর্তৃপক্ষ পরিচালনা করে?",
+   "answer_en": "**Which authority handles Online GD applications in Bangladesh?**\n\nThe Bangladesh Police handles Online GD applications through its official Online GD portal. The relevant police station receives and processes the application.",
+   "answer_bn": "**বাংলাদেশে অনলাইন জিডির আবেদন কোন কর্তৃপক্ষ পরিচালনা করে?**\n\nবাংলাদেশ পুলিশ Online GD সেবা পরিচালনা করে। আবেদনটি সংশ্লিষ্ট থানার মাধ্যমে পর্যালোচনা ও প্রয়োজনীয় ব্যবস্থা গ্রহণ করা হয়।\n\nঅফিসিয়াল ওয়েবসাইট: https://police.gov.bd/",
+   "answer_source": {
+    "en": "answers_en.json#5",
+    "bn": "answers_bn.json#5"
+   },
+   "match": {
+    "required": [
+     [
+      "AUTHORITY"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Who runs the online GD service?"
+    ],
+    "bn": [
+     "Online GD কোন কর্তৃপক্ষ পরিচালনা করে?"
+    ],
+    "banglish": [
+     "online gd ke porichalona kore?"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "category": "1",
+   "category_en": "Basic Knowledge",
+   "category_bn": "মৌলিক ধারণা ও সাধারণ তথ্য",
+   "intent": "legally_valid",
+   "question_en": "Is Online GD legally valid in Bangladesh?",
+   "question_bn": "অনলাইন জিডি কি বাংলাদেশে আইনগতভাবে বৈধ?",
+   "answer_en": "**Is Online GD legally valid in Bangladesh?**\n\nAn Online GD submitted through the official Bangladesh Police portal is an official reporting channel. Its acceptance and legal effect depend on the nature of the incident and the police's processing. An Online GD should not automatically be treated as an FIR or a substitute for other legal procedures.",
+   "answer_bn": "**অনলাইন জিডি কি বাংলাদেশে আইনগতভাবে বৈধ?**\n\nOnline GD হলো বাংলাদেশ পুলিশের অনুমোদিত অনলাইন মাধ্যমে সাধারণ ডায়েরির আবেদন করার একটি ব্যবস্থা। আবেদন গ্রহণ ও প্রক্রিয়াকরণের পর এটি সংশ্লিষ্ট পুলিশি রেকর্ডের অংশ হতে পারে। তবে এর আইনগত ব্যবহার ও গ্রহণযোগ্যতা ঘটনার ধরন এবং সংশ্লিষ্ট কর্তৃপক্ষের প্রয়োজনের ওপর নির্ভর করে।",
+   "answer_source": {
+    "en": "answers_en.json#6",
+    "bn": "answers_bn.json#6"
+   },
+   "match": {
+    "required": [
+     [
+      "VALID"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is an online GD legal?"
+    ],
+    "bn": [
+     "Online GD কি আইনগতভাবে গ্রহণযোগ্য?"
+    ],
+    "banglish": [
+     "online gd ki boidho?"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "category": "1",
+   "category_en": "Basic Knowledge",
+   "category_bn": "মৌলিক ধারণা ও সাধারণ তথ্য",
+   "intent": "gd_vs_fir",
+   "question_en": "What is the difference between a GD and an FIR?",
+   "question_bn": "জিডি এবং এফআইআর-এর মধ্যে পার্থক্য কী?",
+   "answer_en": "**What is the difference between a GD and an FIR?**\n\nA GD records information about an incident or complaint at a police station. An FIR (First Information Report) is a formal record concerning information about a cognizable offence, which may initiate a criminal investigation. The police determine the appropriate legal procedure based on the facts of the incident.",
+   "answer_bn": "**জিডি এবং এফআইআর-এর মধ্যে পার্থক্য কী?**\n\nGD এবং FIR এক বিষয় নয়।\n\n- GD (General Diary): থানায় কোনো ঘটনা, অভিযোগ, হারানো জিনিস বা গুরুত্বপূর্ণ বিষয় সরকারি রেকর্ড হিসেবে লিপিবদ্ধ করার জন্য করা হয়।\n- FIR (First Information Report): আমলযোগ্য অপরাধের তথ্য পাওয়ার পর আইন অনুযায়ী থানায় যে আনুষ্ঠানিক মামলা-সংক্রান্ত প্রাথমিক তথ্য লিপিবদ্ধ করা হয়, তাকে FIR বলা হয়।\n\nকোনো ঘটনা GD হিসেবে গ্রহণ করা হবে নাকি FIR বা অন্য আইনি প্রক্রিয়া প্রয়োজন হবে, তা ঘটনার ধরন অনুযায়ী পুলিশ নির্ধারণ করে।",
+   "answer_source": {
+    "en": "answers_en.json#7",
+    "bn": "answers_bn.json#7"
+   },
+   "match": {
+    "required": [
+     [
+      "FIR"
+     ]
+    ],
+    "optional": [
+     "DIFFERENCE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is a GD the same as an FIR?"
+    ],
+    "bn": [
+     "GD এবং FIR-এর মধ্যে পার্থক্য কী?"
+    ],
+    "banglish": [
+     "gd ar fir er parthokko ki?"
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "category": "1",
+   "category_en": "Basic Knowledge",
+   "category_bn": "মৌলিক ধারণা ও সাধারণ তথ্য",
+   "intent": "without_visiting_station",
+   "question_en": "Can I file a GD without visiting a police station?",
+   "question_bn": "থানায় না গিয়ে কি জিডি করা যায়?",
+   "answer_en": "**Can I file a GD without visiting a police station?**\n\nYes. Eligible incidents can be reported through the official Online GD portal without initially visiting a police station. However, the police may ask you to visit the station for identity verification, clarification, or further investigation.",
+   "answer_bn": "**থানায় না গিয়ে কি জিডি করা যায়?**\n\nহ্যাঁ। নির্দিষ্ট ধরনের ঘটনার জন্য বাংলাদেশ পুলিশের Online GD পোর্টালের মাধ্যমে ঘরে বসেই আবেদন করা যায়। তবে আবেদন যাচাই বা প্রয়োজনীয় ব্যবস্থা গ্রহণের জন্য পুলিশ পরবর্তীতে আবেদনকারীকে থানায় উপস্থিত হতে বলতে পারে।",
+   "answer_source": {
+    "en": "answers_en.json#8",
+    "bn": "answers_bn.json#8"
+   },
+   "match": {
+    "required": [
+     [
+      "WITHOUT_VISIT"
+     ]
+    ],
+    "optional": [
+     "THANA",
+     "VISIT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I do a GD from home?"
+    ],
+    "bn": [
+     "থানায় না গিয়ে কি Online GD করা যায়?"
+    ],
+    "banglish": [
+     "thanay na giye gd kora jay?"
+    ]
+   }
+  },
+  {
+   "id": 9,
+   "category": "1",
+   "category_en": "Basic Knowledge",
+   "category_bn": "মৌলিক ধারণা ও সাধারণ তথ্য",
+   "intent": "free_of_charge",
+   "question_en": "Is filing an Online GD free of charge?",
+   "question_bn": "অনলাইনে জিডি করতে কি কোনো টাকা লাগে?",
+   "answer_en": "**Is filing an Online GD free of charge?**\n\nOnline GD submission through the official Bangladesh Police portal is generally provided without an application fee. Always check the official portal for current instructions and avoid paying unofficial intermediaries.",
+   "answer_bn": "**অনলাইনে জিডি করতে কি কোনো টাকা লাগে?**\n\nOnline GD আবেদনের জন্য সাধারণত সরকারি আবেদন ফি নেওয়া হয় না। তবে সর্বশেষ ফি বা সেবাসংক্রান্ত তথ্য জানতে বাংলাদেশ পুলিশের অফিসিয়াল Online GD পোর্টাল অনুসরণ করুন। কোনো অননুমোদিত ব্যক্তি বা প্রতিষ্ঠানকে টাকা দেবেন না।",
+   "answer_source": {
+    "en": "answers_en.json#9",
+    "bn": "answers_bn.json#9"
+   },
+   "match": {
+    "required": [
+     [
+      "FEE"
+     ]
+    ],
+    "optional": [],
+    "forbid": [
+     "NUM999"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Do I need to pay for an online GD?"
+    ],
+    "bn": [
+     "Online GD করতে কি কোনো ফি দিতে হয়?"
+    ],
+    "banglish": [
+     "online gd korte koto taka lage?"
+    ]
+   }
+  },
+  {
+   "id": 10,
+   "category": "1",
+   "category_en": "Basic Knowledge",
+   "category_bn": "মৌলিক ধারণা ও সাধারণ তথ্য",
+   "intent": "who_can_file",
+   "question_en": "Can anyone file an Online GD in Bangladesh?",
+   "question_bn": "বাংলাদেশে যে কেউ কি অনলাইনে জিডি করতে পারে?",
+   "answer_en": "**Can anyone file an Online GD in Bangladesh?**\n\nAnyone who meets the portal's registration and eligibility requirements may submit an Online GD for an eligible incident. The applicant must provide accurate information and follow the instructions of the relevant police station.",
+   "answer_bn": "**বাংলাদেশে যে কেউ কি অনলাইনে জিডি করতে পারে?**\n\nযেসব ব্যক্তি Online GD পোর্টালের নিবন্ধন ও পরিচয় যাচাইয়ের শর্ত পূরণ করেন এবং যাদের ঘটনার ধরন অনলাইনে GD করার জন্য গ্রহণযোগ্য, তারা আবেদন করতে পারবেন। আবেদনকারীর যোগ্যতা ও প্রয়োজনীয় তথ্য পোর্টালের নির্দেশনা অনুযায়ী নির্ধারিত হয়।",
+   "answer_source": {
+    "en": "answers_en.json#10",
+    "bn": "answers_bn.json#10"
+   },
+   "match": {
+    "required": [
+     [
+      "ANYONE"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Who is allowed to file an online GD?"
+    ],
+    "bn": [
+     "কারা Online GD করতে পারবেন?"
+    ],
+    "banglish": [
+     "je keu ki online gd korte pare?"
+    ]
+   }
+  },
+  {
+   "id": 121,
+   "category": "1",
+   "category_en": "Basic Knowledge",
+   "category_bn": "মৌলিক ধারণা ও সাধারণ তথ্য",
+   "intent": "gd_full_form",
+   "question_en": "What is the full meaning of GD?",
+   "question_bn": "জিডির পূর্ণরূপ কী?",
+   "answer_en": "**What is the full meaning of GD?**\n\nGeneral Diary (GD)",
+   "answer_bn": "**জিডির পূর্ণরূপ কী?**\n\nসাধারণ ডায়েরি বা General Diary (GD)",
+   "answer_source": {
+    "en": "answers_en.json#121",
+    "bn": "answers_bn.json#121"
+   },
+   "match": {
+    "required": [
+     [
+      "FULL_FORM"
+     ]
+    ],
+    "optional": [
+     "DEFINITION"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What does GD stand for?",
+     "GD full form"
+    ],
+    "bn": [
+     "জিডির পূর্ণরূপ কী?"
+    ],
+    "banglish": [
+     "GD er full meaning ki",
+     "gd er purno rup ki?"
+    ]
+   }
+  },
+  {
+   "id": 11,
+   "category": "2",
+   "category_en": "Online GD Registration and Login",
+   "category_bn": "অ্যাকাউন্ট নিবন্ধন ও লগইন",
+   "intent": "registration_process",
+   "question_en": "I want to know the Online GD registration process.",
+   "question_bn": "অনলাইন জিডি অ্যাকাউন্ট খোলার প্রক্রিয়া জানতে চাই।",
+   "answer_en": "**I want to know the Online GD registration process.**\n\nVisit https://gd.police.gov.bd/ and select the registration option. Provide the required personal information, mobile number, and identity details. Complete the verification process and create your account according to the portal's instructions.",
+   "answer_bn": "**অনলাইন জিডি অ্যাকাউন্ট খোলার প্রক্রিয়া জানতে চাই।**\n\nOnline GD অ্যাকাউন্ট নিবন্ধন করতে https://gd.police.gov.bd/ ওয়েবসাইটে প্রবেশ করুন। এরপর Registration অপশন নির্বাচন করে প্রয়োজনীয় ব্যক্তিগত তথ্য, মোবাইল নম্বর এবং চাওয়া পরিচয়সংক্রান্ত তথ্য প্রদান করুন। নির্দেশনা অনুযায়ী যাচাইকরণ সম্পন্ন করে অ্যাকাউন্ট তৈরি করুন।",
+   "answer_source": {
+    "en": "answers_en.json#11",
+    "bn": "answers_bn.json#11"
+   },
+   "match": {
+    "required": [
+     [
+      "REGISTER",
+      "ACCOUNT_CREATE"
+     ],
+     [
+      "PROCESS",
+      "REGISTER"
+     ]
+    ],
+    "optional": [
+     "ACCOUNT",
+     "PORTAL"
+    ],
+    "forbid": [
+     "INFO",
+     "DOCUMENTS",
+     "MOBILE_NUMBER",
+     "NIDCARD"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I register for online GD?"
+    ],
+    "bn": [
+     "Online GD করার জন্য কীভাবে অ্যাকাউন্ট নিবন্ধন করব?"
+    ],
+    "banglish": [
+     "online gd te registration kivabe korbo?"
+    ]
+   }
+  },
+  {
+   "id": 12,
+   "category": "2",
+   "category_en": "Online GD Registration and Login",
+   "category_bn": "অ্যাকাউন্ট নিবন্ধন ও লগইন",
+   "intent": "what_is_portal",
+   "question_en": "What is the Online GD portal?",
+   "question_bn": "অনলাইন জিডি পোর্টাল কী?",
+   "answer_en": "**What is the Online GD portal?**\n\nThe Online GD portal is the official Bangladesh Police website where eligible users can submit and manage General Diary applications online. The website is https://gd.police.gov.bd/.",
+   "answer_bn": "**অনলাইন জিডি পোর্টাল কী?**\n\nOnline GD পোর্টাল ব্যবহার করে নির্দিষ্ট ঘটনার জন্য অনলাইনে GD আবেদন করা, আবেদন জমা দেওয়া, আবেদনের অবস্থা পরীক্ষা করা এবং উপলব্ধ থাকলে GD-এর কপি সংগ্রহ করা যায়।",
+   "answer_source": {
+    "en": "answers_en.json#12",
+    "bn": "answers_bn.json#12"
+   },
+   "match": {
+    "required": [
+     [
+      "PORTAL"
+     ]
+    ],
+    "optional": [
+     "DEFINITION"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What is the online GD website?"
+    ],
+    "bn": [
+     "Online GD পোর্টাল কী কাজে ব্যবহার করা হয়?"
+    ],
+    "banglish": [
+     "online gd er website ki?"
+    ]
+   }
+  },
+  {
+   "id": 13,
+   "category": "2",
+   "category_en": "Online GD Registration and Login",
+   "category_bn": "অ্যাকাউন্ট নিবন্ধন ও লগইন",
+   "intent": "create_account",
+   "question_en": "How can I create an account on the Online GD portal?",
+   "question_bn": "অনলাইন জিডি পোর্টালে কীভাবে অ্যাকাউন্ট তৈরি করব?",
+   "answer_en": "**How can I create an account on the Online GD portal?**\n\nOpen the official Online GD portal and select the registration option. Enter the requested personal details, provide your mobile number and other required information, complete identity verification, and follow the instructions to create your account.",
+   "answer_bn": "**অনলাইন জিডি পোর্টালে কীভাবে অ্যাকাউন্ট তৈরি করব?**\n\nপ্রথমে https://gd.police.gov.bd/ ওয়েবসাইটে প্রবেশ করুন। Registration অপশনে ক্লিক করে প্রয়োজনীয় তথ্য পূরণ করুন। মোবাইল নম্বর ও অন্যান্য তথ্য যাচাই করার পর নির্দেশনা অনুযায়ী নিবন্ধন সম্পন্ন করুন।",
+   "answer_source": {
+    "en": "answers_en.json#13",
+    "bn": "answers_bn.json#13"
+   },
+   "match": {
+    "required": [
+     [
+      "ACCOUNT_CREATE"
+     ]
+    ],
+    "optional": [
+     "ACCOUNT",
+     "PORTAL"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I open an online GD account?"
+    ],
+    "bn": [
+     "Online GD অ্যাকাউন্ট কীভাবে খুলব?"
+    ],
+    "banglish": [
+     "online gd account kivabe khulbo?"
+    ]
+   }
+  },
+  {
+   "id": 14,
+   "category": "2",
+   "category_en": "Online GD Registration and Login",
+   "category_bn": "অ্যাকাউন্ট নিবন্ধন ও লগইন",
+   "intent": "registration_info",
+   "question_en": "What information is required to register for Online GD?",
+   "question_bn": "অনলাইন জিডি অ্যাকাউন্ট খুলতে কী কী তথ্য প্রয়োজন?",
+   "answer_en": "**What information is required to register for Online GD?**\n\nThe portal may require your name, date of birth, mobile number, NID or other accepted identity information, and address. The exact requirements depend on the current registration process.",
+   "answer_bn": "**অনলাইন জিডি অ্যাকাউন্ট খুলতে কী কী তথ্য প্রয়োজন?**\n\nঅ্যাকাউন্ট নিবন্ধনের সময় সাধারণত নিচের তথ্যগুলো চাওয়া হতে পারে:\n- আবেদনকারীর নাম।\n- জন্মতারিখ।\n- মোবাইল নম্বর।\n- NID অথবা গ্রহণযোগ্য পরিচয়পত্রের তথ্য।\n- ঠিকানা।\n- অন্যান্য প্রয়োজনীয় তথ্য।\n\nসঠিক তথ্য ও প্রয়োজনীয় ডকুমেন্টের তালিকা পোর্টালের নির্দেশনা অনুযায়ী পূরণ করতে হবে।",
+   "answer_source": {
+    "en": "answers_en.json#14",
+    "bn": "answers_bn.json#14"
+   },
+   "match": {
+    "required": [
+     [
+      "INFO",
+      "DOCUMENTS"
+     ],
+     [
+      "REGISTER",
+      "ACCOUNT_CREATE"
+     ]
+    ],
+    "optional": [
+     "NEED"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What details do I need to sign up for online GD?"
+    ],
+    "bn": [
+     "Online GD অ্যাকাউন্ট খুলতে কী কী তথ্য প্রয়োজন?"
+    ],
+    "banglish": [
+     "registration e ki ki tottho lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 15,
+   "category": "2",
+   "category_en": "Online GD Registration and Login",
+   "category_bn": "অ্যাকাউন্ট নিবন্ধন ও লগইন",
+   "intent": "register_with_mobile",
+   "question_en": "Can I register for Online GD using my mobile number?",
+   "question_bn": "মোবাইল নম্বর দিয়ে কি অনলাইন জিডি অ্যাকাউন্ট খোলা যায়?",
+   "answer_en": "**Can I register for Online GD using my mobile number?**\n\nA mobile number is used as part of the Online GD registration and verification process. Follow the portal's instructions to provide and verify your number.",
+   "answer_bn": "**মোবাইল নম্বর দিয়ে কি অনলাইন জিডি অ্যাকাউন্ট খোলা যায়?**\n\nঅ্যাকাউন্ট নিবন্ধন, পরিচয় যাচাই এবং প্রয়োজনীয় যোগাযোগের জন্য মোবাইল নম্বর ব্যবহার করা হয়। তাই নিবন্ধনের সময় নিজের সচল মোবাইল নম্বর প্রদান করা উচিত।",
+   "answer_source": {
+    "en": "answers_en.json#15",
+    "bn": "answers_bn.json#15"
+   },
+   "match": {
+    "required": [
+     [
+      "MOBILE_NUMBER"
+     ],
+     [
+      "REGISTER",
+      "ACCOUNT_CREATE"
+     ]
+    ],
+    "optional": [
+     "NEED",
+     "WHY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I sign up with my phone number?"
+    ],
+    "bn": [
+     "Online GD নিবন্ধনের জন্য মোবাইল নম্বর কেন প্রয়োজন?"
+    ],
+    "banglish": [
+     "mobile number diye registration kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 16,
+   "category": "2",
+   "category_en": "Online GD Registration and Login",
+   "category_bn": "অ্যাকাউন্ট নিবন্ধন ও লগইন",
+   "intent": "nid_for_account",
+   "question_en": "Is NID required to create an Online GD account?",
+   "question_bn": "অনলাইন জিডি অ্যাকাউন্ট খুলতে কি জাতীয় পরিচয়পত্র (NID) প্রয়োজন?",
+   "answer_en": "**Is NID required to create an Online GD account?**\n\nThe portal may require NID information for identity verification. If you do not have an NID, check whether another identity document is accepted under the current registration rules or contact the Online GD support team.",
+   "answer_bn": "**অনলাইন জিডি অ্যাকাউন্ট খুলতে কি জাতীয় পরিচয়পত্র (NID) প্রয়োজন?**\n\nNID ছাড়া নিবন্ধন করা যাবে কি না, তা পোর্টালের বর্তমান পরিচয় যাচাইয়ের নিয়ম এবং বিকল্প পরিচয়পত্র গ্রহণের ওপর নির্ভর করে। নিবন্ধনের সময় পোর্টালে প্রদর্শিত নির্দেশনা অনুসরণ করুন। প্রয়োজনে Online GD সহায়তা বা সংশ্লিষ্ট থানায় যোগাযোগ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#16",
+    "bn": "answers_bn.json#16"
+   },
+   "match": {
+    "required": [
+     [
+      "NIDCARD"
+     ],
+     [
+      "REGISTER",
+      "ACCOUNT_CREATE",
+      "ACCOUNT"
+     ]
+    ],
+    "optional": [
+     "NEED",
+     "NOT_HAVE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Do I need an NID to open an online GD account?"
+    ],
+    "bn": [
+     "NID ছাড়া কি Online GD অ্যাকাউন্ট খোলা যায়?"
+    ],
+    "banglish": [
+     "nid chara account khola jabe?"
+    ]
+   }
+  },
+  {
+   "id": 17,
+   "category": "2",
+   "category_en": "Online GD Registration and Login",
+   "category_bn": "অ্যাকাউন্ট নিবন্ধন ও লগইন",
+   "intent": "login",
+   "question_en": "How can I log in to the Online GD portal?",
+   "question_bn": "অনলাইন জিডি পোর্টালে কীভাবে লগইন করব?",
+   "answer_en": "**How can I log in to the Online GD portal?**\n\nVisit the official Online GD portal, select the login option, and enter your registered account credentials. Complete any verification step requested by the portal to access your account.",
+   "answer_bn": "**অনলাইন জিডি পোর্টালে কীভাবে লগইন করব?**\n\nhttps://gd.police.gov.bd/ ওয়েবসাইটে প্রবেশ করুন। এরপর Login অপশন নির্বাচন করে নিবন্ধিত মোবাইল নম্বর বা প্রয়োজনীয় লগইন তথ্য এবং পাসওয়ার্ড প্রদান করুন। প্রয়োজন হলে অতিরিক্ত যাচাইকরণ সম্পন্ন করে অ্যাকাউন্টে প্রবেশ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#17",
+    "bn": "answers_bn.json#17"
+   },
+   "match": {
+    "required": [
+     [
+      "LOGIN"
+     ]
+    ],
+    "optional": [
+     "ACCOUNT",
+     "PORTAL"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I sign in to online GD?"
+    ],
+    "bn": [
+     "Online GD অ্যাকাউন্টে কীভাবে লগইন করব?"
+    ],
+    "banglish": [
+     "online gd te login kivabe korbo?"
+    ]
+   }
+  },
+  {
+   "id": 18,
+   "category": "2",
+   "category_en": "Online GD Registration and Login",
+   "category_bn": "অ্যাকাউন্ট নিবন্ধন ও লগইন",
+   "intent": "forgot_password",
+   "question_en": "What should I do if I forget my Online GD portal password?",
+   "question_bn": "অনলাইন জিডি পোর্টালের পাসওয়ার্ড ভুলে গেলে কী করব?",
+   "answer_en": "**What should I do if I forget my Online GD portal password?**\n\nOpen the Online GD portal login page and select the password recovery option, if available. Follow the instructions to verify your account and create a new password. If you cannot recover your account, contact the portal's support team or the relevant police station.",
+   "answer_bn": "**অনলাইন জিডি পোর্টালের পাসওয়ার্ড ভুলে গেলে কী করব?**\n\nপাসওয়ার্ড ভুলে গেলে Login পেজের Forgot Password বা Password Recovery অপশন ব্যবহার করুন। নিবন্ধিত মোবাইল নম্বর বা চাওয়া তথ্য দিয়ে পরিচয় যাচাই করে নতুন পাসওয়ার্ড সেট করুন। অপশনটি কাজ না করলে পোর্টালের সহায়তা বা সংশ্লিষ্ট কর্তৃপক্ষের সঙ্গে যোগাযোগ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#18",
+    "bn": "answers_bn.json#18"
+   },
+   "match": {
+    "required": [
+     [
+      "PASSWORD"
+     ],
+     [
+      "FORGOT"
+     ]
+    ],
+    "optional": [
+     "ACCOUNT",
+     "LOGIN",
+     "PORTAL"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I forgot my online GD password"
+    ],
+    "bn": [
+     "Online GD অ্যাকাউন্টের পাসওয়ার্ড ভুলে গেলে কী করব?"
+    ],
+    "banglish": [
+     "online gd password vule gechi"
+    ]
+   }
+  },
+  {
+   "id": 19,
+   "category": "2",
+   "category_en": "Online GD Registration and Login",
+   "category_bn": "অ্যাকাউন্ট নিবন্ধন ও লগইন",
+   "intent": "change_password",
+   "question_en": "How can I change my Online GD account password?",
+   "question_bn": "অনলাইন জিডি অ্যাকাউন্টের পাসওয়ার্ড কীভাবে পরিবর্তন করব?",
+   "answer_en": "**How can I change my Online GD account password?**\n\nLog in to your Online GD account and check the account settings or profile section for a password-change option. Follow the instructions to verify your identity and set a new password. If the option is unavailable, contact support.",
+   "answer_bn": "**অনলাইন জিডি অ্যাকাউন্টের পাসওয়ার্ড কীভাবে পরিবর্তন করব?**\n\nএই প্রশ্নের বাংলা উত্তর এখনো যুক্ত করা হয়নি। নিচে ইংরেজি উত্তর দেওয়া হলো:\n\nLog in to your Online GD account and check the account settings or profile section for a password-change option. Follow the instructions to verify your identity and set a new password. If the option is unavailable, contact support.",
+   "answer_source": {
+    "en": "answers_en.json#19",
+    "bn": "missing (English shown)"
+   },
+   "match": {
+    "required": [
+     [
+      "PASSWORD"
+     ],
+     [
+      "CORRECT"
+     ]
+    ],
+    "optional": [
+     "ACCOUNT",
+     "PORTAL"
+    ],
+    "forbid": [
+     "FORGOT"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I change my online GD password?"
+    ],
+    "bn": [],
+    "banglish": [
+     "online gd password change korbo kivabe?"
+    ]
+   }
+  },
+  {
+   "id": 20,
+   "category": "2",
+   "category_en": "Online GD Registration and Login",
+   "category_bn": "অ্যাকাউন্ট নিবন্ধন ও লগইন",
+   "intent": "same_account_multiple",
+   "question_en": "Can I use the same account to file multiple GDs?",
+   "question_bn": "একই অ্যাকাউন্ট ব্যবহার করে কি একাধিক জিডি করা যায়?",
+   "answer_en": "**Can I use the same account to file multiple GDs?**\n\nYou can use your registered account to submit applications for separate eligible incidents, subject to the portal's rules. Provide accurate information for each incident and avoid submitting duplicate applications for the same event.",
+   "answer_bn": "**একই অ্যাকাউন্ট ব্যবহার করে কি একাধিক জিডি করা যায়?**\n\nহ্যাঁ, একই অ্যাকাউন্ট ব্যবহার করে আলাদা আলাদা ঘটনার জন্য পৃথক GD আবেদন করা যেতে পারে, যদি ঘটনাগুলো অনলাইনে আবেদনের যোগ্য হয়। প্রতিটি ঘটনার জন্য আলাদা আবেদন করুন এবং একই ঘটনার জন্য অপ্রয়োজনীয় একাধিক আবেদন করবেন না।",
+   "answer_source": {
+    "en": "answers_en.json#20",
+    "bn": "answers_bn.json#20"
+   },
+   "match": {
+    "required": [
+     [
+      "MULTIPLE"
+     ],
+     [
+      "ACCOUNT",
+      "ACCOUNT_CREATE",
+      "REGISTER",
+      "LOGIN",
+      "PORTAL"
+     ]
+    ],
+    "optional": [
+     "USE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can one account be used for many GDs?"
+    ],
+    "bn": [
+     "একই অ্যাকাউন্ট দিয়ে একাধিক GD করা যাবে কি?"
+    ],
+    "banglish": [
+     "ek account diye ekadhik gd kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 21,
+   "category": "3",
+   "category_en": "Eligibility and Requirements",
+   "category_bn": "যোগ্যতা ও প্রয়োজনীয় শর্ত",
+   "intent": "eligibility",
+   "question_en": "What are the eligibility requirements for filing an Online GD?",
+   "question_bn": "অনলাইনে জিডি করার যোগ্যতা ও শর্ত কী কী?",
+   "answer_en": "**What are the eligibility requirements for filing an Online GD?**\n\nApplicants must meet the registration and identity verification requirements of the Online GD portal. They must provide accurate personal details and report an incident that can be handled through the Online GD service. Additional requirements may depend on the type of incident.",
+   "answer_bn": "**অনলাইনে জিডি করার যোগ্যতা ও শর্ত কী কী?**\n\nOnline GD করার জন্য আবেদনকারীকে পোর্টালের নিবন্ধন ও পরিচয় যাচাইয়ের শর্ত পূরণ করতে হবে। পাশাপাশি যে ঘটনা বা অভিযোগের জন্য আবেদন করা হচ্ছে, সেটি Online GD-এর আওতাভুক্ত হতে হবে। প্রয়োজনীয় যোগ্যতা ও তথ্যের বিষয়ে পোর্টালের নির্দেশনা অনুসরণ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#21",
+    "bn": "answers_bn.json#21"
+   },
+   "match": {
+    "required": [
+     [
+      "ELIGIBILITY"
+     ]
+    ],
+    "optional": [
+     "NEED"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Who is eligible to file an online GD?"
+    ],
+    "bn": [
+     "Online GD করার জন্য কী কী যোগ্যতা প্রয়োজন?"
+    ],
+    "banglish": [
+     "online gd korar joggota ki?"
+    ]
+   }
+  },
+  {
+   "id": 22,
+   "category": "3",
+   "category_en": "Eligibility and Requirements",
+   "category_bn": "যোগ্যতা ও প্রয়োজনীয় শর্ত",
+   "intent": "under_18",
+   "question_en": "Can a person under 18 years of age file an Online GD?",
+   "question_bn": "১৮ বছরের কম বয়সী কেউ কি অনলাইনে জিডি করতে পারে?",
+   "answer_en": "**Can a person under 18 years of age file an Online GD?**\n\nThe ability of a person under 18 to submit an Online GD may depend on the portal's registration rules and the circumstances of the incident. A minor should seek assistance from a parent, legal guardian, or the relevant police station. In an emergency, contact 999.",
+   "answer_bn": "**১৮ বছরের কম বয়সী কেউ কি অনলাইনে জিডি করতে পারে?**\n\n১৮ বছরের কম বয়সীদের Online GD করার যোগ্যতা ঘটনার ধরন এবং পোর্টালের নিয়মের ওপর নির্ভর করে। প্রয়োজনে অভিভাবকের সহায়তা নিয়ে নিকটস্থ থানায় যোগাযোগ করুন। জরুরি পরিস্থিতিতে ৯৯৯ নম্বরে কল করুন।",
+   "answer_source": {
+    "en": "answers_en.json#22",
+    "bn": "answers_bn.json#22"
+   },
+   "match": {
+    "required": [
+     [
+      "MINOR"
+     ]
+    ],
+    "optional": [
+     "ELIGIBILITY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can a minor file an online GD?"
+    ],
+    "bn": [
+     "১৮ বছরের কম বয়সী কেউ কি Online GD করতে পারবে?"
+    ],
+    "banglish": [
+     "18 bochorer kom hole gd korte parbo?"
+    ]
+   }
+  },
+  {
+   "id": 23,
+   "category": "3",
+   "category_en": "Eligibility and Requirements",
+   "category_bn": "যোগ্যতা ও প্রয়োজনীয় শর্ত",
+   "intent": "woman",
+   "question_en": "Can a woman file an Online GD independently?",
+   "question_bn": "একজন নারী কি নিজে অনলাইনে জিডি করতে পারেন?",
+   "answer_en": "**Can a woman file an Online GD independently?**\n\nYes. A woman can submit an Online GD independently if she meets the portal's registration requirements. She should provide accurate information about the incident and select the appropriate police station.",
+   "answer_bn": "**একজন নারী কি নিজে অনলাইনে জিডি করতে পারেন?**\n\nহ্যাঁ। প্রয়োজনীয় নিবন্ধন ও পরিচয় যাচাইয়ের শর্ত পূরণ করলে একজন নারী নিজেই Online GD আবেদন করতে পারবেন। এ ক্ষেত্রে অন্য কারও সাহায্য নেওয়া বাধ্যতামূলক নয়।",
+   "answer_source": {
+    "en": "answers_en.json#23",
+    "bn": "answers_bn.json#23"
+   },
+   "match": {
+    "required": [
+     [
+      "WOMAN"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can a female file a GD herself?"
+    ],
+    "bn": [
+     "একজন নারী কি নিজে Online GD করতে পারবেন?"
+    ],
+    "banglish": [
+     "meyera ki nije gd korte pare?"
+    ]
+   }
+  },
+  {
+   "id": 24,
+   "category": "3",
+   "category_en": "Eligibility and Requirements",
+   "category_bn": "যোগ্যতা ও প্রয়োজনীয় শর্ত",
+   "intent": "foreigner",
+   "question_en": "Can a foreign national file an Online GD in Bangladesh?",
+   "question_bn": "বাংলাদেশের কোনো বিদেশি নাগরিক কি অনলাইনে জিডি করতে পারেন?",
+   "answer_en": "**Can a foreign national file an Online GD in Bangladesh?**\n\nA foreign national who experiences a reportable incident in Bangladesh should contact the nearest police station or the relevant police authority. Whether they can submit the application directly through the Online GD portal depends on its identity verification and registration requirements.",
+   "answer_bn": "**বাংলাদেশের কোনো বিদেশি নাগরিক কি অনলাইনে জিডি করতে পারেন?**\n\nবিদেশি নাগরিকদের Online GD করার সুযোগ পরিচয় যাচাই এবং পোর্টালের গ্রহণযোগ্যতার নিয়মের ওপর নির্ভর করে। এ বিষয়ে সংশ্লিষ্ট থানায় যোগাযোগ করে প্রয়োজনীয় নির্দেশনা নেওয়া উচিত।",
+   "answer_source": {
+    "en": "answers_en.json#24",
+    "bn": "answers_bn.json#24"
+   },
+   "match": {
+    "required": [
+     [
+      "FOREIGNER"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can foreigners file an online GD?"
+    ],
+    "bn": [
+     "বিদেশি নাগরিক কি বাংলাদেশে Online GD করতে পারবেন?"
+    ],
+    "banglish": [
+     "bideshi nagorik ki gd korte parbe?"
+    ]
+   }
+  },
+  {
+   "id": 25,
+   "category": "3",
+   "category_en": "Eligibility and Requirements",
+   "category_bn": "যোগ্যতা ও প্রয়োজনীয় শর্ত",
+   "intent": "without_nid",
+   "question_en": "Can I file an Online GD without an NID card?",
+   "question_bn": "জাতীয় পরিচয়পত্র (NID) ছাড়া কি অনলাইনে জিডি করা যায়?",
+   "answer_en": "**Can I file an Online GD without an NID card?**\n\nIt depends on the portal's current identity verification requirements. Check whether the portal accepts another identity document, such as a passport or birth registration certificate. If no alternative is available, contact the relevant police station for assistance.",
+   "answer_bn": "**জাতীয় পরিচয়পত্র (NID) ছাড়া কি অনলাইনে জিডি করা যায়?**\n\nNID না থাকলে বিকল্প পরিচয়পত্র দিয়ে আবেদন করা যাবে কি না, তা পোর্টালের বর্তমান নিয়মের ওপর নির্ভর করে। নিবন্ধনের সময় গ্রহণযোগ্য পরিচয়পত্রের তালিকা পরীক্ষা করুন। প্রয়োজনে সংশ্লিষ্ট থানায় যোগাযোগ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#25",
+    "bn": "answers_bn.json#25"
+   },
+   "match": {
+    "required": [
+     [
+      "NIDCARD"
+     ],
+     [
+      "NOT_HAVE"
+     ]
+    ],
+    "optional": [],
+    "forbid": [
+     "REGISTER",
+     "ACCOUNT_CREATE",
+     "ACCOUNT"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "I don't have an NID, can I file a GD?"
+    ],
+    "bn": [
+     "NID না থাকলে কি Online GD করা সম্ভব?"
+    ],
+    "banglish": [
+     "nid nai, online gd kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 26,
+   "category": "3",
+   "category_en": "Eligibility and Requirements",
+   "category_bn": "যোগ্যতা ও প্রয়োজনীয় শর্ত",
+   "intent": "birth_certificate",
+   "question_en": "Can I file an Online GD using my birth registration certificate?",
+   "question_bn": "জন্মনিবন্ধন সনদ দিয়ে কি অনলাইনে জিডি করা যায়?",
+   "answer_en": "**Can I file an Online GD using my birth registration certificate?**\n\nWhether a birth registration certificate can be used depends on the portal's accepted identity documents and registration rules. Check the available options during registration or contact the relevant police station if you cannot complete verification.",
+   "answer_bn": "**জন্মনিবন্ধন সনদ দিয়ে কি অনলাইনে জিডি করা যায়?**\n\nজন্মনিবন্ধন দিয়ে Online GD অ্যাকাউন্ট নিবন্ধন বা পরিচয় যাচাই করা যাবে কি না, তা পোর্টালের গ্রহণযোগ্য ডকুমেন্টের নিয়মের ওপর নির্ভর করে। পোর্টালে জন্মনিবন্ধন গ্রহণ করা হলে নির্দেশনা অনুযায়ী ব্যবহার করতে পারবেন।",
+   "answer_source": {
+    "en": "answers_en.json#26",
+    "bn": "answers_bn.json#26"
+   },
+   "match": {
+    "required": [
+     [
+      "BIRTH_CERT"
+     ]
+    ],
+    "optional": [
+     "USE"
+    ],
+    "forbid": [
+     "LOST"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I use my birth certificate for an online GD?"
+    ],
+    "bn": [
+     "জন্মনিবন্ধন দিয়ে কি Online GD করা যাবে?"
+    ],
+    "banglish": [
+     "jonmo nibondhon diye gd kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 27,
+   "category": "3",
+   "category_en": "Eligibility and Requirements",
+   "category_bn": "যোগ্যতা ও প্রয়োজনীয় শর্ত",
+   "intent": "on_behalf",
+   "question_en": "Can someone file an Online GD on behalf of another person?",
+   "question_bn": "অন্য কারও হয়ে কি কেউ অনলাইনে জিডি করতে পারে?",
+   "answer_en": "**Can someone file an Online GD on behalf of another person?**\n\nIt depends on the type of incident and the applicant's relationship with the affected person. The person submitting the application must provide truthful information and must not falsely claim to be the affected person. Contact the relevant police station if you need to report an incident on someone else's behalf.",
+   "answer_bn": "**অন্য কারও হয়ে কি কেউ অনলাইনে জিডি করতে পারে?**\n\nঅন্য কারও হয়ে GD আবেদন করা যাবে কি না, তা ঘটনার ধরন এবং সংশ্লিষ্ট নিয়মের ওপর নির্ভর করে। আবেদন করলে নিজের পরিচয় গোপন করে অন্য ব্যক্তির পরিচয়ে আবেদন করবেন না। প্রয়োজনে সংশ্লিষ্ট থানার সঙ্গে যোগাযোগ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#27",
+    "bn": "answers_bn.json#27"
+   },
+   "match": {
+    "required": [
+     [
+      "ON_BEHALF"
+     ]
+    ],
+    "optional": [],
+    "forbid": [
+     "FAMILY"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I file a GD for someone else?"
+    ],
+    "bn": [
+     "অন্য কারও হয়ে কি Online GD করা যাবে?"
+    ],
+    "banglish": [
+     "onner hoye gd kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 28,
+   "category": "3",
+   "category_en": "Eligibility and Requirements",
+   "category_bn": "যোগ্যতা ও প্রয়োজনীয় শর্ত",
+   "intent": "family_member",
+   "question_en": "Can a family member file an Online GD for me?",
+   "question_bn": "পরিবারের কোনো সদস্য কি আমার হয়ে অনলাইনে জিডি করতে পারবেন?",
+   "answer_en": "**Can a family member file an Online GD for me?**\n\nA family member may report an incident on your behalf where the circumstances and applicable rules allow it. They should clearly identify themselves and explain their relationship with the affected person. The police may require the affected person's details or direct confirmation.",
+   "answer_bn": "**পরিবারের কোনো সদস্য কি আমার হয়ে অনলাইনে জিডি করতে পারবেন?**\n\nপরিস্থিতি ও ঘটনার ধরন অনুযায়ী পরিবারের কোনো সদস্য অন্য সদস্যের পক্ষে GD করার বিষয়ে পুলিশের সহায়তা নিতে পারেন। আবেদনকারীকে নিজের পরিচয় এবং সংশ্লিষ্ট ব্যক্তির সঙ্গে সম্পর্ক উল্লেখ করতে হবে। প্রয়োজনে পুলিশ প্রকৃত ভুক্তভোগীর উপস্থিতি বা সম্মতি চাইতে পারে।",
+   "answer_source": {
+    "en": "answers_en.json#28",
+    "bn": "answers_bn.json#28"
+   },
+   "match": {
+    "required": [
+     [
+      "FAMILY"
+     ]
+    ],
+    "optional": [
+     "ON_BEHALF"
+    ],
+    "forbid": [
+     "MISSING_PERSON"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Can my brother file a GD for me?"
+    ],
+    "bn": [
+     "পরিবারের কোনো সদস্য কি অন্য সদস্যের হয়ে GD করতে পারবেন?"
+    ],
+    "banglish": [
+     "poribarer keu ki amar hoye gd korte parbe?"
+    ]
+   }
+  },
+  {
+   "id": 29,
+   "category": "3",
+   "category_en": "Eligibility and Requirements",
+   "category_bn": "যোগ্যতা ও প্রয়োজনীয় শর্ত",
+   "intent": "from_abroad",
+   "question_en": "Can I file an Online GD from outside Bangladesh?",
+   "question_bn": "বাংলাদেশের বাইরে থেকে কি অনলাইনে জিডি করা যায়?",
+   "answer_en": "**Can I file an Online GD from outside Bangladesh?**\n\nYou may be able to access the Online GD portal from outside Bangladesh, but submission depends on account verification, the nature of the incident, and the portal's requirements. If you cannot complete the process, contact the relevant Bangladesh Police authority or the nearest Bangladeshi mission for guidance.",
+   "answer_bn": "**বাংলাদেশের বাইরে থেকে কি অনলাইনে জিডি করা যায়?**\n\nবিদেশে অবস্থান করেও Online GD আবেদন করা সম্ভব কি না, তা পোর্টালের পরিচয় যাচাই ব্যবস্থা এবং ঘটনার ধরনের ওপর নির্ভর করে। আবেদন করতে সমস্যা হলে বাংলাদেশে সংশ্লিষ্ট থানায় বা নিকটস্থ বাংলাদেশ দূতাবাসে যোগাযোগ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#29",
+    "bn": "answers_bn.json#29"
+   },
+   "match": {
+    "required": [
+     [
+      "ABROAD"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I file an online GD while living abroad?"
+    ],
+    "bn": [
+     "বিদেশে অবস্থান করে কি বাংলাদেশে Online GD করা যাবে?"
+    ],
+    "banglish": [
+     "bidesh theke online gd kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 30,
+   "category": "3",
+   "category_en": "Eligibility and Requirements",
+   "category_bn": "যোগ্যতা ও প্রয়োজনীয় শর্ত",
+   "intent": "own_area_station",
+   "question_en": "Do I need to file an Online GD at the police station in my own area?",
+   "question_bn": "নিজের এলাকার থানাতেই কি অনলাইন জিডি করতে হবে?",
+   "answer_en": "**Do I need to file an Online GD at the police station in my own area?**\n\nYou should select the police station responsible for the location or jurisdiction relevant to the incident. It does not necessarily have to be the police station in your permanent-address area. If you are unsure, contact the nearest police station for guidance.",
+   "answer_bn": "**নিজের এলাকার থানাতেই কি অনলাইন জিডি করতে হবে?**\n\nসাধারণত যে এলাকায় ঘটনাটি ঘটেছে, সেই এলাকার দায়িত্বপ্রাপ্ত থানা নির্বাচন করতে হবে। নিজের স্থায়ী বা বর্তমান ঠিকানার থানা এবং ঘটনার এলাকার থানা আলাদা হলে ঘটনার এলাকার সংশ্লিষ্ট থানা নির্বাচন করুন। নিশ্চিত না হলে পুলিশের সহায়তা নিন।",
+   "answer_source": {
+    "en": "answers_en.json#30",
+    "bn": "answers_bn.json#30"
+   },
+   "match": {
+    "required": [
+     [
+      "OWN_AREA"
+     ]
+    ],
+    "optional": [
+     "SELECT_STATION",
+     "THANA"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Must I use my local police station for an online GD?"
+    ],
+    "bn": [],
+    "banglish": [
+     "nijer elakar thanay gd korte hobe?"
+    ]
+   }
+  },
+  {
+   "id": 31,
+   "category": "4",
+   "category_en": "Documents and Information Required",
+   "category_bn": "প্রয়োজনীয় কাগজপত্র ও তথ্য",
+   "intent": "documents",
+   "question_en": "What documents are required to file an Online GD?",
+   "question_bn": "অনলাইনে জিডি করতে কী কী কাগজপত্র প্রয়োজন?",
+   "answer_en": "**What documents are required to file an Online GD?**\n\nThe required documents depend on the type of incident. You may need identity information, photographs, receipts, ownership documents, serial or registration numbers, or other supporting evidence. Follow the document requirements shown on the official portal.",
+   "answer_bn": "**অনলাইনে জিডি করতে কী কী কাগজপত্র প্রয়োজন?**\n\nকী ধরনের GD করা হচ্ছে তার ওপর প্রয়োজনীয় কাগজপত্র নির্ভর করে। সাধারণত নিচের তথ্য বা ডকুমেন্ট প্রয়োজন হতে পারে:\n- NID অথবা গ্রহণযোগ্য পরিচয়পত্র।\n- ঘটনার তারিখ ও স্থান।\n- হারানো জিনিসের বিবরণ।\n- মোবাইল বা ডিভাইসের IMEI/Serial Number।\n- মালিকানার প্রমাণ বা ক্রয়ের রসিদ।\n- প্রাসঙ্গিক ছবি বা অন্যান্য প্রমাণ।\n\nপোর্টালে যে ডকুমেন্টগুলো চাওয়া হবে, সেগুলো প্রদান করুন।",
+   "answer_source": {
+    "en": "answers_en.json#31",
+    "bn": "answers_bn.json#31"
+   },
+   "match": {
+    "required": [
+     [
+      "DOCUMENTS"
+     ]
+    ],
+    "optional": [
+     "NEED"
+    ],
+    "forbid": [
+     "LOST"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Which documents do I need for an online GD?"
+    ],
+    "bn": [
+     "Online GD করতে কী কী কাগজপত্র প্রয়োজন?"
+    ],
+    "banglish": [
+     "online gd korte ki ki kagoj lagbe?"
+    ]
+   }
+  },
+  {
+   "id": 32,
+   "category": "4",
+   "category_en": "Documents and Information Required",
+   "category_bn": "প্রয়োজনীয় কাগজপত্র ও তথ্য",
+   "intent": "submission_info",
+   "question_en": "What information is required when submitting an Online GD?",
+   "question_bn": "অনলাইন জিডি জমা দেওয়ার সময় কী কী তথ্য দিতে হয়?",
+   "answer_en": "**What information is required when submitting an Online GD?**\n\nYou generally need to provide your personal details, incident date and location, a clear description of what happened, and relevant information about any lost property or affected person. Additional information may be required depending on the incident.",
+   "answer_bn": "**অনলাইন জিডি জমা দেওয়ার সময় কী কী তথ্য দিতে হয়?**\n\nOnline GD আবেদন করার সময় সাধারণত নিচের তথ্যগুলো প্রয়োজন হতে পারে:\n- আবেদনকারীর ব্যক্তিগত তথ্য।\n- ঘটনার তারিখ ও সময়।\n- ঘটনার স্থান।\n- ঘটনার বিস্তারিত বিবরণ।\n- হারানো জিনিস বা সংশ্লিষ্ট ব্যক্তির তথ্য।\n- প্রয়োজনীয় যোগাযোগের তথ্য।\n- প্রাসঙ্গিক ডকুমেন্ট বা প্রমাণ।\n\nঘটনার ধরন অনুযায়ী অতিরিক্ত তথ্যও চাওয়া হতে পারে।",
+   "answer_source": {
+    "en": "answers_en.json#32",
+    "bn": "answers_bn.json#32"
+   },
+   "match": {
+    "required": [
+     [
+      "INFO"
+     ],
+     [
+      "NEED",
+      "SUBMIT"
+     ]
+    ],
+    "optional": [],
+    "forbid": [
+     "REGISTER",
+     "ACCOUNT_CREATE",
+     "LOST"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "What details do I have to give in an online GD?"
+    ],
+    "bn": [
+     "Online GD আবেদন করতে কী কী তথ্য দিতে হয়?"
+    ],
+    "banglish": [
+     "gd korte ki ki tottho dite hoy?"
+    ]
+   }
+  },
+  {
+   "id": 33,
+   "category": "4",
+   "category_en": "Documents and Information Required",
+   "category_bn": "প্রয়োজনীয় কাগজপত্র ও তথ্য",
+   "intent": "upload_nid",
+   "question_en": "Do I need to upload my NID card when filing an Online GD?",
+   "question_bn": "অনলাইন জিডি করতে কি NID কার্ড আপলোড করতে হয়?",
+   "answer_en": "**Do I need to upload my NID card when filing an Online GD?**\n\nWhether an NID copy is required depends on the portal's current application requirements and the type of GD. Provide the identity information or documents requested by the portal.",
+   "answer_bn": "**অনলাইন জিডি করতে কি NID কার্ড আপলোড করতে হয়?**\n\nNID-এর কপি আপলোড করতে হবে কি না, তা পোর্টালের বর্তমান নির্দেশনা এবং আবেদনের ধরনের ওপর নির্ভর করে। যদি NID-এর কপি চাওয়া হয়, তাহলে পরিষ্কার ও সঠিক কপি আপলোড করুন।",
+   "answer_source": {
+    "en": "answers_en.json#33",
+    "bn": "answers_bn.json#33"
+   },
+   "match": {
+    "required": [
+     [
+      "NIDCARD"
+     ],
+     [
+      "UPLOAD"
+     ]
+    ],
+    "optional": [
+     "NEED"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Do I have to upload a copy of my NID?"
+    ],
+    "bn": [
+     "Online GD করতে কি NID-এর কপি আপলোড করতে হবে?"
+    ],
+    "banglish": [
+     "nid er copy upload korte hobe?"
+    ]
+   }
+  },
+  {
+   "id": 34,
+   "category": "4",
+   "category_en": "Documents and Information Required",
+   "category_bn": "প্রয়োজনীয় কাগজপত্র ও তথ্য",
+   "intent": "without_documents",
+   "question_en": "Can I file an Online GD without uploading any documents?",
+   "question_bn": "কোনো কাগজপত্র আপলোড না করে কি অনলাইন জিডি করা যায়?",
+   "answer_en": "**Can I file an Online GD without uploading any documents?**\n\nSome incidents may not require supporting document uploads, while others may require evidence or identity documents. Complete the application according to the portal's instructions. If an attachment is marked as mandatory, you must provide it.",
+   "answer_bn": "**কোনো কাগজপত্র আপলোড না করে কি অনলাইন জিডি করা যায়?**\n\nনা। সব ধরনের GD আবেদনের জন্য ডকুমেন্ট আপলোড বাধ্যতামূলক নয়। তবে কিছু ঘটনার ক্ষেত্রে পরিচয়পত্র, ছবি, রসিদ বা অন্যান্য প্রমাণ প্রয়োজন হতে পারে। আবেদন করার সময় পোর্টালের নির্দেশনা অনুসরণ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#34",
+    "bn": "answers_bn.json#34"
+   },
+   "match": {
+    "required": [
+     [
+      "DOCUMENTS",
+      "UPLOAD"
+     ],
+     [
+      "NOT_HAVE"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is uploading documents mandatory for an online GD?"
+    ],
+    "bn": [
+     "Online GD করতে কি সবসময় ডকুমেন্ট আপলোড করতে হয়?"
+    ],
+    "banglish": [
+     "kono document upload na kore gd kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 35,
+   "category": "4",
+   "category_en": "Documents and Information Required",
+   "category_bn": "প্রয়োজনীয় কাগজপত্র ও তথ্য",
+   "intent": "nid_mismatch",
+   "question_en": "What should I do if my NID information does not match my Online GD account?",
+   "question_bn": "আমার NID-এর তথ্যের সঙ্গে অনলাইন জিডি অ্যাকাউন্টের তথ্য না মিললে কী করব?",
+   "answer_en": "**What should I do if my NID information does not match my Online GD account?**\n\nCheck the information entered in your account against your official NID details. If there is an error in your NID record, contact the Election Commission for correction. If the portal displays incorrect information despite accurate details, contact Online GD support or the relevant police station.",
+   "answer_bn": "**আমার NID-এর তথ্যের সঙ্গে অনলাইন জিডি অ্যাকাউন্টের তথ্য না মিললে কী করব?**\n\nপ্রথমে আপনার দেওয়া নাম, জন্মতারিখ এবং অন্যান্য তথ্য NID-এর তথ্যের সঙ্গে মিলিয়ে দেখুন। NID-এর তথ্য ভুল থাকলে নির্বাচন কমিশনের সংশ্লিষ্ট কর্তৃপক্ষের মাধ্যমে সংশোধনের প্রয়োজন হতে পারে। পোর্টালে তথ্যের অমিলজনিত সমস্যা হলে Online GD সহায়তা বা সংশ্লিষ্ট থানায় যোগাযোগ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#35",
+    "bn": "answers_bn.json#35"
+   },
+   "match": {
+    "required": [
+     [
+      "NIDCARD"
+     ],
+     [
+      "MISMATCH",
+      "CORRECT"
+     ]
+    ],
+    "optional": [
+     "ACCOUNT",
+     "INFO"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My NID details and online GD account details are different"
+    ],
+    "bn": [
+     "Online GD-তে NID-এর তথ্যের সঙ্গে অ্যাকাউন্টের তথ্য না মিললে কী করব?"
+    ],
+    "banglish": [
+     "nid er tottho account er sathe mile na"
+    ]
+   }
+  },
+  {
+   "id": 36,
+   "category": "4",
+   "category_en": "Documents and Information Required",
+   "category_bn": "প্রয়োজনীয় কাগজপত্র ও তথ্য",
+   "intent": "photo_evidence",
+   "question_en": "Can I upload photos or screenshots as evidence in an Online GD?",
+   "question_bn": "অনলাইন জিডিতে প্রমাণ হিসেবে ছবি বা স্ক্রিনশট আপলোড করা যায় কি?",
+   "answer_en": "**Can I upload photos or screenshots as evidence in an Online GD?**\n\nIf the portal provides an attachment option for your application, you may upload relevant photographs or screenshots in the accepted format and size. Make sure the evidence is genuine and directly related to the incident.",
+   "answer_bn": "**অনলাইন জিডিতে প্রমাণ হিসেবে ছবি বা স্ক্রিনশট আপলোড করা যায় কি?**\n\nহ্যাঁ, পোর্টালে ছবি বা ফাইল সংযুক্ত করার সুবিধা থাকলে প্রাসঙ্গিক ছবি, স্ক্রিনশট বা অন্যান্য প্রমাণ আপলোড করতে পারবেন। অবশ্যই পোর্টালের নির্ধারিত ফাইল ফরম্যাট ও সাইজ অনুসরণ করতে হবে।",
+   "answer_source": {
+    "en": "answers_en.json#36",
+    "bn": "answers_bn.json#36"
+   },
+   "match": {
+    "required": [
+     [
+      "PHOTO"
+     ]
+    ],
+    "optional": [
+     "PROOF",
+     "UPLOAD"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I attach screenshots as evidence?"
+    ],
+    "bn": [
+     "Online GD-তে কি ছবি বা স্ক্রিনশট আপলোড করা যাবে?"
+    ],
+    "banglish": [
+     "gd te chobi ba screenshot upload kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 37,
+   "category": "4",
+   "category_en": "Documents and Information Required",
+   "category_bn": "প্রয়োজনীয় কাগজপত্র ও তথ্য",
+   "intent": "file_formats",
+   "question_en": "What file formats are accepted for Online GD attachments?",
+   "question_bn": "অনলাইন জিডিতে কী কী ফাইল ফরম্যাটের ডকুমেন্ট আপলোড করা যায়?",
+   "answer_en": "**What file formats are accepted for Online GD attachments?**\n\nAccepted file formats and size limits depend on the portal's current upload settings. Check the attachment instructions displayed on the application page before uploading your files.",
+   "answer_bn": "**অনলাইন জিডিতে কী কী ফাইল ফরম্যাটের ডকুমেন্ট আপলোড করা যায়?**\n\nকোন ফাইল ফরম্যাট এবং সর্বোচ্চ কত সাইজের ফাইল আপলোড করা যাবে, তা পোর্টালের বর্তমান নিয়মের ওপর নির্ভর করে। ফাইল আপলোডের সময় প্রদর্শিত নির্দেশনা অনুসরণ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#37",
+    "bn": "answers_bn.json#37"
+   },
+   "match": {
+    "required": [
+     [
+      "FORMAT"
+     ]
+    ],
+    "optional": [
+     "UPLOAD"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Which file types can I upload to online GD?"
+    ],
+    "bn": [
+     "Online GD-তে কোন কোন ফাইল ফরম্যাট আপলোড করা যায়?"
+    ],
+    "banglish": [
+     "kon format er file upload kora jay?"
+    ]
+   }
+  },
+  {
+   "id": 38,
+   "category": "4",
+   "category_en": "Documents and Information Required",
+   "category_bn": "প্রয়োজনীয় কাগজপত্র ও তথ্য",
+   "intent": "how_upload",
+   "question_en": "How can I upload supporting documents to an Online GD?",
+   "question_bn": "অনলাইন জিডিতে প্রয়োজনীয় কাগজপত্র কীভাবে আপলোড করব?",
+   "answer_en": "**How can I upload supporting documents to an Online GD?**\n\nDuring the application process, find the document or attachment section. Select the required files from your device, upload them in the accepted format, and confirm that they have been attached successfully before submitting the application.",
+   "answer_bn": "**অনলাইন জিডিতে প্রয়োজনীয় কাগজপত্র কীভাবে আপলোড করব?**\n\nআবেদনের ফর্মে Attachment বা Upload অপশন থাকলে সেটিতে ক্লিক করুন। এরপর ডিভাইস থেকে প্রয়োজনীয় ফাইল নির্বাচন করে আপলোড করুন। আপলোড সম্পন্ন হয়েছে কি না যাচাই করে তারপর আবেদন Submit করুন।",
+   "answer_source": {
+    "en": "answers_en.json#38",
+    "bn": "answers_bn.json#38"
+   },
+   "match": {
+    "required": [
+     [
+      "UPLOAD"
+     ],
+     [
+      "DOCUMENTS",
+      "HOW"
+     ]
+    ],
+    "optional": [],
+    "forbid": [
+     "NOT_HAVE"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I attach documents to an online GD?"
+    ],
+    "bn": [
+     "Online GD আবেদন করার সময় কীভাবে ডকুমেন্ট আপলোড করব?"
+    ],
+    "banglish": [
+     "document upload korbo kivabe?"
+    ]
+   }
+  },
+  {
+   "id": 39,
+   "category": "4",
+   "category_en": "Documents and Information Required",
+   "category_bn": "প্রয়োজনীয় কাগজপত্র ও তথ্য",
+   "intent": "wrong_document",
+   "question_en": "What should I do if I upload the wrong document?",
+   "question_bn": "ভুল ডকুমেন্ট আপলোড করলে কী করব?",
+   "answer_en": "**What should I do if I upload the wrong document?**\n\nIf you have not submitted the application, remove the incorrect attachment and upload the correct document. If the application has already been submitted, contact the relevant police station or Online GD support and explain the mistake. Do not submit false or altered documents.",
+   "answer_bn": "**ভুল ডকুমেন্ট আপলোড করলে কী করব?**\n\nআবেদন Submit করার আগে ভুল ডকুমেন্ট আপলোড করলে সেটি পরিবর্তন বা মুছে সঠিক ডকুমেন্ট আপলোড করুন। আবেদন ইতিমধ্যে জমা দেওয়া হয়ে গেলে সংশ্লিষ্ট থানায় বা Online GD সহায়তায় Reference Number-সহ যোগাযোগ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#39",
+    "bn": "answers_bn.json#39"
+   },
+   "match": {
+    "required": [
+     [
+      "WRONG_DOC"
+     ]
+    ],
+    "optional": [
+     "CORRECT",
+     "UPLOAD"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I uploaded the wrong file"
+    ],
+    "bn": [
+     "ভুল ডকুমেন্ট আপলোড করলে কী করব?"
+    ],
+    "banglish": [
+     "vul document upload korechi"
+    ]
+   }
+  },
+  {
+   "id": 40,
+   "category": "4",
+   "category_en": "Documents and Information Required",
+   "category_bn": "প্রয়োজনীয় কাগজপত্র ও তথ্য",
+   "intent": "edit_personal_info",
+   "question_en": "Can I edit my personal information after submitting an Online GD?",
+   "question_bn": "অনলাইন জিডি জমা দেওয়ার পর কি ব্যক্তিগত তথ্য পরিবর্তন করা যায়?",
+   "answer_en": "**Can I edit my personal information after submitting an Online GD?**\n\nChanges may not be possible directly after submission. Contact the relevant police station or Online GD support and explain which information needs correction. Follow their instructions for updating the application.",
+   "answer_bn": "**অনলাইন জিডি জমা দেওয়ার পর কি ব্যক্তিগত তথ্য পরিবর্তন করা যায়?**\n\nআবেদন জমা দেওয়ার পর ভুল তথ্য সংশোধনের জন্য GD Reference Number নিয়ে সংশ্লিষ্ট থানায় যোগাযোগ করুন। কোন তথ্য ভুল হয়েছে তা পরিষ্কারভাবে জানান এবং প্রয়োজন হলে সঠিক তথ্যের প্রমাণ দিন। আবেদন সংশোধনের সুযোগ আবেদনের বর্তমান Status ও পুলিশের নির্দেশনার ওপর নির্ভর করে।",
+   "answer_source": {
+    "en": "answers_en.json#40",
+    "bn": "answers_bn.json#81"
+   },
+   "match": {
+    "required": [
+     [
+      "PERSONAL"
+     ],
+     [
+      "CORRECT"
+     ]
+    ],
+    "optional": [
+     "AFTER",
+     "SUBMIT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I change my personal details after submitting the GD?"
+    ],
+    "bn": [],
+    "banglish": [
+     "submit korar por personal info change kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 41,
+   "category": "5",
+   "category_en": "Online GD Application and Submission",
+   "category_bn": "আবেদন তৈরি ও জমা দেওয়া",
+   "intent": "application_process",
+   "question_en": "I want to know the Online GD application process.",
+   "question_bn": "অনলাইন জিডি করার আবেদন প্রক্রিয়া জানতে চাই।",
+   "answer_en": "**I want to know the Online GD application process.**\n\nThe Online GD application process in Bangladesh is completed through the official Bangladesh Police Online GD portal.\n\nFollow these steps:\n1. Visit https://gd.police.gov.bd/.\n2. Register a new account or log in using your existing account.\n3. Select the option to submit a new GD application.\n4. Choose the appropriate incident category.\n5. Select the relevant police station based on the incident location.\n6. Enter the date, time, and location of the incident.\n7. Write a clear description explaining what happened.\n8. Provide details of any lost item, missing person, or reported incident, where applicable.\n9. Upload supporting documents or evidence if required.\n10. Review all the information carefully.\n11. Submit the application and save the GD reference number.\n12. Log in later to check the application status and follow any instructions from the police.\n13. Download and save the GD copy when it becomes available.\n\nImportant: The police may contact you for additional information, identity verification, or a visit to the police station. If the incident involves theft, a serious criminal offence, or an immediate threat to life, contact the police directly. For emergencies, call 999.",
+   "answer_bn": "**অনলাইন জিডি করার আবেদন প্রক্রিয়া জানতে চাই।**\n\nবাংলাদেশ পুলিশের Online GD পোর্টালের মাধ্যমে আবেদন করতে নিচের ধাপগুলো অনুসরণ করুন:\n1. https://gd.police.gov.bd/ ওয়েবসাইটে প্রবেশ করুন।\n2. নতুন ব্যবহারকারী হলে নিবন্ধন করুন অথবা আগে অ্যাকাউন্ট থাকলে লগইন করুন।\n3. নতুন GD আবেদন করার অপশন নির্বাচন করুন।\n4. ঘটনার সঙ্গে সম্পর্কিত ক্যাটাগরি নির্বাচন করুন।\n5. ঘটনার স্থান অনুযায়ী সংশ্লিষ্ট থানা নির্বাচন করুন।\n6. ঘটনার তারিখ, সময় ও স্থান উল্লেখ করুন।\n7. কী ঘটেছে তার বিস্তারিত বিবরণ লিখুন।\n8. প্রযোজ্য ক্ষেত্রে হারানো জিনিস বা সংশ্লিষ্ট ব্যক্তির তথ্য প্রদান করুন।\n9. প্রয়োজনীয় ডকুমেন্ট বা প্রমাণ আপলোড করুন।\n10. সব তথ্য ভালোভাবে যাচাই করুন।\n11. আবেদন Submit করুন এবং GD Reference Number সংরক্ষণ করুন।\n12. অ্যাকাউন্টে লগইন করে আবেদনের Status পরীক্ষা করুন।\n13. পুলিশের নির্দেশনা অনুসরণ করুন এবং GD-এর কপি পাওয়া গেলে ডাউনলোড করে সংরক্ষণ করুন।\n\nগুরুত্বপূর্ণ: পুলিশ প্রয়োজনে অতিরিক্ত তথ্য বা সরাসরি থানায় উপস্থিত হওয়ার নির্দেশ দিতে পারে। জরুরি পরিস্থিতিতে ৯৯৯ নম্বরে কল করুন।",
+   "answer_source": {
+    "en": "answers_en.json#41",
+    "bn": "answers_bn.json#41"
+   },
+   "match": {
+    "required": [
+     [
+      "APPLY"
+     ],
+     [
+      "PROCESS",
+      "HOW"
+     ]
+    ],
+    "optional": [
+     "ONLINE"
+    ],
+    "forbid": [
+     "SUBMIT"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "What are the steps of the online GD application?"
+    ],
+    "bn": [
+     "আমি অনলাইনে সাধারণ ডায়েরি (GD) করার আবেদন প্রক্রিয়া জানতে চাই।"
+    ],
+    "banglish": [
+     "online gd application er process ki?"
+    ]
+   }
+  },
+  {
+   "id": 42,
+   "category": "5",
+   "category_en": "Online GD Application and Submission",
+   "category_bn": "আবেদন তৈরি ও জমা দেওয়া",
+   "intent": "how_submit",
+   "question_en": "How can I submit an Online GD application?",
+   "question_bn": "অনলাইন জিডির আবেদন কীভাবে জমা দেব?",
+   "answer_en": "**How can I submit an Online GD application?**\n\nLog in to https://gd.police.gov.bd/, choose the appropriate type of incident, complete the application form, attach the required documents, and submit it. Keep the application reference number for future communication.",
+   "answer_bn": "**অনলাইন জিডির আবেদন কীভাবে জমা দেব?**\n\nপ্রথমে Online GD পোর্টালে লগইন করুন। এরপর নতুন GD আবেদনের অপশন নির্বাচন করে ঘটনার ধরন, থানা, তারিখ, স্থান এবং বিস্তারিত বিবরণ পূরণ করুন। প্রয়োজনীয় ডকুমেন্ট আপলোড করে সব তথ্য যাচাই করুন। এরপর Submit অপশনে ক্লিক করে আবেদন জমা দিন এবং Reference Number সংরক্ষণ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#42",
+    "bn": "answers_bn.json#42"
+   },
+   "match": {
+    "required": [
+     [
+      "SUBMIT"
+     ]
+    ],
+    "optional": [
+     "APPLY",
+     "HOW"
+    ],
+    "forbid": [
+     "AFTER"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I submit my online GD?"
+    ],
+    "bn": [
+     "Online GD আবেদন কীভাবে Submit করব?"
+    ],
+    "banglish": [
+     "online gd submit korbo kivabe?"
+    ]
+   }
+  },
+  {
+   "id": 43,
+   "category": "5",
+   "category_en": "Online GD Application and Submission",
+   "category_bn": "আবেদন তৈরি ও জমা দেওয়া",
+   "intent": "select_station",
+   "question_en": "How do I select the correct police station for an Online GD?",
+   "question_bn": "অনলাইন জিডি করার সময় সঠিক থানা কীভাবে নির্বাচন করব?",
+   "answer_en": "**How do I select the correct police station for an Online GD?**\n\nSelect the police station responsible for the location or jurisdiction of the incident. If you do not know which police station covers that area, contact the nearest police station for guidance before submitting the application.",
+   "answer_bn": "**অনলাইন জিডি করার সময় সঠিক থানা কীভাবে নির্বাচন করব?**\n\nযে এলাকায় ঘটনাটি ঘটেছে, সেই এলাকার দায়িত্বপ্রাপ্ত থানা নির্বাচন করুন। ঘটনার স্থান অনুযায়ী সঠিক থানা নির্বাচন করা গুরুত্বপূর্ণ, কারণ সংশ্লিষ্ট থানাই আবেদনটি পর্যালোচনা করতে পারে। নিশ্চিত না হলে নিকটস্থ থানায় যোগাযোগ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#43",
+    "bn": "answers_bn.json#43"
+   },
+   "match": {
+    "required": [
+     [
+      "SELECT_STATION"
+     ]
+    ],
+    "optional": [
+     "THANA"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Which police station should I choose for my GD?"
+    ],
+    "bn": [
+     "Online GD করার সময় কীভাবে সঠিক থানা নির্বাচন করব?"
+    ],
+    "banglish": [
+     "kon thana select korbo?"
+    ]
+   }
+  },
+  {
+   "id": 44,
+   "category": "5",
+   "category_en": "Online GD Application and Submission",
+   "category_bn": "আবেদন তৈরি ও জমা দেওয়া",
+   "intent": "describe_incident",
+   "question_en": "How can I describe an incident in an Online GD?",
+   "question_bn": "অনলাইন জিডিতে ঘটনার বিবরণ কীভাবে লিখব?",
+   "answer_en": "**How can I describe an incident in an Online GD?**\n\nDescribe the incident clearly and truthfully. Include when and where it happened, what happened, who was involved if known, and any relevant details or evidence. Avoid guesses, exaggerations, or unrelated information.",
+   "answer_bn": "**অনলাইন জিডিতে ঘটনার বিবরণ কীভাবে লিখব?**\n\nঘটনার বিবরণ সহজ, পরিষ্কার এবং সত্যভাবে লিখতে হবে। বিবরণে উল্লেখ করুন:\n- কী ঘটেছে।\n- কখন ঘটেছে।\n- কোথায় ঘটেছে।\n- কীভাবে ঘটেছে।\n- সংশ্লিষ্ট ব্যক্তি বা জিনিসের বিবরণ।\n- কোনো প্রমাণ থাকলে তার তথ্য।\n\nঅনুমানভিত্তিক বা মিথ্যা তথ্য দেওয়া থেকে বিরত থাকুন।",
+   "answer_source": {
+    "en": "answers_en.json#44",
+    "bn": "answers_bn.json#44"
+   },
+   "match": {
+    "required": [
+     [
+      "DESCRIBE"
+     ]
+    ],
+    "optional": [
+     "INCIDENT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How should I write the incident description?"
+    ],
+    "bn": [
+     "Online GD আবেদনে ঘটনার বিবরণ কীভাবে লিখব?"
+    ],
+    "banglish": [
+     "ghotonar biboron kivabe likhbo?"
+    ]
+   }
+  },
+  {
+   "id": 45,
+   "category": "5",
+   "category_en": "Online GD Application and Submission",
+   "category_bn": "আবেদন তৈরি ও জমা দেওয়া",
+   "intent": "save_draft",
+   "question_en": "Can I save an Online GD application as a draft?",
+   "question_bn": "অনলাইন জিডির আবেদন কি ড্রাফট হিসেবে সংরক্ষণ করা যায়?",
+   "answer_en": "**Can I save an Online GD application as a draft?**\n\nDraft-saving availability depends on the portal's current features. Check whether a Save Draft option is displayed while completing your application. If it is unavailable, prepare the required information before starting the submission process.",
+   "answer_bn": "**অনলাইন জিডির আবেদন কি ড্রাফট হিসেবে সংরক্ষণ করা যায়?**\n\nপোর্টালে Draft বা Save অপশন থাকলে আবেদন Submit করার আগে অসম্পূর্ণ তথ্য সংরক্ষণ করতে পারবেন। এমন সুবিধা না থাকলে প্রয়োজনীয় তথ্য আগে থেকে লিখে প্রস্তুত রাখুন, যাতে আবেদন করার সময় সহজে পূরণ করতে পারেন।",
+   "answer_source": {
+    "en": "answers_en.json#45",
+    "bn": "answers_bn.json#45"
+   },
+   "match": {
+    "required": [
+     [
+      "DRAFT"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I save my GD application and finish later?"
+    ],
+    "bn": [
+     "Online GD আবেদন করার আগে কি Draft হিসেবে সংরক্ষণ করা যায়?"
+    ],
+    "banglish": [
+     "gd draft hisebe save kora jay?"
+    ]
+   }
+  },
+  {
+   "id": 46,
+   "category": "5",
+   "category_en": "Online GD Application and Submission",
+   "category_bn": "আবেদন তৈরি ও জমা দেওয়া",
+   "intent": "no_incident_date",
+   "question_en": "Can I submit an Online GD without an incident date?",
+   "question_bn": "ঘটনার তারিখ উল্লেখ না করে কি অনলাইন জিডি জমা দেওয়া যায়?",
+   "answer_en": "**Can I submit an Online GD without an incident date?**\n\nThe incident date may be a required field in the application. If you do not know the exact date, provide the most accurate available information or explain the uncertainty in the incident description. Do not invent a date.",
+   "answer_bn": "**ঘটনার তারিখ উল্লেখ না করে কি অনলাইন জিডি জমা দেওয়া যায়?**\n\nঘটনার সঠিক তারিখ জানা না থাকলে আনুমানিক তারিখ বা সময় উল্লেখ করুন এবং প্রয়োজন হলে বিষয়টি বিবরণে পরিষ্কার করুন। ইচ্ছাকৃতভাবে ভুল তারিখ প্রদান করবেন না। পোর্টালে তারিখসংক্রান্ত কোনো বাধ্যতামূলক শর্ত থাকলে সংশ্লিষ্ট থানার সহায়তা নিন।",
+   "answer_source": {
+    "en": "answers_en.json#46",
+    "bn": "answers_bn.json#46"
+   },
+   "match": {
+    "required": [
+     [
+      "INCIDENT_DATE"
+     ],
+     [
+      "NOT_HAVE",
+      "UNKNOWN"
+     ]
+    ],
+    "optional": [
+     "INCIDENT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I don't know the exact date of the incident"
+    ],
+    "bn": [
+     "ঘটনার সঠিক তারিখ জানা না থাকলে কী করব?"
+    ],
+    "banglish": [
+     "ghotonar tarikh jani na, ki korbo?"
+    ]
+   }
+  },
+  {
+   "id": 47,
+   "category": "5",
+   "category_en": "Online GD Application and Submission",
+   "category_bn": "আবেদন তৈরি ও জমা দেওয়া",
+   "intent": "portal_error",
+   "question_en": "What should I do if the Online GD portal shows an error during submission?",
+   "question_bn": "অনলাইন জিডি পোর্টালে আবেদন করার সময় কোনো Error দেখালে কী করব?",
+   "answer_en": "**What should I do if the Online GD portal shows an error during submission?**\n\nCheck your internet connection, required fields, document formats, and file sizes. Try again after refreshing the page or using another browser. If the error continues, take a screenshot and contact Online GD support.",
+   "answer_bn": "**অনলাইন জিডি পোর্টালে আবেদন করার সময় কোনো Error দেখালে কী করব?**\n\nআবেদন Submit করতে সমস্যা হলে নিচের বিষয়গুলো পরীক্ষা করুন:\n- ইন্টারনেট সংযোগ ঠিক আছে কি না।\n- সব বাধ্যতামূলক তথ্য পূরণ করা হয়েছে কি না।\n- আপলোড করা ফাইলের ফরম্যাট ও সাইজ ঠিক আছে কি না।\n- কোনো ভুল তথ্য দেওয়া হয়েছে কি না।\n\nপ্রয়োজনে পেজ রিফ্রেশ করে বা অন্য ব্রাউজার ব্যবহার করে চেষ্টা করুন। সমস্যা চলতে থাকলে স্ক্রিনশটসহ Online GD সহায়তা বা সংশ্লিষ্ট থানায় যোগাযোগ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#47",
+    "bn": "answers_bn.json#47"
+   },
+   "match": {
+    "required": [
+     [
+      "ERROR",
+      "PROBLEM"
+     ]
+    ],
+    "optional": [
+     "PORTAL",
+     "SUBMIT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "The GD portal shows an error"
+    ],
+    "bn": [
+     "Online GD আবেদন Submit করতে সমস্যা হলে কী করব?"
+    ],
+    "banglish": [
+     "online gd te error dekhacche"
+    ]
+   }
+  },
+  {
+   "id": 48,
+   "category": "5",
+   "category_en": "Online GD Application and Submission",
+   "category_bn": "আবেদন তৈরি ও জমা দেওয়া",
+   "intent": "not_submitted",
+   "question_en": "What should I do if my Online GD application is not submitted?",
+   "question_bn": "অনলাইন জিডির আবেদন জমা না হলে কী করব?",
+   "answer_en": "**What should I do if my Online GD application is not submitted?**\n\nCheck whether all mandatory fields and attachments have been completed. If the application was not submitted, correct the errors and try again. If you are unsure whether it was submitted, check your application list before submitting again to avoid duplicates.",
+   "answer_bn": "**অনলাইন জিডির আবেদন জমা না হলে কী করব?**\n\nবাধ্যতামূলক তথ্য অসম্পূর্ণ থাকা, ভুল তথ্য, ইন্টারনেট সমস্যা, ফাইলের নির্ধারিত সীমা অতিক্রম করা অথবা পোর্টালের সাময়িক সমস্যার কারণে আবেদন Submit নাও হতে পারে। সব তথ্য যাচাই করুন। ইতিমধ্যে আবেদন জমা হয়েছে কি না নিশ্চিত না হয়ে দ্বিতীয়বার একই আবেদন করবেন না।",
+   "answer_source": {
+    "en": "answers_en.json#48",
+    "bn": "answers_bn.json#48"
+   },
+   "match": {
+    "required": [
+     [
+      "NOT_SUBMITTED"
+     ]
+    ],
+    "optional": [
+     "ERROR",
+     "SUBMIT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My online GD application won't submit"
+    ],
+    "bn": [
+     "Online GD আবেদন Submit হচ্ছে না কেন?"
+    ],
+    "banglish": [
+     "gd submit hocche na keno?"
+    ]
+   }
+  },
+  {
+   "id": 49,
+   "category": "5",
+   "category_en": "Online GD Application and Submission",
+   "category_bn": "আবেদন তৈরি ও জমা দেওয়া",
+   "intent": "using_mobile_phone",
+   "question_en": "Can I submit an Online GD using a mobile phone?",
+   "question_bn": "মোবাইল ফোন ব্যবহার করে কি অনলাইন জিডি করা যায়?",
+   "answer_en": "**Can I submit an Online GD using a mobile phone?**\n\nYes. You can access the Online GD portal using a smartphone with an internet connection and a compatible browser. You may need to upload photographs or documents stored on your phone.",
+   "answer_bn": "**মোবাইল ফোন ব্যবহার করে কি অনলাইন জিডি করা যায়?**\n\nহ্যাঁ। স্মার্টফোনে ইন্টারনেট সংযোগ এবং একটি ওয়েব ব্রাউজার ব্যবহার করে https://gd.police.gov.bd/ ওয়েবসাইটে প্রবেশ করে Online GD আবেদন করা যায়।",
+   "answer_source": {
+    "en": "answers_en.json#49",
+    "bn": "answers_bn.json#49"
+   },
+   "match": {
+    "required": [
+     [
+      "PHONE"
+     ]
+    ],
+    "optional": [
+     "USE"
+    ],
+    "forbid": [
+     "LOST",
+     "STOLEN",
+     "ROBBERY"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I do an online GD from my phone?"
+    ],
+    "bn": [
+     "মোবাইল ফোন দিয়ে কি Online GD করা যায়?"
+    ],
+    "banglish": [
+     "mobile diye online gd kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 50,
+   "category": "5",
+   "category_en": "Online GD Application and Submission",
+   "category_bn": "আবেদন তৈরি ও জমা দেওয়া",
+   "intent": "multiple_incidents",
+   "question_en": "Can I submit multiple Online GD applications for different incidents?",
+   "question_bn": "ভিন্ন ভিন্ন ঘটনার জন্য কি একাধিক অনলাইন জিডি করা যায়?",
+   "answer_en": "**Can I submit multiple Online GD applications for different incidents?**\n\nYes, separate eligible incidents can generally be reported through separate applications using your account. Provide accurate details for each incident and follow the portal's instructions.",
+   "answer_bn": "**ভিন্ন ভিন্ন ঘটনার জন্য কি একাধিক অনলাইন জিডি করা যায়?**\n\nহ্যাঁ। একাধিক পৃথক ঘটনার জন্য আলাদা আলাদা GD আবেদন করা যেতে পারে, যদি প্রতিটি ঘটনা Online GD করার যোগ্য হয়। প্রতিটি আবেদনে সঠিক ঘটনার বিবরণ এবং প্রয়োজনীয় তথ্য প্রদান করুন।",
+   "answer_source": {
+    "en": "answers_en.json#50",
+    "bn": "answers_bn.json#50"
+   },
+   "match": {
+    "required": [
+     [
+      "MULTIPLE",
+      "DIFFERENT_INCIDENTS"
+     ]
+    ],
+    "optional": [
+     "INCIDENT"
+    ],
+    "forbid": [
+     "DUPLICATE",
+     "ACCOUNT_CREATE",
+     "ACCOUNT"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I file separate GDs for different incidents?"
+    ],
+    "bn": [
+     "একই সময়ে একাধিক ঘটনার জন্য কি আলাদা GD করা যাবে?"
+    ],
+    "banglish": [
+     "alada alada ghotonar jonno alada gd kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 51,
+   "category": "6",
+   "category_en": "Types of Online GD and Reportable Incidents",
+   "category_bn": "বিভিন্ন ঘটনা ও অভিযোগের জন্য জিডি",
+   "intent": "incident_types",
+   "question_en": "What types of incidents can be reported through Online GD?",
+   "question_bn": "কী কী ধরনের ঘটনার জন্য অনলাইনে জিডি করা যায়?",
+   "answer_en": "**What types of incidents can be reported through Online GD?**\n\nDepending on the portal's eligibility rules, incidents such as lost documents, lost mobile phones, threats, missing persons, and certain other reportable events may be submitted through Online GD. Serious crimes or emergencies may require direct police assistance or a formal criminal complaint.",
+   "answer_bn": "**কী কী ধরনের ঘটনার জন্য অনলাইনে জিডি করা যায়?**\n\nOnline GD পোর্টালে গ্রহণযোগ্য বিভিন্ন ঘটনার জন্য আবেদন করা যায়। যেমন:\n- NID, পাসপোর্ট বা গুরুত্বপূর্ণ কাগজপত্র হারানো।\n- মোবাইল ফোন বা অন্যান্য জিনিস হারানো।\n- কোনো ব্যক্তি নিখোঁজ হওয়া।\n- হুমকি বা হয়রানির ঘটনা।\n- অন্যান্য গ্রহণযোগ্য অভিযোগ বা ঘটনা।\n\nতবে গুরুতর অপরাধ, চুরি, সহিংসতা বা জরুরি পরিস্থিতিতে শুধু Online GD-এর ওপর নির্ভর না করে সরাসরি থানায় যোগাযোগ করুন। জরুরি প্রয়োজনে ৯৯৯ নম্বরে কল করুন।",
+   "answer_source": {
+    "en": "answers_en.json#51",
+    "bn": "answers_bn.json#51"
+   },
+   "match": {
+    "required": [
+     [
+      "INCIDENT_TYPES"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What can I report through online GD?"
+    ],
+    "bn": [
+     "কোন কোন ধরনের ঘটনার জন্য Online GD করা যায়?"
+    ],
+    "banglish": [
+     "ki ki ghotonar jonno gd kora jay?"
+    ]
+   }
+  },
+  {
+   "id": 52,
+   "category": "6",
+   "category_en": "Types of Online GD and Reportable Incidents",
+   "category_bn": "বিভিন্ন ঘটনা ও অভিযোগের জন্য জিডি",
+   "intent": "lost_nid",
+   "question_en": "Can I file an Online GD for a lost NID card?",
+   "question_bn": "জাতীয় পরিচয়পত্র (NID) হারিয়ে গেলে কি অনলাইনে জিডি করা যায়?",
+   "answer_en": "**Can I file an Online GD for a lost NID card?**\n\nYes, if the portal accepts lost NID reports. Log in, select the relevant lost-document category, provide your NID details and information about when and where it was lost, and submit the application. Keep the reference number for future use.",
+   "answer_bn": "**জাতীয় পরিচয়পত্র (NID) হারিয়ে গেলে কি অনলাইনে জিডি করা যায়?**\n\nNID কার্ড হারিয়ে গেলে Online GD পোর্টালে লগইন করে হারানো ডকুমেন্ট-সংক্রান্ত ক্যাটাগরি নির্বাচন করুন, যদি সেটি পোর্টালে উপলব্ধ থাকে। এরপর NID নম্বর, হারানোর তারিখ, স্থান এবং ঘটনার বিস্তারিত বিবরণ প্রদান করে আবেদন জমা দিন। Reference Number সংরক্ষণ করুন। পরবর্তীতে NID পুনরায় সংগ্রহের জন্য নির্বাচন কমিশনের নির্ধারিত প্রক্রিয়া অনুসরণ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#52",
+    "bn": "answers_bn.json#52"
+   },
+   "match": {
+    "required": [
+     [
+      "NIDCARD"
+     ],
+     [
+      "LOST"
+     ]
+    ],
+    "optional": [
+     "COMPLAIN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I lost my NID card, how do I file a GD?"
+    ],
+    "bn": [
+     "NID কার্ড হারিয়ে গেলে কীভাবে Online GD করব?"
+    ],
+    "banglish": [
+     "nid card hariye gele gd kivabe korbo?"
+    ]
+   }
+  },
+  {
+   "id": 53,
+   "category": "6",
+   "category_en": "Types of Online GD and Reportable Incidents",
+   "category_bn": "বিভিন্ন ঘটনা ও অভিযোগের জন্য জিডি",
+   "intent": "lost_passport",
+   "question_en": "How can I file an Online GD for a lost passport?",
+   "question_bn": "পাসপোর্ট হারিয়ে গেলে অনলাইনে জিডি কীভাবে করব?",
+   "answer_en": "**How can I file an Online GD for a lost passport?**\n\nLog in to the Online GD portal and select the appropriate lost-document category. Provide your passport information, incident date, location, and other requested details. Submit the application and follow the police instructions. You may also need to contact the Department of Immigration and Passports for passport-related procedures.",
+   "answer_bn": "**পাসপোর্ট হারিয়ে গেলে অনলাইনে জিডি কীভাবে করব?**\n\nপাসপোর্ট হারিয়ে গেলে পোর্টালে হারানো ডকুমেন্টের জন্য আবেদন করার সুবিধা থাকলে সেটি নির্বাচন করুন। পাসপোর্ট নম্বর, ইস্যুর তথ্য, হারানোর তারিখ, স্থান এবং ঘটনার বিবরণ প্রদান করুন। আবেদন জমা দিয়ে Reference Number সংরক্ষণ করুন। নতুন বা পুনরায় পাসপোর্ট সংগ্রহের জন্য ইমিগ্রেশন ও পাসপোর্ট অধিদপ্তরের নির্ধারিত প্রক্রিয়া অনুসরণ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#53",
+    "bn": "answers_bn.json#53"
+   },
+   "match": {
+    "required": [
+     [
+      "PASSPORT"
+     ],
+     [
+      "LOST"
+     ]
+    ],
+    "optional": [
+     "COMPLAIN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I lost my passport. How do I report it?"
+    ],
+    "bn": [
+     "পাসপোর্ট হারিয়ে গেলে কীভাবে Online GD করব?"
+    ],
+    "banglish": [
+     "passport hariye gele ki korbo?"
+    ]
+   }
+  },
+  {
+   "id": 54,
+   "category": "6",
+   "category_en": "Types of Online GD and Reportable Incidents",
+   "category_bn": "বিভিন্ন ঘটনা ও অভিযোগের জন্য জিডি",
+   "intent": "lost_phone",
+   "question_en": "Can I file an Online GD for a lost mobile phone?",
+   "question_bn": "মোবাইল ফোন হারিয়ে গেলে কি অনলাইনে জিডি করা যায়?",
+   "answer_en": "**Can I file an Online GD for a lost mobile phone?**\n\nYes, if the portal accepts this type of report. Provide the phone's brand, model, colour, IMEI number if available, SIM number, and the circumstances of the loss. If the phone was stolen, clearly state that it was stolen rather than simply lost. Contact your mobile operator to block your SIM if necessary.",
+   "answer_bn": "**মোবাইল ফোন হারিয়ে গেলে কি অনলাইনে জিডি করা যায়?**\n\nমোবাইল ফোন হারিয়ে গেলে Online GD পোর্টালে প্রযোজ্য হারানো জিনিসের ক্যাটাগরি নির্বাচন করে আবেদন করতে পারেন। আবেদনে উল্লেখ করুন:\n- মোবাইলের ব্র্যান্ড ও মডেল।\n- মোবাইলের রং।\n- IMEI নম্বর।\n- ব্যবহৃত SIM নম্বর।\n- কোথায় ও কখন ফোনটি হারিয়েছে।\n- ঘটনার বিস্তারিত বিবরণ।\n\nফোনটি চুরি হয়ে থাকলে সেটি স্পষ্টভাবে উল্লেখ করুন। পাশাপাশি প্রয়োজন হলে মোবাইল অপারেটরের মাধ্যমে SIM বন্ধ করুন এবং গুরুত্বপূর্ণ অ্যাকাউন্টের নিরাপত্তা নিশ্চিত করুন।",
+   "answer_source": {
+    "en": "answers_en.json#54",
+    "bn": "answers_bn.json#54"
+   },
+   "match": {
+    "required": [
+     [
+      "PHONE"
+     ],
+     [
+      "LOST"
+     ]
+    ],
+    "optional": [
+     "COMPLAIN",
+     "SIM"
+    ],
+    "forbid": [
+     "STOLEN",
+     "ROBBERY",
+     "LAPTOP"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "My mobile phone is lost, how do I file a GD?"
+    ],
+    "bn": [
+     "মোবাইল ফোন হারিয়ে গেলে কীভাবে Online GD করব?"
+    ],
+    "banglish": [
+     "mobile hariye gele gd kivabe korbo?"
+    ]
+   }
+  },
+  {
+   "id": 55,
+   "category": "6",
+   "category_en": "Types of Online GD and Reportable Incidents",
+   "category_bn": "বিভিন্ন ঘটনা ও অভিযোগের জন্য জিডি",
+   "intent": "lost_birth_certificate",
+   "question_en": "How can I file an Online GD for a lost birth certificate?",
+   "question_bn": "জন্মনিবন্ধন সনদ হারিয়ে গেলে অনলাইনে জিডি কীভাবে করব?",
+   "answer_en": "**How can I file an Online GD for a lost birth certificate?**\n\nLog in to the Online GD portal and select the appropriate lost-document category. Provide your birth registration number, personal details, and information about the loss. Submit the application and follow any additional instructions from the police.",
+   "answer_bn": "**জন্মনিবন্ধন সনদ হারিয়ে গেলে অনলাইনে জিডি কীভাবে করব?**\n\nজন্মনিবন্ধন সনদ হারিয়ে গেলে পোর্টালে হারানো ডকুমেন্ট-সংক্রান্ত আবেদন গ্রহণ করা হলে Online GD করতে পারবেন। আবেদনে জন্মনিবন্ধন নম্বর, নিবন্ধনসংক্রান্ত তথ্য, হারানোর স্থান ও তারিখ উল্লেখ করুন। এরপর GD-এর কপি ব্যবহার করে জন্মনিবন্ধনের ডুপ্লিকেট বা পুনর্মুদ্রিত কপি সংগ্রহের জন্য সংশ্লিষ্ট কর্তৃপক্ষের নিয়ম অনুসরণ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#55",
+    "bn": "answers_bn.json#55"
+   },
+   "match": {
+    "required": [
+     [
+      "BIRTH_CERT"
+     ],
+     [
+      "LOST"
+     ]
+    ],
+    "optional": [
+     "COMPLAIN",
+     "DOCUMENTS"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I lost my birth certificate"
+    ],
+    "bn": [
+     "জন্মনিবন্ধন সনদ হারিয়ে গেলে কি Online GD করা যাবে?"
+    ],
+    "banglish": [
+     "jonmo nibondhon sonod hariye geche"
+    ]
+   }
+  },
+  {
+   "id": 56,
+   "category": "6",
+   "category_en": "Types of Online GD and Reportable Incidents",
+   "category_bn": "বিভিন্ন ঘটনা ও অভিযোগের জন্য জিডি",
+   "intent": "lost_edu_certificate",
+   "question_en": "Can I file an Online GD for lost educational certificates?",
+   "question_bn": "শিক্ষাগত সনদ হারিয়ে গেলে কি অনলাইনে জিডি করা যায়?",
+   "answer_en": "**Can I file an Online GD for lost educational certificates?**\n\nYes, if the portal accepts reports for lost educational documents. Mention the certificate name, examination, board or institution, roll number, registration number if available, and the circumstances of the loss. Follow the relevant institution's instructions for obtaining replacement documents.",
+   "answer_bn": "**শিক্ষাগত সনদ হারিয়ে গেলে কি অনলাইনে জিডি করা যায়?**\n\nশিক্ষাগত সনদ হারিয়ে গেলে পোর্টালে গ্রহণযোগ্য হলে হারানো ডকুমেন্টের জন্য Online GD আবেদন করুন। আবেদনে নিচের তথ্যগুলো উল্লেখ করুন:\n- পরীক্ষার নাম।\n- শিক্ষা বোর্ড বা বিশ্ববিদ্যালয়ের নাম।\n- পরীক্ষার সাল।\n- রোল নম্বর ও রেজিস্ট্রেশন নম্বর।\n- সনদ হারানোর তারিখ ও স্থান।\n\nGD-এর কপি সংরক্ষণ করুন। এরপর সংশ্লিষ্ট শিক্ষা বোর্ড, বিশ্ববিদ্যালয় বা প্রতিষ্ঠানের নিয়ম অনুযায়ী ডুপ্লিকেট সনদের জন্য আবেদন করুন।",
+   "answer_source": {
+    "en": "answers_en.json#56",
+    "bn": "answers_bn.json#56"
+   },
+   "match": {
+    "required": [
+     [
+      "EDU_CERT"
+     ],
+     [
+      "LOST"
+     ]
+    ],
+    "optional": [
+     "COMPLAIN",
+     "DOCUMENTS"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My SSC certificate is lost"
+    ],
+    "bn": [
+     "শিক্ষাগত সনদ হারিয়ে গেলে কীভাবে Online GD করব?"
+    ],
+    "banglish": [
+     "shikkhagoto sonod hariye geche"
+    ]
+   }
+  },
+  {
+   "id": 57,
+   "category": "6",
+   "category_en": "Types of Online GD and Reportable Incidents",
+   "category_bn": "বিভিন্ন ঘটনা ও অভিযোগের জন্য জিডি",
+   "intent": "lost_driving_license",
+   "question_en": "Can I file an Online GD for a lost driving license?",
+   "question_bn": "ড্রাইভিং লাইসেন্স হারিয়ে গেলে কি অনলাইনে জিডি করা যায়?",
+   "answer_en": "**Can I file an Online GD for a lost driving license?**\n\nYes, if the portal accepts lost driving-license reports. Provide your driving license number if available, name, vehicle category, and details about when and where it was lost. After obtaining the necessary GD record, follow BRTA's procedure for applying for a duplicate driving license.",
+   "answer_bn": "**ড্রাইভিং লাইসেন্স হারিয়ে গেলে কি অনলাইনে জিডি করা যায়?**\n\nড্রাইভিং লাইসেন্স হারিয়ে গেলে পোর্টালে এ ধরনের আবেদন গ্রহণ করা হলে হারানো ডকুমেন্টের ক্যাটাগরি নির্বাচন করুন। আবেদনে ড্রাইভিং লাইসেন্স নম্বর, লাইসেন্সের ধরন, হারানোর তারিখ, স্থান এবং প্রয়োজনীয় তথ্য উল্লেখ করুন। আবেদন জমা দিয়ে GD Reference Number সংরক্ষণ করুন। এরপর ডুপ্লিকেট ড্রাইভিং লাইসেন্সের জন্য BRTA-এর নির্ধারিত প্রক্রিয়া অনুসরণ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#57",
+    "bn": "answers_bn.json#57"
+   },
+   "match": {
+    "required": [
+     [
+      "DLICENSE"
+     ],
+     [
+      "LOST"
+     ]
+    ],
+    "optional": [
+     "COMPLAIN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Lost driving license, how do I file a GD?"
+    ],
+    "bn": [
+     "ড্রাইভিং লাইসেন্স হারিয়ে গেলে কীভাবে Online GD করব?"
+    ],
+    "banglish": [
+     "driving license hariye gele gd korbo kivabe?"
+    ]
+   }
+  },
+  {
+   "id": 58,
+   "category": "6",
+   "category_en": "Types of Online GD and Reportable Incidents",
+   "category_bn": "বিভিন্ন ঘটনা ও অভিযোগের জন্য জিডি",
+   "intent": "missing_person",
+   "question_en": "Can I file an Online GD for a missing person?",
+   "question_bn": "কোনো ব্যক্তি নিখোঁজ হলে কি অনলাইনে জিডি করা যায়?",
+   "answer_en": "**Can I file an Online GD for a missing person?**\n\nIf the Online GD portal accepts missing-person reports, provide the person's name, age, photograph, last known location, physical description, and the circumstances of disappearance. Do not delay reporting a missing person. If there is immediate danger or a suspected crime, contact 999 or visit the nearest police station.",
+   "answer_bn": "**কোনো ব্যক্তি নিখোঁজ হলে কি অনলাইনে জিডি করা যায়?**\n\nকোনো ব্যক্তি নিখোঁজ হলে পোর্টালে এ ধরনের আবেদন গ্রহণ করা হলে Online GD করতে পারেন। আবেদনে নিখোঁজ ব্যক্তির নাম, বয়স, শারীরিক বর্ণনা, ছবি, সর্বশেষ অবস্থান, নিখোঁজ হওয়ার সময় এবং পরিহিত পোশাকের বিবরণ উল্লেখ করুন।\n\nতবে ব্যক্তি নিখোঁজ হওয়ার ঘটনা জরুরি হলে Online GD করার জন্য অপেক্ষা করবেন না। দ্রুত নিকটস্থ থানায় যোগাযোগ করুন অথবা ৯৯৯ নম্বরে কল করুন।",
+   "answer_source": {
+    "en": "answers_en.json#58",
+    "bn": "answers_bn.json#58"
+   },
+   "match": {
+    "required": [
+     [
+      "MISSING_PERSON"
+     ]
+    ],
+    "optional": [
+     "FAMILY",
+     "MINOR",
+     "WOMAN"
+    ],
+    "forbid": [
+     "NUM999"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "My brother is missing, can I file a GD?"
+    ],
+    "bn": [
+     "কোনো ব্যক্তি নিখোঁজ হলে কি Online GD করা যাবে?"
+    ],
+    "banglish": [
+     "keu nikhoj hole gd kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 59,
+   "category": "6",
+   "category_en": "Types of Online GD and Reportable Incidents",
+   "category_bn": "বিভিন্ন ঘটনা ও অভিযোগের জন্য জিডি",
+   "intent": "threat_harassment",
+   "question_en": "Can I file an Online GD for threats or harassment?",
+   "question_bn": "হুমকি বা হয়রানির শিকার হলে কি অনলাইনে জিডি করা যায়?",
+   "answer_en": "**Can I file an Online GD for threats or harassment?**\n\nYou may report eligible threats or harassment through the Online GD portal. Describe what happened, when and where it occurred, and provide relevant evidence such as messages, screenshots, or call details if available. If there is an immediate threat to your safety, contact 999 or the nearest police station.",
+   "answer_bn": "**হুমকি বা হয়রানির শিকার হলে কি অনলাইনে জিডি করা যায়?**\n\nকেউ হুমকি বা হয়রানি করলে ঘটনার ধরন অনুযায়ী Online GD আবেদন করা যেতে পারে। আবেদনে হুমকি দেওয়ার সময়, স্থান, সংশ্লিষ্ট ব্যক্তির পরিচয় জানা থাকলে তার তথ্য এবং ঘটনার বিস্তারিত বিবরণ উল্লেখ করুন। মেসেজ, কল রেকর্ড বা স্ক্রিনশটের মতো প্রমাণ থাকলে সংরক্ষণ করুন।\n\nতাৎক্ষণিক বিপদ থাকলে Online GD-এর জন্য অপেক্ষা না করে ৯৯৯ নম্বরে কল করুন বা থানায় সরাসরি যোগাযোগ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#59",
+    "bn": "answers_bn.json#59"
+   },
+   "match": {
+    "required": [
+     [
+      "THREAT"
+     ]
+    ],
+    "optional": [],
+    "forbid": [
+     "IMMEDIATE"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Someone is harassing me, can I file a GD?"
+    ],
+    "bn": [
+     "কেউ হুমকি বা হয়রানি করলে কি Online GD করা যাবে?"
+    ],
+    "banglish": [
+     "keu humki dile gd kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 60,
+   "category": "6",
+   "category_en": "Types of Online GD and Reportable Incidents",
+   "category_bn": "বিভিন্ন ঘটনা ও অভিযোগের জন্য জিডি",
+   "intent": "stolen_item",
+   "question_en": "Can I file an Online GD for a stolen item?",
+   "question_bn": "কোনো জিনিস চুরি হলে কি অনলাইনে জিডি করা যায়?",
+   "answer_en": "**Can I file an Online GD for a stolen item?**\n\nYou may report an eligible incident involving stolen property, but theft may require police action beyond a general lost-item report. Clearly explain that the item was stolen, provide its description and ownership details, and contact the nearest police station. If the incident involves a serious crime, report it directly to the police.",
+   "answer_bn": "**কোনো জিনিস চুরি হলে কি অনলাইনে জিডি করা যায়?**\n\nকোনো জিনিস চুরি হলে ঘটনাটি শুধু হারানো হিসেবে উল্লেখ করবেন না। কীভাবে, কখন এবং কোথা থেকে জিনিসটি চুরি হয়েছে, তা পরিষ্কারভাবে জানান। পোর্টালে উপযুক্ত আবেদন করার সুবিধা থাকলে নির্দেশনা অনুসরণ করুন। তবে চুরির মতো অপরাধের ক্ষেত্রে দ্রুত সরাসরি থানায় যোগাযোগ করুন, কারণ ঘটনার ধরন অনুযায়ী FIR বা অন্য আইনি ব্যবস্থা প্রয়োজন হতে পারে।",
+   "answer_source": {
+    "en": "answers_en.json#60",
+    "bn": "answers_bn.json#60"
+   },
+   "match": {
+    "required": [
+     [
+      "STOLEN",
+      "ROBBERY"
+     ]
+    ],
+    "optional": [
+     "COMPLAIN",
+     "PHONE",
+     "SOMETHING"
+    ],
+    "forbid": [
+     "VEHICLE",
+     "JEWELRY",
+     "NUM999"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Something was stolen from me, can I file an online GD?"
+    ],
+    "bn": [
+     "কোনো জিনিস চুরি হলে কি Online GD করা যাবে?"
+    ],
+    "banglish": [
+     "kichu churi hole gd kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 61,
+   "category": "7",
+   "category_en": "Application Status and Tracking",
+   "category_bn": "আবেদনের অবস্থা ও অনুসরণ",
+   "intent": "check_status",
+   "question_en": "I want to know how to check my Online GD application status.",
+   "question_bn": "অনলাইন জিডির আবেদনের বর্তমান অবস্থা কীভাবে দেখব?",
+   "answer_en": "**I want to know how to check my Online GD application status.**\n\nLog in to the Online GD portal using your registered account. Open the application list or status section, select the relevant GD, and check its current status and any instructions from the police.",
+   "answer_bn": "**অনলাইন জিডির আবেদনের বর্তমান অবস্থা কীভাবে দেখব?**\n\nOnline GD আবেদনের Status পরীক্ষা করতে https://gd.police.gov.bd/ ওয়েবসাইটে প্রবেশ করে আপনার অ্যাকাউন্টে লগইন করুন। এরপর আবেদন তালিকা বা Application History থেকে সংশ্লিষ্ট GD নির্বাচন করে বর্তমান অবস্থা দেখুন।",
+   "answer_source": {
+    "en": "answers_en.json#61",
+    "bn": "answers_bn.json#61"
+   },
+   "match": {
+    "required": [
+     [
+      "STATUS"
+     ]
+    ],
+    "optional": [
+     "ACCOUNT",
+     "CHECK"
+    ],
+    "forbid": [
+     "PENDING",
+     "ACCEPTED",
+     "REJECTED"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I see the status of my GD?"
+    ],
+    "bn": [
+     "Online GD আবেদনের Status কীভাবে চেক করব?"
+    ],
+    "banglish": [
+     "gd er status kivabe dekhbo?"
+    ]
+   }
+  },
+  {
+   "id": 62,
+   "category": "7",
+   "category_en": "Application Status and Tracking",
+   "category_bn": "আবেদনের অবস্থা ও অনুসরণ",
+   "intent": "response_time",
+   "question_en": "How long does it take to receive a response after submitting an Online GD?",
+   "question_bn": "অনলাইনে জিডি জমা দেওয়ার পর উত্তর পেতে কতদিন সময় লাগে?",
+   "answer_en": "**How long does it take to receive a response after submitting an Online GD?**\n\nThe response time depends on the type of incident, the relevant police station, workload, and whether additional verification is required. There is no guaranteed processing time for every application. Check your account regularly for updates.",
+   "answer_bn": "**অনলাইনে জিডি জমা দেওয়ার পর উত্তর পেতে কতদিন সময় লাগে?**\n\nOnline GD আবেদন পর্যালোচনা বা প্রক্রিয়াকরণে কত সময় লাগবে, তা ঘটনার ধরন, সংশ্লিষ্ট থানার কার্যক্রম, যাচাই এবং কাজের চাপের ওপর নির্ভর করে। তাই নির্দিষ্ট সময় নিশ্চিতভাবে বলা যায় না। আবেদনের Status নিয়মিত পরীক্ষা করুন।",
+   "answer_source": {
+    "en": "answers_en.json#62",
+    "bn": "answers_bn.json#62"
+   },
+   "match": {
+    "required": [
+     [
+      "TIME"
+     ]
+    ],
+    "optional": [
+     "APPROVED"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How long does an online GD take?"
+    ],
+    "bn": [
+     "Online GD আবেদন অনুমোদন হতে কত সময় লাগে?"
+    ],
+    "banglish": [
+     "gd korar por koto din lage?"
+    ]
+   }
+  },
+  {
+   "id": 63,
+   "category": "7",
+   "category_en": "Application Status and Tracking",
+   "category_bn": "আবেদনের অবস্থা ও অনুসরণ",
+   "intent": "track_application",
+   "question_en": "How can I track my Online GD application?",
+   "question_bn": "অনলাইন জিডির আবেদন কীভাবে ট্র্যাক করব?",
+   "answer_en": "**How can I track my Online GD application?**\n\nLog in to your Online GD account and open the application history or tracking section. Select the application you want to follow. Keep your reference number available when contacting the relevant police station.",
+   "answer_bn": "**অনলাইন জিডির আবেদন কীভাবে ট্র্যাক করব?**\n\nআপনার Online GD অ্যাকাউন্টে লগইন করে Application History বা সংশ্লিষ্ট আবেদন তালিকা দেখুন। সেখানে আবেদনের বর্তমান Status পাওয়া যেতে পারে। GD Reference Number-ও সংরক্ষণ করে রাখুন।",
+   "answer_source": {
+    "en": "answers_en.json#63",
+    "bn": "answers_bn.json#63"
+   },
+   "match": {
+    "required": [
+     [
+      "TRACK"
+     ]
+    ],
+    "optional": [
+     "STATUS"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How can I follow my GD application?"
+    ],
+    "bn": [
+     "আমার Online GD আবেদনটি কোথায় আছে বা কী অবস্থায় আছে, তা কীভাবে জানব?"
+    ],
+    "banglish": [
+     "gd application track korbo kivabe?"
+    ]
+   }
+  },
+  {
+   "id": 64,
+   "category": "7",
+   "category_en": "Application Status and Tracking",
+   "category_bn": "আবেদনের অবস্থা ও অনুসরণ",
+   "intent": "pending_meaning",
+   "question_en": "What does pending status mean in an Online GD application?",
+   "question_bn": "অনলাইন জিডির আবেদনে Pending Status বলতে কী বোঝায়?",
+   "answer_en": "**What does pending status mean in an Online GD application?**\n\nPending status generally means that the application has been received but is still awaiting review, verification, or further action. Check for instructions in your account and contact the relevant police station if necessary.",
+   "answer_bn": "**অনলাইন জিডির আবেদনে Pending Status বলতে কী বোঝায়?**\n\nPending অর্থ হলো আপনার আবেদনটি এখনো পর্যালোচনা, যাচাই বা পরবর্তী কার্যক্রমের অপেক্ষায় রয়েছে। এ অবস্থায় কিছু সময় অপেক্ষা করুন এবং প্রয়োজনে সংশ্লিষ্ট থানার সঙ্গে যোগাযোগ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#64",
+    "bn": "answers_bn.json#64"
+   },
+   "match": {
+    "required": [
+     [
+      "PENDING"
+     ]
+    ],
+    "optional": [
+     "DEFINITION",
+     "STATUS"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My GD status says pending"
+    ],
+    "bn": [
+     "Online GD Status Pending দেখালে এর অর্থ কী?"
+    ],
+    "banglish": [
+     "gd pending dekhacche mane ki?"
+    ]
+   }
+  },
+  {
+   "id": 65,
+   "category": "7",
+   "category_en": "Application Status and Tracking",
+   "category_bn": "আবেদনের অবস্থা ও অনুসরণ",
+   "intent": "accepted_meaning",
+   "question_en": "What does an accepted Online GD application mean?",
+   "question_bn": "অনলাইন জিডির আবেদনে Accepted Status বলতে কী বোঝায়?",
+   "answer_en": "**What does an accepted Online GD application mean?**\n\nAn accepted status generally indicates that the application has been accepted for processing or recording by the relevant authority. Read the status details carefully because acceptance does not necessarily mean that an investigation has been completed or that the reported item has been recovered.",
+   "answer_bn": "**অনলাইন জিডির আবেদনে Accepted Status বলতে কী বোঝায়?**\n\nAccepted অর্থ হলো আবেদনটি গ্রহণ করা হয়েছে বা পরবর্তী প্রক্রিয়ার জন্য গৃহীত হয়েছে। তবে এর অর্থ এই নয় যে তদন্ত শেষ হয়েছে, হারানো জিনিস উদ্ধার হয়েছে অথবা সব কার্যক্রম সম্পন্ন হয়েছে। প্রয়োজন হলে আবেদনের পরবর্তী নির্দেশনা অনুসরণ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#65",
+    "bn": "answers_bn.json#65"
+   },
+   "match": {
+    "required": [
+     [
+      "ACCEPTED"
+     ]
+    ],
+    "optional": [
+     "DEFINITION",
+     "STATUS"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What does accepted status mean?"
+    ],
+    "bn": [
+     "Online GD Status Accepted দেখালে এর অর্থ কী?"
+    ],
+    "banglish": [
+     "gd accepted dekhale mane ki?"
+    ]
+   }
+  },
+  {
+   "id": 66,
+   "category": "7",
+   "category_en": "Application Status and Tracking",
+   "category_bn": "আবেদনের অবস্থা ও অনুসরণ",
+   "intent": "rejected",
+   "question_en": "What should I do if my Online GD application is rejected?",
+   "question_bn": "অনলাইন জিডির আবেদন বাতিল হলে কী করব?",
+   "answer_en": "**What should I do if my Online GD application is rejected?**\n\nCheck the rejection reason displayed in your account. If information or documents are missing, correct them if the portal allows resubmission. Otherwise, contact the relevant police station to understand the reason and ask how to proceed.",
+   "answer_bn": "**অনলাইন জিডির আবেদন বাতিল হলে কী করব?**\n\nআবেদন Rejected হলে প্রথমে প্রত্যাখ্যানের কারণ দেখুন। কোনো তথ্য ভুল বা অসম্পূর্ণ থাকলে সংশোধন করে পুনরায় আবেদন করার সুযোগ আছে কি না পরীক্ষা করুন। প্রয়োজন হলে GD Reference Number-সহ সংশ্লিষ্ট থানায় যোগাযোগ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#66",
+    "bn": "answers_bn.json#66"
+   },
+   "match": {
+    "required": [
+     [
+      "REJECTED"
+     ]
+    ],
+    "optional": [
+     "STATUS"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My online GD was rejected"
+    ],
+    "bn": [
+     "আমার Online GD আবেদন Rejected হলে কী করব?"
+    ],
+    "banglish": [
+     "amar gd reject hoyeche ki korbo?"
+    ]
+   }
+  },
+  {
+   "id": 67,
+   "category": "7",
+   "category_en": "Application Status and Tracking",
+   "category_bn": "আবেদনের অবস্থা ও অনুসরণ",
+   "intent": "know_approved",
+   "question_en": "How can I know whether my Online GD has been approved?",
+   "question_bn": "আমার অনলাইন জিডি অনুমোদিত হয়েছে কি না কীভাবে জানব?",
+   "answer_en": "**How can I know whether my Online GD has been approved?**\n\nLog in to your Online GD account and check the application's latest status and any available police response or confirmation. If the status is unclear, contact the relevant police station using your reference number.",
+   "answer_bn": "**আমার অনলাইন জিডি অনুমোদিত হয়েছে কি না কীভাবে জানব?**\n\nআপনার অ্যাকাউন্টে লগইন করে আবেদনের Status এবং Submission Confirmation পরীক্ষা করুন। Reference Number পাওয়া গেলে সেটি সংরক্ষণ করুন। আবেদন গ্রহণের বিষয়টি পরিষ্কার না হলে সংশ্লিষ্ট থানায় যোগাযোগ করে নিশ্চিত হন।",
+   "answer_source": {
+    "en": "answers_en.json#67",
+    "bn": "answers_bn.json#67"
+   },
+   "match": {
+    "required": [
+     [
+      "APPROVED"
+     ]
+    ],
+    "optional": [
+     "STATUS"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I know my GD was approved?"
+    ],
+    "bn": [
+     "আমার Online GD আবেদন গ্রহণ করা হয়েছে কি না, কীভাবে বুঝব?"
+    ],
+    "banglish": [
+     "gd approve hoyeche kina kivabe bujhbo?"
+    ]
+   }
+  },
+  {
+   "id": 68,
+   "category": "7",
+   "category_en": "Application Status and Tracking",
+   "category_bn": "আবেদনের অবস্থা ও অনুসরণ",
+   "intent": "sms",
+   "question_en": "Will I receive an SMS after submitting an Online GD?",
+   "question_bn": "অনলাইন জিডি জমা দেওয়ার পর কি SMS পাওয়া যায়?",
+   "answer_en": "**Will I receive an SMS after submitting an Online GD?**\n\nThe portal may send an SMS notification or verification message depending on its current notification system. Keep your registered mobile number active and check your Online GD account for the official application status.",
+   "answer_bn": "**অনলাইন জিডি জমা দেওয়ার পর কি SMS পাওয়া যায়?**\n\nআবেদনের Confirmation বা Status সম্পর্কে SMS পাঠানো হবে কি না, তা পোর্টালের বর্তমান Notification ব্যবস্থার ওপর নির্ভর করে। তাই শুধু SMS-এর ওপর নির্ভর না করে নিজের Online GD অ্যাকাউন্টেও নিয়মিত Status পরীক্ষা করুন।",
+   "answer_source": {
+    "en": "answers_en.json#68",
+    "bn": "answers_bn.json#68"
+   },
+   "match": {
+    "required": [
+     [
+      "SMS"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Do I get an SMS after filing an online GD?"
+    ],
+    "bn": [
+     "Online GD করার পর কি SMS পাওয়া যাবে?"
+    ],
+    "banglish": [
+     "gd korar por sms ashbe?"
+    ]
+   }
+  },
+  {
+   "id": 69,
+   "category": "7",
+   "category_en": "Application Status and Tracking",
+   "category_bn": "আবেদনের অবস্থা ও অনুসরণ",
+   "intent": "contact_police_station",
+   "question_en": "How can I contact the police station regarding my Online GD?",
+   "question_bn": "অনলাইন জিডি সম্পর্কে সংশ্লিষ্ট থানার সঙ্গে কীভাবে যোগাযোগ করব?",
+   "answer_en": "**How can I contact the police station regarding my Online GD?**\n\nUse the contact information of the relevant police station or visit the station if necessary. Provide your GD reference number, submission date, and a brief explanation of your concern.",
+   "answer_bn": "**অনলাইন জিডি সম্পর্কে সংশ্লিষ্ট থানার সঙ্গে কীভাবে যোগাযোগ করব?**\n\nআপনার GD Reference Number, নিবন্ধিত মোবাইল নম্বর এবং আবেদনের প্রয়োজনীয় তথ্য নিয়ে সংশ্লিষ্ট থানায় যোগাযোগ করুন। আবেদনের বর্তমান অবস্থা বা পরবর্তী পদক্ষেপ সম্পর্কে জানতে চান।",
+   "answer_source": {
+    "en": "answers_en.json#69",
+    "bn": "answers_bn.json#91"
+   },
+   "match": {
+    "required": [
+     [
+      "CONTACT_POLICE"
+     ],
+     [
+      "THANA"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I contact the police station about my GD?"
+    ],
+    "bn": [],
+    "banglish": [
+     "gd niye thanar sathe jogajog korbo kivabe?"
+    ]
+   }
+  },
+  {
+   "id": 70,
+   "category": "7",
+   "category_en": "Application Status and Tracking",
+   "category_bn": "আবেদনের অবস্থা ও অনুসরণ",
+   "intent": "status_not_changing",
+   "question_en": "What should I do if my Online GD status does not change?",
+   "question_bn": "অনলাইন জিডির আবেদনের Status পরিবর্তন না হলে কী করব?",
+   "answer_en": "**What should I do if my Online GD status does not change?**\n\nCheck your account for pending instructions and allow reasonable time for processing. If there is no update, contact the relevant police station with your reference number. Visit the station if the police ask you to do so.",
+   "answer_bn": "**অনলাইন জিডির আবেদনের Status পরিবর্তন না হলে কী করব?**\n\nআবেদন দীর্ঘদিন Pending থাকলে প্রথমে অ্যাকাউন্টে Status পরীক্ষা করুন। এরপর GD Reference Number উল্লেখ করে সংশ্লিষ্ট থানায় যোগাযোগ করুন এবং আবেদনের বর্তমান অবস্থা জানতে চান। প্রয়োজন হলে ঊর্ধ্বতন পুলিশ কর্তৃপক্ষের সহায়তা নিন।",
+   "answer_source": {
+    "en": "answers_en.json#70",
+    "bn": "answers_bn.json#70"
+   },
+   "match": {
+    "required": [
+     [
+      "STATUS_NO_CHANGE"
+     ]
+    ],
+    "optional": [
+     "LONG",
+     "PENDING"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My GD status is not changing"
+    ],
+    "bn": [],
+    "banglish": [
+     "gd er status change hocche na"
+    ]
+   }
+  },
+  {
+   "id": 71,
+   "category": "8",
+   "category_en": "GD Copy, Download and Verification",
+   "category_bn": "জিডির কপি ডাউনলোড ও যাচাই",
+   "intent": "download_copy",
+   "question_en": "I want to know how to download my Online GD copy.",
+   "question_bn": "অনলাইন জিডির কপি ডাউনলোড করার নিয়ম জানতে চাই।",
+   "answer_en": "**I want to know how to download my Online GD copy.**\n\nLog in to your Online GD account and open the relevant submitted application. If the GD copy or download option is available, select it to download the document. Follow any additional instructions provided by the police.",
+   "answer_bn": "**অনলাইন জিডির কপি ডাউনলোড করার নিয়ম জানতে চাই।**\n\nOnline GD পোর্টালে লগইন করে আপনার আবেদন তালিকা বা Application History-তে প্রবেশ করুন। সংশ্লিষ্ট GD নির্বাচন করে Download বা Print অপশন থাকলে সেটি ব্যবহার করে কপি ডাউনলোড করুন।",
+   "answer_source": {
+    "en": "answers_en.json#71",
+    "bn": "answers_bn.json#71"
+   },
+   "match": {
+    "required": [
+     [
+      "DOWNLOAD"
+     ]
+    ],
+    "optional": [
+     "COPY",
+     "FORMAT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How can I download my GD copy?"
+    ],
+    "bn": [
+     "Online GD-এর কপি কীভাবে ডাউনলোড করব?"
+    ],
+    "banglish": [
+     "gd er copy download korbo kivabe?"
+    ]
+   }
+  },
+  {
+   "id": 72,
+   "category": "8",
+   "category_en": "GD Copy, Download and Verification",
+   "category_bn": "জিডির কপি ডাউনলোড ও যাচাই",
+   "intent": "obtain_copy",
+   "question_en": "How can I obtain a copy of my Online GD?",
+   "question_bn": "অনলাইন জিডির কপি কীভাবে সংগ্রহ করব?",
+   "answer_en": "**How can I obtain a copy of my Online GD?**\n\nLog in to the Online GD portal and check the relevant application for a copy or download option. If a copy is not available online, contact the responsible police station and request guidance on obtaining it.",
+   "answer_bn": "**অনলাইন জিডির কপি কীভাবে সংগ্রহ করব?**\n\nOnline GD পোর্টালে লগইন করে আপনার আবেদন তালিকা বা Application History-তে প্রবেশ করুন। সংশ্লিষ্ট GD নির্বাচন করে Download বা Print অপশন থাকলে সেটি ব্যবহার করে কপি ডাউনলোড করুন।",
+   "answer_source": {
+    "en": "answers_en.json#72",
+    "bn": "answers_bn.json#71"
+   },
+   "match": {
+    "required": [
+     [
+      "COPY"
+     ],
+     [
+      "GET"
+     ]
+    ],
+    "optional": [],
+    "forbid": [
+     "DOWNLOAD",
+     "PRINT",
+     "OLD"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Where can I get a copy of my online GD?"
+    ],
+    "bn": [],
+    "banglish": [
+     "gd er copy kivabe pabo?"
+    ]
+   }
+  },
+  {
+   "id": 73,
+   "category": "8",
+   "category_en": "GD Copy, Download and Verification",
+   "category_bn": "জিডির কপি ডাউনলোড ও যাচাই",
+   "intent": "print_copy",
+   "question_en": "Can I print my Online GD copy?",
+   "question_bn": "অনলাইন জিডির কপি কি প্রিন্ট করা যায়?",
+   "answer_en": "**Can I print my Online GD copy?**\n\nIf a downloadable GD copy is available, you can open the document and print it using a printer. Keep a digital copy for future reference as well.",
+   "answer_bn": "**অনলাইন জিডির কপি কি প্রিন্ট করা যায়?**\n\nহ্যাঁ। GD-এর কপি PDF বা অন্য কোনো প্রিন্টযোগ্য ফরম্যাটে ডাউনলোড করা গেলে সেটি প্রিন্ট করতে পারবেন। প্রয়োজনে ডাউনলোড করা ফাইলটি কম্পিউটার বা মোবাইলে সংরক্ষণ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#73",
+    "bn": "answers_bn.json#73"
+   },
+   "match": {
+    "required": [
+     [
+      "PRINT"
+     ]
+    ],
+    "optional": [
+     "COPY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I print the GD copy?"
+    ],
+    "bn": [
+     "Online GD-এর কপি কি প্রিন্ট করা যাবে?"
+    ],
+    "banglish": [
+     "gd copy print kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 74,
+   "category": "8",
+   "category_en": "GD Copy, Download and Verification",
+   "category_bn": "জিডির কপি ডাউনলোড ও যাচাই",
+   "intent": "acknowledgment_receipt",
+   "question_en": "How can I download the GD acknowledgment receipt?",
+   "question_bn": "জিডি জমা দেওয়ার রসিদ বা Acknowledgment Receipt কীভাবে ডাউনলোড করব?",
+   "answer_en": "**How can I download the GD acknowledgment receipt?**\n\nLog in to your Online GD account and open the submitted application. Look for an acknowledgment, receipt, or download option. If the portal does not provide one, contact the relevant police station for confirmation of your submission.",
+   "answer_bn": "**জিডি জমা দেওয়ার রসিদ বা Acknowledgment Receipt কীভাবে ডাউনলোড করব?**\n\nআবেদন জমা দেওয়ার পর পোর্টালে Confirmation বা Reference Number দেখানো হতে পারে। আবেদন গ্রহণের পর ডাউনলোডযোগ্য কপি পাওয়া যায় কি না, তা পোর্টালের প্রক্রিয়ার ওপর নির্ভর করে। কপি না পেলে সংশ্লিষ্ট থানায় যোগাযোগ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#74",
+    "bn": "answers_bn.json#74"
+   },
+   "match": {
+    "required": [
+     [
+      "RECEIPT"
+     ]
+    ],
+    "optional": [
+     "DOWNLOAD"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I get the GD submission receipt?"
+    ],
+    "bn": [
+     "Online GD আবেদন জমা দেওয়ার পর কি কোনো Confirmation Copy পাওয়া যায়?"
+    ],
+    "banglish": [
+     "gd jomar rosid kivabe pabo?"
+    ]
+   }
+  },
+  {
+   "id": 75,
+   "category": "8",
+   "category_en": "GD Copy, Download and Verification",
+   "category_bn": "জিডির কপি ডাউনলোড ও যাচাই",
+   "intent": "official_proof",
+   "question_en": "Is an Online GD copy accepted as official proof?",
+   "question_bn": "অনলাইন জিডির কপি কি সরকারি প্রমাণ হিসেবে গ্রহণযোগ্য?",
+   "answer_en": "**Is an Online GD copy accepted as official proof?**\n\nAn official Online GD copy or record can serve as evidence that an incident was reported to the police. However, whether it is sufficient for a particular administrative or legal purpose depends on the authority requesting it and the nature of the matter.",
+   "answer_bn": "**অনলাইন জিডির কপি কি সরকারি প্রমাণ হিসেবে গ্রহণযোগ্য?**\n\nOnline GD-এর কপি কোনো ঘটনা পুলিশকে জানানোর রেকর্ড হিসেবে ব্যবহার করা যেতে পারে। তবে নির্দিষ্ট সরকারি বা আইনি কাজে এটি গ্রহণ করা হবে কি না, তা সংশ্লিষ্ট কর্তৃপক্ষের নিয়ম ও প্রয়োজনের ওপর নির্ভর করে। প্রয়োজনে সেই কর্তৃপক্ষের কাছ থেকে নিশ্চিত হয়ে নিন।",
+   "answer_source": {
+    "en": "answers_en.json#75",
+    "bn": "answers_bn.json#75"
+   },
+   "match": {
+    "required": [
+     [
+      "PROOF"
+     ]
+    ],
+    "optional": [
+     "COPY",
+     "VALID"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can the GD copy be used as official proof?"
+    ],
+    "bn": [
+     "Online GD-এর কপি কি সরকারি কাজে ব্যবহার করা যাবে?"
+    ],
+    "banglish": [
+     "gd copy ki proman hisebe cholbe?"
+    ]
+   }
+  },
+  {
+   "id": 76,
+   "category": "8",
+   "category_en": "GD Copy, Download and Verification",
+   "category_bn": "জিডির কপি ডাউনলোড ও যাচাই",
+   "intent": "verify_authenticity",
+   "question_en": "Can I verify the authenticity of an Online GD?",
+   "question_bn": "অনলাইন জিডির সত্যতা কীভাবে যাচাই করব?",
+   "answer_en": "**Can I verify the authenticity of an Online GD?**\n\nUse the verification facility if one is provided by the official portal. Otherwise, contact the relevant police station and provide the GD reference number to confirm the record.",
+   "answer_bn": "**অনলাইন জিডির সত্যতা কীভাবে যাচাই করব?**\n\nপোর্টালে GD যাচাইয়ের সুবিধা থাকলে সেটি ব্যবহার করুন। অন্যথায় GD Reference Number এবং প্রয়োজনীয় পরিচয়সংক্রান্ত তথ্য দিয়ে সংশ্লিষ্ট থানায় যোগাযোগ করে সত্যতা যাচাই করতে পারেন।",
+   "answer_source": {
+    "en": "answers_en.json#76",
+    "bn": "answers_bn.json#76"
+   },
+   "match": {
+    "required": [
+     [
+      "VERIFY"
+     ]
+    ],
+    "optional": [
+     "COPY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How can I check if a GD is genuine?"
+    ],
+    "bn": [
+     "Online GD-এর সত্যতা কীভাবে যাচাই করব?"
+    ],
+    "banglish": [
+     "gd asol kina kivabe jachai korbo?"
+    ]
+   }
+  },
+  {
+   "id": 77,
+   "category": "8",
+   "category_en": "GD Copy, Download and Verification",
+   "category_bn": "জিডির কপি ডাউনলোড ও যাচাই",
+   "intent": "cant_download",
+   "question_en": "What should I do if I cannot download my Online GD copy?",
+   "question_bn": "অনলাইন জিডির কপি ডাউনলোড করতে না পারলে কী করব?",
+   "answer_en": "**What should I do if I cannot download my Online GD copy?**\n\nCheck your internet connection and try again using another browser or device. Make sure the application has reached the stage at which a copy is available. If the problem continues, contact Online GD support or the relevant police station.",
+   "answer_bn": "**অনলাইন জিডির কপি ডাউনলোড করতে না পারলে কী করব?**\n\nইন্টারনেট সমস্যা, ব্রাউজারের ত্রুটি, ফাইল ডাউনলোডের সমস্যা অথবা পোর্টালের সাময়িক সমস্যার কারণে GD কপি খুলতে বা ডাউনলোড করতে সমস্যা হতে পারে। অন্য ব্রাউজার দিয়ে চেষ্টা করুন। সমস্যা চলতে থাকলে সংশ্লিষ্ট থানায় বা Online GD সহায়তায় যোগাযোগ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#77",
+    "bn": "answers_bn.json#77"
+   },
+   "match": {
+    "required": [
+     [
+      "CANT_DOWNLOAD"
+     ]
+    ],
+    "optional": [
+     "COPY"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My GD copy is not downloading"
+    ],
+    "bn": [
+     "Online GD কপি খুলছে না বা ডাউনলোড হচ্ছে না কেন?"
+    ],
+    "banglish": [
+     "gd copy download hocche na"
+    ]
+   }
+  },
+  {
+   "id": 78,
+   "category": "8",
+   "category_en": "GD Copy, Download and Verification",
+   "category_bn": "জিডির কপি ডাউনলোড ও যাচাই",
+   "intent": "physical_copy",
+   "question_en": "Can I get a physical copy of my Online GD from the police station?",
+   "question_bn": "থানায় গিয়ে কি অনলাইন জিডির কাগজের কপি পাওয়া যায়?",
+   "answer_en": "**Can I get a physical copy of my Online GD from the police station?**\n\nYou may contact the relevant police station to ask whether a printed or certified copy can be provided. The availability and procedure depend on the police station and the type of record.",
+   "answer_bn": "**থানায় গিয়ে কি অনলাইন জিডির কাগজের কপি পাওয়া যায়?**\n\nসত্যায়িত বা Certified Copy পাওয়া যাবে কি না, তা সংশ্লিষ্ট থানার নিয়ম এবং GD-এর ধরনের ওপর নির্ভর করে। প্রয়োজন হলে GD Reference Number নিয়ে সংশ্লিষ্ট থানায় যোগাযোগ করে জেনে নিন।",
+   "answer_source": {
+    "en": "answers_en.json#78",
+    "bn": "answers_bn.json#78"
+   },
+   "match": {
+    "required": [
+     [
+      "PHYSICAL_COPY"
+     ]
+    ],
+    "optional": [
+     "COPY",
+     "THANA"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I get a certified copy of my GD from the police station?"
+    ],
+    "bn": [
+     "Online GD-এর সত্যায়িত বা Certified Copy পাওয়া যাবে কি?"
+    ],
+    "banglish": [
+     "thana theke gd er hard copy pawa jabe?"
+    ]
+   }
+  },
+  {
+   "id": 79,
+   "category": "8",
+   "category_en": "GD Copy, Download and Verification",
+   "category_bn": "জিডির কপি ডাউনলোড ও যাচাই",
+   "intent": "old_copy",
+   "question_en": "How can I retrieve an old Online GD copy?",
+   "question_bn": "পুরোনো অনলাইন জিডির কপি কীভাবে আবার সংগ্রহ করব?",
+   "answer_en": "**How can I retrieve an old Online GD copy?**\n\nLog in to the account used to submit the original application and check your application history. If the old application is not visible, contact the relevant police station with your reference number or other identifying information.",
+   "answer_bn": "**পুরোনো অনলাইন জিডির কপি কীভাবে আবার সংগ্রহ করব?**\n\nআপনার Online GD অ্যাকাউন্টে লগইন করে Application History থেকে আগের আবেদনটি খুঁজুন। সেখানে Download অপশন থাকলে আবার কপি সংগ্রহ করুন। আবেদনটি খুঁজে না পেলে GD Reference Number বা অন্যান্য প্রয়োজনীয় তথ্য দিয়ে সংশ্লিষ্ট থানায় যোগাযোগ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#79",
+    "bn": "answers_bn.json#79"
+   },
+   "match": {
+    "required": [
+     [
+      "OLD"
+     ],
+     [
+      "COPY",
+      "APPLY"
+     ]
+    ],
+    "optional": [
+     "LOST"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I get a copy of an old GD?"
+    ],
+    "bn": [
+     "আগে করা Online GD-এর কপি হারিয়ে গেলে আবার কীভাবে পাব?"
+    ],
+    "banglish": [
+     "ager gd er copy kivabe pabo?"
+    ]
+   }
+  },
+  {
+   "id": 80,
+   "category": "8",
+   "category_en": "GD Copy, Download and Verification",
+   "category_bn": "জিডির কপি ডাউনলোড ও যাচাই",
+   "intent": "share_copy",
+   "question_en": "Can I share my Online GD copy with another authority?",
+   "question_bn": "অনলাইন জিডির কপি কি অন্য কোনো কর্তৃপক্ষের সঙ্গে শেয়ার করা যায়?",
+   "answer_en": "**Can I share my Online GD copy with another authority?**\n\nYou may share your official GD copy with an authority when it is required for a relevant administrative or legal purpose. Make sure you share the correct document and avoid exposing unnecessary personal information.",
+   "answer_bn": "**অনলাইন জিডির কপি কি অন্য কোনো কর্তৃপক্ষের সঙ্গে শেয়ার করা যায়?**\n\nহ্যাঁ। কোনো সরকারি বা বেসরকারি কর্তৃপক্ষ নির্দিষ্ট প্রয়োজনে GD-এর কপি চাইলে তা প্রদান করতে পারেন। তবে কপিতে ব্যক্তিগত তথ্য থাকতে পারে, তাই প্রয়োজন ছাড়া অপরিচিত ব্যক্তি বা প্রতিষ্ঠানের সঙ্গে শেয়ার করবেন না।",
+   "answer_source": {
+    "en": "answers_en.json#80",
+    "bn": "answers_bn.json#80"
+   },
+   "match": {
+    "required": [
+     [
+      "SHARE"
+     ]
+    ],
+    "optional": [
+     "AUTHORITY",
+     "COPY",
+     "DLICENSE",
+     "NIDCARD",
+     "PASSPORT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I give my GD copy to another office?"
+    ],
+    "bn": [
+     "Online GD-এর কপি অন্য কোনো কর্তৃপক্ষকে দেওয়া যাবে কি?"
+    ],
+    "banglish": [
+     "gd copy onno office e deya jabe?"
+    ]
+   }
+  },
+  {
+   "id": 81,
+   "category": "9",
+   "category_en": "Correction, Cancellation and Special Cases",
+   "category_bn": "তথ্য সংশোধন, বাতিল ও বিশেষ পরিস্থিতি",
+   "intent": "correct_information",
+   "question_en": "I want to know how to correct information in an Online GD.",
+   "question_bn": "অনলাইন জিডিতে দেওয়া তথ্য কীভাবে সংশোধন করব?",
+   "answer_en": "**I want to know how to correct information in an Online GD.**\n\nIf you notice incorrect information in your submitted application, contact the relevant police station as soon as possible. Explain the mistake and provide supporting documents if required. Whether the application can be edited depends on its current processing status and police instructions.",
+   "answer_bn": "**অনলাইন জিডিতে দেওয়া তথ্য কীভাবে সংশোধন করব?**\n\nআবেদন জমা দেওয়ার পর ভুল তথ্য সংশোধনের জন্য GD Reference Number নিয়ে সংশ্লিষ্ট থানায় যোগাযোগ করুন। কোন তথ্য ভুল হয়েছে তা পরিষ্কারভাবে জানান এবং প্রয়োজন হলে সঠিক তথ্যের প্রমাণ দিন। আবেদন সংশোধনের সুযোগ আবেদনের বর্তমান Status ও পুলিশের নির্দেশনার ওপর নির্ভর করে।",
+   "answer_source": {
+    "en": "answers_en.json#81",
+    "bn": "answers_bn.json#81"
+   },
+   "match": {
+    "required": [
+     [
+      "CORRECT",
+      "WRONG_INFO"
+     ]
+    ],
+    "optional": [
+     "AFTER",
+     "INFO",
+     "SUBMIT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How can I fix wrong information in my GD?"
+    ],
+    "bn": [
+     "Online GD আবেদন জমা দেওয়ার পর ভুল তথ্য থাকলে কীভাবে সংশোধন করব?"
+    ],
+    "banglish": [
+     "gd te vul tottho thik korbo kivabe?"
+    ]
+   }
+  },
+  {
+   "id": 82,
+   "category": "9",
+   "category_en": "Correction, Cancellation and Special Cases",
+   "category_bn": "তথ্য সংশোধন, বাতিল ও বিশেষ পরিস্থিতি",
+   "intent": "cancel",
+   "question_en": "I want to know how to cancel an Online GD application.",
+   "question_bn": "অনলাইন জিডির আবেদন বাতিল করার নিয়ম জানতে চাই।",
+   "answer_en": "**I want to know how to cancel an Online GD application.**\n\nContact the police station responsible for your application and explain why you want to cancel or withdraw it. Provide your GD reference number and follow the instructions given by the police. Do not assume that an already submitted GD can be deleted directly from your account.",
+   "answer_bn": "**অনলাইন জিডির আবেদন বাতিল করার নিয়ম জানতে চাই।**\n\nহ্যাঁ, আবেদন প্রত্যাহার বা বাতিল করার প্রয়োজন হলে সংশ্লিষ্ট থানায় যোগাযোগ করুন। GD Reference Number দিয়ে আবেদনের বিষয়টি ব্যাখ্যা করুন। পোর্টালে সরাসরি আবেদন মুছে ফেলার সুবিধা আছে—এমনটি ধরে নেওয়া উচিত নয়।",
+   "answer_source": {
+    "en": "answers_en.json#82",
+    "bn": "answers_bn.json#82"
+   },
+   "match": {
+    "required": [
+     [
+      "CANCEL"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I cancel my online GD?"
+    ],
+    "bn": [
+     "Online GD আবেদন কি বাতিল বা Cancel করা যাবে?"
+    ],
+    "banglish": [
+     "online gd batil korbo kivabe?"
+    ]
+   }
+  },
+  {
+   "id": 83,
+   "category": "9",
+   "category_en": "Correction, Cancellation and Special Cases",
+   "category_bn": "তথ্য সংশোধন, বাতিল ও বিশেষ পরিস্থিতি",
+   "intent": "correct_name",
+   "question_en": "Can I correct the name in my submitted Online GD?",
+   "question_bn": "জমা দেওয়া অনলাইন জিডিতে নাম ভুল হলে কি সংশোধন করা যায়?",
+   "answer_en": "**Can I correct the name in my submitted Online GD?**\n\nIf your name is incorrect in a submitted GD, contact the relevant police station and request a correction. Provide your correct identity information and supporting documents. The police will guide you through the applicable correction process.",
+   "answer_bn": "**জমা দেওয়া অনলাইন জিডিতে নাম ভুল হলে কি সংশোধন করা যায়?**\n\nআবেদনে নিজের নাম ভুল হলে সংশ্লিষ্ট থানায় GD Reference Number-সহ যোগাযোগ করুন। সঠিক নামের প্রমাণ হিসেবে NID বা গ্রহণযোগ্য পরিচয়পত্র দেখাতে হতে পারে। পুলিশি নির্দেশনা অনুযায়ী সংশোধনের ব্যবস্থা নিন।",
+   "answer_source": {
+    "en": "answers_en.json#83",
+    "bn": "answers_bn.json#83"
+   },
+   "match": {
+    "required": [
+     [
+      "NAME"
+     ],
+     [
+      "CORRECT"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My name is wrong in the GD"
+    ],
+    "bn": [
+     "Online GD-তে নিজের নাম ভুল হলে কী করব?"
+    ],
+    "banglish": [
+     "gd te amar nam vul"
+    ]
+   }
+  },
+  {
+   "id": 84,
+   "category": "9",
+   "category_en": "Correction, Cancellation and Special Cases",
+   "category_bn": "তথ্য সংশোধন, বাতিল ও বিশেষ পরিস্থিতি",
+   "intent": "change_incident_date",
+   "question_en": "Can I change the incident date after submitting an Online GD?",
+   "question_bn": "অনলাইন জিডি জমা দেওয়ার পর ঘটনার তারিখ পরিবর্তন করা যায় কি?",
+   "answer_en": "**Can I change the incident date after submitting an Online GD?**\n\nYou may not be able to edit the incident date directly after submission. Contact the responsible police station, explain the mistake, and provide the correct date and any supporting information.",
+   "answer_bn": "**অনলাইন জিডি জমা দেওয়ার পর ঘটনার তারিখ পরিবর্তন করা যায় কি?**\n\nঘটনার তারিখ ভুল হলে দ্রুত সংশ্লিষ্ট থানায় যোগাযোগ করে ভুল তারিখ এবং সঠিক তারিখ জানান। প্রয়োজন হলে সঠিক তারিখের পক্ষে প্রমাণ প্রদান করুন। নিজে থেকে নতুন আবেদন করার আগে আগের আবেদনের বিষয়ে পুলিশের পরামর্শ নিন।",
+   "answer_source": {
+    "en": "answers_en.json#84",
+    "bn": "answers_bn.json#84"
+   },
+   "match": {
+    "required": [
+     [
+      "INCIDENT_DATE"
+     ],
+     [
+      "CORRECT"
+     ]
+    ],
+    "optional": [
+     "AFTER",
+     "SUBMIT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I gave the wrong incident date in my GD"
+    ],
+    "bn": [
+     "Online GD-তে ঘটনার তারিখ ভুল দিলে কী করব?"
+    ],
+    "banglish": [
+     "gd te ghotonar tarikh vul diyechi"
+    ]
+   }
+  },
+  {
+   "id": 85,
+   "category": "9",
+   "category_en": "Correction, Cancellation and Special Cases",
+   "category_bn": "তথ্য সংশোধন, বাতিল ও বিশেষ পরিস্থিতি",
+   "intent": "wrong_station",
+   "question_en": "What should I do if I select the wrong police station?",
+   "question_bn": "অনলাইন জিডি করার সময় ভুল থানা নির্বাচন করলে কী করব?",
+   "answer_en": "**What should I do if I select the wrong police station?**\n\nContact the police station selected in your application or the police station responsible for the incident location. Provide your reference number and explain the selection error. Follow the police instructions for transferring or correcting the application.",
+   "answer_bn": "**অনলাইন জিডি করার সময় ভুল থানা নির্বাচন করলে কী করব?**\n\nভুল থানায় আবেদন জমা হলে GD Reference Number নিয়ে নির্বাচিত থানা বা ঘটনার এলাকার দায়িত্বপ্রাপ্ত থানায় যোগাযোগ করুন। ঘটনার প্রকৃত স্থান ব্যাখ্যা করুন। প্রয়োজন অনুযায়ী পুলিশ আবেদনটি সংশোধন বা সংশ্লিষ্ট থানায় পাঠানোর বিষয়ে ব্যবস্থা নিতে পারে।",
+   "answer_source": {
+    "en": "answers_en.json#85",
+    "bn": "answers_bn.json#85"
+   },
+   "match": {
+    "required": [
+     [
+      "WRONG_STATION"
+     ]
+    ],
+    "optional": [
+     "SELECT_STATION",
+     "SUBMIT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I chose the wrong police station"
+    ],
+    "bn": [
+     "ভুল থানায় Online GD আবেদন জমা দিলে কী করব?"
+    ],
+    "banglish": [
+     "vul thana select korechi"
+    ]
+   }
+  },
+  {
+   "id": 86,
+   "category": "9",
+   "category_en": "Correction, Cancellation and Special Cases",
+   "category_bn": "তথ্য সংশোধন, বাতিল ও বিশেষ পরিস্থিতি",
+   "intent": "withdraw",
+   "question_en": "Can I withdraw an Online GD after submitting it?",
+   "question_bn": "অনলাইন জিডি জমা দেওয়ার পর কি আবেদন প্রত্যাহার করা যায়?",
+   "answer_en": "**Can I withdraw an Online GD after submitting it?**\n\nYou should contact the relevant police station and explain why you want to withdraw the application. The police will determine whether withdrawal or an additional statement is appropriate based on the application's status and circumstances.",
+   "answer_bn": "**অনলাইন জিডি জমা দেওয়ার পর কি আবেদন প্রত্যাহার করা যায়?**\n\nআবেদন করার পর অভিযোগ প্রত্যাহার করতে চাইলে সংশ্লিষ্ট থানায় যোগাযোগ করুন। GD Reference Number দিয়ে আপনার সিদ্ধান্ত জানান। পুলিশ ঘটনার ধরন অনুযায়ী প্রত্যাহার, অতিরিক্ত বক্তব্য বা প্রয়োজনীয় আইনি পদক্ষেপ সম্পর্কে নির্দেশনা দেবে।",
+   "answer_source": {
+    "en": "answers_en.json#86",
+    "bn": "answers_bn.json#86"
+   },
+   "match": {
+    "required": [
+     [
+      "WITHDRAW"
+     ]
+    ],
+    "optional": [
+     "AFTER",
+     "COMPLAIN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I take back my GD?"
+    ],
+    "bn": [
+     "Online GD করার পর আর অভিযোগ জানাতে না চাইলে কী করব?"
+    ],
+    "banglish": [
+     "gd prottahar kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 87,
+   "category": "9",
+   "category_en": "Correction, Cancellation and Special Cases",
+   "category_bn": "তথ্য সংশোধন, বাতিল ও বিশেষ পরিস্থিতি",
+   "intent": "duplicate_submission",
+   "question_en": "What should I do if I accidentally submit duplicate Online GD applications?",
+   "question_bn": "ভুল করে একই ঘটনার জন্য একাধিক অনলাইন জিডি জমা দিলে কী করব?",
+   "answer_en": "**What should I do if I accidentally submit duplicate Online GD applications?**\n\nContact the relevant police station and provide the reference numbers of both applications. Explain that they concern the same incident and ask the police how to proceed. Do not submit further duplicate applications.",
+   "answer_bn": "**ভুল করে একই ঘটনার জন্য একাধিক অনলাইন জিডি জমা দিলে কী করব?**\n\nএকই ঘটনার জন্য দুটি আবেদন জমা হলে উভয় GD Reference Number নিয়ে সংশ্লিষ্ট থানায় যোগাযোগ করুন। একই ঘটনার জন্য ভুল করে একাধিক আবেদন হয়েছে তা ব্যাখ্যা করুন। পুলিশ প্রয়োজন অনুযায়ী বিষয়টি পর্যালোচনা করে পরবর্তী ব্যবস্থা নেবে।",
+   "answer_source": {
+    "en": "answers_en.json#87",
+    "bn": "answers_bn.json#87"
+   },
+   "match": {
+    "required": [
+     [
+      "DUPLICATE"
+     ]
+    ],
+    "optional": [
+     "MULTIPLE",
+     "SUBMIT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I submitted the same GD twice by mistake"
+    ],
+    "bn": [
+     "একই ঘটনার জন্য ভুল করে দুটি Online GD আবেদন করলে কী করব?"
+    ],
+    "banglish": [
+     "vul kore duibar gd joma diyechi"
+    ]
+   }
+  },
+  {
+   "id": 88,
+   "category": "9",
+   "category_en": "Correction, Cancellation and Special Cases",
+   "category_bn": "তথ্য সংশোধন, বাতিল ও বিশেষ পরিস্থিতি",
+   "intent": "reapply_after_reject",
+   "question_en": "Can I file another GD if my previous GD was rejected?",
+   "question_bn": "আগের জিডি বাতিল হলে কি আবার নতুন করে জিডি করতে পারব?",
+   "answer_en": "**Can I file another GD if my previous GD was rejected?**\n\nYou may submit a new application if the previous application was rejected and the issue remains eligible for Online GD. First check the rejection reason and correct any missing or incorrect information. Contact the relevant police station if you are unsure whether a new application is appropriate.",
+   "answer_bn": "**আগের জিডি বাতিল হলে কি আবার নতুন করে জিডি করতে পারব?**\n\nআবেদন Reject হওয়ার কারণের ওপর নির্ভর করে পুনরায় আবেদন করা যেতে পারে। প্রথমে প্রত্যাখ্যানের কারণ বুঝুন। ভুল বা অসম্পূর্ণ তথ্য সংশোধন করে নতুন আবেদন করার আগে প্রয়োজন হলে সংশ্লিষ্ট থানার পরামর্শ নিন।",
+   "answer_source": {
+    "en": "answers_en.json#88",
+    "bn": "answers_bn.json#88"
+   },
+   "match": {
+    "required": [
+     [
+      "REJECTED"
+     ],
+     [
+      "AGAIN"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My GD was rejected, can I file again?"
+    ],
+    "bn": [
+     "Online GD আবেদন Reject হলে কি আবার নতুন করে আবেদন করতে পারব?"
+    ],
+    "banglish": [
+     "gd reject hole abar korte parbo?"
+    ]
+   }
+  },
+  {
+   "id": 89,
+   "category": "9",
+   "category_en": "Correction, Cancellation and Special Cases",
+   "category_bn": "তথ্য সংশোধন, বাতিল ও বিশেষ পরিস্থিতি",
+   "intent": "lost_reference_number",
+   "question_en": "What should I do if I lose my Online GD reference number?",
+   "question_bn": "অনলাইন জিডির Reference Number হারিয়ে গেলে কী করব?",
+   "answer_en": "**What should I do if I lose my Online GD reference number?**\n\nLog in to your Online GD account and check your application history. If you cannot find the reference number, contact the relevant police station or Online GD support and provide your registered mobile number, name, and approximate submission date.",
+   "answer_bn": "**অনলাইন জিডির Reference Number হারিয়ে গেলে কী করব?**\n\nপ্রথমে সঠিক অ্যাকাউন্ট দিয়ে লগইন করেছেন কি না নিশ্চিত করুন। এরপর Application History বা আবেদন তালিকা পরীক্ষা করুন। আবেদন খুঁজে না পেলে নিবন্ধিত মোবাইল নম্বর, নাম, আবেদনের তারিখ বা GD Reference Number নিয়ে Online GD সহায়তা বা সংশ্লিষ্ট থানায় যোগাযোগ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#89",
+    "bn": "answers_bn.json#89"
+   },
+   "match": {
+    "required": [
+     [
+      "REF_NUMBER",
+      "FIND_APP"
+     ]
+    ],
+    "optional": [
+     "LOST"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I lost my GD reference number"
+    ],
+    "bn": [
+     "আমার আগের Online GD আবেদন খুঁজে পাচ্ছি না। কী করব?"
+    ],
+    "banglish": [
+     "gd reference number hariye geche"
+    ]
+   }
+  },
+  {
+   "id": 90,
+   "category": "9",
+   "category_en": "Correction, Cancellation and Special Cases",
+   "category_bn": "তথ্য সংশোধন, বাতিল ও বিশেষ পরিস্থিতি",
+   "intent": "change_mobile_number",
+   "question_en": "Can I change the mobile number linked to my Online GD account?",
+   "question_bn": "অনলাইন জিডি অ্যাকাউন্টের সঙ্গে যুক্ত মোবাইল নম্বর কীভাবে পরিবর্তন করব?",
+   "answer_en": "**Can I change the mobile number linked to my Online GD account?**\n\nCheck your account profile or settings for a mobile-number update option. If the portal does not allow you to change it, contact Online GD support or the relevant police station. You may need to verify your identity before the number can be updated.",
+   "answer_bn": "**অনলাইন জিডি অ্যাকাউন্টের সঙ্গে যুক্ত মোবাইল নম্বর কীভাবে পরিবর্তন করব?**\n\nঅ্যাকাউন্টের Profile বা Settings-এ মোবাইল নম্বর পরিবর্তনের সুবিধা থাকলে সেখান থেকে পরিবর্তন করতে পারেন। যদি এমন কোনো অপশন না থাকে, তাহলে পরিচয় যাচাইয়ের প্রয়োজনীয় তথ্যসহ Online GD সহায়তা বা সংশ্লিষ্ট থানায় যোগাযোগ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#90",
+    "bn": "answers_bn.json#19"
+   },
+   "match": {
+    "required": [
+     [
+      "MOBILE_NUMBER"
+     ],
+     [
+      "CORRECT"
+     ]
+    ],
+    "optional": [
+     "ACCOUNT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I change the phone number on my GD account?"
+    ],
+    "bn": [],
+    "banglish": [
+     "gd account er mobile number change korbo kivabe?"
+    ]
+   }
+  },
+  {
+   "id": 91,
+   "category": "10",
+   "category_en": "Complaints, Police Assistance and Emergency Situations",
+   "category_bn": "অভিযোগ, পুলিশের সহায়তা ও জরুরি পরিস্থিতি",
+   "intent": "contact_police",
+   "question_en": "I want to know how to contact the police regarding an Online GD.",
+   "question_bn": "অনলাইন জিডি সম্পর্কে পুলিশের সঙ্গে কীভাবে যোগাযোগ করব?",
+   "answer_en": "**I want to know how to contact the police regarding an Online GD.**\n\nContact the police station responsible for your Online GD application. Provide your GD reference number, registered mobile number, and a brief explanation of your concern. You can also visit the police station if necessary.",
+   "answer_bn": "**অনলাইন জিডি সম্পর্কে পুলিশের সঙ্গে কীভাবে যোগাযোগ করব?**\n\nআপনার GD Reference Number, নিবন্ধিত মোবাইল নম্বর এবং আবেদনের প্রয়োজনীয় তথ্য নিয়ে সংশ্লিষ্ট থানায় যোগাযোগ করুন। আবেদনের বর্তমান অবস্থা বা পরবর্তী পদক্ষেপ সম্পর্কে জানতে চান।",
+   "answer_source": {
+    "en": "answers_en.json#91",
+    "bn": "answers_bn.json#91"
+   },
+   "match": {
+    "required": [
+     [
+      "CONTACT_POLICE"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I talk to the police about my online GD?"
+    ],
+    "bn": [
+     "Online GD করার পর সংশ্লিষ্ট পুলিশের সঙ্গে কীভাবে যোগাযোগ করব?"
+    ],
+    "banglish": [
+     "gd niye police er sathe kivabe jogajog korbo?"
+    ]
+   }
+  },
+  {
+   "id": 92,
+   "category": "10",
+   "category_en": "Complaints, Police Assistance and Emergency Situations",
+   "category_bn": "অভিযোগ, পুলিশের সহায়তা ও জরুরি পরিস্থিতি",
+   "intent": "no_response",
+   "question_en": "What should I do if the police do not respond to my Online GD?",
+   "question_bn": "অনলাইন জিডি করার পর পুলিশ কোনো সাড়া না দিলে কী করব?",
+   "answer_en": "**What should I do if the police do not respond to my Online GD?**\n\nContact the relevant police station and ask about the application's status. Provide your reference number and submission date. If you still do not receive assistance, contact a higher police authority or submit a complaint through the appropriate official complaint channel.",
+   "answer_bn": "**অনলাইন জিডি করার পর পুলিশ কোনো সাড়া না দিলে কী করব?**\n\nপ্রথমে GD Reference Number দিয়ে সংশ্লিষ্ট থানায় যোগাযোগ করে আবেদনের অবস্থা জানতে চান। এরপরও সমাধান না হলে ঊর্ধ্বতন পুলিশ কর্তৃপক্ষের কাছে বিষয়টি জানাতে পারেন। সরকারি অভিযোগ প্রতিকার ব্যবস্থা (GRS) প্রযোজ্য হলে সেটিও ব্যবহার করতে পারেন।",
+   "answer_source": {
+    "en": "answers_en.json#92",
+    "bn": "answers_bn.json#92"
+   },
+   "match": {
+    "required": [
+     [
+      "NO_RESPONSE"
+     ]
+    ],
+    "optional": [
+     "THANA"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "The police are not responding to my GD"
+    ],
+    "bn": [
+     "পুলিশ Online GD আবেদনের বিষয়ে কোনো ব্যবস্থা না নিলে কী করব?"
+    ],
+    "banglish": [
+     "police gd er kono response dicche na"
+    ]
+   }
+  },
+  {
+   "id": 93,
+   "category": "10",
+   "category_en": "Complaints, Police Assistance and Emergency Situations",
+   "category_bn": "অভিযোগ, পুলিশের সহায়তা ও জরুরি পরিস্থিতি",
+   "intent": "complain_service",
+   "question_en": "How can I complain about an Online GD service problem?",
+   "question_bn": "অনলাইন জিডি সেবায় কোনো সমস্যা হলে কীভাবে অভিযোগ করব?",
+   "answer_en": "**How can I complain about an Online GD service problem?**\n\nFirst, contact the Online GD support team or the relevant police station. Explain the problem, provide your application reference number, and attach screenshots or other evidence if available. If the issue remains unresolved, you may submit a complaint through the official government grievance redress system (GRS).",
+   "answer_bn": "**অনলাইন জিডি সেবায় কোনো সমস্যা হলে কীভাবে অভিযোগ করব?**\n\nপোর্টালে প্রযুক্তিগত সমস্যা হলে Online GD পোর্টালের সহায়তা ব্যবস্থা বা সংশ্লিষ্ট কর্তৃপক্ষের সঙ্গে যোগাযোগ করুন। সমস্যার স্ক্রিনশট, নিবন্ধিত মোবাইল নম্বর এবং GD Reference Number থাকলে তা প্রদান করুন। সমাধান না হলে প্রযোজ্য ক্ষেত্রে সরকারি অভিযোগ প্রতিকার ব্যবস্থায় অভিযোগ জানাতে পারেন।",
+   "answer_source": {
+    "en": "answers_en.json#93",
+    "bn": "answers_bn.json#93"
+   },
+   "match": {
+    "required": [
+     [
+      "COMPLAIN"
+     ]
+    ],
+    "optional": [
+     "ERROR",
+     "PORTAL",
+     "PROBLEM"
+    ],
+    "forbid": [
+     "FALSE_GD"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Where can I complain about online GD service problems?"
+    ],
+    "bn": [
+     "Online GD পোর্টালে কোনো সমস্যা হলে কোথায় অভিযোগ করব?"
+    ],
+    "banglish": [
+     "online gd niye obhijog kothay korbo?"
+    ]
+   }
+  },
+  {
+   "id": 94,
+   "category": "10",
+   "category_en": "Complaints, Police Assistance and Emergency Situations",
+   "category_bn": "অভিযোগ, পুলিশের সহায়তা ও জরুরি পরিস্থিতি",
+   "intent": "pending_long",
+   "question_en": "What should I do if my Online GD application is pending for a long time?",
+   "question_bn": "অনলাইন জিডির আবেদন দীর্ঘদিন Pending থাকলে কী করব?",
+   "answer_en": "**What should I do if my Online GD application is pending for a long time?**\n\nLog in to your account and check whether the police have requested additional information. If there are no updates, contact the responsible police station with your GD reference number and ask for the current status.",
+   "answer_bn": "**অনলাইন জিডির আবেদন দীর্ঘদিন Pending থাকলে কী করব?**\n\nআবেদন দীর্ঘদিন Pending থাকলে প্রথমে অ্যাকাউন্টে Status পরীক্ষা করুন। এরপর GD Reference Number উল্লেখ করে সংশ্লিষ্ট থানায় যোগাযোগ করুন এবং আবেদনের বর্তমান অবস্থা জানতে চান। প্রয়োজন হলে ঊর্ধ্বতন পুলিশ কর্তৃপক্ষের সহায়তা নিন।",
+   "answer_source": {
+    "en": "answers_en.json#94",
+    "bn": "answers_bn.json#70"
+   },
+   "match": {
+    "required": [
+     [
+      "PENDING"
+     ],
+     [
+      "LONG"
+     ]
+    ],
+    "optional": [
+     "STATUS"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My GD has been pending for weeks"
+    ],
+    "bn": [],
+    "banglish": [
+     "gd onek din dhore pending"
+    ]
+   }
+  },
+  {
+   "id": 95,
+   "category": "10",
+   "category_en": "Complaints, Police Assistance and Emergency Situations",
+   "category_bn": "অভিযোগ, পুলিশের সহায়তা ও জরুরি পরিস্থিতি",
+   "intent": "visit_after",
+   "question_en": "Can I visit the police station after filing an Online GD?",
+   "question_bn": "অনলাইনে জিডি করার পর কি থানায় সরাসরি যেতে পারব?",
+   "answer_en": "**Can I visit the police station after filing an Online GD?**\n\nYes. You can visit the relevant police station after submitting an Online GD. You may also be asked by the police to visit for identity verification, additional information, document verification, or further investigation.",
+   "answer_bn": "**অনলাইনে জিডি করার পর কি থানায় সরাসরি যেতে পারব?**\n\nসব ক্ষেত্রে থানায় সরাসরি যেতে হয় না। তবে ঘটনার ধরন, পরিচয় যাচাই বা প্রয়োজনীয় তদন্তের জন্য পুলিশ আপনাকে থানায় উপস্থিত হতে বলতে পারে। এমন নির্দেশনা পেলে প্রয়োজনীয় ডকুমেন্টসহ থানায় যান।",
+   "answer_source": {
+    "en": "answers_en.json#95",
+    "bn": "answers_bn.json#95"
+   },
+   "match": {
+    "required": [
+     [
+      "VISIT"
+     ],
+     [
+      "AFTER"
+     ]
+    ],
+    "optional": [],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Do I have to go to the police station after an online GD?"
+    ],
+    "bn": [
+     "Online GD করার পর কি থানায় সরাসরি যেতে হবে?"
+    ],
+    "banglish": [
+     "online gd korar por ki thanay jete hobe?"
+    ]
+   }
+  },
+  {
+   "id": 96,
+   "category": "10",
+   "category_en": "Complaints, Police Assistance and Emergency Situations",
+   "category_bn": "অভিযোগ, পুলিশের সহায়তা ও জরুরি পরিস্থিতি",
+   "intent": "criminal_offence",
+   "question_en": "What should I do if my Online GD is related to a criminal offence?",
+   "question_bn": "আমার অনলাইন জিডি যদি কোনো অপরাধের সঙ্গে সম্পর্কিত হয়, তাহলে কী করব?",
+   "answer_en": "**What should I do if my Online GD is related to a criminal offence?**\n\nProvide accurate details about the incident and contact the relevant police station directly. Depending on the nature of the offence, the police may require a formal complaint or FIR instead of handling the matter only as a GD. Do not delay reporting a serious crime.",
+   "answer_bn": "**আমার অনলাইন জিডি যদি কোনো অপরাধের সঙ্গে সম্পর্কিত হয়, তাহলে কী করব?**\n\nনা। কোনো ফৌজদারি অপরাধ ঘটলে শুধু Online GD করাই যথেষ্ট নাও হতে পারে। ঘটনার ধরন অনুযায়ী FIR বা অন্য আনুষ্ঠানিক আইনি প্রক্রিয়া প্রয়োজন হতে পারে। তাই দ্রুত সরাসরি থানায় যোগাযোগ করুন এবং পুলিশের নির্দেশনা অনুসরণ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#96",
+    "bn": "answers_bn.json#96"
+   },
+   "match": {
+    "required": [
+     [
+      "CRIME"
+     ]
+    ],
+    "optional": [
+     "FIR",
+     "ROBBERY",
+     "STOLEN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My GD is about a crime, what should I do?"
+    ],
+    "bn": [
+     "কোনো ফৌজদারি অপরাধ ঘটলে কি শুধু Online GD করলেই হবে?"
+    ],
+    "banglish": [
+     "oporadh hole shudhu gd korlei hobe?"
+    ]
+   }
+  },
+  {
+   "id": 97,
+   "category": "10",
+   "category_en": "Complaints, Police Assistance and Emergency Situations",
+   "category_bn": "অভিযোগ, পুলিশের সহায়তা ও জরুরি পরিস্থিতি",
+   "intent": "immediate_threat",
+   "question_en": "Can I file an Online GD for an immediate threat to my life?",
+   "question_bn": "জীবনের ওপর তাৎক্ষণিক হুমকি থাকলে কি অনলাইনে জিডি করব?",
+   "answer_en": "**Can I file an Online GD for an immediate threat to my life?**\n\nIf your life or safety is in immediate danger, do not wait for an Online GD application to be processed. Call the national emergency number 999 or go to the nearest police station immediately. You may provide an additional written or online report if instructed by the police.",
+   "answer_bn": "**জীবনের ওপর তাৎক্ষণিক হুমকি থাকলে কি অনলাইনে জিডি করব?**\n\nকেউ তাৎক্ষণিকভাবে হুমকি দিলে বা আপনার জীবন ও নিরাপত্তা ঝুঁকিতে থাকলে Online GD করার জন্য অপেক্ষা করবেন না। নিরাপদ স্থানে যাওয়ার চেষ্টা করুন এবং দ্রুত ৯৯৯ নম্বরে কল করুন অথবা নিকটস্থ থানায় যোগাযোগ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#97",
+    "bn": "answers_bn.json#97"
+   },
+   "match": {
+    "required": [
+     [
+      "IMMEDIATE"
+     ]
+    ],
+    "optional": [
+     "CALL",
+     "DANGER",
+     "NUM999",
+     "THREAT"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Someone is threatening to kill me"
+    ],
+    "bn": [
+     "কেউ তাৎক্ষণিকভাবে হুমকি দিলে বা বিপদে ফেললে কী করব?"
+    ],
+    "banglish": [
+     "jiboner opor humki, ki korbo?"
+    ]
+   }
+  },
+  {
+   "id": 98,
+   "category": "10",
+   "category_en": "Complaints, Police Assistance and Emergency Situations",
+   "category_bn": "অভিযোগ, পুলিশের সহায়তা ও জরুরি পরিস্থিতি",
+   "intent": "identity_misuse",
+   "question_en": "What should I do if someone misuses my identity to file an Online GD?",
+   "question_bn": "কেউ আমার পরিচয় ব্যবহার করে ভুয়া অনলাইন জিডি করলে কী করব?",
+   "answer_en": "**What should I do if someone misuses my identity to file an Online GD?**\n\nContact the relevant police station immediately and explain that someone may have used your identity without permission. Provide your identity documents and any available evidence. Also contact Online GD support if your account has been accessed without authorization. Change your password if you suspect your account has been compromised.",
+   "answer_bn": "**কেউ আমার পরিচয় ব্যবহার করে ভুয়া অনলাইন জিডি করলে কী করব?**\n\nআপনার NID বা ব্যক্তিগত পরিচয় ব্যবহার করে কেউ প্রতারণা করলে দ্রুত সংশ্লিষ্ট থানায় যোগাযোগ করুন। কীভাবে পরিচয় ব্যবহার করা হয়েছে তার বিবরণ এবং প্রাসঙ্গিক প্রমাণ, যেমন মেসেজ, স্ক্রিনশট বা নথি সংরক্ষণ করুন। প্রয়োজনে Online GD পোর্টালে গ্রহণযোগ্য হলে আবেদন করুন। আপনার অ্যাকাউন্টের পাসওয়ার্ড অন্য কেউ জেনে গেলে সেটিও পরিবর্তন করুন।",
+   "answer_source": {
+    "en": "answers_en.json#98",
+    "bn": "answers_bn.json#98"
+   },
+   "match": {
+    "required": [
+     [
+      "IDENTITY_MISUSE"
+     ]
+    ],
+    "optional": [
+     "FALSE_GD"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Someone used my identity to file a GD"
+    ],
+    "bn": [
+     "কেউ আমার পরিচয় বা NID ব্যবহার করে প্রতারণা করলে কী করব?"
+    ],
+    "banglish": [
+     "keu amar nid use kore gd koreche"
+    ]
+   }
+  },
+  {
+   "id": 99,
+   "category": "10",
+   "category_en": "Complaints, Police Assistance and Emergency Situations",
+   "category_bn": "অভিযোগ, পুলিশের সহায়তা ও জরুরি পরিস্থিতি",
+   "intent": "false_gd",
+   "question_en": "How can I report a false or fraudulent Online GD?",
+   "question_bn": "মিথ্যা বা প্রতারণামূলক অনলাইন জিডির বিরুদ্ধে কীভাবে অভিযোগ করব?",
+   "answer_en": "**How can I report a false or fraudulent Online GD?**\n\nContact the relevant police station and explain why you believe the GD is false or fraudulent. Provide the reference number, supporting evidence, and any relevant information. The police will review the matter and determine the appropriate legal action.",
+   "answer_bn": "**মিথ্যা বা প্রতারণামূলক অনলাইন জিডির বিরুদ্ধে কীভাবে অভিযোগ করব?**\n\nকেউ আপনার বিরুদ্ধে মিথ্যা GD করেছে বলে জানতে পারলে সংশ্লিষ্ট থানায় যোগাযোগ করুন। অভিযোগের GD Reference Number জানা থাকলে সেটি উল্লেখ করুন এবং আপনার বক্তব্যের পক্ষে প্রয়োজনীয় প্রমাণ প্রদান করুন। প্রয়োজনে আইনজীবীর পরামর্শ নিন।",
+   "answer_source": {
+    "en": "answers_en.json#99",
+    "bn": "answers_bn.json#99"
+   },
+   "match": {
+    "required": [
+     [
+      "FALSE_GD"
+     ]
+    ],
+    "optional": [
+     "COMPLAIN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Someone filed a false GD against me"
+    ],
+    "bn": [
+     "কেউ আমার বিরুদ্ধে মিথ্যা GD করলে কী করব?"
+    ],
+    "banglish": [
+     "amar biruddhe mittha gd koreche"
+    ]
+   }
+  },
+  {
+   "id": 100,
+   "category": "10",
+   "category_en": "Complaints, Police Assistance and Emergency Situations",
+   "category_bn": "অভিযোগ, পুলিশের সহায়তা ও জরুরি পরিস্থিতি",
+   "intent": "official_assistance",
+   "question_en": "Where can I get official assistance for Online GD-related problems?",
+   "question_bn": "অনলাইন জিডি সংক্রান্ত সমস্যায় কোথায় সরকারি সহায়তা পাব?",
+   "answer_en": "**Where can I get official assistance for Online GD-related problems?**\n\nYou can contact the relevant police station or use the official Bangladesh Police Online GD portal. For urgent assistance, call 999. For unresolved service-related complaints, you may contact the appropriate higher police authority or use the government GRS platform.",
+   "answer_bn": "**অনলাইন জিডি সংক্রান্ত সমস্যায় কোথায় সরকারি সহায়তা পাব?**\n\nOnline GD সংক্রান্ত সহায়তার জন্য নিচের মাধ্যমগুলো ব্যবহার করতে পারেন:\n- Online GD পোর্টাল: https://gd.police.gov.bd/\n- বাংলাদেশ পুলিশ: https://police.gov.bd/\n- সংশ্লিষ্ট থানা: আপনার আবেদনের দায়িত্বপ্রাপ্ত থানায় যোগাযোগ করুন।\n- জরুরি সেবা: জরুরি পুলিশি সহায়তার জন্য ৯৯৯ নম্বরে কল করুন।\n- ঊর্ধ্বতন পুলিশ কর্তৃপক্ষ: থানার মাধ্যমে সমাধান না হলে ঊর্ধ্বতন কর্তৃপক্ষের সহায়তা নিন।",
+   "answer_source": {
+    "en": "answers_en.json#100",
+    "bn": "answers_bn.json#100"
+   },
+   "match": {
+    "required": [
+     [
+      "ASSISTANCE"
+     ]
+    ],
+    "optional": [
+     "PROBLEM"
+    ],
+    "forbid": [
+     "EMERGENCY",
+     "CANT_FILE"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "Where can I get help with online GD?"
+    ],
+    "bn": [
+     "Online GD সংক্রান্ত সহায়তা কোথায় পাওয়া যাবে?"
+    ],
+    "banglish": [
+     "online gd niye sohayota kothay pabo?"
+    ]
+   }
+  },
+  {
+   "id": 101,
+   "category": "11",
+   "category_en": "Lost Items and Belongings",
+   "category_bn": "হারানো জিনিসপত্র ও ব্যক্তিগত সম্পদ",
+   "intent": "lose_something",
+   "question_en": "What should I do if I lose something?",
+   "question_bn": "যেকোনো কিছু হারিয়ে গেলে কী করব?",
+   "answer_en": "**What should I do if I lose something?**\n\nIf you lose something, first try to identify when and where it went missing. Note its description, identifying details, and estimated value. If necessary, report the loss to the nearest police station or submit an Online GD through the official Bangladesh Police portal, if the incident is eligible. Keep the GD reference number for future use.",
+   "answer_bn": "**যেকোনো কিছু হারিয়ে গেলে কী করব?**\n\nএই প্রশ্নের বাংলা উত্তর এখনো যুক্ত করা হয়নি। নিচে ইংরেজি উত্তর দেওয়া হলো:\n\nIf you lose something, first try to identify when and where it went missing. Note its description, identifying details, and estimated value. If necessary, report the loss to the nearest police station or submit an Online GD through the official Bangladesh Police portal, if the incident is eligible. Keep the GD reference number for future use.",
+   "answer_source": {
+    "en": "answers_en.json#101",
+    "bn": "missing (English shown)"
+   },
+   "match": {
+    "required": [
+     [
+      "LOST"
+     ]
+    ],
+    "optional": [
+     "COMPLAIN",
+     "SOMETHING"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I lost something, what should I do?"
+    ],
+    "bn": [],
+    "banglish": [
+     "kichu hariye gele ki korbo?"
+    ]
+   }
+  },
+  {
+   "id": 102,
+   "category": "11",
+   "category_en": "Lost Items and Belongings",
+   "category_bn": "হারানো জিনিসপত্র ও ব্যক্তিগত সম্পদ",
+   "intent": "gd_for_lost_item",
+   "question_en": "How can I file an Online GD for a lost item?",
+   "question_bn": "হারানো জিনিসের জন্য অনলাইনে জিডি কীভাবে করব?",
+   "answer_en": "**How can I file an Online GD for a lost item?**\n\nVisit https://gd.police.gov.bd/ and log in to your account. Select the relevant lost-item category, provide a description of the missing item, mention when and where it was lost, and complete the required information. Submit the application and save the reference number. Follow any additional instructions from the police.",
+   "answer_bn": "**হারানো জিনিসের জন্য অনলাইনে জিডি কীভাবে করব?**\n\nহারানো জিনিসের জন্য Online GD করতে নিচের ধাপগুলো অনুসরণ করুন:\n1. https://gd.police.gov.bd/ ওয়েবসাইটে প্রবেশ করুন।\n2. অ্যাকাউন্টে লগইন করুন।\n3. নতুন GD আবেদন নির্বাচন করুন।\n4. পোর্টালে হারানো জিনিস-সংক্রান্ত উপযুক্ত ক্যাটাগরি থাকলে সেটি নির্বাচন করুন।\n5. ঘটনার স্থান ও তারিখ উল্লেখ করুন।\n6. হারানো জিনিসের নাম, মডেল, রং ও শনাক্তকারী নম্বর প্রদান করুন।\n7. ঘটনার বিস্তারিত বিবরণ লিখুন।\n8. প্রয়োজন হলে ছবি বা মালিকানার প্রমাণ আপলোড করুন।\n9. সব তথ্য যাচাই করে আবেদন Submit করুন।\n10. GD Reference Number সংরক্ষণ করুন এবং পরবর্তীতে আবেদনের Status পরীক্ষা করুন।",
+   "answer_source": {
+    "en": "answers_en.json#102",
+    "bn": "answers_bn.json#102"
+   },
+   "match": {
+    "required": [
+     [
+      "LOST"
+     ],
+     [
+      "HOW",
+      "PROCESS",
+      "APPLY",
+      "MAKE",
+      "FILE"
+     ]
+    ],
+    "optional": [
+     "COMPLAIN",
+     "SOMETHING"
+    ],
+    "forbid": [
+     "UNKNOWN",
+     "AFTER",
+     "INFO"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I file an online GD for a lost item?"
+    ],
+    "bn": [
+     "হারানো জিনিসের জন্য কীভাবে Online GD আবেদন করব?"
+    ],
+    "banglish": [
+     "harano jinisher jonno gd kivabe korbo?"
+    ]
+   }
+  },
+  {
+   "id": 103,
+   "category": "11",
+   "category_en": "Lost Items and Belongings",
+   "category_bn": "হারানো জিনিসপত্র ও ব্যক্তিগত সম্পদ",
+   "intent": "lost_electronic_device",
+   "question_en": "What should I do if I lose my mobile phone, laptop, or other electronic device?",
+   "question_bn": "আমার মোবাইল ফোন, ল্যাপটপ বা অন্য কোনো ইলেকট্রনিক ডিভাইস হারিয়ে গেলে কী করব?",
+   "answer_en": "**What should I do if I lose my mobile phone, laptop, or other electronic device?**\n\nRecord the device's brand, model, colour, serial number, IMEI number if applicable, and other identifying details. Report the loss through the Online GD portal if the incident is eligible. If the device was stolen, clearly explain the circumstances. For a lost mobile phone, contact your SIM operator to block the SIM and secure your personal accounts.",
+   "answer_bn": "**আমার মোবাইল ফোন, ল্যাপটপ বা অন্য কোনো ইলেকট্রনিক ডিভাইস হারিয়ে গেলে কী করব?**\n\nমোবাইল ফোন, ল্যাপটপ বা অন্য কোনো ইলেকট্রনিক ডিভাইস হারিয়ে গেলে প্রথমে ডিভাইসটির পরিচিতি ও শনাক্তকারী তথ্য সংগ্রহ করুন। যেমন:\n- ব্র্যান্ড ও মডেল।\n- রং।\n- IMEI বা Serial Number।\n- হারানোর তারিখ ও স্থান।\n- ডিভাইসের আনুমানিক মূল্য।\n\nপোর্টালে গ্রহণযোগ্য হলে Online GD আবেদন করুন। মোবাইল ফোন হারালে প্রয়োজন অনুযায়ী SIM বন্ধ করুন এবং ইমেইল, ব্যাংকিং ও অন্যান্য গুরুত্বপূর্ণ অ্যাকাউন্টের নিরাপত্তা নিশ্চিত করুন। ডিভাইসটি চুরি হয়ে থাকলে বিষয়টি স্পষ্টভাবে পুলিশকে জানান।",
+   "answer_source": {
+    "en": "answers_en.json#103",
+    "bn": "answers_bn.json#103"
+   },
+   "match": {
+    "required": [
+     [
+      "LOST",
+      "STOLEN"
+     ],
+     [
+      "LAPTOP"
+     ]
+    ],
+    "optional": [
+     "COMPLAIN",
+     "PHONE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I lost my laptop"
+    ],
+    "bn": [
+     "মোবাইল ফোন, ল্যাপটপ বা অন্য কোনো ইলেকট্রনিক ডিভাইস হারিয়ে গেলে কী করব?"
+    ],
+    "banglish": [
+     "laptop hariye geche ki korbo?"
+    ]
+   }
+  },
+  {
+   "id": 104,
+   "category": "11",
+   "category_en": "Lost Items and Belongings",
+   "category_bn": "হারানো জিনিসপত্র ও ব্যক্তিগত সম্পদ",
+   "intent": "lost_vehicle",
+   "question_en": "What should I do if I lose my bike, motorcycle, car, or any other vehicle?",
+   "question_bn": "আমার বাইক, মোটরসাইকেল, গাড়ি বা অন্য কোনো যানবাহন হারিয়ে গেলে কী করব?",
+   "answer_en": "**What should I do if I lose my bike, motorcycle, car, or any other vehicle?**\n\nGather the vehicle's registration number, model, colour, chassis number, engine number, and ownership documents if available. Contact the nearest police station immediately and report the incident. You may also submit an Online GD if the incident is eligible. Clearly explain whether the vehicle was lost, went missing, or was stolen. Do not treat suspected theft as an ordinary lost-item case.",
+   "answer_bn": "**আমার বাইক, মোটরসাইকেল, গাড়ি বা অন্য কোনো যানবাহন হারিয়ে গেলে কী করব?**\n\nমোটরসাইকেল বা গাড়ি হারিয়ে গেলে দ্রুত নিকটস্থ থানায় যোগাযোগ করুন। আবেদনে বা অভিযোগে নিচের তথ্যগুলো উল্লেখ করুন:\n- গাড়ি বা মোটরসাইকেলের রেজিস্ট্রেশন নম্বর।\n- ব্র্যান্ড ও মডেল।\n- রং।\n- চেসিস নম্বর।\n- ইঞ্জিন নম্বর।\n- মালিকানার কাগজপত্র।\n- কখন ও কোথা থেকে হারিয়েছে বা চুরি হয়েছে।\n\nপোর্টালে গ্রহণযোগ্য হলে Online GD আবেদনও করতে পারেন। তবে চুরি হয়ে থাকলে বিষয়টি স্পষ্টভাবে জানান এবং পুলিশের সরাসরি সহায়তা নিন।",
+   "answer_source": {
+    "en": "answers_en.json#104",
+    "bn": "answers_bn.json#104"
+   },
+   "match": {
+    "required": [
+     [
+      "VEHICLE"
+     ],
+     [
+      "LOST",
+      "STOLEN",
+      "ROBBERY"
+     ]
+    ],
+    "optional": [
+     "COMPLAIN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "My motorcycle was stolen"
+    ],
+    "bn": [
+     "মোটরসাইকেল বা গাড়ি হারিয়ে গেলে কীভাবে GD করব?"
+    ],
+    "banglish": [
+     "amar bike hariye geche"
+    ]
+   }
+  },
+  {
+   "id": 105,
+   "category": "11",
+   "category_en": "Lost Items and Belongings",
+   "category_bn": "হারানো জিনিসপত্র ও ব্যক্তিগত সম্পদ",
+   "intent": "lost_jewellery",
+   "question_en": "What should I do if I lose my gold, diamond, or valuable jewellery?",
+   "question_bn": "আমার সোনা, হীরা বা মূল্যবান গয়না হারিয়ে গেলে কী করব?",
+   "answer_en": "**What should I do if I lose my gold, diamond, or valuable jewellery?**\n\nWrite down the type, description, approximate weight, design, identifying marks, and estimated value of the missing jewellery. Keep any purchase receipts, photographs, or ownership documents. Report the incident to the police and submit an Online GD if eligible. If you suspect theft, clearly mention the circumstances and contact the police directly.",
+   "answer_bn": "**আমার সোনা, হীরা বা মূল্যবান গয়না হারিয়ে গেলে কী করব?**\n\nস্বর্ণালংকার বা হীরার গয়না হারিয়ে গেলে গয়নাটির বিস্তারিত বিবরণ প্রদান করুন। যেমন:\n- গয়নার ধরন।\n- আনুমানিক ওজন।\n- রং ও নকশা।\n- কোনো বিশেষ চিহ্ন বা শনাক্তকারী বৈশিষ্ট্য।\n- আনুমানিক মূল্য।\n- হারানোর তারিখ ও স্থান।\n- ক্রয়ের রসিদ বা ছবি, যদি থাকে।\n\nপোর্টালে এ ধরনের আবেদন গ্রহণ করা হলে আবেদন করুন। গয়না চুরি হয়ে থাকলে চুরির বিষয়টি স্পষ্টভাবে উল্লেখ করে দ্রুত থানায় যোগাযোগ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#105",
+    "bn": "answers_bn.json#105"
+   },
+   "match": {
+    "required": [
+     [
+      "JEWELRY"
+     ],
+     [
+      "LOST",
+      "STOLEN",
+      "ROBBERY"
+     ]
+    ],
+    "optional": [
+     "COMPLAIN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I lost my gold necklace"
+    ],
+    "bn": [
+     "স্বর্ণালংকার বা হীরার গয়না হারিয়ে গেলে কীভাবে GD করব?"
+    ],
+    "banglish": [
+     "amar sonar goyna hariye geche"
+    ]
+   }
+  },
+  {
+   "id": 106,
+   "category": "11",
+   "category_en": "Lost Items and Belongings",
+   "category_bn": "হারানো জিনিসপত্র ও ব্যক্তিগত সম্পদ",
+   "intent": "lost_wallet_bag",
+   "question_en": "What should I do if I lose my wallet, bag, or personal belongings?",
+   "question_bn": "আমার মানিব্যাগ, ব্যাগ বা ব্যক্তিগত জিনিসপত্র হারিয়ে গেলে কী করব?",
+   "answer_en": "**What should I do if I lose my wallet, bag, or personal belongings?**\n\nMake a list of the missing belongings and note where and when you last had them. If your wallet contained bank cards, contact your bank immediately to block them. If it contained identity documents, record which documents are missing. Report the loss to the police or through the Online GD portal if eligible.",
+   "answer_bn": "**আমার মানিব্যাগ, ব্যাগ বা ব্যক্তিগত জিনিসপত্র হারিয়ে গেলে কী করব?**\n\nমানিব্যাগ বা ব্যাগ হারিয়ে গেলে প্রথমে সেটির মধ্যে থাকা জিনিসগুলোর তালিকা তৈরি করুন। যেমন:\n- NID কার্ড।\n- ব্যাংক কার্ড।\n- নগদ টাকা।\n- ড্রাইভিং লাইসেন্স।\n- অন্যান্য গুরুত্বপূর্ণ কাগজপত্র।\n\nব্যাংক কার্ড হারিয়ে গেলে দ্রুত ব্যাংকের সঙ্গে যোগাযোগ করে কার্ডটি বন্ধ করুন। এরপর পোর্টালে গ্রহণযোগ্য হলে হারানো জিনিসের জন্য Online GD আবেদন করুন এবং হারানোর স্থান ও সময় উল্লেখ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#106",
+    "bn": "answers_bn.json#106"
+   },
+   "match": {
+    "required": [
+     [
+      "WALLET"
+     ],
+     [
+      "LOST",
+      "STOLEN",
+      "ROBBERY"
+     ]
+    ],
+    "optional": [
+     "COMPLAIN",
+     "SOMETHING"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I lost my wallet"
+    ],
+    "bn": [
+     "মানিব্যাগ বা ব্যাগ হারিয়ে গেলে কী করব?"
+    ],
+    "banglish": [
+     "manibag hariye geche ki korbo?"
+    ]
+   }
+  },
+  {
+   "id": 107,
+   "category": "11",
+   "category_en": "Lost Items and Belongings",
+   "category_bn": "হারানো জিনিসপত্র ও ব্যক্তিগত সম্পদ",
+   "intent": "lost_documents",
+   "question_en": "What should I do if I lose important documents or certificates?",
+   "question_bn": "গুরুত্বপূর্ণ কাগজপত্র বা সার্টিফিকেট হারিয়ে গেলে কী করব?",
+   "answer_en": "**What should I do if I lose important documents or certificates?**\n\nIdentify the missing documents, such as your NID, passport, birth certificate, educational certificates, or driving license. Record their document numbers if available and report the loss to the police through the appropriate channel. After obtaining the necessary GD record, contact the issuing authority to learn how to obtain replacement documents.",
+   "answer_bn": "**গুরুত্বপূর্ণ কাগজপত্র বা সার্টিফিকেট হারিয়ে গেলে কী করব?**\n\nNID, পাসপোর্ট, জন্মনিবন্ধন, শিক্ষাগত সনদ বা ড্রাইভিং লাইসেন্সের মতো গুরুত্বপূর্ণ ডকুমেন্ট হারিয়ে গেলে প্রথমে ডকুমেন্টটির নাম ও সংশ্লিষ্ট নম্বর সংগ্রহ করুন। এরপর পোর্টালে গ্রহণযোগ্য হলে হারানো ডকুমেন্টের জন্য Online GD আবেদন করুন।\n\nGD Reference Number এবং কপি সংরক্ষণ করুন। পরবর্তীতে সংশ্লিষ্ট কর্তৃপক্ষের নিয়ম অনুযায়ী ডুপ্লিকেট বা নতুন ডকুমেন্টের জন্য আবেদন করুন।",
+   "answer_source": {
+    "en": "answers_en.json#107",
+    "bn": "answers_bn.json#107"
+   },
+   "match": {
+    "required": [
+     [
+      "DOCUMENTS"
+     ],
+     [
+      "LOST"
+     ]
+    ],
+    "optional": [
+     "COMPLAIN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I lost important papers"
+    ],
+    "bn": [
+     "গুরুত্বপূর্ণ ডকুমেন্ট হারিয়ে গেলে কী করব?"
+    ],
+    "banglish": [
+     "joruri kagojpotro hariye geche"
+    ]
+   }
+  },
+  {
+   "id": 108,
+   "category": "11",
+   "category_en": "Lost Items and Belongings",
+   "category_bn": "হারানো জিনিসপত্র ও ব্যক্তিগত সম্পদ",
+   "intent": "lost_item_info",
+   "question_en": "What information is required to file an Online GD for a lost item?",
+   "question_bn": "হারানো জিনিসের জন্য অনলাইন জিডি করতে কী কী তথ্য প্রয়োজন?",
+   "answer_en": "**What information is required to file an Online GD for a lost item?**\n\nYou may need to provide the item's name, brand or model, colour, serial or registration number, identifying marks, estimated value, date and location of loss, and a clear description of the incident. Supporting photographs, receipts, or ownership documents may also be useful if the portal allows attachments.",
+   "answer_bn": "**হারানো জিনিসের জন্য অনলাইন জিডি করতে কী কী তথ্য প্রয়োজন?**\n\nহারানো জিনিসের GD করার সময় যতটা সম্ভব নিচের তথ্যগুলো প্রদান করুন:\n- জিনিসের নাম।\n- ব্র্যান্ড ও মডেল।\n- রং ও আকার।\n- Serial Number, IMEI বা Registration Number।\n- আনুমানিক মূল্য।\n- হারানোর তারিখ ও স্থান।\n- কীভাবে হারিয়েছে তার বিস্তারিত বিবরণ।\n- ছবি বা মালিকানার প্রমাণ, যদি থাকে।\n\nএসব তথ্য হারানো জিনিসটি শনাক্ত করতে সহায়তা করতে পারে।",
+   "answer_source": {
+    "en": "answers_en.json#108",
+    "bn": "answers_bn.json#108"
+   },
+   "match": {
+    "required": [
+     [
+      "INFO"
+     ],
+     [
+      "LOST"
+     ]
+    ],
+    "optional": [
+     "NEED",
+     "SOMETHING"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What details should I give for a lost item GD?"
+    ],
+    "bn": [
+     "হারানো জিনিসের GD করার সময় কী কী বিবরণ দেওয়া উচিত?"
+    ],
+    "banglish": [
+     "harano jinisher gd te ki ki tottho dite hobe?"
+    ]
+   }
+  },
+  {
+   "id": 109,
+   "category": "11",
+   "category_en": "Lost Items and Belongings",
+   "category_bn": "হারানো জিনিসপত্র ও ব্যক্তিগত সম্পদ",
+   "intent": "lost_unknown_place",
+   "question_en": "Can I file an Online GD if I do not know where or how I lost something?",
+   "question_bn": "কোথায় বা কীভাবে কোনো জিনিস হারিয়েছে তা জানা না থাকলেও কি অনলাইনে জিডি করা যাবে?",
+   "answer_en": "**Can I file an Online GD if I do not know where or how I lost something?**\n\nYes, you can explain that you do not know the exact location or circumstances of the loss. Provide the last known location, approximate date and time, and any other relevant information. Do not guess or provide false details. The police may contact you for further clarification.",
+   "answer_bn": "**কোথায় বা কীভাবে কোনো জিনিস হারিয়েছে তা জানা না থাকলেও কি অনলাইনে জিডি করা যাবে?**\n\nকোনো জিনিস কোথায় হারিয়েছে নিশ্চিত না হলেও ঘটনার বিবরণ দিয়ে পুলিশের সহায়তা চাইতে পারেন। আবেদনে সর্বশেষ কোথায় জিনিসটি নিজের কাছে ছিল, আনুমানিক সময় এবং সম্ভাব্য স্থান উল্লেখ করুন। নিশ্চিত নয় এমন কোনো তথ্যকে নিশ্চিত ঘটনা হিসেবে লিখবেন না।",
+   "answer_source": {
+    "en": "answers_en.json#109",
+    "bn": "answers_bn.json#109"
+   },
+   "match": {
+    "required": [
+     [
+      "LOST"
+     ],
+     [
+      "UNKNOWN",
+      "WHERE"
+     ]
+    ],
+    "optional": [
+     "SOMETHING"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I don't know where I lost it, can I still file a GD?"
+    ],
+    "bn": [
+     "কোনো জিনিস কোথায় হারিয়েছে নিশ্চিত না হলে কি GD করা যাবে?"
+    ],
+    "banglish": [
+     "kothay hariyechi jani na, gd kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 110,
+   "category": "11",
+   "category_en": "Lost Items and Belongings",
+   "category_bn": "হারানো জিনিসপত্র ও ব্যক্তিগত সম্পদ",
+   "intent": "after_lost_item_gd",
+   "question_en": "What should I do after filing an Online GD for a lost item?",
+   "question_bn": "হারানো জিনিসের জন্য অনলাইন জিডি করার পর কী করতে হবে?",
+   "answer_en": "**What should I do after filing an Online GD for a lost item?**\n\nSave your GD reference number and download the available copy or acknowledgment. Check your application status regularly and respond to any police requests. Contact the relevant police station if necessary. If you recover the item, inform the police and follow their instructions to update the record.",
+   "answer_bn": "**হারানো জিনিসের জন্য অনলাইন জিডি করার পর কী করতে হবে?**\n\nGD আবেদন জমা দেওয়ার পর নিচের কাজগুলো করুন:\n1. GD Reference Number সংরক্ষণ করুন।\n2. আবেদনের Status নিয়মিত পরীক্ষা করুন।\n3. পুলিশ অতিরিক্ত তথ্য চাইলে তা প্রদান করুন।\n4. GD-এর কপি পাওয়া গেলে ডাউনলোড করে রাখুন।\n5. হারানো জিনিস ফিরে পেলে সংশ্লিষ্ট থানাকে বিষয়টি জানান।\n6. প্রয়োজন হলে সংশ্লিষ্ট কর্তৃপক্ষের মাধ্যমে ডুপ্লিকেট ডকুমেন্ট বা অন্যান্য ব্যবস্থা গ্রহণ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#110",
+    "bn": "answers_bn.json#110"
+   },
+   "match": {
+    "required": [
+     [
+      "LOST"
+     ],
+     [
+      "AFTER"
+     ]
+    ],
+    "optional": [
+     "SOMETHING"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What do I do after filing a GD for a lost item?"
+    ],
+    "bn": [
+     "হারানো জিনিসের জন্য GD করার পর কী করতে হবে?"
+    ],
+    "banglish": [
+     "harano jinisher gd korar por ki korbo?"
+    ]
+   }
+  },
+  {
+   "id": 111,
+   "category": "12",
+   "category_en": "Emergency Police Number and Assistance",
+   "category_bn": "জরুরি পুলিশ নম্বর ও সহায়তা",
+   "intent": "emergency_number",
+   "question_en": "What is the emergency police number in Bangladesh?",
+   "question_bn": "বাংলাদেশে জরুরি পুলিশ নম্বর কত?",
+   "answer_en": "**What is the emergency police number in Bangladesh?**\n\nThe national emergency service number in Bangladesh is 999. You can call this number for emergency assistance from the police, fire service, and ambulance services.",
+   "answer_bn": "**বাংলাদেশে জরুরি পুলিশ নম্বর কত?**\n\nবাংলাদেশের জাতীয় জরুরি সেবা নম্বর হলো ৯৯৯। জরুরি পরিস্থিতিতে এই নম্বরে কল করে পুলিশ, ফায়ার সার্ভিস ও অ্যাম্বুলেন্স-সংক্রান্ত সহায়তা চাওয়া যায়।",
+   "answer_source": {
+    "en": "answers_en.json#111",
+    "bn": "answers_bn.json#111"
+   },
+   "match": {
+    "required": [
+     [
+      "NUMBER",
+      "NUM999"
+     ],
+     [
+      "EMERGENCY",
+      "NUM999"
+     ]
+    ],
+    "optional": [
+     "POLICE"
+    ],
+    "forbid": [
+     "FIRE_AMBULANCE",
+     "H24",
+     "FEE",
+     "CANT_REACH",
+     "STOLEN",
+     "ROBBERY",
+     "MISSING_PERSON",
+     "CALL",
+     "CONTACT_POLICE"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "What is the police emergency number?"
+    ],
+    "bn": [
+     "বাংলাদেশের জাতীয় জরুরি সেবা নম্বর কত?"
+    ],
+    "banglish": [
+     "joruri police number koto?"
+    ]
+   }
+  },
+  {
+   "id": 112,
+   "category": "12",
+   "category_en": "Emergency Police Number and Assistance",
+   "category_bn": "জরুরি পুলিশ নম্বর ও সহায়তা",
+   "intent": "contact_police_emergency",
+   "question_en": "How can I contact the police in an emergency?",
+   "question_bn": "জরুরি প্রয়োজনে পুলিশের সঙ্গে কীভাবে যোগাযোগ করব?",
+   "answer_en": "**How can I contact the police in an emergency?**\n\nCall 999 from your mobile or telephone in an emergency. Explain your situation, provide your current location, and describe the assistance you need. Follow the instructions given by the emergency operator.",
+   "answer_bn": "**জরুরি প্রয়োজনে পুলিশের সঙ্গে কীভাবে যোগাযোগ করব?**\n\nজরুরি প্রয়োজনে মোবাইল ফোন থেকে ৯৯৯ নম্বরে কল করুন। এরপর অপারেটরকে আপনার সমস্যার ধরন, ঘটনার স্থান এবং প্রয়োজনীয় সহায়তার বিবরণ দিন। অপারেটরের নির্দেশনা অনুসরণ করুন এবং সঠিক তথ্য প্রদান করুন।",
+   "answer_source": {
+    "en": "answers_en.json#112",
+    "bn": "answers_bn.json#112"
+   },
+   "match": {
+    "required": [
+     [
+      "EMERGENCY",
+      "NUM999"
+     ],
+     [
+      "CONTACT_POLICE",
+      "CALL",
+      "HOW"
+     ]
+    ],
+    "optional": [
+     "NUMBER",
+     "POLICE"
+    ],
+    "forbid": [
+     "WHEN"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "How do I reach the police in an emergency?"
+    ],
+    "bn": [
+     "জরুরি প্রয়োজনে ৯৯৯ নম্বরে কীভাবে কল করব?"
+    ],
+    "banglish": [
+     "joruri obosthay police ke kivabe pabo?"
+    ]
+   }
+  },
+  {
+   "id": 113,
+   "category": "12",
+   "category_en": "Emergency Police Number and Assistance",
+   "category_bn": "জরুরি পুলিশ নম্বর ও সহায়তা",
+   "intent": "999_services",
+   "question_en": "Is 999 the emergency number for police, fire service, and ambulance in Bangladesh?",
+   "question_bn": "বাংলাদেশে পুলিশ, ফায়ার সার্ভিস ও অ্যাম্বুলেন্সের জরুরি নম্বর কি ৯৯৯?",
+   "answer_en": "**Is 999 the emergency number for police, fire service, and ambulance in Bangladesh?**\n\nYes. The national emergency service number 999 connects callers with emergency assistance from the Bangladesh Police, Fire Service, and ambulance services.",
+   "answer_bn": "**বাংলাদেশে পুলিশ, ফায়ার সার্ভিস ও অ্যাম্বুলেন্সের জরুরি নম্বর কি ৯৯৯?**\n\nহ্যাঁ। বাংলাদেশের জাতীয় জরুরি সেবা ৯৯৯-এর মাধ্যমে জরুরি প্রয়োজনে পুলিশ, ফায়ার সার্ভিস এবং অ্যাম্বুলেন্স-সংক্রান্ত সহায়তা চাওয়া যায়। আপনার পরিস্থিতি অনুযায়ী অপারেটর প্রয়োজনীয় সহায়তার ব্যবস্থা করতে পারেন।",
+   "answer_source": {
+    "en": "answers_en.json#113",
+    "bn": "answers_bn.json#113"
+   },
+   "match": {
+    "required": [
+     [
+      "FIRE_AMBULANCE"
+     ]
+    ],
+    "optional": [
+     "NUM999"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Does 999 also cover fire service and ambulance?"
+    ],
+    "bn": [
+     "৯৯৯ নম্বরে কল করলে কি পুলিশ, ফায়ার সার্ভিস ও অ্যাম্বুলেন্স পাওয়া যায়?"
+    ],
+    "banglish": [
+     "999 e ki fire service ar ambulance pawa jay?"
+    ]
+   }
+  },
+  {
+   "id": 114,
+   "category": "12",
+   "category_en": "Emergency Police Number and Assistance",
+   "category_bn": "জরুরি পুলিশ নম্বর ও সহায়তা",
+   "intent": "when_call_999",
+   "question_en": "When should I call 999?",
+   "question_bn": "কোন কোন পরিস্থিতিতে ৯৯৯ নম্বরে কল করা উচিত?",
+   "answer_en": "**When should I call 999?**\n\nCall 999 when you need urgent assistance, such as during a robbery, violent incident, serious accident, fire, immediate threat to life, or other emergency. Do not wait to submit an Online GD if someone is in immediate danger.",
+   "answer_bn": "**কোন কোন পরিস্থিতিতে ৯৯৯ নম্বরে কল করা উচিত?**\n\nজরুরি বা তাৎক্ষণিক বিপদের পরিস্থিতিতে ৯৯৯ নম্বরে কল করা উচিত। যেমন:\n- ডাকাতি বা ছিনতাই।\n- মারামারি বা সহিংসতা।\n- গুরুতর দুর্ঘটনা।\n- অগ্নিকাণ্ড।\n- জীবননাশের হুমকি।\n- জরুরি পুলিশি সহায়তার প্রয়োজন।\n- অ্যাম্বুলেন্স বা ফায়ার সার্ভিসের প্রয়োজন।",
+   "answer_source": {
+    "en": "answers_en.json#114",
+    "bn": "answers_bn.json#114"
+   },
+   "match": {
+    "required": [
+     [
+      "NUM999"
+     ],
+     [
+      "WHEN"
+     ]
+    ],
+    "optional": [
+     "CALL",
+     "EMERGENCY",
+     "NUMBER"
+    ],
+    "forbid": [
+     "SAY",
+     "INFO"
+    ]
+   },
+   "alt_expressions": {
+    "en": [
+     "In which situations should I call 999?"
+    ],
+    "bn": [
+     "কোন কোন পরিস্থিতিতে ৯৯৯ নম্বরে কল করা উচিত?"
+    ],
+    "banglish": [
+     "kokhon 999 e call korbo?"
+    ]
+   }
+  },
+  {
+   "id": 115,
+   "category": "12",
+   "category_en": "Emergency Police Number and Assistance",
+   "category_bn": "জরুরি পুলিশ নম্বর ও সহায়তা",
+   "intent": "999_24_hours",
+   "question_en": "Is the 999 emergency service available 24 hours a day?",
+   "question_bn": "৯৯৯ জরুরি সেবা কি ২৪ ঘণ্টা চালু থাকে?",
+   "answer_en": "**Is the 999 emergency service available 24 hours a day?**\n\nYes. Bangladesh's national emergency service 999 operates 24 hours a day, seven days a week. You can call whenever an emergency occurs.",
+   "answer_bn": "**৯৯৯ জরুরি সেবা কি ২৪ ঘণ্টা চালু থাকে?**\n\nবাংলাদেশের জাতীয় জরুরি সেবা ৯৯৯ জরুরি সহায়তার জন্য ২৪ ঘণ্টা চালু রাখার ব্যবস্থা রয়েছে। জরুরি পরিস্থিতিতে যেকোনো সময় কল করতে পারেন।",
+   "answer_source": {
+    "en": "answers_en.json#115",
+    "bn": "answers_bn.json#115"
+   },
+   "match": {
+    "required": [
+     [
+      "H24"
+     ]
+    ],
+    "optional": [
+     "NUM999"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Is 999 open at night?"
+    ],
+    "bn": [
+     "৯৯৯ নম্বরে কি ২৪ ঘণ্টা কল করা যায়?"
+    ],
+    "banglish": [
+     "999 ki 24 ghonta khola?"
+    ]
+   }
+  },
+  {
+   "id": 116,
+   "category": "12",
+   "category_en": "Emergency Police Number and Assistance",
+   "category_bn": "জরুরি পুলিশ নম্বর ও সহায়তা",
+   "intent": "999_free",
+   "question_en": "Is calling 999 free of charge?",
+   "question_bn": "৯৯৯ নম্বরে কল করতে কি কোনো টাকা লাগে?",
+   "answer_en": "**Is calling 999 free of charge?**\n\nYes. Calling the national emergency service number 999 is free of charge in Bangladesh. You do not need to pay a service fee to make an emergency call.",
+   "answer_bn": "**৯৯৯ নম্বরে কল করতে কি কোনো টাকা লাগে?**\n\nজাতীয় জরুরি সেবা ৯৯৯-এ কল করা বিনামূল্যে। তবে মোবাইল অপারেটরের সাধারণ নেটওয়ার্ক বা সংযোগসংক্রান্ত পরিস্থিতি ভিন্ন হতে পারে।",
+   "answer_source": {
+    "en": "answers_en.json#116",
+    "bn": "answers_bn.json#116"
+   },
+   "match": {
+    "required": [
+     [
+      "NUM999"
+     ],
+     [
+      "FEE"
+     ]
+    ],
+    "optional": [
+     "CALL"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Does calling 999 cost money?"
+    ],
+    "bn": [
+     "৯৯৯ নম্বরে কল করতে কি কোনো টাকা লাগে?"
+    ],
+    "banglish": [
+     "999 e call korte taka lage?"
+    ]
+   }
+  },
+  {
+   "id": 117,
+   "category": "12",
+   "category_en": "Emergency Police Number and Assistance",
+   "category_bn": "জরুরি পুলিশ নম্বর ও সহায়তা",
+   "intent": "999_information",
+   "question_en": "What information should I provide when calling 999?",
+   "question_bn": "৯৯৯ নম্বরে কল করলে কী কী তথ্য জানাতে হবে?",
+   "answer_en": "**What information should I provide when calling 999?**\n\nClearly explain what happened, where the incident occurred, whether anyone is injured or in danger, and what type of assistance you need. Provide your contact number and other relevant details. Speak calmly and follow the operator's instructions.",
+   "answer_bn": "**৯৯৯ নম্বরে কল করলে কী কী তথ্য জানাতে হবে?**\n\n৯৯৯ নম্বরে কল করার সময় অপারেটরকে নিচের তথ্যগুলো দিন:\n- কী ধরনের জরুরি ঘটনা ঘটেছে।\n- ঘটনার সঠিক স্থান বা ঠিকানা।\n- কেউ আহত বা বিপদে আছে কি না।\n- কতজন ব্যক্তি জড়িত বা ক্ষতিগ্রস্ত।\n- আপনার যোগাযোগের মোবাইল নম্বর।\n- প্রয়োজনীয় অন্যান্য তথ্য।\n\nশান্তভাবে এবং যথাসম্ভব সঠিক তথ্য প্রদান করুন। অপারেটরের নির্দেশনা অনুসরণ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#117",
+    "bn": "answers_bn.json#117"
+   },
+   "match": {
+    "required": [
+     [
+      "NUM999"
+     ],
+     [
+      "INFO",
+      "SAY"
+     ]
+    ],
+    "optional": [
+     "CALL",
+     "WHEN"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "What should I tell the 999 operator?"
+    ],
+    "bn": [
+     "৯৯৯ নম্বরে কল করার সময় কী কী তথ্য দিতে হবে?"
+    ],
+    "banglish": [
+     "999 e call dile ki ki bolte hobe?"
+    ]
+   }
+  },
+  {
+   "id": 118,
+   "category": "12",
+   "category_en": "Emergency Police Number and Assistance",
+   "category_bn": "জরুরি পুলিশ নম্বর ও সহায়তা",
+   "intent": "999_cant_reach",
+   "question_en": "What should I do if I cannot reach the police through 999?",
+   "question_bn": "৯৯৯ নম্বরে কল করে পুলিশের সঙ্গে যোগাযোগ করতে না পারলে কী করব?",
+   "answer_en": "**What should I do if I cannot reach the police through 999?**\n\nTry calling 999 again if possible. You can also contact or visit the nearest police station directly. If there is an immediate threat, seek help from nearby people and move to a safe location.",
+   "answer_bn": "**৯৯৯ নম্বরে কল করে পুলিশের সঙ্গে যোগাযোগ করতে না পারলে কী করব?**\n\nকল সংযোগ না হলে আবার ৯৯৯ নম্বরে চেষ্টা করুন। পাশাপাশি নিকটস্থ থানায় সরাসরি যোগাযোগ করুন অথবা নিরাপদ স্থানে গিয়ে অন্য কারও ফোন ব্যবহার করে সহায়তা চান। জরুরি পরিস্থিতিতে সাহায্য পাওয়ার জন্য অপেক্ষা না করে বিকল্প উপায়ে পুলিশের সঙ্গে যোগাযোগ করুন।",
+   "answer_source": {
+    "en": "answers_en.json#118",
+    "bn": "answers_bn.json#118"
+   },
+   "match": {
+    "required": [
+     [
+      "CANT_REACH"
+     ]
+    ],
+    "optional": [
+     "CALL",
+     "NUM999"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "999 is not connecting"
+    ],
+    "bn": [
+     "৯৯৯ নম্বরে কল করেও সহায়তা না পেলে কী করব?"
+    ],
+    "banglish": [
+     "999 e call jacche na ki korbo?"
+    ]
+   }
+  },
+  {
+   "id": 119,
+   "category": "12",
+   "category_en": "Emergency Police Number and Assistance",
+   "category_bn": "জরুরি পুলিশ নম্বর ও সহায়তা",
+   "intent": "999_theft_robbery_missing",
+   "question_en": "Can I call 999 to report a theft, robbery, or missing person?",
+   "question_bn": "চুরি, ডাকাতি বা নিখোঁজ ব্যক্তির বিষয়ে কি ৯৯৯ নম্বরে কল করা যাবে?",
+   "answer_en": "**Can I call 999 to report a theft, robbery, or missing person?**\n\nYes. You can call 999 to report an emergency involving theft, robbery, or a missing person, particularly when immediate police assistance is required. Provide the location, time, incident details, and any available information about the people or property involved.",
+   "answer_bn": "**চুরি, ডাকাতি বা নিখোঁজ ব্যক্তির বিষয়ে কি ৯৯৯ নম্বরে কল করা যাবে?**\n\nএই প্রশ্নের বাংলা উত্তর এখনো যুক্ত করা হয়নি। নিচে ইংরেজি উত্তর দেওয়া হলো:\n\nYes. You can call 999 to report an emergency involving theft, robbery, or a missing person, particularly when immediate police assistance is required. Provide the location, time, incident details, and any available information about the people or property involved.",
+   "answer_source": {
+    "en": "answers_en.json#119",
+    "bn": "missing (English shown)"
+   },
+   "match": {
+    "required": [
+     [
+      "NUM999"
+     ],
+     [
+      "STOLEN",
+      "ROBBERY",
+      "MISSING_PERSON"
+     ]
+    ],
+    "optional": [
+     "CALL"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "Can I call 999 about a robbery?"
+    ],
+    "bn": [],
+    "banglish": [
+     "churi hole ki 999 e call kora jabe?"
+    ]
+   }
+  },
+  {
+   "id": 120,
+   "category": "12",
+   "category_en": "Emergency Police Number and Assistance",
+   "category_bn": "জরুরি পুলিশ নম্বর ও সহায়তা",
+   "intent": "urgent_cannot_file",
+   "question_en": "What should I do if I need urgent police assistance but cannot file an Online GD?",
+   "question_bn": "অনলাইনে জিডি করতে না পারলে জরুরি পুলিশি সহায়তা কীভাবে পাব?",
+   "answer_en": "**What should I do if I need urgent police assistance but cannot file an Online GD?**\n\nDo not wait for the Online GD portal if you need urgent assistance. Call 999 or visit the nearest police station immediately. Explain the incident and provide any available evidence. The police will guide you through the appropriate reporting process.",
+   "answer_bn": "**অনলাইনে জিডি করতে না পারলে জরুরি পুলিশি সহায়তা কীভাবে পাব?**\n\nজরুরি পরিস্থিতিতে শুধু Online GD-এর ওপর নির্ভর করবেন না। দ্রুত ৯৯৯ নম্বরে কল করুন অথবা নিকটস্থ থানায় সরাসরি যোগাযোগ করুন।\n\nযেমন, ডাকাতি, ছিনতাই, সহিংসতা, গুরুতর দুর্ঘটনা, জীবননাশের হুমকি বা কোনো ব্যক্তি নিখোঁজ হওয়ার জরুরি পরিস্থিতিতে দ্রুত পুলিশের সহায়তা নেওয়া উচিত।\n\nOnline GD মূলত নির্দিষ্ট ধরনের ঘটনা বা অভিযোগ অনলাইনে নথিভুক্ত করার সুবিধা। কোন ক্ষেত্রে GD, FIR বা অন্য আইনি ব্যবস্থা প্রয়োজন হবে, তা পুলিশ নির্ধারণ করবে।",
+   "answer_source": {
+    "en": "answers_en.json#120",
+    "bn": "answers_bn.json#120"
+   },
+   "match": {
+    "required": [
+     [
+      "EMERGENCY",
+      "DANGER"
+     ],
+     [
+      "CANT_FILE",
+      "ASSISTANCE",
+      "VISIT"
+     ]
+    ],
+    "optional": [
+     "NOT_SUBMITTED",
+     "POLICE"
+    ],
+    "forbid": []
+   },
+   "alt_expressions": {
+    "en": [
+     "I need police help urgently and can't file an online GD"
+    ],
+    "bn": [
+     "জরুরি পরিস্থিতিতে Online GD করব নাকি সরাসরি থানায় যাব?"
+    ],
+    "banglish": [
+     "joruri police sahajjo dorkar, online gd korte parchi na"
+    ]
+   }
+  }
+ ]
+}

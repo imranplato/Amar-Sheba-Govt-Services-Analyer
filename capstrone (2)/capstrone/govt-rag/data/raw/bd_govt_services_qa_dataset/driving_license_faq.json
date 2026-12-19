@@ -1,0 +1,668 @@
+[
+  {
+    "question_bn": "BSP account কীভাবে খুলবো?",
+    "answer_bn": "BSP portal এ গিয়ে NID তথ্য, জন্মতারিখ, মোবাইল নম্বর দিয়ে registration করে OTP verification এর মাধ্যমে account তৈরি করতে হয়।",
+    "question_en": "How do I open a BSP account?",
+    "answer_en": "You need to go to the BSP portal and create an account by registering with your NID information, date of birth, and mobile number, then completing OTP verification.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "BSP account খুলতে পারছি না কেন?",
+    "answer_bn": "NID information mismatch, আগে account খোলা থাকা, ভুল জন্মতারিখ অথবা OTP problem এর কারণে এমন হতে পারে।",
+    "question_en": "Why can't I open a BSP account?",
+    "answer_en": "This can happen due to a mismatch in NID information, an account already existing, an incorrect date of birth, or an OTP-related problem.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "OTP আসছে না কেন?",
+    "answer_bn": "Network problem, server issue অথবা registered mobile number related সমস্যার কারণে OTP আসতে দেরি হতে পারে।",
+    "question_en": "Why isn't the OTP arriving?",
+    "answer_en": "The OTP may be delayed due to a network problem, a server issue, or an issue related to the registered mobile number.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "আমার NID দিয়ে আগে account খোলা আছে, এখন কী করবো?",
+    "answer_bn": "Forgot password option ব্যবহার করতে হবে অথবা প্রয়োজন হলে BRTA office এ যোগাযোগ করতে হবে।",
+    "question_en": "An account already exists with my NID, what should I do now?",
+    "answer_en": "You need to use the 'Forgot Password' option, or contact the BRTA office if necessary.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Learner Driving License কীভাবে আবেদন করবো?",
+    "answer_bn": "BSP portal এ login করে learner license application complete করতে হবে এবং প্রয়োজনীয় তথ্য ও documents submit করতে হবে।",
+    "question_en": "How do I apply for a Learner Driving License?",
+    "answer_en": "You need to log in to the BSP portal and complete the learner license application, submitting the required information and documents.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Learner license করতে কী কী documents লাগে?",
+    "answer_bn": "সাধারণত NID, ছবি, প্রয়োজনীয় medical information এবং payment information প্রয়োজন হয়।",
+    "question_en": "What documents are needed for a learner license?",
+    "answer_en": "Typically you need your NID, a photo, the required medical information, and payment information.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Learner license ছাড়া কি driving test দেওয়া যায়?",
+    "answer_bn": "না, driving test দেওয়ার জন্য learner license থাকা প্রয়োজন।",
+    "question_en": "Can I take the driving test without a learner license?",
+    "answer_en": "No, you must have a learner license in order to take the driving test.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Learner license application reject হলে কী করবো?",
+    "answer_bn": "Application reject হওয়ার কারণ দেখে প্রয়োজনীয় correction করে আবার আবেদন করতে হবে।",
+    "question_en": "What should I do if my learner license application is rejected?",
+    "answer_en": "Check the reason the application was rejected, make the necessary corrections, and apply again.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Driving license এর fee কত?",
+    "answer_bn": "License type (non-professional/professional) অনুযায়ী fee ভিন্ন হতে পারে।",
+    "question_en": "What is the fee for a driving license?",
+    "answer_en": "The fee varies depending on the license type (non-professional/professional).",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Payment করার পরেও application pending দেখাচ্ছে কেন?",
+    "answer_bn": "Payment verification বা server update delay এর কারণে pending দেখাতে পারে।",
+    "question_en": "Why does the application still show pending after payment?",
+    "answer_en": "It may show pending due to payment verification or a delay in the server update.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Payment successful কিন্তু status update হচ্ছে না, কী করবো?",
+    "answer_bn": "কিছু সময় অপেক্ষা করতে হবে এবং প্রয়োজন হলে transaction information দিয়ে verification করতে হবে।",
+    "question_en": "Payment was successful but the status isn't updating, what should I do?",
+    "answer_en": "You need to wait a while, and if necessary, verify using your transaction information.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Payment receipt হারিয়ে গেলে কী করবো?",
+    "answer_bn": "BSP account থেকে payment receipt আবার download করা যায়।",
+    "question_en": "What should I do if I lose my payment receipt?",
+    "answer_en": "You can download the payment receipt again from your BSP account.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Driving test এর date কোথায় পাবো?",
+    "answer_bn": "BSP account অথবা SMS notification এর মাধ্যমে test date জানা যায়।",
+    "question_en": "Where can I find the driving test date?",
+    "answer_en": "You can find the test date through your BSP account or via SMS notification.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Driving test কোথায় দিতে হয়?",
+    "answer_bn": "Application করার সময় selected BRTA circle অনুযায়ী নির্ধারিত test center এ দিতে হয়।",
+    "question_en": "Where do I have to take the driving test?",
+    "answer_en": "You have to take the test at the designated test center under the BRTA circle you selected when applying.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Driving test এ কী কী পরীক্ষা নেওয়া হয়?",
+    "answer_bn": "সাধারণত driving skill, vehicle control, traffic rules এবং viva/test নেওয়া হয়।",
+    "question_en": "What is tested during the driving test?",
+    "answer_en": "Typically, driving skill, vehicle control, traffic rules, and a viva/oral test are assessed.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Driving test এ fail করলে আবার test দেওয়া যাবে কি?",
+    "answer_bn": "হ্যাঁ, BRTA নিয়ম অনুযায়ী পুনরায় test দেওয়ার সুযোগ থাকে।",
+    "question_en": "If I fail the driving test, can I take it again?",
+    "answer_en": "Yes, according to BRTA rules you get the opportunity to retake the test.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Smart Card Driving License কবে পাওয়া যাবে?",
+    "answer_bn": "Test pass এবং approval হওয়ার পরে license printing process শুরু হয়।",
+    "question_en": "When will I get the Smart Card Driving License?",
+    "answer_en": "License printing begins after you pass the test and it is approved.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Smart card license এখনো পাইনি কেন?",
+    "answer_bn": "Printing delay, verification process অথবা application processing এর কারণে দেরি হতে পারে।",
+    "question_en": "Why haven't I received the smart card license yet?",
+    "answer_en": "It may be delayed due to printing delays, the verification process, or application processing.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Driving license status কীভাবে check করবো?",
+    "answer_bn": "BSP portal এ login করে application status check করা যায়।",
+    "question_en": "How do I check my driving license status?",
+    "answer_en": "You can check the application status by logging into the BSP portal.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "NID অনুযায়ী নাম ভুল হলে কী করবো?",
+    "answer_bn": "BRTA authority এর মাধ্যমে information correction করতে হবে।",
+    "question_en": "What should I do if my name is wrong according to the NID?",
+    "answer_en": "You need to get the information corrected through the BRTA authority.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Address বা personal information change করা যাবে কি?",
+    "answer_bn": "প্রয়োজনীয় নিয়ম অনুসরণ করে BRTA এর মাধ্যমে information update করা যায়।",
+    "question_en": "Can I change my address or personal information?",
+    "answer_en": "You can update your information through BRTA by following the required procedure.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Mobile number পরিবর্তন করতে চাই, কী করবো?",
+    "answer_bn": "BSP profile অথবা BRTA support এর মাধ্যমে update করতে হবে।",
+    "question_en": "I want to change my mobile number, what should I do?",
+    "answer_en": "You need to update it through your BSP profile or BRTA support.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Driving license expire হলে কী করবো?",
+    "answer_bn": "BSP portal ব্যবহার করে renewal application করতে হবে।",
+    "question_en": "What should I do if my driving license expires?",
+    "answer_en": "You need to apply for renewal through the BSP portal.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "License renewal করতে কী লাগে?",
+    "answer_bn": "Previous license information, NID এবং প্রয়োজনীয় documents ও fee প্রয়োজন হয়।",
+    "question_en": "What is needed for license renewal?",
+    "answer_en": "You need your previous license information, NID, the required documents, and the fee.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Driving license হারিয়ে গেলে কী করবো?",
+    "answer_bn": "Duplicate driving license এর জন্য আবেদন করতে হবে।",
+    "question_en": "What should I do if I lose my driving license?",
+    "answer_en": "You need to apply for a duplicate driving license.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "BSP website কাজ করছে না কেন?",
+    "answer_bn": "Server maintenance, high traffic অথবা internet problem এর কারণে website unavailable হতে পারে।",
+    "question_en": "Why isn't the BSP website working?",
+    "answer_en": "The website may be unavailable due to server maintenance, high traffic, or an internet problem.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Application submit হচ্ছে না কেন?",
+    "answer_bn": "Required information missing, document problem অথবা server error এর কারণে submit না হতে পারে।",
+    "question_en": "Why isn't the application being submitted?",
+    "answer_en": "The application may fail to submit due to missing required information, a document problem, or a server error.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Photo upload হচ্ছে না কেন?",
+    "answer_bn": "File size বেশি, wrong format অথবা image quality problem এর কারণে upload সমস্যা হতে পারে।",
+    "question_en": "Why isn't the photo uploading?",
+    "answer_en": "Upload issues can occur due to a large file size, wrong format, or image quality problems.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "NID verification হচ্ছে না কেন?",
+    "answer_bn": "NID information mismatch অথবা database issue এর কারণে verification fail হতে পারে।",
+    "question_en": "Why isn't NID verification working?",
+    "answer_en": "Verification may fail due to a mismatch in NID information or a database issue.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Application pending দেখালে কী করবো?",
+    "answer_bn": "BRTA verification process শেষ হওয়ার জন্য অপেক্ষা করতে হবে।",
+    "question_en": "What should I do if the application shows pending?",
+    "answer_en": "You need to wait for the BRTA verification process to be completed.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Medical certificate কখন প্রয়োজন হয়?",
+    "answer_bn": "License category ও BRTA requirement অনুযায়ী medical certificate প্রয়োজন হতে পারে।",
+    "question_en": "When is a medical certificate required?",
+    "answer_en": "A medical certificate may be required depending on the license category and BRTA requirements.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Professional এবং non-professional license এর মধ্যে পার্থক্য কী?",
+    "answer_bn": "Professional license দিয়ে commercial vehicle চালানো যায়, আর non-professional সাধারণ ব্যক্তিগত গাড়ির জন্য ব্যবহৃত হয়।",
+    "question_en": "What is the difference between professional and non-professional license?",
+    "answer_en": "A professional license allows you to drive commercial vehicles, while a non-professional license is used for regular private vehicles.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "BSP থেকে application print করা যাবে কি?",
+    "answer_bn": "হ্যাঁ, প্রয়োজনীয় document ও receipt BSP account থেকে download করা যায়।",
+    "question_en": "Can I print the application from BSP?",
+    "answer_en": "Yes, you can download the required documents and receipts from your BSP account.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "একাধিকবার application করা যাবে কি?",
+    "answer_bn": "একই তথ্য দিয়ে duplicate application না করে আগের application status check করা উচিত।",
+    "question_en": "Can I apply multiple times?",
+    "answer_en": "Instead of submitting a duplicate application with the same information, you should check the status of your previous application.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "BRTA office এ কখন যোগাযোগ করতে হবে?",
+    "answer_bn": "Online process এ সমস্যা সমাধান না হলে বা verification/correction প্রয়োজন হলে BRTA office এ যোগাযোগ করতে হয়।",
+    "question_en": "When should I contact the BRTA office?",
+    "answer_en": "You need to contact the BRTA office if an online issue isn't resolved, or if verification/correction is required.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "আমার Driving License expire হয়ে গেছে, এখন কী করবো?",
+    "answer_bn": "Expired driving license আবার renew করতে হবে। BSP portal এর মাধ্যমে online renewal application করা যায়।",
+    "question_en": "My driving license has expired, what should I do now?",
+    "answer_en": "You need to renew your expired driving license. Online renewal application can be done through the BSP portal.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Driving License expire হওয়ার পর কতদিনের মধ্যে renew করতে হয়?",
+    "answer_bn": "License expire হওয়ার পরে যত দ্রুত সম্ভব renewal application করা ভালো। দেরি হলে অতিরিক্ত fee বা নিয়ম অনুযায়ী process follow করতে হতে পারে।",
+    "question_en": "How many days after expiry does the license need to be renewed?",
+    "answer_en": "You should apply for renewal as soon as possible after the license expires. If delayed, you may need to pay an extra fee or follow a different process according to the rules.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Expired license renew করতে কী কী লাগবে?",
+    "answer_bn": "NID information; Previous driving license information; প্রয়োজনীয় ছবি/document; Medical certificate (যদি প্রয়োজন হয়); Renewal fee payment।",
+    "question_en": "What is needed to renew an expired license?",
+    "answer_en": "You need: NID information; previous driving license information; required photo/documents; a medical certificate (if required); and payment of the renewal fee.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Expired license online থেকে renew করা যাবে কি?",
+    "answer_bn": "হ্যাঁ, BRTA Service Portal (BSP) এর মাধ্যমে driving license renewal এর জন্য আবেদন করা যায়।",
+    "question_en": "Can an expired license be renewed online?",
+    "answer_en": "Yes, you can apply for driving license renewal through the BRTA Service Portal (BSP).",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Renewal application করার পর status কোথায় দেখবো?",
+    "answer_bn": "BSP account এ login করে application status check করা যায়।",
+    "question_en": "Where can I see the status after submitting a renewal application?",
+    "answer_en": "You can check the application status by logging into your BSP account.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Renewal fee payment করার পরেও pending দেখাচ্ছে, কী করবো?",
+    "answer_bn": "Payment verification এবং BRTA processing complete হওয়ার জন্য অপেক্ষা করতে হবে।",
+    "question_en": "It still shows pending after renewal fee payment, what should I do?",
+    "answer_en": "You need to wait for payment verification and BRTA processing to be completed.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "পুরাতন license হারিয়ে গেছে কিন্তু expire হয়ে গেছে, কী করবো?",
+    "answer_bn": "Duplicate license এবং renewal process সম্পর্কে BRTA এর সাথে যোগাযোগ করতে হবে।",
+    "question_en": "My old license is lost and also expired, what should I do?",
+    "answer_en": "You need to contact BRTA regarding the duplicate license and renewal process.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Expired license নিয়ে গাড়ি চালানো যাবে কি?",
+    "answer_bn": "Valid driving license ছাড়া গাড়ি চালানো আইনগত সমস্যার কারণ হতে পারে।",
+    "question_en": "Can I drive a vehicle with an expired license?",
+    "answer_en": "Driving without a valid driving license can cause legal problems.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Renewal এর জন্য কি আবার driving test দিতে হয়?",
+    "answer_bn": "সাধারণত renewal এর ক্ষেত্রে নতুন করে test প্রয়োজন হয় না, তবে নির্দিষ্ট পরিস্থিতিতে BRTA নিয়ম অনুযায়ী প্রয়োজন হতে পারে।",
+    "question_en": "Do I need to take the driving test again for renewal?",
+    "answer_en": "Generally a new test is not required for renewal, but in certain situations it may be required according to BRTA rules.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Smart card license expire হলে কি একই process?",
+    "answer_bn": "হ্যাঁ, BSP এর মাধ্যমে renewal application করতে হয়।",
+    "question_en": "Is it the same process if the smart card license expires?",
+    "answer_en": "Yes, you need to apply for renewal through the BSP.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Driving License renewal করতে কত টাকা লাগে?",
+    "answer_bn": "License type এবং renewal duration অনুযায়ী fee ভিন্ন হতে পারে। BSP portal এ application করার সময় নির্ধারিত fee দেখা যায়।",
+    "question_en": "How much does it cost to renew a driving license?",
+    "answer_en": "The fee varies depending on the license type and renewal duration. The applicable fee is shown when applying on the BSP portal.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Renewal করার পরে নতুন Smart Card কবে পাওয়া যাবে?",
+    "answer_bn": "Renewal approval এবং printing process সম্পন্ন হওয়ার পরে Smart Card পাওয়া যায়।",
+    "question_en": "When will I get the new Smart Card after renewal?",
+    "answer_en": "You receive the Smart Card after the renewal is approved and the printing process is completed.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Renewal application reject হলে কী করবো?",
+    "answer_bn": "Application reject হওয়ার কারণ দেখে প্রয়োজনীয় correction করে পুনরায় আবেদন করতে হবে।",
+    "question_en": "What should I do if the renewal application is rejected?",
+    "answer_en": "Check the reason the application was rejected, make the necessary corrections, and reapply.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Driving License renewal এর জন্য BRTA office এ যেতে হবে কি?",
+    "answer_bn": "অনেক ক্ষেত্রে BSP এর মাধ্যমে online application করা যায়। তবে verification, correction বা বিশেষ সমস্যার ক্ষেত্রে BRTA office এ যেতে হতে পারে।",
+    "question_en": "Do I need to visit the BRTA office for driving license renewal?",
+    "answer_en": "In many cases you can apply online through BSP. However, for verification, correction, or special issues, you may need to visit a BRTA office.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Expired license renewal এর জন্য Medical certificate কখন প্রয়োজন হয়?",
+    "answer_bn": "License category, বয়স এবং BRTA এর নির্ধারিত নিয়ম অনুযায়ী medical certificate প্রয়োজন হতে পারে।",
+    "question_en": "When is a medical certificate required for expired license renewal?",
+    "answer_en": "A medical certificate may be required depending on the license category, age, and BRTA's specified rules.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Renewal করার সময় NID information mismatch হলে কী করবো?",
+    "answer_bn": "NID এবং BRTA database এর তথ্য mismatch হলে সংশোধনের জন্য BRTA কর্তৃপক্ষের সাথে যোগাযোগ করতে হবে।",
+    "question_en": "What should I do if there is an NID information mismatch during renewal?",
+    "answer_en": "If there is a mismatch between your NID and BRTA database information, you need to contact the BRTA authority for correction.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Renewal application করার পরে কোনো SMS না পেলে কী করবো?",
+    "answer_bn": "BSP account এ login করে application status check করতে হবে এবং প্রয়োজন হলে BRTA support এ যোগাযোগ করতে হবে।",
+    "question_en": "What should I do if I don't receive any SMS after submitting a renewal application?",
+    "answer_en": "You need to check the application status by logging into your BSP account, and contact BRTA support if necessary.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Driving License renewal এর payment কোন মাধ্যমে করা যায়?",
+    "answer_bn": "BSP portal এ available payment method ব্যবহার করে renewal fee প্রদান করা যায়।",
+    "question_en": "Through which methods can driving license renewal payment be made?",
+    "answer_en": "You can pay the renewal fee using the payment methods available on the BSP portal.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "বিদেশে থাকা অবস্থায় Driving License renew করা যাবে কি?",
+    "answer_bn": "BSP service availability এবং BRTA এর নিয়ম অনুযায়ী online process এর মাধ্যমে আবেদন করা যেতে পারে।",
+    "question_en": "Can I renew my driving license while staying abroad?",
+    "answer_en": "You may be able to apply through the online process, depending on BSP service availability and BRTA rules.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Professional license expire হলে renewal process কি আলাদা?",
+    "answer_bn": "Professional license এর জন্য কিছু অতিরিক্ত requirement থাকতে পারে এবং BRTA নিয়ম অনুযায়ী renewal করতে হয়।",
+    "question_en": "Is the renewal process different if a professional license expires?",
+    "answer_en": "There may be some additional requirements for a professional license, and renewal must follow BRTA rules.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "License renewal করতে ভুল তথ্য দিলে কী হবে?",
+    "answer_bn": "ভুল তথ্য দিলে application delay, reject অথবা correction এর প্রয়োজন হতে পারে।",
+    "question_en": "What happens if I give wrong information during license renewal?",
+    "answer_en": "Providing wrong information may cause the application to be delayed, rejected, or require correction.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "BSP portal এ renewal option না দেখালে কী করবো?",
+    "answer_bn": "Account information এবং license status check করতে হবে। সমস্যা থাকলে BRTA support এ যোগাযোগ করতে হবে।",
+    "question_en": "What should I do if the renewal option doesn't show on the BSP portal?",
+    "answer_en": "You need to check your account information and license status. If there's a problem, contact BRTA support.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Driving License renewal application cancel করা যাবে কি?",
+    "answer_bn": "Application status এবং BRTA নিয়ম অনুযায়ী cancellation process ভিন্ন হতে পারে।",
+    "question_en": "Can a driving license renewal application be cancelled?",
+    "answer_en": "The cancellation process may vary depending on the application status and BRTA rules.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Renewal এর পরে পুরাতন license কি ব্যবহার করা যাবে?",
+    "answer_bn": "Renewal complete হওয়ার পরে নতুন valid license অনুযায়ী ব্যবহার করতে হবে।",
+    "question_en": "Can the old license still be used after renewal?",
+    "answer_en": "After renewal is complete, you must use the new valid license.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Driving License renewal এর সময় ছবি পরিবর্তন করা যাবে কি?",
+    "answer_bn": "প্রয়োজনীয় নিয়ম মেনে BRTA এর মাধ্যমে ছবি update করা যেতে পারে।",
+    "question_en": "Can the photo be changed during driving license renewal?",
+    "answer_en": "The photo can be updated through BRTA by following the required procedure.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Driving License renewal সম্পর্কিত সাহায্যের জন্য কোথায় যোগাযোগ করবো?",
+    "answer_bn": "BSP support অথবা নিকটস্থ BRTA office এ যোগাযোগ করতে হবে।",
+    "question_en": "Where should I contact for help related to driving license renewal?",
+    "answer_en": "You need to contact BSP support or the nearest BRTA office.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Driving License related সমস্যার জন্য BRTA এর সাথে কীভাবে যোগাযোগ করবো?",
+    "answer_bn": "Driving License related সমস্যার জন্য BRTA Service Portal (BSP) Support এ যোগাযোগ করা যেতে পারে। Phone: 16107; Phone: 09610 990 998",
+    "question_en": "How do I contact BRTA for driving license related problems?",
+    "answer_en": "For driving-license-related problems, you can contact BRTA Service Portal (BSP) Support. Phone: 16107; Phone: 09610 990 998",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "BSP Support এর সাথে কখন যোগাযোগ করা যাবে?",
+    "answer_bn": "BSP Support এ সাধারণত রবিবার থেকে বৃহস্পতিবার সকাল ৯টা থেকে বিকাল ৪টা পর্যন্ত যোগাযোগ করা যায়।",
+    "question_en": "When can BSP Support be contacted?",
+    "answer_en": "BSP Support can generally be contacted Sunday to Thursday, from 9 AM to 4 PM.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "BRTA Head Office কোথায় অবস্থিত?",
+    "answer_bn": "BRTA Head Office এর ঠিকানা: BRTA Bhaban, Chairman Bari, New Airport Road, Banani, Dhaka-1212।",
+    "question_en": "Where is the BRTA Head Office located?",
+    "answer_en": "BRTA Head Office address: BRTA Bhaban, Chairman Bari, New Airport Road, Banani, Dhaka-1212.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "BRTA Head Office এর ফোন নাম্বার কত?",
+    "answer_bn": "Phone: +88-02-8117841",
+    "question_en": "What is the phone number of BRTA Head Office?",
+    "answer_en": "Phone: +88-02-8117841",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "BRTA Head Office এর email address কী?",
+    "answer_bn": "Email: info@brta.gov.bd",
+    "question_en": "What is the email address of BRTA Head Office?",
+    "answer_en": "Email: info@brta.gov.bd",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Dhaka Metro Circle-1 BRTA office এর সাথে কীভাবে যোগাযোগ করবো?",
+    "answer_bn": "Contact Number: +8801790540210",
+    "question_en": "How do I contact the Dhaka Metro Circle-1 BRTA office?",
+    "answer_en": "Contact Number: +8801790540210",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Dhaka Metro-3 BRTA office এর contact number কত?",
+    "answer_bn": "Contact Number: +8801705151188",
+    "question_en": "What is the contact number of Dhaka Metro-3 BRTA office?",
+    "answer_en": "Contact Number: +8801705151188",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Dhaka Metro-2 (Equria) BRTA office এর সাথে যোগাযোগ করার নাম্বার কত?",
+    "answer_bn": "Contact Number: +8801550051626",
+    "question_en": "What is the contact number of Dhaka Metro-2 (Equria) BRTA office?",
+    "answer_en": "Contact Number: +8801550051626",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Mirpur BRTA office এর phone number কত?",
+    "answer_bn": "Contact Number: +880248635068",
+    "question_en": "What is the phone number of the Mirpur BRTA office?",
+    "answer_en": "Contact Number: +880248635068",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Driving License status, payment বা BSP account related সমস্যা হলে কোন নাম্বারে কল করবো?",
+    "answer_bn": "BSP Support এ যোগাযোগ করতে হবে। Phone: 16107 অথবা 09610 990 998",
+    "question_en": "Which number should I call for driving license status, payment, or BSP account related problems?",
+    "answer_en": "You need to contact BSP Support. Phone: 16107 or 09610 990 998",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "আমার application correction বা verification এর জন্য কোথায় যোগাযোগ করবো?",
+    "answer_bn": "প্রথমে BSP Support এ যোগাযোগ করতে হবে। প্রয়োজন হলে নিকটস্থ BRTA Circle Office এ যেতে হবে।",
+    "question_en": "Where should I contact for correction or verification of my application?",
+    "answer_en": "First contact BSP Support. If needed, visit the nearest BRTA Circle Office.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "BRTA office এর location বা contact number কোথায় পাবো?",
+    "answer_bn": "BRTA এর official contact information ব্যবহার করে সংশ্লিষ্ট office এর সাথে যোগাযোগ করা যায়।",
+    "question_en": "Where can I find the location or contact number of a BRTA office?",
+    "answer_en": "You can find the relevant office's contact information using BRTA's official contact information.",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "BRTA এর সাথে সরাসরি কথা বলার hotline number কী?",
+    "answer_bn": "BRTA hotline number: 16107, 09610 990 998",
+    "question_en": "What is the hotline number to talk directly with BRTA?",
+    "answer_en": "BRTA hotline number: 16107, 09610 990 998",
+    "level": "faq",
+    "category": "driving_license_faq",
+    "source": "BD_Driving_License_Process_Dataset__1_.xlsx"
+  }
+]

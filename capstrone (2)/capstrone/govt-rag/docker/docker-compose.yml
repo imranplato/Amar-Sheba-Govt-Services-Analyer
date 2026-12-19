@@ -1,0 +1,40 @@
+version: "3.9"
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: govt_rag
+      POSTGRES_PASSWORD: govt_rag
+      POSTGRES_DB: govt_rag
+    ports:
+      - "5432:5432"
+    volumes:
+      - govt_rag_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U govt_rag"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    restart: unless-stopped
+    env_file:
+      - ../.env
+    environment:
+      DATABASE_URL: postgresql://govt_rag:govt_rag@db:5432/govt_rag
+      VECTOR_STORE_BACKEND: pgvector
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - ../data:/app/data
+
+volumes:
+  govt_rag_pgdata:

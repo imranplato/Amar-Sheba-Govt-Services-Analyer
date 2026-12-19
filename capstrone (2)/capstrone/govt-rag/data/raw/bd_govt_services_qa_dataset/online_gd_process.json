@@ -1,0 +1,326 @@
+[
+  {
+    "question_bn": "'Online GD Website / App' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. যেকোনো Browser থেকে Online GD সার্চ করুন।\n2. gd.police.gov.bd ওয়েবসাইটে প্রবেশ করুন।\n3. চাইলে Android ব্যবহারকারী হলে Online GD App Play Store থেকে ইনস্টল করতে পারবেন।\n4. App প্রথমবার চালু করলে Location Permission ও Camera Permission Allow করুন।",
+    "question_en": "What do I need to do in the 'Online GD Website / App' step?",
+    "answer_en": "1. Search for 'Online GD' from any browser.\n2. Go to the gd.police.gov.bd website.\n3. Android users can optionally install the Online GD App from the Play Store.\n4. When opening the app for the first time, allow Location Permission and Camera Permission.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Registration (নতুন Account তৈরি)' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. \"নিবন্ধন (Registration)\" এ ক্লিক করুন।\n2. নির্দেশনাগুলো দেখে পরবর্তী (Next) এ ক্লিক করুন।\n3. সচল Mobile Number লিখুন।\n4. Submit করুন।\n5. SMS-এর মাধ্যমে প্রাপ্ত ৬ সংখ্যার OTP লিখুন।\n6. Submit করুন।",
+    "question_en": "What do I need to do in the 'Registration (নতুন Account তৈরি)' step?",
+    "answer_en": "1. Click on 'নিবন্ধন (Registration)'.\n2. Review the instructions and click 'পরবর্তী (Next)'.\n3. Enter an active mobile number.\n4. Click Submit.\n5. Enter the 6-digit OTP received via SMS.\n6. Click Submit.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'NID Verification' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. National ID (NID) Number প্রদান করুন।\n2. Date of Birth প্রদান করুন।\n3. Name (English) প্রদান করুন।\n4. Name (Bangla) প্রদান করুন।\n5. Father's Name প্রদান করুন। — মহিলা হলে প্রয়োজন অনুযায়ী Husband অপশন নির্বাচন করুন।\n6. Mother's Name প্রদান করুন।\n7. জাতীয় পরিচয়পত্র যাচাই (Verify NID) এ ক্লিক করুন।\n8. প্রদর্শিত তথ্য NID-এর সাথে মিলিয়ে দেখুন।\n9. তথ্য সঠিক হলে \"তথ্য সঠিক হলে এখানে ক্লিক করুন\" নির্বাচন করুন।\n10. সকল তথ্য NID অনুযায়ী হুবহু দিতে হবে।\n11. তথ্য ভুল হলে পরবর্তী ধাপে সমস্যা হতে পারে।",
+    "question_en": "What do I need to do in the 'NID Verification' step?",
+    "answer_en": "1. Enter the National ID (NID) number.\n2. Enter the date of birth.\n3. Enter the name in English.\n4. Enter the name in Bangla.\n5. Enter the father's name.\n6. Enter the mother's name.\n7. Click on 'জাতীয় পরিচয়পত্র যাচাই (Verify NID)'.\n8. Match the displayed information with the NID.\n9. If the information is correct, select 'তথ্য সঠিক হলে এখানে ক্লিক করুন'.\n10. All information must be entered exactly as per the NID.\n11. Incorrect information may cause problems in the next steps.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Face Verification' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. Camera Permission Allow করুন।\n2. Camera ব্যবহার করে Live Selfie তুলুন।\n3. Selfie সফলভাবে Verify হলে পরবর্তী ধাপে যান।",
+    "question_en": "What do I need to do in the 'Face Verification' step?",
+    "answer_en": "1. Allow camera permission.\n2. Take a live selfie using the camera.\n3. Proceed to the next step once the selfie is successfully verified.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Address Information' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. Division নির্বাচন করুন।\n2. District নির্বাচন করুন।\n3. Police Station (Thana) নির্বাচন করুন।\n4. Union নির্বাচন করুন।\n5. Village নির্বাচন করুন।\n6. Address Details লিখুন।\n7. Post Code লিখুন।\n8. সব তথ্য পূরণ করার পরে পরবর্তী (Next) এ ক্লিক করুন।",
+    "question_en": "What do I need to do in the 'Address Information' step?",
+    "answer_en": "1. Select the Division.\n2. Select the District.\n3. Select the Police Station (Thana).\n4. Select the Union.\n5. Select the Village.\n6. Enter the address details.\n7. Enter the post code.\n8. After filling all information, click 'পরবর্তী (Next)'.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Signature' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. মোবাইলের Screen-এ নিজের Signature করুন। — Signature Screen-এ আঙুল দিয়ে করতে হবে।\n2. সংরক্ষণ (Save) এ ক্লিক করুন।",
+    "question_en": "What do I need to do in the 'Signature' step?",
+    "answer_en": "1. Sign on the mobile screen.\n2. Click 'সংরক্ষণ (Save)'.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Account Information' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. Active Email Address প্রদান করুন।\n2. Password প্রদান করুন।\n3. Confirm Password প্রদান করুন।\n4. এরপর Account Create করুন।\n5. Registration সফল হলে Mobile Number ও Password ব্যবহার করে Account-এ Login করতে পারবেন। — Password ভবিষ্যতে Login করার জন্য সংরক্ষণ করে রাখুন।",
+    "question_en": "What do I need to do in the 'Account Information' step?",
+    "answer_en": "1. Enter an active email address.\n2. Enter a password.\n3. Enter the confirm password.\n4. Then click 'Account Create'.\n5. If registration is successful, you can log in to the account using the mobile number and password.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Login' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. প্রবেশ (Login) এ ক্লিক করুন।\n2. Mobile Number লিখুন।\n3. Password লিখুন।\n4. Login করুন। — Login সফল হলে আপনার Online GD Dashboard প্রদর্শিত হবে।",
+    "question_en": "What do I need to do in the 'Login' step?",
+    "answer_en": "1. Click on 'প্রবেশ (Login)'.\n2. Enter the mobile number.\n3. Enter the password.\n4. Click Login.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Important Notes - Registration & Login' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. Registration-এর সময় ব্যবহৃত Mobile Number অবশ্যই সচল হতে হবে।\n2. OTP Verification সম্পন্ন না হলে Account তৈরি হবে না।\n3. NID-এর তথ্য অবশ্যই সরকারি তথ্যের সাথে মিল থাকতে হবে।\n4. Face Verification-এর জন্য Camera Permission বাধ্যতামূলক।\n5. Signature Screen-এ আঙুল দিয়ে করতে হবে।\n6. Password ভবিষ্যতে Login করার জন্য সংরক্ষণ করে রাখুন।",
+    "question_en": "What do I need to do in the 'Important Notes - Registration & Login' step?",
+    "answer_en": "1. The mobile number used during registration must be active.\n2. The account will not be created if OTP verification is not completed.\n3. NID information must match the government records.\n4. Camera permission is mandatory for face verification.\n5. The signature must be done on-screen using a finger.\n6. Save the password for future login.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Dashboard' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. অপেক্ষমান আবেদন (Pending Applications) — নতুন Submit করা GD আবেদন এখানে দেখা যাবে; আবেদন Approved না হলে এখানে থাকবে।\n2. গৃহীত আবেদন (Accepted Applications) — Police কর্তৃক Approved হওয়ার পর GD এখানে দেখা যাবে।\n3. প্রক্রিয়াধীন আবেদন (Processing) — যেসব GD এখনও Processing-এ রয়েছে সেগুলো এখানে দেখা যাবে।\n4. তদন্তাধীন জিডি (Under Investigation) — তদন্ত চলমান থাকলে এই সেকশনে প্রদর্শিত হবে।\n5. নিষ্পত্তিকৃত জিডি (Resolved) — তদন্ত ও সকল কার্যক্রম শেষ হলে GD এখানে দেখা যাবে।",
+    "question_en": "What do I need to do in the 'Dashboard' step?",
+    "answer_en": "1. Pending Applications\n2. Accepted Applications\n3. Processing\n4. Under Investigation\n5. Resolved",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'নতুন GD আবেদন শুরু (Start New GD Application)' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. হারানো (Lost) — কোনো জিনিস হারিয়ে গেলে।\n2. পাওয়া (Found) — কোনো হারানো জিনিস খুঁজে পেলে।\n3. অন্যান্য আবেদন (Other Applications) — Lost বা Found ছাড়া অন্য যেকোনো সাধারণ GD-এর জন্য।",
+    "question_en": "What do I need to do in the 'নতুন GD আবেদন শুরু (Start New GD Application)' step?",
+    "answer_en": "1. Lost\n2. Found\n3. Other Applications",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Application Type নির্বাচন' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. অজ্ঞাত নম্বর থেকে Lottery সংক্রান্ত প্রতারণা\n2. অজ্ঞাত নম্বর থেকে Jin সম্পর্কিত প্রতারণা\n3. অন্যান্য নির্ধারিত ক্যাটাগরি\n4. কোনো ক্যাটাগরি প্রযোজ্য না হলে \"সাধারণ ডায়রি করার আবেদন\" নির্বাচন করুন এবং নিজের ঘটনার বিস্তারিত লিখুন।",
+    "question_en": "What do I need to do in the 'Application Type নির্বাচন' step?",
+    "answer_en": "1. Lottery-related fraud from an unknown number\n2. Jin-related fraud from an unknown number\n3. Other predefined categories\n4. If no category applies, select 'সাধারণ ডায়রি করার আবেদন' and write the details of the incident.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Lost Item Category নির্বাচন' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. যানবাহন (Vehicle)\n2. Computer\n3. Mobile\n4. Document\n5. Card\n6. Jewellery\n7. Others",
+    "question_en": "What do I need to do in the 'Lost Item Category নির্বাচন' step?",
+    "answer_en": "1. Vehicle\n2. Computer\n3. Mobile\n4. Document\n5. Card\n6. Jewellery\n7. Others",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Document Type নির্বাচন' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. National ID (NID)\n2. জন্ম নিবন্ধন\n3. শিক্ষাগত সনদ\n4. অন্যান্য ডকুমেন্ট",
+    "question_en": "What do I need to do in the 'Document Type নির্বাচন' step?",
+    "answer_en": "1. National ID (NID)\n2. Birth Registration\n3. Educational Certificate\n4. Other Document",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'হারানো ডকুমেন্টের তথ্য' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. Document Number (যেমন NID Number) প্রদান করুন।\n2. Date of Birth প্রদান করুন।\n3. Birth Place প্রদান করুন।\n4. Blood Group প্রদান করুন।\n5. Issue Date প্রদান করুন।\n6. Expiry Date (যদি প্রযোজ্য হয়) প্রদান করুন।",
+    "question_en": "What do I need to do in the 'হারানো ডকুমেন্টের তথ্য' step?",
+    "answer_en": "1. Enter the document number (e.g., NID number).\n2. Enter the date of birth.\n3. Enter the birth place.\n4. Enter the blood group.\n5. Enter the issue date.\n6. Enter the expiry date (if applicable).",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Emergency Contact' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. নাম প্রদান করুন।\n2. ঠিকানা প্রদান করুন।\n3. অন্যান্য প্রয়োজনীয় তথ্য প্রদান করুন।\n4. এরপর পরবর্তী (Next) এ ক্লিক করুন।",
+    "question_en": "What do I need to do in the 'Emergency Contact' step?",
+    "answer_en": "1. Enter the name.\n2. Enter the address.\n3. Enter other necessary information.\n4. Then click 'পরবর্তী (Next)'.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Important Notes - Application Form' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. যেসব ঘরে (*) Star Mark থাকবে সেগুলো অবশ্যই পূরণ করতে হবে।\n2. সঠিক Category নির্বাচন করলে পরবর্তী Form স্বয়ংক্রিয়ভাবে পরিবর্তিত হবে।\n3. হারানো বস্তুর ধরন অনুযায়ী প্রয়োজনীয় তথ্য দিতে হবে।\n4. Emergency Contact ভবিষ্যতে যোগাযোগের জন্য ব্যবহৃত হতে পারে।",
+    "question_en": "What do I need to do in the 'Important Notes - Application Form' step?",
+    "answer_en": "1. Fields marked with (*) star mark must be filled in.\n2. Selecting the correct category automatically changes the next form.\n3. Necessary information must be given based on the type of the lost item.\n4. The emergency contact may be used for future communication.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Identification Information (শনাক্তকরণের তথ্য)' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. প্রয়োজন হলে বস্তুটির Color নির্বাচন করুন।\n2. শনাক্তকরণের বিবরণ (Identification Details) লিখুন।\n3. হারানো বস্তুর কোনো ছবি (Photo) থাকলে Upload করুন। — ছবি Upload করা বাধ্যতামূলক নয়, তবে থাকলে সংযুক্ত করলে শনাক্তকরণ সহজ হয়।\n4. সকল তথ্য পূরণ করার পরে পরবর্তী (Next) এ ক্লিক করুন।",
+    "question_en": "What do I need to do in the 'Identification Information (শনাক্তকরণের তথ্য)' step?",
+    "answer_en": "1. If needed, select the color of the item.\n2. Enter the identification details.\n3. Upload a photo of the lost item, if available.\n4. After filling all information, click 'পরবর্তী (Next)'.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Place & Time of Incident' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. Division নির্বাচন করুন।\n2. District নির্বাচন করুন।\n3. Police Station (Thana) নির্বাচন করুন।\n4. Union নির্বাচন করুন।\n5. Village নির্বাচন করুন।\n6. ঘটনার সঠিক স্থান (Location Details) লিখুন।\n7. হারানোর তারিখ নির্বাচন করুন।\n8. হারানোর সময় নির্বাচন করুন।\n9. কীভাবে বা কোন পরিস্থিতিতে বস্তুটি হারিয়েছে তা উল্লেখ করুন।\n10. এরপর পরবর্তী (Next) এ ক্লিক করুন।",
+    "question_en": "What do I need to do in the 'Place & Time of Incident' step?",
+    "answer_en": "1. Select the Division.\n2. Select the District.\n3. Select the Police Station (Thana).\n4. Select the Union.\n5. Select the Village.\n6. Enter the exact location of the incident.\n7. Select the date the item was lost.\n8. Select the time the item was lost.\n9. Mention how or under what circumstances the item was lost.\n10. Then click 'পরবর্তী (Next)'.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Incident Description' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. স্থানের নাম নির্বাচন করুন।\n2. স্থানের প্রকৃতি (Place Type) নির্বাচন করুন।\n3. স্থানের অবস্থান (Location Position) নির্বাচন করুন।\n4. হারানোর অবস্থা (Loss Situation) নির্বাচন করুন।\n5. বস্তুটি খোঁজাখুঁজি করেছেন কিনা নির্বাচন করুন (হ্যাঁ/না)।\n6. ঘটনার পূর্ণ বিবরণ (Incident Description) যাচাই করুন।\n7. এরপর পরবর্তী (Next) এ ক্লিক করুন।",
+    "question_en": "What do I need to do in the 'Incident Description' step?",
+    "answer_en": "1. Select the name of the place.\n2. Select the place type.\n3. Select the location position.\n4. Select the loss situation.\n5. Select whether you searched for the item (Yes/No).\n6. Verify the full incident description.\n7. Then click 'পরবর্তী (Next)'.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'নিজের জন্য নাকি অন্যের জন্য GD' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. নিজের জন্য GD করলে \"না (No)\" নির্বাচন করুন।\n2. অন্য কারও জন্য GD করলে \"হ্যাঁ (Yes)\" নির্বাচন করুন।\n3. যার জন্য GD করছেন তার প্রয়োজনীয় তথ্য পূরণ করুন।\n4. এরপর পরবর্তী (Next) এ ক্লিক করুন।",
+    "question_en": "What do I need to do in the 'নিজের জন্য নাকি অন্যের জন্য GD' step?",
+    "answer_en": "1. If filing the GD for yourself, select 'না (No)'.\n2. If filing the GD for someone else, select 'হ্যাঁ (Yes)'.\n3. Fill in the necessary information of the person for whom the GD is being filed.\n4. Then click 'পরবর্তী (Next)'.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Final Review' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. আবেদনকারীর তথ্য যাচাই করুন।\n2. হারানো বস্তুর তথ্য যাচাই করুন।\n3. শনাক্তকরণের তথ্য যাচাই করুন।\n4. স্থান ও সময় যাচাই করুন।\n5. ঘটনার বিবরণ যাচাই করুন।\n6. জরুরি যোগাযোগের তথ্য (যদি প্রদান করা হয়ে থাকে) যাচাই করুন।\n7. সব তথ্য সঠিক থাকলে Submit করুন।",
+    "question_en": "What do I need to do in the 'Final Review' step?",
+    "answer_en": "1. Verify the applicant's information.\n2. Verify the lost item's information.\n3. Verify the identification information.\n4. Verify the place and time.\n5. Verify the incident description.\n6. Verify the emergency contact information (if provided).\n7. If all information is correct, click Submit.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'OTP Verification - Submission' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. Submit করার পরে Mobile Number-এ একটি OTP পাঠানো হবে।\n2. OTP লিখুন।\n3. Update বাটনে ক্লিক করুন।",
+    "question_en": "What do I need to do in the 'OTP Verification - Submission' step?",
+    "answer_en": "1. After submitting, an OTP will be sent to the mobile number.\n2. Enter the OTP.\n3. Click the Update button.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'GD Successfully Submitted' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. একটি Tracking Number / Reference Number প্রদান করা হবে।\n2. ভবিষ্যতে GD-এর বর্তমান অবস্থা দেখার জন্য এই নম্বর সংরক্ষণ করুন।\n3. Tracking Number-এর Screenshot রেখে দিতে পারেন।",
+    "question_en": "What do I need to do in the 'GD Successfully Submitted' step?",
+    "answer_en": "1. A Tracking Number / Reference Number will be provided.\n2. Save this number to check the current status of the GD in the future.\n3. You may keep a screenshot of the tracking number.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Pending Application' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. Dashboard-এর অপেক্ষমান আবেদন (Pending Applications) সেকশনে নতুন GD আবেদন দেখা যাবে; আবেদনটি খুলুন।\n2. Tracking Number দেখতে পারবেন।\n3. GD Draft দেখতে পারবেন।\n4. চাইলে Draft Print করতে পারবেন।\n5. অথবা PDF Download করতে পারবেন।",
+    "question_en": "What do I need to do in the 'Pending Application' step?",
+    "answer_en": "1. The new GD application will appear in the Pending Applications section of the dashboard; open the application.\n2. You can view the Tracking Number.\n3. You can view the GD Draft.\n4. You can Print the Draft if you want.\n5. Or you can Download the PDF.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Important Notes - After Submission' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. Tracking Number ভবিষ্যতে GD Track করার জন্য অত্যন্ত গুরুত্বপূর্ণ।\n2. Submit করার আগে সকল তথ্য অবশ্যই পুনরায় যাচাই করুন।\n3. OTP Verification সম্পন্ন না হলে আবেদন সম্পূর্ণ হবে না।\n4. ছবি ও শনাক্তকরণের তথ্য যত বিস্তারিত হবে, তদন্তে তত সুবিধা হবে।",
+    "question_en": "What do I need to do in the 'Important Notes - After Submission' step?",
+    "answer_en": "1. The Tracking Number is very important for tracking the GD in the future.\n2. Verify all information again before submitting.\n3. The application will not be complete if OTP verification is not done.\n4. The more detailed the photo and identification information, the more it helps the investigation.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'GD Draft Download / Print' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. GD Submit করার পরে Pending Application থেকে আবেদনটি খুলুন।\n2. Print অপশনে ক্লিক করুন।\n3. অথবা PDF Download করুন।\n4. প্রয়োজন হলে PDF প্রিন্ট করে সংরক্ষণ করুন।",
+    "question_en": "What do I need to do in the 'GD Draft Download / Print' step?",
+    "answer_en": "1. After submitting the GD, open the application from Pending Application.\n2. Click on the Print option.\n3. Or download the PDF.\n4. If needed, print and keep the PDF.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'থানায় কপি জমা (ঐচ্ছিক)' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. প্রিন্ট করা GD কপি নিকটস্থ থানায় জমা দিতে পারেন।\n2. আবেদন দ্রুত Review হতে পারে।\n3. দ্রুত Approval পাওয়ার সম্ভাবনা থাকে।\n4. প্রিন্ট কপি থানায় জমা না দিলেও আবেদন বাতিল হবে না; প্রয়োজনে থানা কর্তৃপক্ষ যাচাই করে যোগাযোগ করতে পারে ও পরবর্তীতে GD অনুমোদন করতে পারে।",
+    "question_en": "What do I need to do in the 'থানায় কপি জমা (ঐচ্ছিক)' step?",
+    "answer_en": "1. You may submit the printed GD copy to the nearest police station.\n2. The application may be reviewed faster.\n3. There is a chance of getting faster approval.\n4. The application will not be cancelled even if the printed copy is not submitted; if needed, police authorities may verify, contact you, and later approve the GD.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Application Status Tracking' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. Pending Application - আবেদন সফলভাবে জমা হয়েছে, এখনও Police কর্তৃক Review করা হয়নি।\n2. Accepted Application - আবেদন Police কর্তৃক অনুমোদিত (Approved) হয়েছে।\n3. Processing - আবেদন বর্তমানে Processing-এ রয়েছে।\n4. Under Investigation - আবেদন তদন্তাধীন রয়েছে।\n5. Resolved - তদন্ত ও প্রয়োজনীয় কার্যক্রম সম্পন্ন হয়েছে, GD নিষ্পত্তি হয়েছে।",
+    "question_en": "What do I need to do in the 'Application Status Tracking' step?",
+    "answer_en": "1. Pending Application - the application has been successfully submitted and not yet reviewed by police.\n2. Accepted Application - the application has been approved by police.\n3. Processing - the application is currently being processed.\n4. Under Investigation - the application is under investigation.\n5. Resolved - the investigation and necessary actions are complete; the GD has been resolved.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Tracking Number ব্যবহার' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. আবেদন খুঁজে দেখা যাবে।\n2. বর্তমান Status জানা যাবে।\n3. ভবিষ্যতে প্রয়োজন হলে Reference হিসেবে ব্যবহার করা যাবে।\n4. Tracking Number অবশ্যই সংরক্ষণ করে রাখুন।",
+    "question_en": "What do I need to do in the 'Tracking Number ব্যবহার' step?",
+    "answer_en": "1. The application can be found using it.\n2. The current status can be known.\n3. It can be used as a reference in the future if needed.\n4. Be sure to keep the Tracking Number safe.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'নিজের অথবা অন্যের জন্য GD' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. Online GD Account ব্যবহার করে নিজের জন্য GD করা যাবে।\n2. অন্য কারও পক্ষেও GD আবেদন করা যাবে (প্রয়োজনীয় তথ্য প্রদান সাপেক্ষে)।",
+    "question_en": "What do I need to do in the 'নিজের অথবা অন্যের জন্য GD' step?",
+    "answer_en": "1. Using the Online GD account, a GD can be filed for oneself.\n2. A GD application can also be filed on behalf of someone else (subject to providing the necessary information).",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'গুরুত্বপূর্ণ নির্দেশনা - Registration-এর সময়' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. সচল Mobile Number ব্যবহার করুন।\n2. OTP অবশ্যই Verify করতে হবে।\n3. সকল তথ্য NID অনুযায়ী প্রদান করতে হবে।",
+    "question_en": "What do I need to do in the 'গুরুত্বপূর্ণ নির্দেশনা - Registration-এর সময়' step?",
+    "answer_en": "1. Use an active mobile number.\n2. The OTP must be verified.\n3. All information must be provided as per the NID.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'গুরুত্বপূর্ণ নির্দেশনা - আবেদন করার সময়' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. (*) চিহ্নযুক্ত সকল তথ্য বাধ্যতামূলক।\n2. সঠিক Category নির্বাচন করুন।\n3. প্রয়োজনীয় তথ্য সঠিকভাবে পূরণ করুন।\n4. Submit করার আগে Final Review করুন।",
+    "question_en": "What do I need to do in the 'গুরুত্বপূর্ণ নির্দেশনা - আবেদন করার সময়' step?",
+    "answer_en": "1. All information marked with (*) is mandatory.\n2. Select the correct category.\n3. Fill in the necessary information correctly.\n4. Do a final review before submitting.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'গুরুত্বপূর্ণ নির্দেশনা - আবেদন Submit করার পরে' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. Tracking Number সংরক্ষণ করুন।\n2. প্রয়োজনে GD Draft PDF Download বা Print করুন।\n3. Dashboard থেকে নিয়মিত আবেদনটির Status পর্যবেক্ষণ করুন।",
+    "question_en": "What do I need to do in the 'গুরুত্বপূর্ণ নির্দেশনা - আবেদন Submit করার পরে' step?",
+    "answer_en": "1. Save the Tracking Number.\n2. Download or print the GD Draft PDF if needed.\n3. Regularly monitor the application's status from the dashboard.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Online GD Process Summary' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. Website/App এ প্রবেশ করুন।\n2. Registration করুন।\n3. OTP Verify করুন।\n4. NID Verify করুন।\n5. Live Selfie দিন।\n6. ঠিকানা ও Signature প্রদান করুন।\n7. Account তৈরি করুন।\n8. Login করুন।\n9. Dashboard থেকে নতুন GD শুরু করুন।\n10. Category নির্বাচন করুন।\n11. প্রয়োজনীয় সকল তথ্য পূরণ করুন।\n12. Identification Information দিন।\n13. Place & Time নির্বাচন করুন।\n14. Incident Description লিখুন।\n15. Final Review করুন।\n16. OTP দিয়ে Submit করুন।\n17. Tracking Number সংরক্ষণ করুন।\n18. প্রয়োজনে Draft Download/Print করুন।\n19. Dashboard থেকে আবেদন Track করুন।\n20. Approval, Investigation এবং Final Status পর্যবেক্ষণ করুন।",
+    "question_en": "What do I need to do in the 'Online GD Process Summary' step?",
+    "answer_en": "1. Access the website/app.\n2. Register.\n3. Verify OTP.\n4. Verify NID.\n5. Provide a live selfie.\n6. Provide address and signature.\n7. Create the account.\n8. Log in.\n9. Start a new GD from the dashboard.\n10. Select the category.\n11. Fill in all necessary information.\n12. Provide identification information.\n13. Select the place and time.\n14. Write the incident description.\n15. Do the final review.\n16. Submit with OTP.\n17. Save the Tracking Number.\n18. Download/Print the draft if needed.\n19. Track the application from the dashboard.\n20. Monitor approval, investigation, and final status.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'শেষ কথা (Closing Note)' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. Online GD-এর সম্পূর্ণ প্রক্রিয়া সম্পন্ন হলে আবেদনকারী Dashboard থেকেই আবেদনটির বর্তমান অবস্থা (Pending, Accepted, Processing, Investigation, Resolved) পর্যবেক্ষণ করতে পারবেন এবং প্রয়োজন অনুযায়ী GD Draft Download বা Print করতে পারবেন।",
+    "question_en": "What do I need to do in the 'শেষ কথা (Closing Note)' step?",
+    "answer_en": "1. Once the entire Online GD process is complete, the applicant can monitor the application's current status (Pending, Accepted, Processing, Investigation, Resolved) from the dashboard and download or print the GD Draft as needed.",
+    "level": "detail",
+    "category": "online_gd_process",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  }
+]

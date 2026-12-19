@@ -1,0 +1,13 @@
+{
+ "_note": "Answers the project owner supplied to REPLACE a question active answer (text verbatim, own bold title = heading). The previous answer stays in its source file, unused.",
+ "3": {
+  "supplied": "2026-11-14",
+  "file_en": "q3_new_registration_en.md",
+  "file_bn": "q3_new_registration_bn.md",
+  "asked_as": [
+   "amar NID nai, ami ki vabe banabo?",
+   "full complete process of NID",
+   "I want to apply for NID"
+  ]
+ }
+}

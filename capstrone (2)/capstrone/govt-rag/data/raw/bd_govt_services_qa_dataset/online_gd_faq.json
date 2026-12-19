@@ -1,0 +1,173 @@
+[
+  {
+    "question_bn": "Online GD কী?",
+    "answer_bn": "Online GD (General Diary) হলো বাংলাদেশ পুলিশের ডিজিটাল সেবা যার মাধ্যমে নাগরিকরা ঘরে বসেই সাধারণ ডায়েরির আবেদন করতে পারেন।",
+    "question_en": "What is Online GD?",
+    "answer_en": "Online GD (General Diary) is a digital service of Bangladesh Police that lets citizens file a General Diary application from home.",
+    "level": "faq",
+    "category": "online_gd_faq",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Online GD কোথায় করা যায়?",
+    "answer_bn": "বাংলাদেশ পুলিশের অফিসিয়াল Online GD Portal থেকে।",
+    "question_en": "Where can Online GD be done?",
+    "answer_en": "From the official Online GD Portal of Bangladesh Police.",
+    "level": "faq",
+    "category": "online_gd_faq",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Online GD করতে কী কী লাগে?",
+    "answer_bn": "- জাতীয় পরিচয়পত্র (NID) - সচল মোবাইল নম্বর - লাইভ ছবি",
+    "question_en": "What is required to do an Online GD?",
+    "answer_en": "- National ID (NID) - Active mobile number - Live photo",
+    "level": "faq",
+    "category": "online_gd_faq",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "প্রথমে কী করতে হবে?",
+    "answer_bn": "আগে Registration সম্পন্ন করতে হবে। এরপর Login করে আবেদন করা যাবে।",
+    "question_en": "What needs to be done first?",
+    "answer_en": "Registration must be completed first. After that, login and apply.",
+    "level": "faq",
+    "category": "online_gd_faq",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Registration কীভাবে করবো?",
+    "answer_bn": "- NID নম্বর - বর্তমান ঠিকানা - Live Photo - মোবাইল নম্বর - Email (ঐচ্ছিক) - Password - OTP Verification",
+    "question_en": "How do I do Registration?",
+    "answer_en": "- NID number - Present address - Live Photo - Mobile number - Email (optional) - Password - OTP Verification",
+    "level": "faq",
+    "category": "online_gd_faq",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Login কীভাবে করবো?",
+    "answer_bn": "Registration করা মোবাইল নম্বর ও Password দিয়ে।",
+    "question_en": "How do I Login?",
+    "answer_en": "Using the mobile number and password used during registration.",
+    "level": "faq",
+    "category": "online_gd_faq",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Online GD-তে কী ধরনের আবেদন করা যায়?",
+    "answer_bn": "- হারানো - প্রাপ্তি - অন্যান্য সাধারণ অভিযোগ",
+    "question_en": "What types of applications can be filed on Online GD?",
+    "answer_en": "- Lost - Found - Other general complaints",
+    "level": "faq",
+    "category": "online_gd_faq",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "আবেদন করার পরে কী হবে?",
+    "answer_bn": "সংশ্লিষ্ট থানা আবেদন পর্যালোচনা করবে এবং প্রয়োজনীয় ব্যবস্থা নেবে।",
+    "question_en": "What happens after submitting the application?",
+    "answer_en": "The concerned police station will review the application and take necessary action.",
+    "level": "faq",
+    "category": "online_gd_faq",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "GD Approved হলে কী পাবো?",
+    "answer_bn": "- GD Number - Investigation Officer-এর তথ্য - Digital GD Copy",
+    "question_en": "What do I get once the GD is Approved?",
+    "answer_en": "- GD Number - Investigation Officer's information - Digital GD Copy",
+    "level": "faq",
+    "category": "online_gd_faq",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "মামলা হওয়ার মতো অভিযোগ হলে?",
+    "answer_bn": "আপনাকে অভিযোগের নম্বর বা প্রিন্ট কপি নিয়ে থানায় উপস্থিত হতে হতে পারে।",
+    "question_en": "What if the complaint is serious enough to become a case?",
+    "answer_en": "You may need to visit the police station with the complaint number or a printed copy.",
+    "level": "faq",
+    "category": "online_gd_faq",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Online GD-এর সুবিধা কী?",
+    "answer_bn": "- ঘরে বসে আবেদন - Status Tracking - Digital Copy - Investigation Officer-এর তথ্য - Document Upload",
+    "question_en": "What are the benefits of Online GD?",
+    "answer_en": "- Apply from home - Status Tracking - Digital Copy - Investigation Officer's information - Document Upload",
+    "level": "faq",
+    "category": "online_gd_faq",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Status কীভাবে দেখবো?",
+    "answer_bn": "Login করে Dashboard থেকে।",
+    "question_en": "How do I check the Status?",
+    "answer_en": "Login and check from the Dashboard.",
+    "level": "faq",
+    "category": "online_gd_faq",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Digital GD Copy Download করা যাবে?",
+    "answer_bn": "হ্যাঁ।",
+    "question_en": "Can the Digital GD Copy be downloaded?",
+    "answer_en": "Yes.",
+    "level": "faq",
+    "category": "online_gd_faq",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "GD অন্যকে Share করা যাবে?",
+    "answer_bn": "হ্যাঁ।",
+    "question_en": "Can the GD be Shared with someone else?",
+    "answer_en": "Yes.",
+    "level": "faq",
+    "category": "online_gd_faq",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "আবেদন করার সময় Document Upload করা যাবে?",
+    "answer_bn": "হ্যাঁ।",
+    "question_en": "Can documents be uploaded while applying?",
+    "answer_en": "Yes.",
+    "level": "faq",
+    "category": "online_gd_faq",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Submit করার আগে তথ্য Edit করা যাবে?",
+    "answer_bn": "হ্যাঁ।",
+    "question_en": "Can information be edited before Submitting?",
+    "answer_en": "Yes.",
+    "level": "faq",
+    "category": "online_gd_faq",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Mobile App আছে?",
+    "answer_bn": "হ্যাঁ।",
+    "question_en": "Is there a Mobile App?",
+    "answer_en": "Yes.",
+    "level": "faq",
+    "category": "online_gd_faq",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Password ভুলে গেলে?",
+    "answer_bn": "Forgot Password অপশন ব্যবহার করুন।",
+    "question_en": "What if I forget my Password?",
+    "answer_en": "Use the Forgot Password option.",
+    "level": "faq",
+    "category": "online_gd_faq",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "সাহায্যের জন্য কোথায় যোগাযোগ করবো?",
+    "answer_bn": "Email: gd@police.gov.bd\nWhatsApp: 01320001428\n\nNational Emergency Service: 999\nPolice Control Room: 999\nAmbulance: 999\nFire Service: 999\n\nPolice Headquarters\nPhone: +880255148666\nEmail: gd@police.gov.bd\n\nDhaka Metropolitan Police (DMP)\nWebsite: https://dmp.gov.bd\n\nBangladesh Police\nWebsite: https://police.gov.bd",
+    "question_en": "Where can I contact for help?",
+    "answer_en": "Email: gd@police.gov.bd\nWhatsApp: 01320001428\n\nNational Emergency Service: 999\nPolice Control Room: 999\nAmbulance: 999\nFire Service: 999\n\nPolice Headquarters\nPhone: +880255148666\nEmail: gd@police.gov.bd\n\nDhaka Metropolitan Police (DMP)\nWebsite: https://dmp.gov.bd\n\nBangladesh Police\nWebsite: https://police.gov.bd",
+    "level": "faq",
+    "category": "online_gd_faq",
+    "source": "BD_Online_GD_Process_Dataset__1_.xlsx"
+  }
+]

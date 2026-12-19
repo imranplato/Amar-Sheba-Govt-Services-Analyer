@@ -1,0 +1,607 @@
+[
+ {
+  "code": "1.1",
+  "title_en": "NID & Voter Card Basics",
+  "title_bn": "NID ও ভোটার আইডি কার্ডের প্রাথমিক ধারণা",
+  "questions": [
+   {
+    "id": 1,
+    "en": "What is a Voter ID Card or National ID (NID)?",
+    "bn": "ভোটার আইডি কার্ড বা জাতীয় পরিচয়পত্র (NID) কী?"
+   },
+   {
+    "id": 2,
+    "en": "Are a Voter ID Card and an NID the same thing?",
+    "bn": "ভোটার আইডি কার্ড এবং জাতীয় পরিচয়পত্র (NID) কি একই জিনিস?"
+   }
+  ]
+ },
+ {
+  "code": "1.2",
+  "title_en": "New Voter & NID Registration",
+  "title_bn": "নতুন ভোটার ও NID নিবন্ধন",
+  "questions": [
+   {
+    "id": 3,
+    "en": "What is the complete process for new voter/NID registration?",
+    "bn": "নতুন ভোটার ও NID নিবন্ধনের সম্পূর্ণ প্রক্রিয়া কী?"
+   },
+   {
+    "id": 4,
+    "en": "What is the minimum age and eligibility for new voter/NID registration?",
+    "bn": "নতুন ভোটার ও NID নিবন্ধনের জন্য সর্বনিম্ন বয়স এবং যোগ্যতা কত?"
+   },
+   {
+    "id": 5,
+    "en": "What documents are required for new voter/NID registration?",
+    "bn": "নতুন ভোটার ও NID নিবন্ধনের জন্য কী কী কাগজপত্র প্রয়োজন?"
+   },
+   {
+    "id": 6,
+    "en": "Is there any fee for new voter/NID registration?",
+    "bn": "নতুন ভোটার ও NID নিবন্ধনের জন্য কি কোনো ফি দিতে হয়?"
+   },
+   {
+    "id": 7,
+    "en": "How long does it take to complete new voter/NID registration?",
+    "bn": "নতুন ভোটার ও NID নিবন্ধন সম্পন্ন হতে কত দিন সময় লাগে?"
+   }
+  ]
+ },
+ {
+  "code": "1.3",
+  "title_en": "Online NID Services & Application Tracking",
+  "title_bn": "অনলাইন NID সেবা ও আবেদনের অবস্থা যাচাই",
+  "questions": [
+   {
+    "id": 8,
+    "en": "How can I apply for new voter/NID registration online through services.nidw.gov.bd?",
+    "bn": "services.nidw.gov.bd ওয়েবসাইটের মাধ্যমে কীভাবে অনলাইনে নতুন ভোটার ও NID নিবন্ধনের আবেদন করব?"
+   },
+   {
+    "id": 9,
+    "en": "How can I check my new voter/NID registration application status?",
+    "bn": "নতুন ভোটার ও NID নিবন্ধনের আবেদনের বর্তমান অবস্থা কীভাবে যাচাই করব?"
+   },
+   {
+    "id": 10,
+    "en": "What should I do if I forget my NID account password?",
+    "bn": "NID অ্যাকাউন্টের পাসওয়ার্ড ভুলে গেলে কী করতে হবে?"
+   }
+  ]
+ },
+ {
+  "code": "1.4",
+  "title_en": "NID Card Download, Reissue & Smart Card",
+  "title_bn": "NID কার্ড ডাউনলোড, পুনরায় ইস্যু ও স্মার্ট কার্ড",
+  "questions": [
+   {
+    "id": 11,
+    "en": "What should I do if my Voter ID/NID card is lost or damaged (reissue/duplicate)?",
+    "bn": "ভোটার আইডি বা NID কার্ড হারিয়ে গেলে অথবা নষ্ট হয়ে গেলে পুনরায় কার্ড পাওয়ার জন্য কী করতে হবে?"
+   },
+   {
+    "id": 12,
+    "en": "How can I download or print my Voter ID/NID card online?",
+    "bn": "অনলাইনে কীভাবে ভোটার আইডি বা NID কার্ড ডাউনলোড ও প্রিন্ট করব?"
+   },
+   {
+    "id": 13,
+    "en": "What is the difference between a Smart NID Card and a regular laminated NID Card?",
+    "bn": "স্মার্ট NID কার্ড এবং সাধারণ লেমিনেটেড NID কার্ডের মধ্যে পার্থক্য কী?"
+   }
+  ]
+ },
+ {
+  "code": "1.5",
+  "title_en": "Voter List & Voter Registration Abroad",
+  "title_bn": "ভোটার তালিকা ও প্রবাসীদের ভোটার নিবন্ধন",
+  "questions": [
+   {
+    "id": 14,
+    "en": "How can I check whether my name is included in the voter list?",
+    "bn": "ভোটার তালিকায় আমার নাম অন্তর্ভুক্ত আছে কি না, তা কীভাবে যাচাই করব?"
+   },
+   {
+    "id": 15,
+    "en": "How can expatriate Bangladeshis register for voter registration and obtain an NID card?",
+    "bn": "প্রবাসী বাংলাদেশিরা কীভাবে ভোটার নিবন্ধন করতে পারবেন এবং NID কার্ড পেতে পারেন?"
+   }
+  ]
+ },
+ {
+  "code": "1.6",
+  "title_en": "NID Address & Voter Area Transfer",
+  "title_bn": "NID ঠিকানা ও ভোটার এলাকা পরিবর্তন",
+  "questions": [
+   {
+    "id": 16,
+    "en": "How can I transfer my voter area or polling center when my address changes?",
+    "bn": "ঠিকানা পরিবর্তন হলে কীভাবে ভোটার এলাকা বা ভোটকেন্দ্র পরিবর্তন করব?"
+   },
+   {
+    "id": 17,
+    "en": "How can I change or correct my permanent address on my Voter ID/NID card?",
+    "bn": "ভোটার আইডি বা NID কার্ডে আমার স্থায়ী ঠিকানা কীভাবে পরিবর্তন বা সংশোধন করব?"
+   }
+  ]
+ },
+ {
+  "code": "1.7",
+  "title_en": "NID Personal Information Correction",
+  "title_bn": "NID ব্যক্তিগত তথ্য সংশোধন",
+  "questions": [
+   {
+    "id": 18,
+    "en": "How can I correct my own name on my Voter ID/NID card?",
+    "bn": "ভোটার আইডি বা NID কার্ডে নিজের নাম ভুল থাকলে কীভাবে সংশোধন করব?"
+   },
+   {
+    "id": 19,
+    "en": "How can I correct my father's name on my Voter ID/NID card?",
+    "bn": "ভোটার আইডি বা NID কার্ডে বাবার নাম ভুল থাকলে কীভাবে সংশোধন করব?"
+   },
+   {
+    "id": 20,
+    "en": "How can I correct my mother's name on my Voter ID/NID card?",
+    "bn": "ভোটার আইডি বা NID কার্ডে মায়ের নাম ভুল থাকলে কীভাবে সংশোধন করব?"
+   },
+   {
+    "id": 21,
+    "en": "How can I correct my date of birth on my Voter ID/NID card?",
+    "bn": "ভোটার আইডি বা NID কার্ডে জন্মতারিখ ভুল থাকলে কীভাবে সংশোধন করব?"
+   },
+   {
+    "id": 22,
+    "en": "How can I change or correct my present address on my Voter ID/NID card?",
+    "bn": "ভোটার আইডি বা NID কার্ডে বর্তমান ঠিকানা কীভাবে পরিবর্তন বা সংশোধন করব?"
+   },
+   {
+    "id": 23,
+    "en": "How can I correct or update other personal information on my Voter ID/NID card?",
+    "bn": "ভোটার আইডি বা NID কার্ডের অন্যান্য ব্যক্তিগত তথ্য কীভাবে সংশোধন বা হালনাগাদ করব?"
+   }
+  ]
+ },
+ {
+  "code": "2.1",
+  "title_en": "New Voter Registration & Eligibility",
+  "title_bn": "নতুন ভোটার নিবন্ধন ও যোগ্যতা",
+  "questions": [
+   {
+    "id": 24,
+    "en": "Can a Bangladeshi citizen apply for new voter/NID registration after turning 18?",
+    "bn": "১৮ বছর পূর্ণ হওয়ার পর একজন বাংলাদেশি নাগরিক কি নতুন ভোটার ও NID নিবন্ধনের আবেদন করতে পারবেন?"
+   },
+   {
+    "id": 25,
+    "en": "Can someone apply for an NID card before turning 18?",
+    "bn": "১৮ বছর বয়স হওয়ার আগেই কি কেউ NID কার্ডের জন্য আবেদন করতে পারবেন?"
+   },
+   {
+    "id": 26,
+    "en": "Can a person born abroad with Bangladeshi citizenship apply for voter registration and an NID card?",
+    "bn": "বিদেশে জন্মগ্রহণকারী কোনো বাংলাদেশি নাগরিক কি ভোটার নিবন্ধন ও NID কার্ডের জন্য আবেদন করতে পারবেন?"
+   },
+   {
+    "id": 27,
+    "en": "Can someone apply for new voter/NID registration without a birth registration certificate?",
+    "bn": "জন্মনিবন্ধন সনদ না থাকলে কি নতুন ভোটার ও NID নিবন্ধনের আবেদন করা যাবে?"
+   },
+   {
+    "id": 28,
+    "en": "Can someone apply for voter/NID registration if their parents do not have NID cards?",
+    "bn": "বাবা-মায়ের NID কার্ড না থাকলে কি কেউ ভোটার ও NID নিবন্ধনের আবেদন করতে পারবেন?"
+   },
+   {
+    "id": 29,
+    "en": "Can an unmarried person apply for new voter/NID registration?",
+    "bn": "অবিবাহিত ব্যক্তি কি নতুন ভোটার ও NID নিবন্ধনের আবেদন করতে পারবেন?"
+   },
+   {
+    "id": 30,
+    "en": "Can a married woman apply for voter/NID registration using her husband's address?",
+    "bn": "একজন বিবাহিত নারী কি স্বামীর ঠিকানা ব্যবহার করে ভোটার ও NID নিবন্ধনের আবেদন করতে পারবেন?"
+   },
+   {
+    "id": 31,
+    "en": "Can someone apply for voter/NID registration if their educational certificates contain different names?",
+    "bn": "শিক্ষাগত সনদপত্রে নামের ভিন্নতা থাকলে কি কেউ ভোটার ও NID নিবন্ধনের আবেদন করতে পারবেন?"
+   },
+   {
+    "id": 32,
+    "en": "Can someone apply for new voter/NID registration without a passport?",
+    "bn": "পাসপোর্ট না থাকলে কি নতুন ভোটার ও NID নিবন্ধনের আবেদন করা যাবে?"
+   },
+   {
+    "id": 33,
+    "en": "What should I do if I previously completed voter/NID registration but never received my NID card?",
+    "bn": "আগে ভোটার ও NID নিবন্ধন সম্পন্ন হয়েছে, কিন্তু NID কার্ড পাওয়া যায়নি—এমন অবস্থায় কী করতে হবে?"
+   }
+  ]
+ },
+ {
+  "code": "2.2",
+  "title_en": "NID Application Problems & Verification",
+  "title_bn": "NID আবেদনজনিত সমস্যা ও যাচাই",
+  "questions": [
+   {
+    "id": 34,
+    "en": "What should I do if my online voter/NID registration application is rejected?",
+    "bn": "অনলাইনে করা নতুন ভোটার ও NID নিবন্ধনের আবেদন বাতিল হলে কী করতে হবে?"
+   },
+   {
+    "id": 35,
+    "en": "What should I do if my new voter/NID registration application remains pending for a long time?",
+    "bn": "নতুন ভোটার ও NID নিবন্ধনের আবেদন দীর্ঘদিন ধরে প্রক্রিয়াধীন থাকলে কী করতে হবে?"
+   },
+   {
+    "id": 36,
+    "en": "How can I check whether my voter/NID registration application has been approved?",
+    "bn": "ভোটার ও NID নিবন্ধনের আবেদন অনুমোদিত হয়েছে কি না, তা কীভাবে জানব?"
+   },
+   {
+    "id": 37,
+    "en": "How can I correct mistakes in my submitted voter/NID registration application?",
+    "bn": "জমা দেওয়া ভোটার ও NID নিবন্ধনের আবেদনে ভুল থাকলে কীভাবে সংশোধন করব?"
+   },
+   {
+    "id": 38,
+    "en": "Can I cancel my submitted voter/NID registration application?",
+    "bn": "জমা দেওয়া ভোটার ও NID নিবন্ধনের আবেদন কি বাতিল করা যায়?"
+   },
+   {
+    "id": 39,
+    "en": "What should I do if I lose my voter/NID registration application tracking number?",
+    "bn": "ভোটার ও NID নিবন্ধনের আবেদনের ট্র্যাকিং নম্বর হারিয়ে গেলে কী করতে হবে?"
+   },
+   {
+    "id": 40,
+    "en": "How can I contact the Election Commission regarding my voter/NID application?",
+    "bn": "ভোটার ও NID নিবন্ধন সংক্রান্ত সমস্যায় নির্বাচন কমিশনের সঙ্গে কীভাবে যোগাযোগ করব?"
+   },
+   {
+    "id": 41,
+    "en": "What should I do if my biometric information cannot be captured during voter/NID registration?",
+    "bn": "ভোটার ও NID নিবন্ধনের সময় বায়োমেট্রিক তথ্য সংগ্রহ করা না গেলে কী করতে হবে?"
+   },
+   {
+    "id": 42,
+    "en": "Is physical presence required for new voter/NID registration?",
+    "bn": "নতুন ভোটার ও NID নিবন্ধনের জন্য কি আবেদনকারীকে সরাসরি উপস্থিত থাকতে হয়?"
+   },
+   {
+    "id": 43,
+    "en": "Is fingerprint verification mandatory for new voter/NID registration?",
+    "bn": "নতুন ভোটার ও NID নিবন্ধনের জন্য কি আঙুলের ছাপ যাচাই বাধ্যতামূলক?"
+   }
+  ]
+ },
+ {
+  "code": "2.3",
+  "title_en": "NID Account & Online Services",
+  "title_bn": "NID অ্যাকাউন্ট ও অনলাইন সেবা",
+  "questions": [
+   {
+    "id": 44,
+    "en": "How can I create an account on the Bangladesh NID Services website?",
+    "bn": "বাংলাদেশ NID Services ওয়েবসাইটে কীভাবে একটি অ্যাকাউন্ট তৈরি করব?"
+   },
+   {
+    "id": 45,
+    "en": "How can I register for an online NID account using my NID number?",
+    "bn": "নিজের NID নম্বর ব্যবহার করে কীভাবে অনলাইন NID অ্যাকাউন্ট নিবন্ধন করব?"
+   },
+   {
+    "id": 46,
+    "en": "How can I verify my NID account using an activation code?",
+    "bn": "অ্যাক্টিভেশন কোড ব্যবহার করে কীভাবে NID অ্যাকাউন্ট যাচাই করব?"
+   },
+   {
+    "id": 47,
+    "en": "What should I do if I do not receive the OTP during NID account verification?",
+    "bn": "NID অ্যাকাউন্ট যাচাইয়ের সময় OTP না পেলে কী করতে হবে?"
+   },
+   {
+    "id": 48,
+    "en": "How can I change the mobile number linked to my NID account?",
+    "bn": "NID অ্যাকাউন্টের সঙ্গে সংযুক্ত মোবাইল নম্বর কীভাবে পরিবর্তন করব?"
+   },
+   {
+    "id": 49,
+    "en": "What should I do if my registered mobile number linked to my NID account is no longer active?",
+    "bn": "NID অ্যাকাউন্টে নিবন্ধিত মোবাইল নম্বরটি আর সক্রিয় না থাকলে কী করতে হবে?"
+   },
+   {
+    "id": 50,
+    "en": "How can I change my NID account password?",
+    "bn": "NID অ্যাকাউন্টের পাসওয়ার্ড কীভাবে পরিবর্তন করব?"
+   },
+   {
+    "id": 51,
+    "en": "What should I do if my online NID account is locked?",
+    "bn": "অনলাইন NID অ্যাকাউন্ট লক হয়ে গেলে কী করতে হবে?"
+   },
+   {
+    "id": 52,
+    "en": "How can I log in to my NID account from a new mobile phone?",
+    "bn": "নতুন মোবাইল ফোন থেকে কীভাবে নিজের NID অ্যাকাউন্টে লগইন করব?"
+   },
+   {
+    "id": 53,
+    "en": "Can I access my online NID account without a smartphone?",
+    "bn": "স্মার্টফোন ছাড়া কি অনলাইন NID অ্যাকাউন্ট ব্যবহার করা সম্ভব?"
+   }
+  ]
+ },
+ {
+  "code": "2.4",
+  "title_en": "NID Card Download & Collection",
+  "title_bn": "NID কার্ড ডাউনলোড ও সংগ্রহ",
+  "questions": [
+   {
+    "id": 54,
+    "en": "How can I download my NID card PDF for the first time?",
+    "bn": "প্রথমবারের মতো কীভাবে অনলাইনে NID কার্ডের PDF ডাউনলোড করব?"
+   },
+   {
+    "id": 55,
+    "en": "Can I download my NID card before receiving the physical NID card?",
+    "bn": "মূল NID কার্ড হাতে পাওয়ার আগেই কি অনলাইন থেকে NID কার্ড ডাউনলোড করা যাবে?"
+   },
+   {
+    "id": 56,
+    "en": "How can I print my downloaded NID card?",
+    "bn": "ডাউনলোড করা NID কার্ড কীভাবে প্রিন্ট করব?"
+   },
+   {
+    "id": 57,
+    "en": "Is a downloaded online NID card PDF valid for official purposes?",
+    "bn": "অনলাইন থেকে ডাউনলোড করা NID কার্ডের PDF কি সরকারি কাজে বৈধ হিসেবে ব্যবহার করা যায়?"
+   },
+   {
+    "id": 58,
+    "en": "Where can I collect my physical NID card after voter registration?",
+    "bn": "ভোটার নিবন্ধন সম্পন্ন হওয়ার পর কোথা থেকে মূল NID কার্ড সংগ্রহ করব?"
+   },
+   {
+    "id": 59,
+    "en": "What should I do if my Smart NID card has not been delivered?",
+    "bn": "স্মার্ট NID কার্ড দীর্ঘদিনেও হাতে না পেলে কী করতে হবে?"
+   },
+   {
+    "id": 60,
+    "en": "How can I check whether my Smart NID card is ready for collection?",
+    "bn": "স্মার্ট NID কার্ড সংগ্রহের জন্য প্রস্তুত হয়েছে কি না, তা কীভাবে যাচাই করব?"
+   },
+   {
+    "id": 61,
+    "en": "Can I collect my NID card from a different Upazila Election Office?",
+    "bn": "অন্য কোনো উপজেলা নির্বাচন অফিস থেকে কি নিজের NID কার্ড সংগ্রহ করা যাবে?"
+   },
+   {
+    "id": 62,
+    "en": "Can someone else collect my NID card on my behalf?",
+    "bn": "নিজের পরিবর্তে অন্য কেউ কি আমার NID কার্ড সংগ্রহ করতে পারবেন?"
+   }
+  ]
+ },
+ {
+  "code": "2.5",
+  "title_en": "NID Correction & Personal Information Update",
+  "title_bn": "NID সংশোধন ও ব্যক্তিগত তথ্য হালনাগাদ",
+  "questions": [
+   {
+    "id": 63,
+    "en": "What documents are required to correct my name on my NID card?",
+    "bn": "NID কার্ডে নিজের নাম সংশোধন করতে কী কী কাগজপত্র প্রয়োজন?"
+   },
+   {
+    "id": 64,
+    "en": "Can I correct my name on my NID card using only my birth certificate?",
+    "bn": "শুধু জন্মনিবন্ধন সনদ ব্যবহার করে কি NID কার্ডের নাম সংশোধন করা যাবে?"
+   },
+   {
+    "id": 65,
+    "en": "How can I change my name on my NID card after marriage?",
+    "bn": "বিয়ের পর NID কার্ডে নিজের নাম কীভাবে পরিবর্তন করব?"
+   },
+   {
+    "id": 66,
+    "en": "How can I add or remove a title from my NID card name?",
+    "bn": "NID কার্ডে নিজের নামের আগে বা পরে কোনো উপাধি কীভাবে যুক্ত বা বাদ দেব?"
+   },
+   {
+    "id": 67,
+    "en": "How can I correct my father's or mother's NID number in my NID records?",
+    "bn": "NID রেকর্ডে বাবা বা মায়ের NID নম্বর ভুল থাকলে কীভাবে সংশোধন করব?"
+   },
+   {
+    "id": 68,
+    "en": "How can I update my marital status on my NID card?",
+    "bn": "NID কার্ডে বৈবাহিক অবস্থা কীভাবে হালনাগাদ করব?"
+   },
+   {
+    "id": 69,
+    "en": "How can I add my spouse's name to my NID information?",
+    "bn": "NID তথ্যের সঙ্গে স্বামী বা স্ত্রীর নাম কীভাবে যুক্ত করব?"
+   },
+   {
+    "id": 70,
+    "en": "How can I remove my spouse's name from my NID information after divorce?",
+    "bn": "বিবাহবিচ্ছেদের পর NID তথ্য থেকে স্বামী বা স্ত্রীর নাম কীভাবে বাদ দেব?"
+   },
+   {
+    "id": 71,
+    "en": "How can I correct my blood group on my NID card?",
+    "bn": "NID কার্ডে রক্তের গ্রুপ ভুল থাকলে কীভাবে সংশোধন করব?"
+   },
+   {
+    "id": 72,
+    "en": "Can I change my date of birth on my NID card more than once?",
+    "bn": "NID কার্ডে জন্মতারিখ কি একাধিকবার পরিবর্তন করা যায়?"
+   },
+   {
+    "id": 73,
+    "en": "What documents are required for a major date-of-birth correction on my NID card?",
+    "bn": "NID কার্ডে জন্মতারিখের বড় ধরনের সংশোধনের জন্য কী কী কাগজপত্র প্রয়োজন?"
+   },
+   {
+    "id": 74,
+    "en": "How can I correct my occupation information on my NID card?",
+    "bn": "NID কার্ডে পেশাগত তথ্য কীভাবে সংশোধন করব?"
+   },
+   {
+    "id": 75,
+    "en": "How can I update my educational qualification in my NID information?",
+    "bn": "NID তথ্যের মধ্যে শিক্ষাগত যোগ্যতা কীভাবে হালনাগাদ করব?"
+   },
+   {
+    "id": 76,
+    "en": "Can I correct my NID information if my SSC certificate and birth certificate contain different information?",
+    "bn": "SSC সনদ ও জন্মনিবন্ধন সনদে তথ্যের অমিল থাকলে NID তথ্য কীভাবে সংশোধন করব?"
+   },
+   {
+    "id": 77,
+    "en": "How can I update my photograph or signature on my NID card?",
+    "bn": "NID কার্ডে ছবি বা স্বাক্ষর কীভাবে পরিবর্তন বা হালনাগাদ করব?"
+   },
+   {
+    "id": 78,
+    "en": "Can I change my gender information on my NID card?",
+    "bn": "NID কার্ডে লিঙ্গসংক্রান্ত তথ্য কীভাবে পরিবর্তন করা যায়?"
+   },
+   {
+    "id": 79,
+    "en": "How can I correct my place of birth on my NID card?",
+    "bn": "NID কার্ডে জন্মস্থান ভুল থাকলে কীভাবে সংশোধন করব?"
+   },
+   {
+    "id": 80,
+    "en": "What should I do if my NID information is incorrect due to a data-entry mistake?",
+    "bn": "তথ্য এন্ট্রি করার সময় ভুলের কারণে NID কার্ডে ভুল তথ্য যুক্ত হলে কী করতে হবে?"
+   }
+  ]
+ },
+ {
+  "code": "2.6",
+  "title_en": "NID Address, Voter Area & Voting Information",
+  "title_bn": "NID ঠিকানা, ভোটার এলাকা ও ভোটসংক্রান্ত তথ্য",
+  "questions": [
+   {
+    "id": 81,
+    "en": "What documents are required to change my present address on my NID card?",
+    "bn": "NID কার্ডে বর্তমান ঠিকানা পরিবর্তন করতে কী কী কাগজপত্র প্রয়োজন?"
+   },
+   {
+    "id": 82,
+    "en": "Can I change my permanent address on my NID card without changing my voter area?",
+    "bn": "ভোটার এলাকা পরিবর্তন না করেও কি NID কার্ডে স্থায়ী ঠিকানা পরিবর্তন করা যায়?"
+   },
+   {
+    "id": 83,
+    "en": "How can I transfer my voter area from one district to another?",
+    "bn": "এক জেলা থেকে অন্য জেলায় ভোটার এলাকা কীভাবে স্থানান্তর করব?"
+   },
+   {
+    "id": 84,
+    "en": "How can I transfer my voter registration from one Upazila to another?",
+    "bn": "এক উপজেলা থেকে অন্য উপজেলায় ভোটার নিবন্ধন কীভাবে স্থানান্তর করব?"
+   },
+   {
+    "id": 85,
+    "en": "How can I change my assigned polling center for voter registration?",
+    "bn": "ভোটার নিবন্ধনের জন্য নির্ধারিত ভোটকেন্দ্র কীভাবে পরিবর্তন করব?"
+   },
+   {
+    "id": 86,
+    "en": "What is Form 13 for NID and voter area transfer, and when is it required?",
+    "bn": "NID ও ভোটার এলাকা স্থানান্তরের ক্ষেত্রে ফরম ১৩ কী এবং কখন এটি প্রয়োজন হয়?"
+   },
+   {
+    "id": 87,
+    "en": "What is Form 14 for NID and voter information, and when is it required?",
+    "bn": "NID ও ভোটার তথ্যের ক্ষেত্রে ফরম ১৪ কী এবং কখন এটি প্রয়োজন হয়?"
+   },
+   {
+    "id": 88,
+    "en": "Can I vote in my previous voter area after applying for voter area transfer?",
+    "bn": "ভোটার এলাকা পরিবর্তনের আবেদন করার পর কি আগের ভোটার এলাকায় ভোট দিতে পারব?"
+   },
+   {
+    "id": 89,
+    "en": "How can I find my assigned polling station using my NID information?",
+    "bn": "NID তথ্য ব্যবহার করে কীভাবে নিজের নির্ধারিত ভোটকেন্দ্র খুঁজে বের করব?"
+   },
+   {
+    "id": 90,
+    "en": "What should I do if my name is missing from the voter list despite having an NID card?",
+    "bn": "NID কার্ড থাকা সত্ত্বেও ভোটার তালিকায় নিজের নাম না থাকলে কী করতে হবে?"
+   }
+  ]
+ },
+ {
+  "code": "2.7",
+  "title_en": "Lost, Damaged, Duplicate & Multiple NID Issues",
+  "title_bn": "হারানো, নষ্ট, ডুপ্লিকেট ও একাধিক NID-সংক্রান্ত সমস্যা",
+  "questions": [
+   {
+    "id": 91,
+    "en": "What should I do if someone else is using my NID information?",
+    "bn": "অন্য কেউ আমার NID তথ্য ব্যবহার করলে কী করতে হবে?"
+   },
+   {
+    "id": 92,
+    "en": "What should I do if my NID number shows incorrect information on a government website?",
+    "bn": "সরকারি কোনো ওয়েবসাইটে নিজের NID নম্বরের ভুল তথ্য দেখালে কী করতে হবে?"
+   },
+   {
+    "id": 93,
+    "en": "Can a person legally have two NID numbers in Bangladesh?",
+    "bn": "বাংলাদেশে একজন ব্যক্তির কি আইনগতভাবে দুটি NID নম্বর থাকতে পারে?"
+   },
+   {
+    "id": 94,
+    "en": "What should I do if I accidentally receive two NID numbers?",
+    "bn": "ভুলবশত দুটি NID নম্বর পেয়ে গেলে কী করতে হবে?"
+   },
+   {
+    "id": 95,
+    "en": "How can I report a fake or fraudulent NID card?",
+    "bn": "জাল বা ভুয়া NID কার্ডের বিরুদ্ধে কীভাবে অভিযোগ করব?"
+   },
+   {
+    "id": 96,
+    "en": "What should I do if my NID card is stolen?",
+    "bn": "নিজের NID কার্ড চুরি হয়ে গেলে কী করতে হবে?"
+   },
+   {
+    "id": 97,
+    "en": "Can I apply for a duplicate NID card if my original NID card is damaged?",
+    "bn": "মূল NID কার্ড নষ্ট হয়ে গেলে কি ডুপ্লিকেট NID কার্ডের জন্য আবেদন করা যাবে?"
+   },
+   {
+    "id": 98,
+    "en": "What should I do if my NID card is damaged but the NID number is still readable?",
+    "bn": "NID কার্ড নষ্ট হয়ে গেলেও নম্বর পড়া গেলে কী করতে হবে?"
+   }
+  ]
+ },
+ {
+  "code": "2.8",
+  "title_en": "NID Eligibility & Legal Issues",
+  "title_bn": "NID যোগ্যতা ও আইনগত বিষয়",
+  "questions": [
+   {
+    "id": 99,
+    "en": "Can a person who has acquired foreign citizenship retain eligibility for a Bangladeshi NID card?",
+    "bn": "বিদেশি নাগরিকত্ব গ্রহণ করার পরও কি একজন ব্যক্তি বাংলাদেশের NID কার্ড পাওয়ার যোগ্য থাকবেন?"
+   },
+   {
+    "id": 100,
+    "en": "What legal action can be taken if someone provides false information during NID registration?",
+    "bn": "NID নিবন্ধনের সময় কেউ মিথ্যা তথ্য প্রদান করলে তার বিরুদ্ধে কী ধরনের আইনগত ব্যবস্থা নেওয়া যেতে পারে?"
+   }
+  ]
+ }
+]

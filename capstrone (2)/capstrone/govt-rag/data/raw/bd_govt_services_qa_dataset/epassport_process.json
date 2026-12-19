@@ -1,0 +1,173 @@
+[
+  {
+    "question_bn": "'Check e-Passport Service Availability' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. আপনি কি বাংলাদেশ থেকে আবেদন করছেন? (হ্যাঁ/না) নির্বাচন করুন — Determines domestic vs overseas mission flow\n2. আপনার বর্তমান ঠিকানার জেলা নির্বাচন করুন\n3. আপনার বর্তমান ঠিকানার নিকটস্থ থানা নির্বাচন করুন\n4. নির্ধারিত আঞ্চলিক পাসপোর্ট অফিস প্রদর্শিত হবে; সেখানে নিবন্ধন করুন — Office is determined by district/thana selected",
+    "question_en": "What do I need to do in the 'Check e-Passport Service Availability' step?",
+    "answer_en": "1. Select whether you are applying from Bangladesh (Yes/No)\n2. Select the district of your current address\n3. Select the nearest police station (thana) of your current address\n4. The assigned Regional Passport Office is displayed; register there",
+    "level": "detail",
+    "category": "epassport_process",
+    "source": "BD_ePassport_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Enter Email Address' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. ইমেইল ঠিকানা প্রদান করুন — Used for account activation",
+    "question_en": "What do I need to do in the 'Enter Email Address' step?",
+    "answer_en": "1. Enter your email address",
+    "level": "detail",
+    "category": "epassport_process",
+    "source": "BD_ePassport_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Create Account' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. ইমেইল ঠিকানা নিশ্চিত করুন — Carried over from Step 2\n2. পাসওয়ার্ড সেট করুন — Min 6 characters; at least 1 lowercase, 1 uppercase, 1 number\n3. পাসওয়ার্ড পুনরায় লিখুন\n4. পূর্ণ নাম (NID/BRC অনুযায়ী) প্রদান করুন\n5. প্রদত্ত নাম (ঐচ্ছিক) লিখুন — Optional\n6. পদবি (Surname) লিখুন\n7. দেশ কোড নির্বাচন করুন\n8. মোবাইল নম্বর প্রদান করুন",
+    "question_en": "What do I need to do in the 'Create Account' step?",
+    "answer_en": "1. Confirm your email address\n2. Set a password for your account\n3. Re-enter the password to confirm\n4. Enter your full name (as per NID/BRC)\n5. Enter your given name (optional)\n6. Enter your surname\n7. Select your country code\n8. Enter your mobile phone number",
+    "level": "detail",
+    "category": "epassport_process",
+    "source": "BD_ePassport_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Activate e-Passport Account' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. প্রদত্ত ইমেইলে একটি সক্রিয়করণ ইমেইল পাঠানো হবে\n2. ইমেইলের অ্যাক্টিভেশন লিংকে ক্লিক করে অ্যাকাউন্ট সক্রিয় করুন\n3. অ্যাক্টিভেশন ইমেইল না পেলে স্প্যাম ফোল্ডার দেখুন অথবা পুনরায় পাঠাতে ক্লিক করুন",
+    "question_en": "What do I need to do in the 'Activate e-Passport Account' step?",
+    "answer_en": "1. An activation email is sent to the provided email address\n2. Click the activation link in the email to activate your account\n3. If the activation email is not received, check the spam folder or resend it",
+    "level": "detail",
+    "category": "epassport_process",
+    "source": "BD_ePassport_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Login to Online Registration Portal' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. ইমেইল ঠিকানা লিখুন\n2. পাসওয়ার্ড লিখুন\n3. সাইন ইন বাটনে ক্লিক করুন",
+    "question_en": "What do I need to do in the 'Login to Online Registration Portal' step?",
+    "answer_en": "1. Enter your email address\n2. Enter your password\n3. Click the 'Sign In' button",
+    "level": "detail",
+    "category": "epassport_process",
+    "source": "BD_ePassport_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Passport Type' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. পাসপোর্টের ধরন নির্বাচন করুন (Ordinary/Official)",
+    "question_en": "What do I need to do in the 'Passport Type' step?",
+    "answer_en": "1. Select the passport type (Ordinary Passport or Official Passport)",
+    "level": "detail",
+    "category": "epassport_process",
+    "source": "BD_ePassport_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Personal Information' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. নিজের জন্য আবেদন করছেন কিনা নিশ্চিত করুন\n2. লিঙ্গ নির্বাচন করুন\n3. পূর্ণ নাম (পূর্ববর্তী পাসপোর্ট বা NID/BRC অনুযায়ী) লিখুন\n4. প্রদত্ত নাম (Given name) লিখুন\n5. পদবি (Surname) লিখুন\n6. পেশা নির্বাচন করুন\n7. ধর্ম নির্বাচন করুন\n8. দেশ কোড নির্বাচন করুন\n9. মোবাইল নম্বর লিখুন\n10. জন্মস্থানের দেশ নির্বাচন করুন\n11. জন্মস্থানের জেলা নির্বাচন করুন\n12. জন্মতারিখ নির্বাচন করুন\n13. নাগরিকত্বের ধরন নির্বাচন করুন — e.g., By Birth\n14. Save and continue বাটনে ক্লিক করুন",
+    "question_en": "What do I need to do in the 'Personal Information' step?",
+    "answer_en": "1. Confirm whether you are applying for yourself\n2. Select gender\n3. Enter full name (as per previous passport or NID/BRC)\n4. Enter given name (as per previous passport or NID/BRC)\n5. Enter surname (as per previous passport or NID/BRC)\n6. Select profession\n7. Select religion\n8. Select country code\n9. Enter mobile number\n10. Select country of birth\n11. Select district of birth\n12. Select date of birth\n13. Select type of citizenship\n14. Click 'Save and continue'",
+    "level": "detail",
+    "category": "epassport_process",
+    "source": "BD_ePassport_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Address' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. স্থায়ী ঠিকানার জেলা নির্বাচন করুন — Change is subject to SB Police clearance/verification\n2. City/Village/House লিখুন\n3. Road/Block/Sector লিখুন (ঐচ্ছিক) — Optional\n4. পোস্ট অফিস নির্বাচন করুন\n5. পোস্টাল কোড লিখুন\n6. থানা নির্বাচন করুন\n7. বর্তমান ঠিকানা স্থায়ী ঠিকানার মতোই কিনা নির্বাচন করুন — RPO rejects the application if the address doesn't match its jurisdiction; incorrect info may void non-refundable payment\n8. (ভিন্ন হলে) দেশ নির্বাচন করুন\n9. (ভিন্ন হলে) জেলা নির্বাচন করুন\n10. City/Village/House লিখুন\n11. Road/Block/Sector লিখুন (ঐচ্ছিক) — Optional\n12. পোস্ট অফিস নির্বাচন করুন\n13. বর্তমান পোস্টাল কোড লিখুন\n14. থানা নির্বাচন করুন\n15. প্রযোজ্য আঞ্চলিক পাসপোর্ট অফিস/বাংলাদেশ মিশন প্রদর্শিত হবে — Application cannot be enrolled/cancelled from a different office\n16. Save and continue বাটনে ক্লিক করুন",
+    "question_en": "What do I need to do in the 'Address' step?",
+    "answer_en": "1. Select permanent address district\n2. Enter City/Village/House\n3. Enter Road/Block/Sector (optional)\n4. Select post office\n5. Enter postal code\n6. Select police station\n7. Select whether the present address is the same as the permanent address\n8. (If different) select country\n9. (If different) select district\n10. Enter City/Village/House\n11. Enter Road/Block/Sector (optional)\n12. Select post office\n13. Enter current postal code\n14. Select police station\n15. The applicable Regional Passport Office / Bangladesh Mission is displayed\n16. Click 'Save and continue'",
+    "level": "detail",
+    "category": "epassport_process",
+    "source": "BD_ePassport_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'ID Documents' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. জাতীয় পরিচয়পত্র (NID) নম্বর লিখুন — Hiding a previous passport (MRP/ePP) causes the application to be rejected and the fee to be lost (non-refundable)\n2. NID সিস্টেমে তথ্য যাচাই করা হবে — System may show 'Data not found in NID System'\n3. পূর্ববর্তী পাসপোর্ট আছে কিনা নির্বাচন করুন (MRP/ePP/নেই)\n4. Data Comparison টেবিলে আবেদনকারীর তথ্য, NID/BRC তথ্য ও পূর্ববর্তী ePP/MRP তথ্য যাচাই করুন — You may proceed despite mismatches, but must show authentic documents at enrolment\n5. অন্য দেশের পাসপোর্ট আছে কিনা নির্বাচন করুন\n6. Save and continue বাটনে ক্লিক করুন",
+    "question_en": "What do I need to do in the 'ID Documents' step?",
+    "answer_en": "1. Enter National ID (NID) number\n2. NID information is checked against the NID system\n3. Select previous passport status: MRP, ePP, or none\n4. Review the Data Comparison table: applicant's data vs NID/BRC data vs previous ePP/MRP data\n5. Indicate whether you hold a passport of another country\n6. Click 'Save and continue'",
+    "level": "detail",
+    "category": "epassport_process",
+    "source": "BD_ePassport_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Parental Information' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. পিতা অজানা (Unknown) কিনা নির্বাচন করুন\n2. পিতার নাম (NID/BRC অনুযায়ী) লিখুন\n3. পিতার পেশা নির্বাচন করুন\n4. পিতার জাতীয়তা নির্বাচন করুন\n5. পিতার NID নম্বর লিখুন (ঐচ্ছিক) — Optional\n6. মাতা অজানা (Unknown) কিনা নির্বাচন করুন\n7. মাতার নাম (NID/BRC অনুযায়ী) লিখুন\n8. মাতার পেশা নির্বাচন করুন\n9. মাতার জাতীয়তা নির্বাচন করুন\n10. মাতার NID নম্বর লিখুন (ঐচ্ছিক) — Optional\n11. আইনি অভিভাবক প্রযোজ্য কিনা নির্বাচন করুন (Not applicable/প্রযোজ্য) — Only applicable with a Legal Guardianship Certificate from the Ministry of Home Affairs\n12. (প্রযোজ্য হলে) আইনি অভিভাবকের নাম, পেশা, জাতীয়তা ও আদেশ নম্বর লিখুন\n13. Save and continue বাটনে ক্লিক করুন",
+    "question_en": "What do I need to do in the 'Parental Information' step?",
+    "answer_en": "1. Indicate if father's information is unknown\n2. Enter father's name (as per NID/BRC)\n3. Select father's profession\n4. Select father's nationality\n5. Enter father's NID number (optional)\n6. Indicate if mother's information is unknown\n7. Enter mother's name (as per NID/BRC)\n8. Select mother's profession\n9. Select mother's nationality\n10. Enter mother's NID number (optional)\n11. Indicate whether a Legal Guardian applies (Not applicable / Applicable)\n12. (If applicable) enter legal guardian's name, profession, nationality, and Ministry of Home Affairs order number\n13. Click 'Save and continue'",
+    "level": "detail",
+    "category": "epassport_process",
+    "source": "BD_ePassport_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Spouse Information' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. বৈবাহিক অবস্থা নির্বাচন করুন — Adding/changing spouse info requires a marriage certificate/divorce letter or relevant documents\n2. Save and continue বাটনে ক্লিক করুন",
+    "question_en": "What do I need to do in the 'Spouse Information' step?",
+    "answer_en": "1. Select marital status\n2. Click 'Save and continue'",
+    "level": "detail",
+    "category": "epassport_process",
+    "source": "BD_ePassport_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Emergency Contact' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. জরুরি যোগাযোগের সম্পর্ক নির্বাচন করুন\n2. জরুরি যোগাযোগের নাম (NID/BRC অনুযায়ী) লিখুন\n3. দেশ নির্বাচন করুন\n4. জেলা নির্বাচন করুন\n5. City/Village/House লিখুন\n6. Road/Block/Sector লিখুন (ঐচ্ছিক) — Optional\n7. পোস্ট অফিস নির্বাচন করুন\n8. পোস্টাল কোড লিখুন\n9. থানা নির্বাচন করুন\n10. ইমেইল ঠিকানা লিখুন (ঐচ্ছিক) — Optional\n11. দেশ কোড ও যোগাযোগ নম্বর লিখুন\n12. Save and continue বাটনে ক্লিক করুন — This information prints on an additional page of the passport booklet",
+    "question_en": "What do I need to do in the 'Emergency Contact' step?",
+    "answer_en": "1. Select emergency contact's relationship\n2. Enter emergency contact's name (as per NID/BRC)\n3. Select country\n4. Select district\n5. Enter City/Village/House\n6. Enter Road/Block/Sector (optional)\n7. Select post office\n8. Enter postal code\n9. Select police station\n10. Enter email address (optional)\n11. Select country code and enter contact number\n12. Click 'Save and continue'",
+    "level": "detail",
+    "category": "epassport_process",
+    "source": "BD_ePassport_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Passport Options' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. পাসপোর্টের পৃষ্ঠাসংখ্যা নির্বাচন করুন (48/64 pages)\n2. মেয়াদ নির্বাচন করুন (5/10 বছর)\n3. পাসপোর্টের মূল্য (ভ্যাটসহ) প্রদর্শিত হবে — e.g., 4,025 BDT for 48 pages / 5 years, regular delivery\n4. Save and continue বাটনে ক্লিক করুন — Once submitted online, data cannot be corrected online; corrections require a written letter to the enrolment officer at the passport office",
+    "question_en": "What do I need to do in the 'Passport Options' step?",
+    "answer_en": "1. Select number of passport pages (48 or 64 pages)\n2. Select validity (5 or 10 years)\n3. Passport price (VAT included) is displayed\n4. Click 'Save and continue'",
+    "level": "detail",
+    "category": "epassport_process",
+    "source": "BD_ePassport_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Delivery Options & Appointment' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. ডেলিভারির ধরন নির্বাচন করুন (Regular/Express/Super Express)\n2. চূড়ান্ত পাসপোর্ট মূল্য (ভ্যাটসহ) প্রদর্শিত হবে",
+    "question_en": "What do I need to do in the 'Delivery Options & Appointment' step?",
+    "answer_en": "1. Select delivery type (Regular delivery, Express delivery, or Super Express delivery)\n2. Final passport price (VAT included) is displayed",
+    "level": "detail",
+    "category": "epassport_process",
+    "source": "BD_ePassport_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'e-Passport Application: 5-Step Overview' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. ধাপ ১: বর্তমান বসবাসরত এলাকায় ই-পাসপোর্ট কার্যক্রম চালু আছে কিনা যাচাই করুন — See list of active e-Passport offices\n2. ধাপ ২: অনলাইনে ই-পাসপোর্ট আবেদন ফরম পূরণ করুন\n3. ধাপ ৩: পাসপোর্ট ফি পরিশোধ করুন\n4. ধাপ ৪: ছবি ও ফিঙ্গারপ্রিন্টের জন্য পাসপোর্ট অফিসে যোগাযোগ করুন — Confirm required documents are ready before visiting\n5. ধাপ ৫: পাসপোর্ট অফিস থেকে ই-পাসপোর্ট সংগ্রহ করুন — Delivery slip/receipt issued after enrolment; an authorized representative may collect it with their own NID",
+    "question_en": "What do I need to do in the 'e-Passport Application: 5-Step Overview' step?",
+    "answer_en": "1. Step 1: Check whether e-Passport service has started in your current area of residence\n2. Step 2: Fill out the online e-Passport application form\n3. Step 3: Pay the passport fee\n4. Step 4: Visit the passport office for photo and fingerprint capture\n5. Step 5: Collect the e-Passport from the passport office",
+    "level": "detail",
+    "category": "epassport_process",
+    "source": "BD_ePassport_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Super Urgent Passport Service' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. অতীব জরুরী পাসপোর্ট সেবা নির্দিষ্ট শর্ত ও অতিরিক্ত ফি সাপেক্ষে পাওয়া যায়\n2. অতীব জরুরী পাসপোর্ট ২ কর্মদিবসের মধ্যে প্রদান করা হয়\n3. বাংলাদেশের যেকোনো নাগরিক আবেদন করতে পারবেন\n4. বাংলাদেশের যেকোনো বিভাগীয়/আঞ্চলিক পাসপোর্ট অফিসে আবেদন করা যাবে (বাংলাদেশ মিশনে প্রযোজ্য নয়)\n5. শুধুমাত্র আগারগাঁও বিভাগীয় পাসপোর্ট ও ভিসা অফিস থেকে অতীব জরুরী পাসপোর্ট বিতরণ করা হয় — Address: Building 2E-7, Sher-e-Bangla Nagar, Agargaon, Dhaka-1207; Contact: +880-2-8123788",
+    "question_en": "What do I need to do in the 'Super Urgent Passport Service' step?",
+    "answer_en": "1. Super urgent (atibo joruri) passport service is available subject to specific conditions and an additional fee\n2. Super urgent passports are delivered within 2 working days\n3. Any Bangladeshi citizen may apply for this service\n4. Application can be made at any divisional/regional passport office in Bangladesh; not applicable at Bangladesh missions abroad\n5. Super urgent passports are delivered only from the Agargaon Divisional Passport & Visa Office, Dhaka",
+    "level": "detail",
+    "category": "epassport_process",
+    "source": "BD_ePassport_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Application Form Filling Instructions' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. ই-পাসপোর্টের আবেদনপত্র শুধুমাত্র অনলাইনে পূরণ করা যাবে\n2. কোনো কাগজপত্র সত্যায়ন করার প্রয়োজন নেই\n3. ফরমে কোনো ছবি সংযোজন বা সত্যায়নের প্রয়োজন নেই\n4. NID অথবা অনলাইন জন্মনিবন্ধন সনদ (BRC English Version) অনুযায়ী ফরম পূরণ করতে হবে\n5. অপ্রাপ্তবয়স্ক (১৮ বছরের কম) আবেদনকারীর NID না থাকলে পিতা/মাতার NID নম্বর উল্লেখ করতে হবে\n6. বয়সভেদে NID/BRC জমার নিয়ম: ১৮ বছরের নিচে BRC; ১৮-২০ বছর NID বা BRC; ২০ বছরের ঊর্ধ্বে NID আবশ্যক (বিদেশস্থ মিশনে BRC গ্রহণযোগ্য)\n7. তারকা চিহ্নিত ক্রমিক নম্বরগুলো অবশ্যই পূরণ করতে হবে\n8. দত্তক/অভিভাবকত্বের ক্ষেত্রে সুরক্ষা সেবা বিভাগ, স্বরাষ্ট্র মন্ত্রণালয় হতে জারিকৃত আদেশ দাখিল করতে হবে\n9. বর্তমান ঠিকানা সংশ্লিষ্ট বিভাগীয়/আঞ্চলিক পাসপোর্ট অফিস বা বিদেশস্থ মিশনে আবেদন দাখিল করতে হবে\n10. ১৮ বছরের নিচে সকল আবেদনের ই-পাসপোর্টের মেয়াদ ৫ বছর এবং ৪৮ পৃষ্ঠার হবে\n11. প্রাসঙ্গিক টেকনিক্যাল সনদ (ডাক্তার, ইঞ্জিনিয়ার, ড্রাইভার ইত্যাদি) আপলোড করতে হবে\n12. প্রযোজ্য ক্ষেত্রে GO/NOC/প্রত্যয়নপত্র/PRL Order/পেনশন বই আপলোড করতে হবে\n13. প্রযোজ্য ক্ষেত্রে বিবাহ সনদ/নিকাহনামা বা তালাকনামা দাখিল করতে হবে\n14. প্রযোজ্য ফি'র উপর নির্ধারিত হারে ভ্যাট ও অন্যান্য চার্জ অতিরিক্ত প্রদেয় হবে\n15. কূটনৈতিক পাসপোর্টের আবেদন পররাষ্ট্র মন্ত্রণালয় বা ইমিগ্রেশন ও পাসপোর্ট অধিদপ্তরের প্রধান কার্যালয়ে দাখিল করতে হবে\n16. বৈদেশিক মিশন থেকে আবেদনের ক্ষেত্রে স্থায়ী ঠিকানার কলামে বাংলাদেশের যোগাযোগের ঠিকানা উল্লেখ করতে হবে\n17. অতি জরুরী (নতুন ইস্যু) আবেদনে নিজ উদ্যোগে পুলিশ ক্লিয়ারেন্স সনদ সংগ্রহ করে জমা দিতে হবে\n18. পুলিশ ক্লিয়ারেন্সসহ আবেদনে ডেলিভারি সময়: অতীব জরুরী ২ কর্মদিবস, জরুরী ৭ কর্মদিবস, রেগুলার ১৫ কর্মদিবস\n19. আবেদনের সময় মূল NID/BRC ও প্রযোজ্য সনদ/আদেশ প্রদর্শন করতে হবে\n20. পাসপোর্ট রি-ইস্যুর ক্ষেত্রে মূল পাসপোর্ট প্রদর্শন করতে হবে\n21. হারানো পাসপোর্টের ক্ষেত্রে মূল জিডির কপি এবং পুরাতন পাসপোর্টের ফটোকপি দাখিল করতে হবে — File a GD at the nearest police station promptly if lost or stolen\n22. ৬ বছরের নিচে আবেদনকারীর ক্ষেত্রে গ্রে ব্যাকগ্রাউন্ডের 3R সাইজ ল্যাব প্রিন্ট ছবি দাখিল করতে হবে",
+    "question_en": "What do I need to do in the 'Application Form Filling Instructions' step?",
+    "answer_en": "1. The e-Passport application form can only be filled out online\n2. No documents need to be attested/notarized\n3. No photo needs to be attached to or attested on the form\n4. The form must be filled according to the NID or Online Birth Registration Certificate (BRC English Version)\n5. If a minor applicant (under 18) has no NID, the father's or mother's NID number must be provided\n6. Age-based ID rules: under 18 requires BRC; 18-20 requires NID or BRC; above 20 requires NID (BRC accepted for applications from foreign missions)\n7. Fields marked with an asterisk are mandatory\n8. For adoption/guardianship cases, the order issued by the Security Services Division, Ministry of Home Affairs must be submitted\n9. The application must be submitted to the divisional/regional passport office or foreign mission relevant to the current address\n10. For all applicants under 18, the e-Passport will have a 5-year validity and 48 pages\n11. Relevant technical certificates (doctor, engineer, driver, etc.) must be uploaded where applicable\n12. Relevant GO/NOC/certification/PRL Order/pension book must be uploaded where applicable, issued authority's own website copy accepted\n13. Marriage certificate/nikahnama or divorce deed must be submitted where applicable\n14. Applicable VAT and other charges (if any) are payable in addition to the base fee\n15. Diplomatic passport applications must be submitted to the Ministry of Foreign Affairs' Consular and Welfare Wing or DIP Head Office\n16. For applications from a foreign mission, a Bangladesh contact address must be given in the permanent address column\n17. For urgent (new issue) applications, applicant must independently obtain and submit a police clearance certificate\n18. With police clearance submitted: super urgent delivery in 2 working days, urgent in 7 working days, regular in 15 working days (subject to all other info being correct)\n19. Original NID/BRC and applicable certificates/orders must be shown/submitted at the time of application\n20. Original passport must be shown for passport re-issue\n21. For a lost passport, an original GD (General Diary) copy and a photocopy of the old passport must be submitted\n22. For applicants under 6 years old, a 3R size lab-print photo with a grey background must be submitted",
+    "level": "detail",
+    "category": "epassport_process",
+    "source": "BD_ePassport_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Passport Fee & Payment' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. অনলাইনে A-Challan, DGePay অথবা ShurjoPay এর মাধ্যমে ফি পরিশোধ করা যাবে — Supports VISA, MasterCard, Amex, bKash, Nagad, Rocket, Upay, Dmoney, OK Wallet and various bank options\n2. অফলাইনে এ-চালানের মাধ্যমে যেকোনো সরকারি/বেসরকারি ব্যাংকে ফি পরিশোধ করা যাবে\n3. নিয়মিত বিতরণ: বায়োমেট্রিক এনরোলমেন্টের ১৫ কর্মদিবস/২১ দিনের মধ্যে\n4. জরুরী বিতরণ: বায়োমেট্রিক এনরোলমেন্টের ৭ কর্মদিবস/১০ দিনের মধ্যে\n5. অতীব জরুরী বিতরণ: বায়োমেট্রিক এনরোলমেন্টের ২ কর্মদিবসের মধ্যে\n6. NOC/PRL সহ সরকারি চাকরিজীবীরা নিয়মিত ফি'তে জরুরী, এবং জরুরী ফি'তে অতীব জরুরী সুবিধা পাবেন\n7. দেশের অভ্যন্তরে ফি (৪৮ পৃষ্ঠা/৫ বছর, ১৫% ভ্যাটসহ): নিয়মিত ৪,০২৫; জরুরী ৬,৩২৫; অতীব জরুরী ৮,৬২৫ টাকা\n8. দেশের অভ্যন্তরে ফি (৪৮ পৃষ্ঠা/১০ বছর, ১৫% ভ্যাটসহ): নিয়মিত ৫,৭৫০; জরুরী ৮,০৫০; অতীব জরুরী ১০,৩৫০ টাকা\n9. দেশের অভ্যন্তরে ফি (৬৪ পৃষ্ঠা/৫ বছর, ১৫% ভ্যাটসহ): নিয়মিত ৬,৩২৫; জরুরী ৮,৬২৫; অতীব জরুরী ১২,০৭৫ টাকা\n10. দেশের অভ্যন্তরে ফি (৬৪ পৃষ্ঠা/১০ বছর, ১৫% ভ্যাটসহ): নিয়মিত ৮,০৫০; জরুরী ১০,৩৫০; অতীব জরুরী ১৩,৮০০ টাকা\n11. বিদেশস্থ মিশনে ফি (সাধারণ আবেদনকারী, ৪৮ পৃষ্ঠা): ৫ বছর নিয়মিত 100 / জরুরী 150 USD; ১০ বছর নিয়মিত 125 / জরুরী 175 USD\n12. বিদেশস্থ মিশনে ফি (সাধারণ আবেদনকারী, ৬৪ পৃষ্ঠা): ৫ বছর নিয়মিত 150 / জরুরী 200 USD; ১০ বছর নিয়মিত 175 / জরুরী 225 USD\n13. বিদেশস্থ মিশনে ফি (শ্রমিক ও ছাত্র, ৪৮ পৃষ্ঠা): ৫ বছর নিয়মিত 30 / জরুরী 45 USD; ১০ বছর নিয়মিত 50 / জরুরী 75 USD\n14. বিদেশস্থ মিশনে ফি (শ্রমিক ও ছাত্র, ৬৪ পৃষ্ঠা): ৫ বছর নিয়মিত 150 / জরুরী 200 USD; ১০ বছর নিয়মিত 175 / জরুরী 225 USD",
+    "question_en": "What do I need to do in the 'Passport Fee & Payment' step?",
+    "answer_en": "1. Fee can be paid online via A-Challan, DGePay, or ShurjoPay\n2. Fee can be paid offline via A-Challan at any government or private bank\n3. Regular delivery: within 15 working days / 21 days of biometric enrolment\n4. Urgent delivery: within 7 working days / 10 days of biometric enrolment\n5. Super urgent delivery: within 2 working days of biometric enrolment\n6. Government employees with NOC/PRL get urgent-tier service at the regular fee, and super-urgent-tier service at the urgent fee\n7. Domestic fee (48 pages/5 years, incl. 15% VAT): Regular 4,025; Urgent 6,325; Super Urgent 8,625 BDT\n8. Domestic fee (48 pages/10 years, incl. 15% VAT): Regular 5,750; Urgent 8,050; Super Urgent 10,350 BDT\n9. Domestic fee (64 pages/5 years, incl. 15% VAT): Regular 6,325; Urgent 8,625; Super Urgent 12,075 BDT\n10. Domestic fee (64 pages/10 years, incl. 15% VAT): Regular 8,050; Urgent 10,350; Super Urgent 13,800 BDT\n11. Foreign mission fee (general applicant, 48 pages): 5-year Regular 100 / Urgent 150 USD; 10-year Regular 125 / Urgent 175 USD\n12. Foreign mission fee (general applicant, 64 pages): 5-year Regular 150 / Urgent 200 USD; 10-year Regular 175 / Urgent 225 USD\n13. Foreign mission fee (workers & students, 48 pages): 5-year Regular 30 / Urgent 45 USD; 10-year Regular 50 / Urgent 75 USD\n14. Foreign mission fee (workers & students, 64 pages): 5-year Regular 150 / Urgent 200 USD; 10-year Regular 175 / Urgent 225 USD",
+    "level": "detail",
+    "category": "epassport_process",
+    "source": "BD_ePassport_Process_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "'Application Status Check' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. অনলাইন রেজিস্ট্রেশন আইডি (OIDXXXXXXXXXX) অথবা আবেদন আইডি (XXXX-XXXXXXXXXX) লিখুন\n2. জন্মতারিখ নির্বাচন করুন — Format DD/MM/YYYY\n3. স্ট্যাটাস চেক করুন",
+    "question_en": "What do I need to do in the 'Application Status Check' step?",
+    "answer_en": "1. Enter the Online Registration ID (OIDXXXXXXXXXX) or Application ID (XXXX-XXXXXXXXXX)\n2. Select date of birth\n3. Check the application status",
+    "level": "detail",
+    "category": "epassport_process",
+    "source": "BD_ePassport_Process_Dataset__1_.xlsx"
+  }
+]

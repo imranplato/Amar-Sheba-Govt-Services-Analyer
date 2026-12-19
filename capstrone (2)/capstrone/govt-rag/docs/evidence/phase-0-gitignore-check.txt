@@ -1,0 +1,48 @@
+Phase 0 addendum: .gitignore dry-run check (decision D2)
+Date: 2026-10-14
+Machine: Windows 11 Pro, Git 2.55.0 (Git Bash)
+Secrets: none printed. Only file paths and ignore-rule matches are shown.
+
+Method
+------
+The project folder is NOT a git repository, and none was created in it.
+A throwaway bare repository was created in the session scratch directory
+(outside the project) and pointed at the project as its work tree, so git
+applied the new .gitignore without writing anything into the project:
+
+  git init -q --bare <scratch>/gitcheck
+  git --git-dir=<scratch>/gitcheck --work-tree=. ls-files -o --exclude-standard
+  git --git-dir=<scratch>/gitcheck --work-tree=. check-ignore -v .env .env.example \
+      data/processed/kb_chunks_all.json app/pipeline.pre_topk_bump_backup.py \
+      data/processed/kb_chunks_all.backup_20261008.json
+
+The scratch repository was deleted afterwards.
+
+Results
+-------
+Files that `git add .` would add: 262
+
+Sensitive-path check on those 262 paths, using the pattern
+  (^|/)\.env$ | \.venv/ | __pycache__ | backup | \.npy$ | dump | sqlite | tools/
+Matches: none (empty output).
+
+check-ignore -v output:
+  .gitignore:9:*.env                       .env                                  -> IGNORED
+  .gitignore:8:!.env.example               .env.example                          -> NOT ignored (kept, by negation)
+  .gitignore:63:*.pre_*backup*.py          app/pipeline.pre_topk_bump_backup.py  -> IGNORED
+  .gitignore:60:data/processed/*backup*.json  data/processed/kb_chunks_all.backup_20261008.json -> IGNORED
+  data/processed/kb_chunks_all.json        (no rule matched)                     -> NOT ignored (committed, as intended)
+
+Top-level breakdown of the 262 files: docs 72, app 38, data 37, tests 14,
+scripts 13, rag_datasets 8, docker 2, plus the root .py scripts,
+requirements.txt, README.md, STATUS.md, chat.html, .env.example and .gitignore.
+
+The data files that would be committed are all under 25 MB:
+  kb_chunks_all.json 5.9 MB, mouza_data_all.csv 12.1 MB, kb_chunks_from_qa.json 0.8 MB.
+Ignored on purpose: data/processed/mouza_lookup.sqlite (24 MB, derived) and the
+embedding cache (*.npy and manifests, rebuilt at startup).
+
+Not verified
+------------
+- The real `git init` and `git status` in the project. The user runs these (D2).
+- The result applies to the files present on 2026-10-14. New file types need a re-check.

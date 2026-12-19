@@ -1,0 +1,145 @@
+041
+Question (English): How is a company car provided by the employer valued for tax?
+Answer (English): The monthly taxable value is: up to 1500 cc: 15,000 Taka; above 1500 cc up to 2000 cc: 20,000 Taka; above 2000 cc up to 2500 cc: 30,000 Taka; above 2500 cc: 50,000 Taka.
+প্রশ্ন (বাংলা): নিয়োগকর্তার দেওয়া গাড়ির সুবিধা করের জন্য কীভাবে মূল্যায়ন হয়?
+উত্তর (বাংলা): মাসিক করযোগ্য মূল্য: ১৫০০ সিসি পর্যন্ত: ১৫,০০০ টাকা; ১৫০০ সিসির বেশি কিন্তু ২০০০ সিসি পর্যন্ত: ২০,০০০ টাকা; ২০০০ সিসির বেশি কিন্তু ২৫০০ সিসি পর্যন্ত: ৩০,০০০ টাকা; ২৫০০ সিসির বেশি: ৫০,০০০ টাকা।
+042
+Question (English): What part of a government employee's salary is taxable?
+Answer (English): Under SRO No. 225-Law/Income Tax-07/2023 (13 July 2023), for employees under the government pay scale, the basic salary, festival allowance and bonus (by whatever name) paid by the government are treated as taxable income.
+প্রশ্ন (বাংলা): সরকারি বেতন আদেশভুক্ত কর্মচারীর বেতনের কোন অংশ করযোগ্য?
+উত্তর (বাংলা): এস.আর.ও. নং ২২৫-আইন/আয়কর-০৭/২০২৩ (১৩ জুলাই ২০২৩) অনুযায়ী সরকারি বেতন আদেশভুক্ত কর্মচারীর সরকার প্রদত্ত মূল বেতন, উৎসব ভাতা ও বোনাস (যে নামেই অভিহিত হোক) করযোগ্য আয় হিসেবে বিবেচিত হবে।
+043
+Question (English): How is income from house rent calculated?
+Answer (English): Rental income = total rental value − allowable deductions. For a house, total rental value = annual value + any salami, premium or non-refundable amount received + any service, repair or maintenance charges paid by the tenant − vacancy allowance (allowed only if proven with electricity bills).
+প্রশ্ন (বাংলা): বাড়িভাড়া থেকে আয় কীভাবে পরিগণনা করা হয়?
+উত্তর (বাংলা): ভাড়া হইতে আয় = মোট ভাড়ামূল্য − অনুমোদনযোগ্য খরচ। গৃহসম্পত্তির ক্ষেত্রে মোট ভাড়ামূল্য = বার্ষিক মূল্য + প্রাপ্ত সেলামি, প্রিমিয়াম বা অফেরতযোগ্য অঙ্ক + ভাড়াটিয়া কর্তৃক পরিশোধিত সার্ভিস চার্জ, মেরামত ও রক্ষণাবেক্ষণ চার্জ − শূন্যতা ভাতা (কেবল বিদ্যুৎ বিল দিয়ে প্রমাণিত হলে অনুমোদনযোগ্য)।
+044
+Question (English): What expenses can be deducted from house rent income?
+Answer (English): Allowable deductions include: insurance premium against damage to the house; interest on a loan from a bank or finance company to buy, build, renovate or rebuild the house; non-capital taxes, fees or annual charges on the house; pre-letting interest spread equally over three years; and a fixed allowance for rent collection, utilities, repair and maintenance of 30% of rental value for commercial property and 25% for non-commercial property.
+প্রশ্ন (বাংলা): বাড়িভাড়ার আয় থেকে কোন কোন খরচ বাদ দেওয়া যায়?
+উত্তর (বাংলা): অনুমোদনযোগ্য খরচ: গৃহসম্পত্তির ক্ষতির বিপরীতে বীমার প্রিমিয়াম; গৃহ অর্জন, নির্মাণ, সংস্কার বা পুনর্নির্মাণে ব্যাংক বা ফাইন্যান্স কোম্পানির ঋণের সুদ; গৃহসম্পত্তির উপর মূলধনি প্রকৃতির নয় এমন কর, ফি বা বার্ষিক চার্জ; ভাড়াপূর্ব সময়ের সুদ তিন বছরে সমকিস্তিতে; এবং ভাড়া সংগ্রহ, ইউটিলিটি, মেরামত ও রক্ষণাবেক্ষণের জন্য নির্দিষ্ট হারে খরচ — বাণিজ্যিক সম্পত্তিতে ভাড়ামূল্যের ৩০% এবং অবাণিজ্যিক সম্পত্তিতে ২৫%।
+045
+Question (English): Do I need to deposit house rent in a bank account?
+Answer (English): Yes. If total monthly rent from one or more tenants exceeds 25,000 Taka, the owner must deposit the rent in a bank account. Otherwise, a penalty of 50% of the tax payable on the house property income or 5,000 Taka, whichever is higher, may be imposed.
+প্রশ্ন (বাংলা): বাড়িভাড়ার টাকা কি ব্যাংক হিসাবে জমা দিতে হয়?
+উত্তর (বাংলা): হ্যাঁ। এক বা একাধিক ভাড়াটিয়ার কাছ থেকে মাসিক মোট ভাড়া ২৫,০০০ টাকার বেশি হলে বাড়ির মালিককে ভাড়া ব্যাংক হিসাবে জমা করতে হবে। অন্যথায় গৃহসম্পত্তি থেকে আয়ের উপর প্রদেয় করের ৫০% অথবা ৫,০০০ টাকা, যেটি বেশি, জরিমানা আরোপ হতে পারে।
+046
+Question (English): What counts as agricultural income for tax purposes?
+Answer (English): Income from agricultural activities, including horticulture, livestock and bird rearing, natural use of land, poultry and fish farming, reptile farming, nurseries, cultivation on land or in water, egg and milk production, timber, grass and shrub production, fruit, flower and honey production, and seed production.
+প্রশ্ন (বাংলা): করের ক্ষেত্রে কৃষি আয় কী?
+উত্তর (বাংলা): কৃষি সম্পর্কিত কার্যাবলি থেকে অর্জিত আয়, যার মধ্যে আছে উদ্যান পালন, পশু-পাখি পালন, ভূমির প্রাকৃতিক ব্যবহার, হাঁস-মুরগি ও মাছের খামার, সরীসৃপ জাতীয় প্রাণীর খামার, নার্সারি, ভূমিতে বা জলে চাষাবাদ, ডিম-দুধ উৎপাদন, কাঠ, তৃণ ও গুল্ম উৎপাদন, ফল, ফুল ও মধু উৎপাদন এবং বীজ উৎপাদন।
+047
+Question (English): Is agricultural income tax-free in Bangladesh?
+Answer (English): An individual's agricultural income up to 5 lakh Taka is tax-free, provided the person has no income other than agricultural income and income from financial assets.
+প্রশ্ন (বাংলা): বাংলাদেশে কৃষি আয় কি করমুক্ত?
+উত্তর (বাংলা): কোনো ব্যক্তির কৃষি হইতে আয় ৫ লক্ষ টাকা পর্যন্ত করমুক্ত, যদি তার কৃষি আয় ও আর্থিক পরিসম্পদ থেকে আয় ছাড়া অন্য কোনো আয় না থাকে।
+048
+Question (English): What is a tax rebate?
+Answer (English): A tax rebate is a kind of tax relief: a legal reduction against a taxpayer's gross tax. It is only available if the taxpayer has a tax liability; with no tax liability, no rebate is given. If the rebate claimed is more than the tax, the minimum tax must still be paid.
+প্রশ্ন (বাংলা): কর রেয়াত কী?
+উত্তর (বাংলা): কর রেয়াত এক ধরনের কর অব্যাহতি — করদাতার মোট করদায়ের বিপরীতে আইনানুযায়ী ছাড়। করদায় থাকলেই কেবল রেয়াত পাওয়া যায়; কোনো করদায় না থাকলে রেয়াত পাওয়া যাবে না। দাবিকৃত রেয়াত করদায়ের চেয়ে বেশি হলে ন্যূনতম কর পরিশোধ করতেই হবে।
+049
+Question (English): How is the investment tax rebate calculated?
+Answer (English): Under section 78, the rebate is the lowest of: (a) 3% of total income (excluding tax-exempt income, reduced-rate income, share income from a firm or AOP, and final-tax income); (b) 15% of total eligible investment; or (c) 10 lakh Taka.
+প্রশ্ন (বাংলা): বিনিয়োগজনিত কর রেয়াত কীভাবে পরিগণনা করা হয়?
+উত্তর (বাংলা): ধারা ৭৮ অনুযায়ী রেয়াত হবে নিচের তিনটির মধ্যে যেটি কম: (ক) মোট আয়ের ৩% (কর অব্যাহতিপ্রাপ্ত আয়, হ্রাসকৃত করহারের আয়, অংশীদারি ফার্ম বা ব্যক্তিসংঘ থেকে প্রাপ্ত শেয়ার আয় এবং চূড়ান্ত করদায়ের আয় বাদ দিয়ে); (খ) মোট অনুমোদনযোগ্য বিনিয়োগের ১৫%; অথবা (গ) ১০ লক্ষ টাকা।
+050
+Question (English): Which investments qualify for tax rebate?
+Answer (English): Eligible investments include: life insurance premium or deferred annuity; contributions to provident funds (under the Provident Fund Act 1925 and recognised funds); approved superannuation fund contributions; up to 5 lakh Taka in government securities; up to 5 lakh Taka in unit certificates, mutual funds or ETFs; deposit pension or monthly savings schemes up to 1,20,000 Taka a year; any amount in the Universal Pension Scheme; new investment in listed securities; and contributions to welfare or group insurance funds.
+প্রশ্ন (বাংলা): কোন কোন বিনিয়োগে কর রেয়াত পাওয়া যায়?
+উত্তর (বাংলা): রেয়াতযোগ্য বিনিয়োগ: জীবন বীমার প্রিমিয়াম বা ডেফার্ড অ্যানুইটি; ভবিষ্য তহবিলে চাঁদা (ভবিষ্য তহবিল আইন ১৯২৫ প্রযোজ্য ও স্বীকৃত তহবিল); অনুমোদিত বার্ধক্য তহবিলে চাঁদা; সরকারি সিকিউরিটিজে সর্বোচ্চ ৫ লক্ষ টাকা; ইউনিট সার্টিফিকেট, মিউচুয়াল ফান্ড বা ইটিএফ-এ সর্বোচ্চ ৫ লক্ষ টাকা; ডিপোজিট পেনশন বা মাসিক সঞ্চয় স্কিমে বছরে সর্বোচ্চ ১,২০,০০০ টাকা; সর্বজনীন পেনশন স্কিমে যেকোনো পরিমাণ চাঁদা; তালিকাভুক্ত সিকিউরিটিজে নতুন বিনিয়োগ; এবং কল্যাণ তহবিল বা গোষ্ঠী বীমা তহবিলে চাঁদা।
+051
+Question (English): What is the maximum DPS investment allowed for tax rebate?
+Answer (English): Contributions to a deposit pension or monthly savings scheme at a scheduled bank or financial institution qualify up to 1,20,000 Taka per year. Anything above that is not counted.
+প্রশ্ন (বাংলা): ডিপিএস-এ সর্বোচ্চ কত টাকা বিনিয়োগ কর রেয়াতের জন্য গ্রহণযোগ্য?
+উত্তর (বাংলা): তফসিলি ব্যাংক বা আর্থিক প্রতিষ্ঠানের ডিপোজিট পেনশন বা মাসিক সঞ্চয় স্কিমে বছরে সর্বোচ্চ ১,২০,০০০ টাকা পর্যন্ত রেয়াতযোগ্য। এর বেশি অংশ বিবেচিত হবে না।
+052
+Question (English): Do donations qualify for tax rebate?
+Answer (English): Yes. Eligible donations include: to approved charitable hospitals outside City Corporation areas; to Zakat funds; to organisations for the welfare of persons with disabilities; to the Liberation War Museum, icddr,b and CRP Savar; to government-approved public welfare or educational institutions; to listed foundations such as Bangladesh Thalassemia Foundation, SOS Children's Villages, Ahsania Mission and Gonoshasthaya Kendra; and to national institutions preserving the memory of the Liberation War.
+প্রশ্ন (বাংলা): দান কি কর রেয়াতের জন্য গ্রহণযোগ্য?
+উত্তর (বাংলা): হ্যাঁ। রেয়াতযোগ্য দানের মধ্যে আছে: সিটি কর্পোরেশনের বাইরে অনুমোদিত দাতব্য হাসপাতালে দান; যাকাত তহবিলে দান; প্রতিবন্ধীদের কল্যাণে প্রতিষ্ঠানে দান; মুক্তিযুদ্ধ জাদুঘর, আইসিডিডিআর,বি ও সিআরপি সাভারে দান; সরকার অনুমোদিত জনকল্যাণমূলক বা শিক্ষা প্রতিষ্ঠানে দান; বাংলাদেশ থ্যালাসেমিয়া ফাউন্ডেশন, এসওএস চিলড্রেনস ভিলেজ, আহ্ছানিয়া মিশন ও গণস্বাস্থ্য কেন্দ্রের মতো তালিকাভুক্ত প্রতিষ্ঠানে দান; এবং মুক্তিযুদ্ধের স্মৃতি রক্ষার্থে জাতীয় পর্যায়ের প্রতিষ্ঠানে অনুদান।
+053
+Question (English): Can I claim tax rebate for buying a laptop?
+Answer (English): No. Buying a laptop is not an eligible investment for tax rebate. The guide's example excludes a 1,00,000 Taka laptop purchase from the eligible investment amount.
+প্রশ্ন (বাংলা): ল্যাপটপ কেনার জন্য কি কর রেয়াত পাওয়া যায়?
+উত্তর (বাংলা): না। ল্যাপটপ ক্রয় কর রেয়াতের জন্য অনুমোদনযোগ্য বিনিয়োগ নয়। নির্দেশিকার উদাহরণে ১,০০,০০০ টাকার ল্যাপটপ ক্রয় অনুমোদনযোগ্য বিনিয়োগ থেকে বাদ দেওয়া হয়েছে।
+054
+Question (English): Example: income 17 lakh, eligible investment 4.3 lakh — how much is the rebate?
+Answer (English): The rebate is the lowest of: 3% of 17,00,000 = 51,000; 15% of 4,30,000 = 64,500; or 10,00,000. So the rebate is 51,000 Taka. With gross tax of 1,90,000 Taka, the net tax payable is 1,39,000 Taka.
+প্রশ্ন (বাংলা): উদাহরণ: আয় ১৭ লক্ষ, অনুমোদনযোগ্য বিনিয়োগ ৪.৩ লক্ষ — রেয়াত কত হবে?
+উত্তর (বাংলা): রেয়াত হবে এগুলোর মধ্যে সবচেয়ে কম: ১৭,০০,০০০ টাকার ৩% = ৫১,০০০; ৪,৩০,০০০ টাকার ১৫% = ৬৪,৫০০; অথবা ১০,০০,০০০। তাই রেয়াত ৫১,০০০ টাকা। মোট করদায় ১,৯০,০০০ টাকা হলে নিট প্রদেয় কর ১,৩৯,০০০ টাকা।
+055
+Question (English): Do I lose the tax rebate if I file my return late?
+Answer (English): Yes. A taxpayer who has filed returns before but fails to file the 2025-2026 return by 30 November 2025 loses the investment tax rebate. Tax is then calculated on total income without deducting any rebate.
+প্রশ্ন (বাংলা): দেরিতে রিটার্ন দাখিল করলে কি কর রেয়াত হারাতে হয়?
+উত্তর (বাংলা): হ্যাঁ। যে করদাতা আগে রিটার্ন দাখিল করেছেন, তিনি ৩০ নভেম্বর ২০২৫-এর মধ্যে ২০২৫-২০২৬ করবর্ষের রিটার্ন দাখিল করতে ব্যর্থ হলে বিনিয়োগজনিত কর রেয়াত পাবেন না। তখন কোনো রেয়াত বাদ না দিয়ে মোট আয়ের উপর কর পরিগণনা করতে হবে।
+056
+Question (English): What is the minimum tax for individuals based on location?
+Answer (English): For taxpayers with income above the tax-free limit: 5,000 Taka in Dhaka North, Dhaka South and Chattogram City Corporation areas; 4,000 Taka in other City Corporation areas; and 3,000 Taka in areas outside City Corporations.
+প্রশ্ন (বাংলা): এলাকাভেদে ব্যক্তি করদাতার ন্যূনতম কর কত?
+উত্তর (বাংলা): করমুক্ত সীমার বেশি আয় থাকা করদাতাদের জন্য: ঢাকা উত্তর, ঢাকা দক্ষিণ ও চট্টগ্রাম সিটি কর্পোরেশন এলাকায় ৫,০০০ টাকা; অন্যান্য সিটি কর্পোরেশন এলাকায় ৪,০০০ টাকা; এবং সিটি কর্পোরেশনের বাইরের এলাকায় ৩,০০০ টাকা।
+057
+Question (English): Do I have to pay minimum tax if my tax after rebate is zero?
+Answer (English): Yes. If your income is above the tax-free limit and your tax, before or after the investment rebate, is below the minimum tax, zero or negative, you must still pay the minimum tax for your area.
+প্রশ্ন (বাংলা): রেয়াতের পর কর শূন্য হলে কি ন্যূনতম কর দিতে হবে?
+উত্তর (বাংলা): হ্যাঁ। আয় করমুক্ত সীমার বেশি হলে এবং রেয়াতের আগে বা পরে প্রদেয় কর ন্যূনতম করের চেয়ে কম, শূন্য বা ঋণাত্মক হলেও এলাকার জন্য প্রযোজ্য ন্যূনতম কর পরিশোধ করতে হবে।
+058
+Question (English): How is my location decided for minimum tax?
+Answer (English): It is based on where you live, not where you earn. If you lived in more than one place in the year, the place where you stayed longest applies. For business income, the main place of business applies. For a salaried person who worked in several places, the place where they worked longest applies. For a non-resident, the address used in Bangladesh applies.
+প্রশ্ন (বাংলা): ন্যূনতম করের জন্য আমার অবস্থান কীভাবে নির্ধারিত হয়?
+উত্তর (বাংলা): আয় যেখানেই অর্জিত হোক, আপনি যেখানে অবস্থান করেন তার ভিত্তিতে নির্ধারিত হয়। একই বছরে একাধিক স্থানে থাকলে যেখানে সবচেয়ে বেশি সময় থেকেছেন সেটি প্রযোজ্য। ব্যবসা আয়ের ক্ষেত্রে ব্যবসার মুখ্য স্থান প্রযোজ্য। চাকরিজীবী একাধিক স্থানে কর্মরত থাকলে যেখানে বেশি সময় কর্মরত ছিলেন সেটি প্রযোজ্য। অনিবাসীর ক্ষেত্রে বাংলাদেশে ব্যবহৃত ঠিকানা প্রযোজ্য।
+059
+Question (English): I worked 8 months in Dhaka North City Corporation and 4 months in Savar. Which location should I select?
+Answer (English): Select Dhaka North City Corporation, because that is where you worked longer.
+প্রশ্ন (বাংলা): আমি ৮ মাস ঢাকা উত্তর সিটি কর্পোরেশন ও ৪ মাস সাভারে চাকরি করেছি। কোন লোকেশন সিলেক্ট করব?
+উত্তর (বাংলা): ঢাকা উত্তর সিটি কর্পোরেশন সিলেক্ট করবেন, কারণ সেখানে বেশি সময় কর্মরত ছিলেন।
+060
+Question (English): Which incomes are subject to final tax?
+Answer (English): Final tax applies to: tax deducted from savings certificate (Sanchayapatra) interest (section 105); compensation for property acquisition (section 111); cash export subsidy (section 112); and tax collected on property transfer (section 125).
+প্রশ্ন (বাংলা): কোন কোন আয়ের উপর চূড়ান্ত কর প্রযোজ্য?
+উত্তর (বাংলা): চূড়ান্ত কর প্রযোজ্য: সঞ্চয়পত্রের মুনাফা থেকে কর্তিত কর (ধারা ১০৫); সম্পত্তি অধিগ্রহণের ক্ষতিপূরণ (ধারা ১১১); নগদ রপ্তানি ভর্তুকি (ধারা ১১২); এবং সম্পত্তি হস্তান্তর থেকে সংগৃহীত কর (ধারা ১২৫)।
+061
+Question (English): What happens if I paid more minimum tax than regular tax in a year?
+Answer (English): The extra amount paid because minimum tax was higher can be adjusted in a later year when regular tax is higher than minimum tax. Any part not fully adjusted can be carried forward to following years.
+প্রশ্ন (বাংলা): কোনো বছরে নিয়মিত করের চেয়ে বেশি ন্যূনতম কর দিলে কী হয়?
+উত্তর (বাংলা): ন্যূনতম কর বেশি হওয়ার কারণে যে অতিরিক্ত কর দেওয়া হয়েছে, তা পরবর্তী যে বছরে নিয়মিত কর ন্যূনতম করের চেয়ে বেশি হবে সে বছরে সমন্বয় করা যাবে। সম্পূর্ণ সমন্বয় না হলে অসমন্বিত অংশ পরবর্তী বছরগুলোতে জের টানা যাবে।
+062
+Question (English): What are the wealth surcharge rates for individuals?
+Answer (English): Surcharge is charged on tax payable (excluding environmental surcharge) based on net assets: up to 4 crore Taka: nil; above 4 crore up to 10 crore, or owning more than one car in own name, or house property totalling over 8,000 sq ft: 10%; above 10 crore up to 20 crore: 20%; above 20 crore up to 50 crore: 30%; above 50 crore: 35%.
+প্রশ্ন (বাংলা): ব্যক্তি করদাতার সম্পদের উপর সারচার্জের হার কত?
+উত্তর (বাংলা): নিট পরিসম্পদের ভিত্তিতে প্রদেয় করের উপর (পরিবেশ সারচার্জ ছাড়া) সারচার্জ: ৪ কোটি টাকা পর্যন্ত: শূন্য; ৪ কোটির বেশি কিন্তু ১০ কোটি পর্যন্ত, অথবা নিজ নামে একাধিক মোটর গাড়ি, অথবা মোট ৮,০০০ বর্গফুটের বেশি গৃহ-সম্পত্তি: ১০%; ১০ কোটির বেশি কিন্তু ২০ কোটি পর্যন্ত: ২০%; ২০ কোটির বেশি কিন্তু ৫০ কোটি পর্যন্ত: ৩০%; ৫০ কোটির বেশি: ৩৫%।
+063
+Question (English): If my net assets are below 4 crore but I own two cars, do I pay surcharge?
+Answer (English): Yes. Owning more than one motor car in your own name triggers a 10% surcharge even if net assets are below 4 crore Taka. Example: net assets 1.3 crore, two cars, tax 30,000 Taka → surcharge 3,000 Taka.
+প্রশ্ন (বাংলা): নিট সম্পদ ৪ কোটির কম কিন্তু দুটি গাড়ি থাকলে কি সারচার্জ দিতে হবে?
+উত্তর (বাংলা): হ্যাঁ। নিজ নামে একাধিক মোটর গাড়ি থাকলে নিট সম্পদ ৪ কোটি টাকার কম হলেও ১০% সারচার্জ প্রযোজ্য। উদাহরণ: নিট সম্পদ ১.৩ কোটি, দুটি গাড়ি, কর ৩০,০০০ টাকা → সারচার্জ ৩,০০০ টাকা।
+064
+Question (English): I have assets under 4 crore, no house over 8,000 sq ft, one motorcycle and one car. Do I pay surcharge?
+Answer (English): No. Surcharge does not apply in this case. Motorcycles are not counted as 'motor cars' for surcharge, so you own only one car.
+প্রশ্ন (বাংলা): আমার সম্পদ ৪ কোটির কম, ৮,০০০ বর্গফুটের বাড়ি নেই, একটি মোটরসাইকেল ও একটি গাড়ি আছে। সারচার্জ কি দিতে হবে?
+উত্তর (বাংলা): না, এক্ষেত্রে সারচার্জ প্রযোজ্য নয়। সারচার্জের ক্ষেত্রে মোটরসাইকেল ‘মোটর গাড়ি’ হিসেবে গণ্য হয় না, তাই আপনার গাড়ি একটিই।
+065
+Question (English): How much advance income tax do car owners pay at registration or fitness renewal?
+Answer (English): Per vehicle: up to 1500 cc (75 kW): 25,000 Taka; above 1500 up to 2000 cc: 50,000; above 2000 up to 2500 cc: 75,000; above 2500 up to 3000 cc: 1,25,000; above 3000 up to 3500 cc: 1,50,000; above 3500 cc: 2,00,000; microbus: 30,000. For every vehicle beyond the first, the rate is 50% higher.
+প্রশ্ন (বাংলা): গাড়ির নিবন্ধন বা ফিটনেস নবায়নের সময় মালিককে কত অগ্রিম আয়কর দিতে হয়?
+উত্তর (বাংলা): প্রতিটি গাড়ির জন্য: ১৫০০ সিসি (৭৫ কিলোওয়াট) পর্যন্ত: ২৫,০০০ টাকা; ১৫০০-এর বেশি ২০০০ সিসি পর্যন্ত: ৫০,০০০; ২০০০-এর বেশি ২৫০০ সিসি পর্যন্ত: ৭৫,০০০; ২৫০০-এর বেশি ৩০০০ সিসি পর্যন্ত: ১,২৫,০০০; ৩০০০-এর বেশি ৩৫০০ সিসি পর্যন্ত: ১,৫০,০০০; ৩৫০০ সিসির বেশি: ২,০০,০০০; মাইক্রোবাস: ৩০,০০০। প্রথমটির পর প্রতিটি অতিরিক্ত গাড়ির জন্য ৫০% বেশি হারে কর দিতে হবে।
+066
+Question (English): What is the environmental surcharge on cars?
+Answer (English): An individual with more than one car pays environmental surcharge for each car except the one with the lowest rate: up to 1500 cc: 25,000 Taka; above 1500 up to 2000 cc: 50,000; above 2000 up to 2500 cc: 75,000; above 2500 up to 3000 cc: 1,50,000; above 3000 up to 3500 cc: 2,00,000; above 3500 cc: 3,50,000.
+প্রশ্ন (বাংলা): গাড়ির উপর পরিবেশ সারচার্জ কত?
+উত্তর (বাংলা): একাধিক গাড়ির মালিক ব্যক্তিকে সর্বনিম্ন হারের গাড়িটি বাদে প্রতিটি গাড়ির জন্য পরিবেশ সারচার্জ দিতে হয়: ১৫০০ সিসি পর্যন্ত: ২৫,০০০ টাকা; ১৫০০-এর বেশি ২০০০ সিসি পর্যন্ত: ৫০,০০০; ২০০০-এর বেশি ২৫০০ সিসি পর্যন্ত: ৭৫,০০০; ২৫০০-এর বেশি ৩০০০ সিসি পর্যন্ত: ১,৫০,০০০; ৩০০০-এর বেশি ৩৫০০ সিসি পর্যন্ত: ২,০০,০০০; ৩৫০০ সিসির বেশি: ৩,৫০,০০০।
+067
+Question (English): Is environmental surcharge payable on electric cars?
+Answer (English): No. From 1 July 2025, environmental surcharge does not apply to electric cars for tax year 2026-2027.
+প্রশ্ন (বাংলা): ইলেকট্রিক গাড়ির উপর কি পরিবেশ সারচার্জ দিতে হয়?
+উত্তর (বাংলা): না। ১ জুলাই ২০২৫ থেকে ২০২৬-২০২৭ করবর্ষের জন্য ইলেকট্রিক গাড়ির উপর পরিবেশ সারচার্জ প্রযোজ্য হবে না।
+068
+Question (English): Is advance tax paid on a car refundable if it is more than my regular tax?
+Answer (English): No. If the advance tax paid on a car is more than the tax payable at regular rates, no further tax is due, but the excess advance tax is not refundable.
+প্রশ্ন (বাংলা): গাড়ির অগ্রিম কর নিয়মিত করের চেয়ে বেশি হলে কি তা ফেরত পাওয়া যায়?
+উত্তর (বাংলা): না। গাড়ির জন্য পরিশোধিত অগ্রিম কর নিয়মিত হারে প্রদেয় করের চেয়ে বেশি হলে আর কোনো কর দিতে হয় না, তবে অতিরিক্ত অগ্রিম কর ফেরতযোগ্য নয়।
+069
+Question (English): How is tax calculated if I file my return after the deadline?
+Answer (English): Under section 174: A = B + (B − C) × D × 0.02, where A is total tax payable; B is the tax that would have been payable without most exemptions and rebates; C is advance tax plus tax deducted at source; and D is the number of months after the deadline (maximum 24, with part of a month counted as a full month).
+প্রশ্ন (বাংলা): নির্দিষ্ট তারিখের পরে রিটার্ন দাখিল করলে কর কীভাবে হিসাব হয়?
+উত্তর (বাংলা): ধারা ১৭৪ অনুযায়ী: ক = খ + (খ − গ) × ঘ × ০.০২, যেখানে ক = মোট প্রদেয় কর; খ = অধিকাংশ কর অব্যাহতি ও রেয়াত ছাড়া যে কর হতো; গ = অগ্রিম কর ও উৎসে করের সমষ্টি; ঘ = নির্দিষ্ট তারিখ অতিক্রান্ত হওয়ার পর মাসের সংখ্যা (সর্বোচ্চ ২৪; মাসের ভগ্নাংশও পূর্ণ মাস হিসেবে গণ্য)।

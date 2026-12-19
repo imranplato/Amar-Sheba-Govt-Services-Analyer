@@ -1,0 +1,307 @@
+{
+ "description": "Bangladesh Land Service question bank (50 questions, 7 segments), supplied by the project owner; English and Bangla verbatim.",
+ "header_en": "Land Service Questions — Segment Wise",
+ "header_bn": "ভূমিসেবা সংক্রান্ত প্রশ্ন — সেগমেন্ট অনুযায়ী",
+ "num_questions": 50,
+ "categories": [
+  {
+   "code": "1",
+   "title_en": "Segment 1: Land Mutation (Questions 1–10)",
+   "title_bn": "Segment 1: নামজারি (প্রশ্ন ১–১০)",
+   "questions": [
+    {
+     "id": 1,
+     "en": "How can I apply for land mutation after purchasing land?",
+     "bn": "জমি ক্রয় করার পর নিজের নামে নামজারি কীভাবে করব?"
+    },
+    {
+     "id": 2,
+     "en": "What is land mutation and why is it necessary?",
+     "bn": "নামজারি কী এবং কেন এটি করা প্রয়োজন?"
+    },
+    {
+     "id": 3,
+     "en": "What documents are required for online land mutation?",
+     "bn": "অনলাইনে নামজারির জন্য কী কী কাগজপত্র লাগে?"
+    },
+    {
+     "id": 4,
+     "en": "How much government fee is required for land mutation?",
+     "bn": "নামজারি করতে কত টাকা সরকারি ফি দিতে হয়?"
+    },
+    {
+     "id": 5,
+     "en": "How long does it usually take to complete land mutation?",
+     "bn": "নামজারি সম্পন্ন হতে সাধারণত কতদিন সময় লাগে?"
+    },
+    {
+     "id": 6,
+     "en": "How can I check the current status of my land mutation application?",
+     "bn": "আমার নামজারি আবেদনের বর্তমান অবস্থা কীভাবে চেক করব?"
+    },
+    {
+     "id": 7,
+     "en": "How can I reapply if my land mutation application is rejected?",
+     "bn": "নামজারি আবেদন বাতিল হলে পুনরায় কীভাবে আবেদন করব?"
+    },
+    {
+     "id": 8,
+     "en": "How can I apply for mutation of inherited land?",
+     "bn": "উত্তরাধিকার সূত্রে পাওয়া জমির নামজারি কীভাবে করব?"
+    },
+    {
+     "id": 9,
+     "en": "Can multiple owners apply for joint land mutation?",
+     "bn": "জমির একাধিক মালিক থাকলে যৌথ নামজারি করা যাবে কি?"
+    },
+    {
+     "id": 10,
+     "en": "What is the difference between a mutation khatian and an original khatian?",
+     "bn": "নামজারি খতিয়ান ও মূল খতিয়ানের মধ্যে পার্থক্য কী?"
+    }
+   ]
+  },
+  {
+   "code": "2",
+   "title_en": "Segment 2: Khatian and Porcha (Questions 11–18)",
+   "title_bn": "Segment 2: খতিয়ান ও পর্চা (প্রশ্ন ১১–১৮)",
+   "questions": [
+    {
+     "id": 11,
+     "en": "What is a khatian and why is it necessary?",
+     "bn": "খতিয়ান কী এবং এটি কেন প্রয়োজন?"
+    },
+    {
+     "id": 12,
+     "en": "How can I search for land records online?",
+     "bn": "অনলাইনে জমির খতিয়ান কীভাবে অনুসন্ধান করব?"
+    },
+    {
+     "id": 13,
+     "en": "How can I download my land porcha online?",
+     "bn": "অনলাইনে নিজের জমির পর্চা কীভাবে ডাউনলোড করব?"
+    },
+    {
+     "id": 14,
+     "en": "How can I collect a certified copy of a khatian?",
+     "bn": "সার্টিফাইড খতিয়ানের কপি কীভাবে সংগ্রহ করব?"
+    },
+    {
+     "id": 15,
+     "en": "What is the difference between CS, SA, RS, and BS khatians?",
+     "bn": "CS, SA, RS ও BS খতিয়ানের মধ্যে পার্থক্য কী?"
+    },
+    {
+     "id": 16,
+     "en": "How can I find land records if I do not know the khatian number?",
+     "bn": "খতিয়ান নম্বর জানা না থাকলে কীভাবে জমির রেকর্ড খুঁজে পাব?"
+    },
+    {
+     "id": 17,
+     "en": "How can I correct the owner's name if it is wrong in the khatian?",
+     "bn": "খতিয়ানে মালিকের নাম ভুল থাকলে কীভাবে সংশোধন করব?"
+    },
+    {
+     "id": 18,
+     "en": "What should I do if an old khatian is not available online?",
+     "bn": "পুরোনো খতিয়ান অনলাইনে পাওয়া না গেলে কী করণীয়?"
+    }
+   ]
+  },
+  {
+   "code": "3",
+   "title_en": "Segment 3: Land Development Tax (Questions 19–26)",
+   "title_bn": "Segment 3: ভূমি উন্নয়ন কর / খাজনা (প্রশ্ন ১৯–২৬)",
+   "questions": [
+    {
+     "id": 19,
+     "en": "How can I pay land development tax online?",
+     "bn": "অনলাইনে জমির খাজনা কীভাবে পরিশোধ করব?"
+    },
+    {
+     "id": 20,
+     "en": "What information is required to pay land development tax online?",
+     "bn": "ভূমি উন্নয়ন কর পরিশোধ করতে কী কী তথ্য প্রয়োজন?"
+    },
+    {
+     "id": 21,
+     "en": "How can I register to pay land development tax online?",
+     "bn": "অনলাইনে ভূমি উন্নয়ন কর দেওয়ার জন্য কীভাবে নিবন্ধন করব?"
+    },
+    {
+     "id": 22,
+     "en": "Can I pay land tax through mobile banking?",
+     "bn": "মোবাইল ব্যাংকিংয়ের মাধ্যমে কি জমির খাজনা দেওয়া যায়?"
+    },
+    {
+     "id": 23,
+     "en": "What is a Dakhila and how can I download it?",
+     "bn": "ভূমি উন্নয়ন করের দাখিলা কী এবং এটি কীভাবে ডাউনলোড করব?"
+    },
+    {
+     "id": 24,
+     "en": "How can I pay previous years' outstanding land tax?",
+     "bn": "আগের বছরের বকেয়া খাজনা কীভাবে পরিশোধ করব?"
+    },
+    {
+     "id": 25,
+     "en": "How can I check how much land tax I need to pay?",
+     "bn": "জমির খাজনা কত টাকা দিতে হবে তা কীভাবে জানব?"
+    },
+    {
+     "id": 26,
+     "en": "What should I do if I do not receive a Dakhila after paying land tax online?",
+     "bn": "অনলাইনে খাজনা পরিশোধ করার পরও দাখিলা না পেলে কী করব?"
+    }
+   ]
+  },
+  {
+   "code": "4",
+   "title_en": "Segment 4: Land Ownership and Inheritance (Questions 27–34)",
+   "title_bn": "Segment 4: জমির মালিকানা ও উত্তরাধিকার (প্রশ্ন ২৭–৩৪)",
+   "questions": [
+    {
+     "id": 27,
+     "en": "How can I verify the actual owner of a piece of land?",
+     "bn": "কোনো জমির প্রকৃত মালিক কে তা কীভাবে যাচাই করব?"
+    },
+    {
+     "id": 28,
+     "en": "What documents should I check before purchasing land?",
+     "bn": "জমি কেনার আগে কী কী কাগজপত্র যাচাই করা উচিত?"
+    },
+    {
+     "id": 29,
+     "en": "What is the difference between a land deed and a khatian?",
+     "bn": "দলিল ও খতিয়ানের মধ্যে পার্থক্য কী?"
+    },
+    {
+     "id": 30,
+     "en": "How is inherited property divided among brothers and sisters?",
+     "bn": "পৈতৃক সম্পত্তির জমি ভাই-বোনদের মধ্যে কীভাবে ভাগ হবে?"
+    },
+    {
+     "id": 31,
+     "en": "How can I prove ownership of inherited land?",
+     "bn": "ওয়ারিশ সূত্রে পাওয়া জমির মালিকানা কীভাবে প্রমাণ করব?"
+    },
+    {
+     "id": 32,
+     "en": "How can land be transferred to legal heirs after the owner's death?",
+     "bn": "একজন ব্যক্তি মারা গেলে তার জমি উত্তরাধিকারীদের নামে কীভাবে হস্তান্তর হবে?"
+    },
+    {
+     "id": 33,
+     "en": "What should I do if the same land is sold to multiple buyers?",
+     "bn": "একই জমি একাধিক ব্যক্তির কাছে বিক্রি হলে কী করণীয়?"
+    },
+    {
+     "id": 34,
+     "en": "How can I collect a new copy if my land deed is lost?",
+     "bn": "জমির দলিল হারিয়ে গেলে নতুন কপি কীভাবে সংগ্রহ করব?"
+    }
+   ]
+  },
+  {
+   "code": "5",
+   "title_en": "Segment 5: Land Measurement, Plot and Mouza Map (Questions 35–40)",
+   "title_bn": "Segment 5: জমির পরিমাপ, দাগ ও মৌজা ম্যাপ (প্রশ্ন ৩৫–৪০)",
+   "questions": [
+    {
+     "id": 35,
+     "en": "What is a land dag number and how can I find it?",
+     "bn": "জমির দাগ নম্বর কী এবং এটি কীভাবে খুঁজে বের করব?"
+    },
+    {
+     "id": 36,
+     "en": "What is a mouza and how can I find its number?",
+     "bn": "মৌজা কী এবং মৌজা নম্বর কীভাবে জানব?"
+    },
+    {
+     "id": 37,
+     "en": "How can I view a mouza map online?",
+     "bn": "অনলাইনে জমির মৌজা ম্যাপ কীভাবে দেখব?"
+    },
+    {
+     "id": 38,
+     "en": "How can I convert land measurements between decimal, katha, bigha, and acre?",
+     "bn": "জমির পরিমাণ শতাংশ, কাঠা, বিঘা ও একরে কীভাবে হিসাব করব?"
+    },
+    {
+     "id": 39,
+     "en": "What should I do if the land area mentioned in the deed differs from the actual land area?",
+     "bn": "দলিলে উল্লেখিত জমির পরিমাণ ও বাস্তব জমির পরিমাণ আলাদা হলে কী করব?"
+    },
+    {
+     "id": 40,
+     "en": "How can I determine the boundaries of my land?",
+     "bn": "নিজের জমির সীমানা কীভাবে নির্ধারণ করব?"
+    }
+   ]
+  },
+  {
+   "code": "6",
+   "title_en": "Segment 6: Land Registration, Deed and Transfer (Questions 41–45)",
+   "title_bn": "Segment 6: জমি রেজিস্ট্রেশন, দলিল ও হস্তান্তর (প্রশ্ন ৪১–৪৫)",
+   "questions": [
+    {
+     "id": 41,
+     "en": "What documents are required for land registration when purchasing land?",
+     "bn": "জমি কেনার সময় রেজিস্ট্রেশনের জন্য কী কী কাগজপত্র লাগে?"
+    },
+    {
+     "id": 42,
+     "en": "What government charges are required for land registration?",
+     "bn": "জমি রেজিস্ট্রেশন করতে কী কী সরকারি খরচ দিতে হয়?"
+    },
+    {
+     "id": 43,
+     "en": "How can the new owner apply for mutation after purchasing land?",
+     "bn": "জমি বিক্রি করার পর নতুন মালিকের নামে নামজারি কীভাবে হবে?"
+    },
+    {
+     "id": 44,
+     "en": "How can I prepare and register a gift deed or Hiba deed?",
+     "bn": "জমির দানপত্র বা হেবা দলিল কীভাবে তৈরি ও রেজিস্ট্রি করতে হয়?"
+    },
+    {
+     "id": 45,
+     "en": "Is there any way to verify a land deed online?",
+     "bn": "জমির দলিল অনলাইনে যাচাই করার কোনো ব্যবস্থা আছে কি?"
+    }
+   ]
+  },
+  {
+   "code": "7",
+   "title_en": "Segment 7: Complaints, Legal Issues and Digital Services (Questions 46–50)",
+   "title_bn": "Segment 7: অভিযোগ, আইনি সমস্যা ও ডিজিটাল সেবা (প্রশ্ন ৪৬–৫০)",
+   "questions": [
+    {
+     "id": 46,
+     "en": "Where can I complain if a land office official demands extra money?",
+     "bn": "ভূমি অফিসের কোনো কর্মকর্তা অতিরিক্ত টাকা দাবি করলে কোথায় অভিযোগ করব?"
+    },
+    {
+     "id": 47,
+     "en": "Where can I get legal assistance for land disputes or possession problems?",
+     "bn": "জমি নিয়ে বিরোধ বা দখল সমস্যা হলে কোথায় আইনি সহায়তা পাব?"
+    },
+    {
+     "id": 48,
+     "en": "What should I do if the server has problems while applying for land services online?",
+     "bn": "অনলাইনে ভূমি সেবার আবেদন করতে গিয়ে সার্ভার সমস্যা হলে কী করব?"
+    },
+    {
+     "id": 49,
+     "en": "Do I need to visit a land office personally to receive land services?",
+     "bn": "ভূমি সেবা পেতে কি সরাসরি ভূমি অফিসে যেতে হবে?"
+    },
+    {
+     "id": 50,
+     "en": "What is the government helpline number for land-related problems?",
+     "bn": "ভূমি সংক্রান্ত যেকোনো সমস্যায় সরকারি হেল্পলাইন নম্বর কত?"
+    }
+   ]
+  }
+ ]
+}

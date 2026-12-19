@@ -1,0 +1,92 @@
+[
+  {
+    "question_bn": "এল.এস.জি সিস্টেমে মেইল দিয়ে নিবন্ধন করা যাবে কি?",
+    "answer_bn": "হ্যাঁ, করা যাবে।",
+    "question_en": "Can I register on the LSG (Land Service Gateway) system using only an email?",
+    "answer_en": "Yes, you can.",
+    "level": "faq",
+    "category": "after_login_faq",
+    "source": "Q&A ldtax (After login).txt"
+  },
+  {
+    "question_bn": "এল.এস.জি সিস্টেমে নিবন্ধন করে এনআইডি যাচাই করা কি আবশ্যক?",
+    "answer_bn": "হ্যাঁ, অবশ্যই এনআইডি যাচাই করতে হবে।",
+    "question_en": "After registering on the LSG system, is NID verification mandatory?",
+    "answer_en": "Yes, NID verification is definitely required.",
+    "level": "faq",
+    "category": "after_login_faq",
+    "source": "Q&A ldtax (After login).txt"
+  },
+  {
+    "question_bn": "এল.এস.জি সিস্টেমে রেজিস্ট্রেশন করে কোন কোন সেবা নিতে পারব?",
+    "answer_bn": "ভূমি উন্নয়ন কর, ভূমি রাজস্ব মামলা, নামজারি, স্মার্ট ভূমি ও রেকর্ড ম্যাপ, লিজ ব্যবস্থাপনা, স্মার্ট ভূমি নকশা, স্মার্ট ভূমি পিডিয়া, ভূমি অধিগ্রহণ — এই সেবাগুলো নেওয়া যাবে।",
+    "question_en": "After registering on the LSG system, which services can I access?",
+    "answer_en": "You can access: land development tax, land revenue cases, mutation (Namjari), smart land & record maps, lease management, smart land maps, Smart Land Pedia, and land acquisition.",
+    "level": "faq",
+    "category": "after_login_faq",
+    "source": "Q&A ldtax (After login).txt"
+  },
+  {
+    "question_bn": "পাসওয়ার্ড ভুলে গেলে কি নতুন করে রেজিস্ট্রেশন করতে হবে?",
+    "answer_bn": "পাসওয়ার্ড ভুলে গেছেন অপশনে ক্লিক করে ওটিপি (OTP) যাচাইয়ের মাধ্যমে নতুন পাসওয়ার্ড সেট করে নিতে হবে; নতুন করে রেজিস্ট্রেশনের দরকার নেই।",
+    "question_en": "If I forget my password, do I need to register again?",
+    "answer_en": "No. Click the 'Forgot Password' option and set a new password through OTP verification — there is no need to register again.",
+    "level": "faq",
+    "category": "after_login_faq",
+    "source": "Q&A ldtax (After login).txt"
+  },
+  {
+    "question_bn": "ভূমি সেবা হটলাইন নম্বর কোনটি?",
+    "answer_bn": "১৬১২২।",
+    "question_en": "What is the land service hotline number?",
+    "answer_en": "16122.",
+    "level": "faq",
+    "category": "after_login_faq",
+    "source": "Q&A ldtax (After login).txt"
+  },
+  {
+    "question_bn": "কখন প্রোফাইলের অগ্রগতি ১০০% হবে?",
+    "answer_bn": "প্রোফাইলের সকল তথ্য দিয়ে আপডেট করলেই প্রোফাইল অগ্রগতি ১০০% হবে।",
+    "question_en": "When does profile completion reach 100%?",
+    "answer_en": "Profile completion reaches 100% once you fill in and update all the required profile information.",
+    "level": "faq",
+    "category": "after_login_faq",
+    "source": "Q&A ldtax (After login).txt"
+  },
+  {
+    "question_bn": "নিবন্ধন করার জন্য কি কোনো নির্দিষ্ট সময়সীমা রয়েছে?",
+    "answer_bn": "না, যেকোনো সময় অনলাইনে নিবন্ধন করা যাবে।",
+    "question_en": "Is there a specific deadline for registration?",
+    "answer_en": "No, you can register online at any time.",
+    "level": "faq",
+    "category": "after_login_faq",
+    "source": "Q&A ldtax (After login).txt"
+  },
+  {
+    "question_bn": "যারা স্মার্ট ইউজার নয়, তারা কীভাবে ভূমি উন্নয়ন কর নিবন্ধন করবে?",
+    "answer_bn": "ইউনিয়ন ডিজিটাল সেন্টারে (ইউডিসি) গিয়ে, অথবা সরাসরি হটলাইন নম্বরে (১৬১২২) কল দিয়ে এল.এস.জি সিস্টেমে নিবন্ধন করা যাবে।",
+    "question_en": "How can people who are not comfortable using smartphones/computers register for land development tax?",
+    "answer_en": "They can register on the LSG system by visiting a Union Digital Center (UDC), or by directly calling the hotline number (16122).",
+    "level": "faq",
+    "category": "after_login_faq",
+    "source": "Q&A ldtax (After login).txt"
+  },
+  {
+    "question_bn": "ভূমি সংক্রান্ত সেবা পেতে কি ভূমি অফিসে যাওয়ার প্রয়োজন হবে?",
+    "answer_bn": "না, ঘরে বসেই অনলাইনে এলএসজিতে রেজিস্ট্রেশন করে ভূমি সংক্রান্ত সেবা পেতে পারবেন।",
+    "question_en": "Do I need to visit the land office to get land-related services?",
+    "answer_en": "No, you can get land-related services by registering online on LSG from home — no office visit is required.",
+    "level": "faq",
+    "category": "after_login_faq",
+    "source": "Q&A ldtax (After login).txt"
+  },
+  {
+    "question_bn": "পূর্বে ভূমি উন্নয়ন কর সিস্টেমে নিবন্ধিত ভূমি মালিক পুনরায় এল.এস.জি সিস্টেমে নিবন্ধন করতে হবে কি?",
+    "answer_bn": "না, পুনরায় নিবন্ধন করতে হবে না। ভূমি মালিক পূর্বে নিবন্ধিত মোবাইল নম্বর এবং পাসওয়ার্ড দিয়েই লগইন করতে পারবেন।",
+    "question_en": "If a landowner was already registered on the old land development tax system, do they need to register again on the new LSG system?",
+    "answer_en": "No, re-registration is not needed. The landowner can log in directly using their previously registered mobile number and password.",
+    "level": "faq",
+    "category": "after_login_faq",
+    "source": "Q&A ldtax (After login).txt"
+  }
+]

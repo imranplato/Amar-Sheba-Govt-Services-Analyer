@@ -1,0 +1,798 @@
+{
+ "description": "Education Certificate question bank (105 questions, 7 sections) supplied by the project owner. English verbatim; Bangla added when provided (null = not yet).",
+ "num_questions": 106,
+ "bangla_available": 106,
+ "categories": [
+  {
+   "code": "1",
+   "title_en": "Basic Information (Q1–Q15)",
+   "title_bn": "সাধারণ তথ্য (Basic Information)",
+   "questions": [
+    {
+     "id": 1,
+     "en": "What types of educational certificates are issued by education boards in Bangladesh?",
+     "bn": "বাংলাদেশে কী কী ধরনের শিক্ষাগত সনদ বা সার্টিফিকেট রয়েছে?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 2,
+     "en": "Which education board is responsible for issuing SSC and HSC certificates?",
+     "bn": "বাংলাদেশে এসএসসি ও এইচএসসি সনদ কোন কোন শিক্ষা বোর্ড প্রদান করে?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 3,
+     "en": "What is the difference between a marksheet, academic transcript and certificate?",
+     "bn": "মার্কশিট, একাডেমিক ট্রান্সক্রিপ্ট এবং সার্টিফিকেটের মধ্যে পার্থক্য কী?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 4,
+     "en": "What is the difference between a provisional certificate and an original certificate?",
+     "bn": "প্রভিশনাল সার্টিফিকেট এবং মূল সার্টিফিকেটের মধ্যে পার্থক্য কী?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 5,
+     "en": "What is an academic transcript?",
+     "bn": "একাডেমিক ট্রান্সক্রিপ্ট কী?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 6,
+     "en": "What is a registration card in the education board system?",
+     "bn": "শিক্ষাগত সনদ কেন প্রয়োজন?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 7,
+     "en": "What is a student registration number?",
+     "bn": "শিক্ষার্থীর রেজিস্ট্রেশন নম্বর কী?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 8,
+     "en": "What is a roll number and why is it important?",
+     "bn": "পরীক্ষার রোল নম্বর কী?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 9,
+     "en": "What is the difference between SSC and Dakhil certificates?",
+     "bn": "এসএসসি এবং দাখিল পরীক্ষার মধ্যে পার্থক্য কী?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 10,
+     "en": "What is the difference between HSC and Alim certificates?",
+     "bn": "এইচএসসি এবং আলিম পরীক্ষার মধ্যে পার্থক্য কী?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 11,
+     "en": "How many education boards are there in Bangladesh?",
+     "bn": "বাংলাদেশে মোট কয়টি শিক্ষা বোর্ড রয়েছে?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 12,
+     "en": "Which education board is responsible for Madrasa education?",
+     "bn": "বাংলাদেশ মাদ্রাসা শিক্ষা বোর্ড কী?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 13,
+     "en": "Which education board is responsible for Technical education?",
+     "bn": "বাংলাদেশ কারিগরি শিক্ষা বোর্ড কী?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 14,
+     "en": "Can a student collect an academic certificate years after passing the examination?",
+     "bn": "পরীক্ষায় পাস করার অনেক বছর পরেও কি শিক্ষাগত সনদ সংগ্রহ করা যায়?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 15,
+     "en": "Where can I find official information about education board services?",
+     "bn": "শিক্ষাগত সনদ হারিয়ে গেলে কী করতে হবে?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 106,
+     "en": "What are the full meanings of SSC, HSC, JSC and PSC?",
+     "bn": "SSC, HSC, JSC এবং PSC-এর পূর্ণরূপ কী?",
+     "subheading_en": null,
+     "subheading_bn": null
+    }
+   ]
+  },
+  {
+   "code": "2",
+   "title_en": "Application, Collection and Duplicate (Q16–Q35)",
+   "title_bn": "আবেদন, সংগ্রহ ও ডুপ্লিকেট সনদ (Application, Collection and Duplicate)",
+   "questions": [
+    {
+     "id": 16,
+     "en": "How can I apply for an original SSC certificate?",
+     "bn": "মূল শিক্ষাগত সনদ কীভাবে সংগ্রহ করতে হয়?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 17,
+     "en": "How can I apply for an original HSC certificate?",
+     "bn": "এসএসসি পরীক্ষার মূল সার্টিফিকেট কীভাবে সংগ্রহ করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 18,
+     "en": "How can I collect my original academic certificate?",
+     "bn": "এইচএসসি পরীক্ষার মূল সার্টিফিকেট কীভাবে সংগ্রহ করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 19,
+     "en": "What documents are required to collect an original certificate?",
+     "bn": "শিক্ষাগত সনদ সংগ্রহ করতে কী কী কাগজপত্র প্রয়োজন?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 20,
+     "en": "Can someone else collect my certificate on my behalf?",
+     "bn": "শিক্ষাগত সনদ সংগ্রহ করতে কি নিজে উপস্থিত থাকতে হয়?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 21,
+     "en": "How can I apply for a duplicate SSC certificate?",
+     "bn": "অন্য কেউ কি আমার হয়ে শিক্ষাগত সনদ সংগ্রহ করতে পারবে?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 22,
+     "en": "How can I apply for a duplicate HSC certificate?",
+     "bn": "শিক্ষাগত সনদ হারিয়ে গেলে ডুপ্লিকেট সার্টিফিকেট কীভাবে তুলব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 23,
+     "en": "What should I do if I lose my original academic certificate?",
+     "bn": "ডুপ্লিকেট সার্টিফিকেটের জন্য কীভাবে আবেদন করতে হয়?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 24,
+     "en": "Is a General Diary (GD) required to apply for a duplicate certificate?",
+     "bn": "ডুপ্লিকেট সার্টিফিকেট পেতে কী কী কাগজপত্র প্রয়োজন?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 25,
+     "en": "What documents are required for a duplicate certificate application?",
+     "bn": "ডুপ্লিকেট সার্টিফিকেটের জন্য কি জিডি করতে হয়?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 26,
+     "en": "How much does it cost to obtain a duplicate certificate?",
+     "bn": "ডুপ্লিকেট সার্টিফিকেটের জন্য কি পত্রিকায় বিজ্ঞপ্তি দিতে হয়?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 27,
+     "en": "How can I pay the certificate application fee?",
+     "bn": "ডুপ্লিকেট সার্টিফিকেট পেতে কত দিন সময় লাগে?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 28,
+     "en": "How long does it take to receive a duplicate certificate?",
+     "bn": "ডুপ্লিকেট সার্টিফিকেট তুলতে কত টাকা ফি দিতে হয়?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 29,
+     "en": "How can I check the status of my certificate application?",
+     "bn": "মূল সার্টিফিকেট নষ্ট বা ক্ষতিগ্রস্ত হলে নতুন সার্টিফিকেট কীভাবে পাব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 30,
+     "en": "Can I apply for a duplicate marksheet?",
+     "bn": "মার্কশিট হারিয়ে গেলে নতুন মার্কশিট কীভাবে সংগ্রহ করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 31,
+     "en": "How can I obtain a duplicate academic transcript?",
+     "bn": "হারিয়ে যাওয়া একাডেমিক ট্রান্সক্রিপ্টের ডুপ্লিকেট কপি কীভাবে সংগ্রহ করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 32,
+     "en": "Can I apply for a certificate if my school or college is closed?",
+     "bn": "মূল সার্টিফিকেট এবং ডুপ্লিকেট সার্টিফিকেটের মধ্যে কি কোনো পার্থক্য রয়েছে?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 33,
+     "en": "Can I collect my certificate from an education board office?",
+     "bn": "অনলাইনে আবেদন করার পরিবর্তে সরাসরি শিক্ষা বোর্ড অফিস থেকে কি সার্টিফিকেট সংগ্রহ করা যায়?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 34,
+     "en": "What should I do if my certificate is damaged?",
+     "bn": "সার্টিফিকেট সংগ্রহের আবেদন জমা দেওয়ার পর আবেদনের অবস্থা কীভাবে জানতে পারব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 35,
+     "en": "Can I apply for a new certificate if my original certificate is unreadable?",
+     "bn": "সার্টিফিকেট সংগ্রহ করতে দেরি হলে কোথায় যোগাযোগ করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    }
+   ]
+  },
+  {
+   "code": "3",
+   "title_en": "Name Correction (Q36–Q50)",
+   "title_bn": "নাম সংশোধন (Name Correction)",
+   "questions": [
+    {
+     "id": 36,
+     "en": "How can I correct my name on an SSC certificate?",
+     "bn": "শিক্ষাগত সনদে নিজের নাম ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 37,
+     "en": "How can I correct my name on an HSC certificate?",
+     "bn": "শিক্ষাগত সনদে নিজের নামের বানান ভুল থাকলে কীভাবে ঠিক করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 38,
+     "en": "How can I correct my father's name on an academic certificate?",
+     "bn": "শিক্ষাগত সনদে নিজের নামের প্রথম অংশ ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 39,
+     "en": "How can I correct my mother's name on an academic certificate?",
+     "bn": "শিক্ষাগত সনদে নিজের নামের শেষ অংশ ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 40,
+     "en": "What documents are required for name correction?",
+     "bn": "শিক্ষাগত সনদে নামের একটি অংশ বাদ পড়লে কীভাবে যুক্ত করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 41,
+     "en": "Can I correct the spelling of my name on an academic certificate?",
+     "bn": "শিক্ষাগত সনদে নিজের নামের ইংরেজি বানান ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 42,
+     "en": "Can I change my name completely on an academic certificate?",
+     "bn": "শিক্ষাগত সনদে নিজের নামের বাংলা বানান ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 43,
+     "en": "Can I correct my parents' names on both SSC and HSC certificates?",
+     "bn": "শিক্ষাগত সনদে বাবার নাম ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 44,
+     "en": "Is a birth registration certificate required for academic name correction?",
+     "bn": "শিক্ষাগত সনদে মায়ের নাম ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 45,
+     "en": "Is a National Identity Card (NID) required for name correction?",
+     "bn": "শিক্ষাগত সনদে বাবার নামের বানান ভুল থাকলে কীভাবে ঠিক করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 46,
+     "en": "Can I correct my name if it is different on my birth certificate and academic certificate?",
+     "bn": "শিক্ষাগত সনদে মায়ের নামের বানান ভুল থাকলে কীভাবে ঠিক করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 47,
+     "en": "How can I correct my name if my NID and SSC certificate contain different spellings?",
+     "bn": "বাবার নাম পরিবর্তন হলে শিক্ষাগত সনদ কীভাবে সংশোধন করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 48,
+     "en": "How much does it cost to correct a name on an academic certificate?",
+     "bn": "মায়ের নাম পরিবর্তন হলে শিক্ষাগত সনদ কীভাবে সংশোধন করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 49,
+     "en": "How long does the name correction process take?",
+     "bn": "শিক্ষাগত সনদে নাম সংশোধনের জন্য কী কী কাগজপত্র প্রয়োজন?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 50,
+     "en": "How can I check the status of my name correction application?",
+     "bn": "শিক্ষাগত সনদে নাম সংশোধন করতে কত টাকা ফি লাগে এবং কত দিন সময় লাগে?",
+     "subheading_en": null,
+     "subheading_bn": null
+    }
+   ]
+  },
+  {
+   "code": "4",
+   "title_en": "Date of Birth, Registration, Roll and Result (Q51–Q65)",
+   "title_bn": "জন্মতারিখ, রেজিস্ট্রেশন, রোল ও ফলাফল সংশোধন (Date of Birth, Registration, Roll and Result)",
+   "questions": [
+    {
+     "id": 51,
+     "en": "How can I correct my date of birth on an SSC certificate?",
+     "bn": "শিক্ষাগত সনদে জন্মতারিখ ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 52,
+     "en": "How can I correct my date of birth on an HSC certificate?",
+     "bn": "শিক্ষাগত সনদে জন্মতারিখের দিন ভুল থাকলে কীভাবে ঠিক করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 53,
+     "en": "What documents are required for date of birth correction?",
+     "bn": "শিক্ষাগত সনদে জন্মতারিখের মাস ভুল থাকলে কীভাবে ঠিক করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 54,
+     "en": "Can I change my date of birth after passing the SSC examination?",
+     "bn": "শিক্ষাগত সনদে জন্মতারিখের বছর ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 55,
+     "en": "Can I correct my date of birth if it is different on my birth certificate and academic certificate?",
+     "bn": "শিক্ষাগত সনদে জন্মতারিখ সংশোধনের জন্য কী কী কাগজপত্র প্রয়োজন?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 56,
+     "en": "How can I correct my registration number on an academic certificate?",
+     "bn": "শিক্ষাগত সনদে রেজিস্ট্রেশন নম্বর ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 57,
+     "en": "What should I do if my registration card contains incorrect information?",
+     "bn": "শিক্ষাগত সনদে রোল নম্বর ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 58,
+     "en": "How can I correct a wrong roll number on my academic record?",
+     "bn": "শিক্ষাগত সনদে পরীক্ষার নাম ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 59,
+     "en": "What should I do if my SSC or HSC result is missing from the online database?",
+     "bn": "শিক্ষাগত সনদে পরীক্ষার সাল ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 60,
+     "en": "How can I correct an incorrect subject-wise result?",
+     "bn": "শিক্ষাগত সনদে গ্রুপ বা বিভাগ ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 61,
+     "en": "What should I do if my examination result shows absent incorrectly?",
+     "bn": "শিক্ষাগত সনদে বিষয় বা সাবজেক্ট ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 62,
+     "en": "How can I apply for a result re-scrutiny or board challenge?",
+     "bn": "পরীক্ষার ফলাফল ভুল হলে কীভাবে সংশোধন বা পুনর্নিরীক্ষণের আবেদন করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 63,
+     "en": "How can I check the result of a board challenge application?",
+     "bn": "ফলাফল পুনর্নিরীক্ষণের জন্য কীভাবে আবেদন করতে হয়?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 64,
+     "en": "Can I correct my academic information after receiving the original certificate?",
+     "bn": "মূল সার্টিফিকেট পাওয়ার পরেও কি জন্মতারিখ বা অন্যান্য তথ্য সংশোধন করা যায়?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 65,
+     "en": "How can I obtain a corrected marksheet after a result correction?",
+     "bn": "ফলাফল সংশোধনের পর সংশোধিত মার্কশিট কীভাবে সংগ্রহ করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    }
+   ]
+  },
+  {
+   "code": "5",
+   "title_en": "PSC → JSC → SSC → HSC Correction Chain (Q66–Q85)",
+   "title_bn": "পিএসসি → জেএসসি → এসএসসি → এইচএসসি সনদ সংশোধন (PSC → JSC → SSC → HSC Correction Chain)",
+   "questions": [
+    {
+     "id": 66,
+     "en": "How can I correct my father's name on my PSC certificate?",
+     "bn": "পিএসসি (PSC) সার্টিফিকেটে বাবার নাম ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": "Father's Name Correction",
+     "subheading_bn": "বাবার নাম সংশোধন"
+    },
+    {
+     "id": 67,
+     "en": "How can I correct my father's name on my JSC certificate?",
+     "bn": "জেএসসি (JSC) সার্টিফিকেটে বাবার নাম ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": "Father's Name Correction",
+     "subheading_bn": "বাবার নাম সংশোধন"
+    },
+    {
+     "id": 68,
+     "en": "How can I correct my father's name on my SSC certificate?",
+     "bn": "এসএসসি (SSC) সার্টিফিকেটে বাবার নাম ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": "Father's Name Correction",
+     "subheading_bn": "বাবার নাম সংশোধন"
+    },
+    {
+     "id": 69,
+     "en": "How can I correct my father's name on my HSC certificate?",
+     "bn": "এইচএসসি (HSC) সার্টিফিকেটে বাবার নাম ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": "Father's Name Correction",
+     "subheading_bn": "বাবার নাম সংশোধন"
+    },
+    {
+     "id": 70,
+     "en": "How can I correct my mother's name on my PSC certificate?",
+     "bn": "পিএসসি (PSC) সার্টিফিকেটে মায়ের নাম ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": "Mother's Name Correction",
+     "subheading_bn": "মায়ের নাম সংশোধন"
+    },
+    {
+     "id": 71,
+     "en": "How can I correct my mother's name on my JSC certificate?",
+     "bn": "জেএসসি (JSC) সার্টিফিকেটে মায়ের নাম ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": "Mother's Name Correction",
+     "subheading_bn": "মায়ের নাম সংশোধন"
+    },
+    {
+     "id": 72,
+     "en": "How can I correct my mother's name on my SSC certificate?",
+     "bn": "এসএসসি (SSC) সার্টিফিকেটে মায়ের নাম ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": "Mother's Name Correction",
+     "subheading_bn": "মায়ের নাম সংশোধন"
+    },
+    {
+     "id": 73,
+     "en": "How can I correct my mother's name on my HSC certificate?",
+     "bn": "এইচএসসি (HSC) সার্টিফিকেটে মায়ের নাম ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": "Mother's Name Correction",
+     "subheading_bn": "মায়ের নাম সংশোধন"
+    },
+    {
+     "id": 74,
+     "en": "How can I correct my date of birth on my PSC certificate?",
+     "bn": "পিএসসি (PSC) সার্টিফিকেটে জন্মতারিখ ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": "Date of Birth Correction",
+     "subheading_bn": "জন্মতারিখ সংশোধন"
+    },
+    {
+     "id": 75,
+     "en": "How can I correct my date of birth on my JSC certificate?",
+     "bn": "জেএসসি (JSC) সার্টিফিকেটে জন্মতারিখ ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": "Date of Birth Correction",
+     "subheading_bn": "জন্মতারিখ সংশোধন"
+    },
+    {
+     "id": 76,
+     "en": "How can I correct my date of birth on my SSC certificate?",
+     "bn": "এসএসসি (SSC) সার্টিফিকেটে জন্মতারিখ ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": "Date of Birth Correction",
+     "subheading_bn": "জন্মতারিখ সংশোধন"
+    },
+    {
+     "id": 77,
+     "en": "How can I correct my date of birth on my HSC certificate?",
+     "bn": "এইচএসসি (HSC) সার্টিফিকেটে জন্মতারিখ ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": "Date of Birth Correction",
+     "subheading_bn": "জন্মতারিখ সংশোধন"
+    },
+    {
+     "id": 78,
+     "en": "What is the proper sequence for correcting personal information from PSC to HSC certificates?",
+     "bn": "পিএসসি, জেএসসি, এসএসসি ও এইচএসসি সার্টিফিকেটে বাবার নাম ভিন্ন হলে কীভাবে সংশোধন করব?",
+     "subheading_en": "Correction Chain and Related Issues",
+     "subheading_bn": "একাধিক সার্টিফিকেটের তথ্য সংশোধন"
+    },
+    {
+     "id": 79,
+     "en": "Do I need to correct my PSC certificate before correcting my JSC certificate?",
+     "bn": "পিএসসি, জেএসসি, এসএসসি ও এইচএসসি সার্টিফিকেটে মায়ের নাম ভিন্ন হলে কীভাবে সংশোধন করব?",
+     "subheading_en": "Correction Chain and Related Issues",
+     "subheading_bn": "একাধিক সার্টিফিকেটের তথ্য সংশোধন"
+    },
+    {
+     "id": 80,
+     "en": "Can I correct my SSC certificate without correcting my JSC certificate first?",
+     "bn": "পিএসসি, জেএসসি, এসএসসি ও এইচএসসি সার্টিফিকেটে জন্মতারিখ ভিন্ন হলে কীভাবে সংশোধন করব?",
+     "subheading_en": "Correction Chain and Related Issues",
+     "subheading_bn": "একাধিক সার্টিফিকেটের তথ্য সংশোধন"
+    },
+    {
+     "id": 81,
+     "en": "Can I correct my HSC certificate if my SSC certificate contains incorrect information?",
+     "bn": "এসএসসি সার্টিফিকেটে তথ্য সংশোধনের আগে কি পিএসসি ও জেএসসি সার্টিফিকেট সংশোধন করতে হবে?",
+     "subheading_en": "Correction Chain and Related Issues",
+     "subheading_bn": "একাধিক সার্টিফিকেটের তথ্য সংশোধন"
+    },
+    {
+     "id": 82,
+     "en": "If my name is incorrect on all academic certificates, which certificate should I correct first?",
+     "bn": "এইচএসসি সার্টিফিকেট সংশোধনের আগে কি এসএসসি সার্টিফিকেট সংশোধন করতে হবে?",
+     "subheading_en": "Correction Chain and Related Issues",
+     "subheading_bn": "একাধিক সার্টিফিকেটের তথ্য সংশোধন"
+    },
+    {
+     "id": 83,
+     "en": "Do I need separate applications for correcting information on different academic certificates?",
+     "bn": "একাধিক শিক্ষাগত সনদে একই তথ্য ভুল থাকলে কি প্রতিটি সনদের জন্য আলাদাভাবে আবেদন করতে হবে?",
+     "subheading_en": "Correction Chain and Related Issues",
+     "subheading_bn": "একাধিক সার্টিফিকেটের তথ্য সংশোধন"
+    },
+    {
+     "id": 84,
+     "en": "Which education board should I contact if my certificates were issued by different boards?",
+     "bn": "একাধিক শিক্ষা বোর্ডের অধীনে পাওয়া সার্টিফিকেটে তথ্য ভুল থাকলে কোন শিক্ষা বোর্ডে যোগাযোগ করব?",
+     "subheading_en": "Correction Chain and Related Issues",
+     "subheading_bn": "একাধিক সার্টিফিকেটের তথ্য সংশোধন"
+    },
+    {
+     "id": 85,
+     "en": "What happens if my birth registration and NID contain different information from my academic certificates?",
+     "bn": "আগের শিক্ষাগত সনদ সংশোধন না করে পরবর্তী পরীক্ষার সার্টিফিকেট সংশোধন করা যাবে কি?",
+     "subheading_en": "Correction Chain and Related Issues",
+     "subheading_bn": "একাধিক সার্টিফিকেটের তথ্য সংশোধন"
+    }
+   ]
+  },
+  {
+   "code": "6",
+   "title_en": "Verification, Attestation and Foreign Use (Q86–Q100)",
+   "title_bn": "যাচাই, সত্যায়ন ও বিদেশে ব্যবহারের জন্য সনদ (Verification, Attestation and Foreign Use)",
+   "questions": [
+    {
+     "id": 86,
+     "en": "How can I verify the authenticity of an SSC certificate?",
+     "bn": "শিক্ষাগত সনদ অনলাইনে কীভাবে যাচাই করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 87,
+     "en": "How can I verify the authenticity of an HSC certificate?",
+     "bn": "এসএসসি সার্টিফিকেট অনলাইনে কীভাবে যাচাই করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 88,
+     "en": "How can I verify an academic certificate online?",
+     "bn": "এইচএসসি সার্টিফিকেট অনলাইনে কীভাবে যাচাই করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 89,
+     "en": "What information is required to verify an academic certificate?",
+     "bn": "শিক্ষাগত সনদের সত্যতা যাচাই করার জন্য কোথায় যোগাযোগ করতে হবে?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 90,
+     "en": "How can an employer verify someone's academic certificates?",
+     "bn": "শিক্ষাগত সনদ জাল কি না, তা কীভাবে যাচাই করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 91,
+     "en": "How can I obtain an official verification letter from an education board?",
+     "bn": "শিক্ষাগত সনদের অনলাইন ভেরিফিকেশন কী?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 92,
+     "en": "What is certificate attestation?",
+     "bn": "শিক্ষাগত সনদ সত্যায়ন বা অ্যাটেস্টেশন কী?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 93,
+     "en": "What is the difference between certificate verification and attestation?",
+     "bn": "শিক্ষাগত সনদ কীভাবে সত্যায়ন করাতে হয়?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 94,
+     "en": "How can I attest my SSC and HSC certificates for use abroad?",
+     "bn": "শিক্ষাগত সনদ সত্যায়নের জন্য কী কী কাগজপত্র প্রয়োজন?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 95,
+     "en": "Which authorities are responsible for attesting academic certificates in Bangladesh?",
+     "bn": "শিক্ষাগত সনদ সত্যায়ন করতে কত টাকা ফি লাগে?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 96,
+     "en": "Do I need to attest my academic certificates before applying for a foreign university?",
+     "bn": "বিদেশি বিশ্ববিদ্যালয়ে ভর্তির আগে কি শিক্ষাগত সনদ সত্যায়ন করাতে হয়?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 97,
+     "en": "How can I get my academic certificates verified for studying abroad?",
+     "bn": "বিদেশে উচ্চশিক্ষার জন্য শিক্ষাগত সনদ কীভাবে ভেরিফাই বা সত্যায়ন করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 98,
+     "en": "Do I need to translate my academic certificates into English for foreign use?",
+     "bn": "বিদেশে পড়াশোনার জন্য শিক্ষা বোর্ড থেকে কি সার্টিফিকেট সত্যায়ন করাতে হয়?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 99,
+     "en": "What should I do if a foreign university asks for direct verification from my education board?",
+     "bn": "বিদেশে ব্যবহারের জন্য শিক্ষাগত সনদে কি পররাষ্ট্র মন্ত্রণালয়ের সত্যায়ন প্রয়োজন?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 100,
+     "en": "How can I verify and attest my academic certificates for employment abroad?",
+     "bn": "বিদেশে চাকরির জন্য শিক্ষাগত সনদ কীভাবে যাচাই ও সত্যায়ন করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    }
+   ]
+  },
+  {
+   "code": "7",
+   "title_en": "Birth Registration and Academic Certificate Date of Birth Mismatch (Q101–Q105)",
+   "title_bn": "জন্মনিবন্ধন ও শিক্ষাগত সনদের জন্মতারিখের অমিল (Birth Registration and Academic Certificate Date of Birth Mismatch)",
+   "questions": [
+    {
+     "id": 101,
+     "en": "How can I correct my date of birth on my birth registration certificate?",
+     "bn": "জন্মনিবন্ধনে জন্মতারিখ ভুল থাকলে কীভাবে সংশোধন করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 102,
+     "en": "What should I do if my birth registration date of birth is different from my PSC certificate?",
+     "bn": "জন্মনিবন্ধনের জন্মতারিখের সঙ্গে পিএসসি (PSC) সার্টিফিকেটের জন্মতারিখ না মিললে কী করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 103,
+     "en": "What should I do if my birth registration date of birth is different from my JSC certificate?",
+     "bn": "জন্মনিবন্ধনের জন্মতারিখের সঙ্গে জেএসসি (JSC) সার্টিফিকেটের জন্মতারিখ না মিললে কী করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 104,
+     "en": "What should I do if my birth registration date of birth is different from my SSC certificate?",
+     "bn": "জন্মনিবন্ধনের জন্মতারিখের সঙ্গে এসএসসি (SSC) সার্টিফিকেটের জন্মতারিখ না মিললে কী করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    },
+    {
+     "id": 105,
+     "en": "What should I do if my birth registration date of birth is different from my HSC certificate?",
+     "bn": "জন্মনিবন্ধনের জন্মতারিখের সঙ্গে এইচএসসি (HSC) সার্টিফিকেটের জন্মতারিখ না মিললে কী করব?",
+     "subheading_en": null,
+     "subheading_bn": null
+    }
+   ]
+  }
+ ]
+}

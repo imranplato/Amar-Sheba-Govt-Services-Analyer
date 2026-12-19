@@ -1,0 +1,17 @@
+101. Driving License Portal Password Recovery
+Q101. What should I do if I forget my driving license portal password?
+বাংলা উত্তর:
+
+ড্রাইভিং লাইসেন্স পোর্টালের পাসওয়ার্ড ভুলে গেলে BRTA Service Portal (BSP)-এর লগইন পেজে গিয়ে Forgot Password অপশনে ক্লিক করুন। এরপর আপনার নিবন্ধিত মোবাইল নম্বর বা ইমেইল ঠিকানা দিয়ে প্রয়োজনীয় তথ্য প্রদান করুন। নির্দেশনা অনুযায়ী OTP বা রিসেট লিংক ব্যবহার করে নতুন পাসওয়ার্ড সেট করুন। নতুন পাসওয়ার্ড দিয়ে আবার লগইন করুন।
+
+যদি OTP বা রিসেট লিংক না পান, অথবা নিবন্ধিত মোবাইল নম্বর ব্যবহার করতে না পারেন, তাহলে সহায়তার জন্য সংশ্লিষ্ট BRTA অফিসে যোগাযোগ করুন।
+
+English Answer:
+
+If you forget your driving license portal password, visit the BRTA Service Portal (BSP) login page and click on the Forgot Password option. Enter your registered mobile number or email address and provide the required information. Follow the instructions to verify your identity using the OTP or password reset link and set a new password. Then log in using your new password.
+
+If you do not receive the OTP or reset link, or cannot access your registered mobile number, contact the relevant BRTA office for assistance.
+
+Portal: https://bsp.brta.gov.bd/
+
+Note: The available password recovery options may depend on the portal's current system.

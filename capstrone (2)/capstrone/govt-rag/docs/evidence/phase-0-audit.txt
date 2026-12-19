@@ -1,0 +1,129 @@
+Phase 0 audit evidence
+Date: 2026-10-14
+Machine: Windows 11 Pro 10.0.26200
+Secrets: NONE recorded. .env was inspected by a script that prints key names and a classification only.
+
+================================================================
+1. Tool versions
+================================================================
+$ python --version            -> Python 3.13.7
+$ py -0                       -> -V:3.13 * Python 3.13 (64-bit)
+$ git --version               -> git version 2.55.0.windows.3
+$ git rev-parse --show-toplevel   (in govt-rag and its parent)
+                              -> fatal: not a git repository
+$ docker --version            -> command not found
+$ docker compose version      -> command not found
+$ psql --version              -> command not found (not on PATH)
+$ ls "C:\Program Files\PostgreSQL"  -> 18
+$ ollama --version            -> ollama version is 0.40.3
+$ node --version              -> v22.20.0
+$ ls .venv venv ../.venv      -> none exist
+
+================================================================
+2. Disk, RAM, services, listening ports  (PowerShell)
+================================================================
+$ Get-PSDrive C               -> Free 39,741,255,680 bytes (~37 GB)
+$ Get-CimInstance Win32_OperatingSystem
+                              -> TotalRAM_GB=15.8  FreeRAM_GB=1
+$ Get-Service postgresql*     -> postgresql-x64-18  Running
+$ Get-NetTCPConnection -State Listen -LocalPort 5432,11434,8000,1025,8025
+   ::          5432   PID 17608 (postgres.exe)
+   0.0.0.0     5432   PID 17608 (postgres.exe)
+   127.0.0.1  11434   PID 23832 (ollama)
+   127.0.0.1   8000   PID 21884 (python.exe, ~4,723,736 K working set)
+   (no Mailpit ports 1025/8025)
+
+================================================================
+3. PostgreSQL 18 configuration (no secrets in these files)
+================================================================
+$ grep listen_addresses|port  "C:\Program Files\PostgreSQL\18\data\postgresql.conf"
+   60: listen_addresses = '*'
+   64: port = 5432
+$ grep -v comments pg_hba.conf
+   local       all  all                 scram-sha-256
+   host        all  all  127.0.0.1/32   scram-sha-256
+   host        all  all  ::1/128        scram-sha-256
+   (replication: same, local only)
+
+================================================================
+4. .env audit (script: scratchpad/env_audit.py; prints names + classification only)
+================================================================
+$ python -I env_audit.py .env .env.example
+ANTHROPIC_API_KEY: empty
+API_HOST: non-secret, value=127.0.0.1
+API_PORT: non-secret, value=8000
+CORS_ALLOWED_ORIGINS: non-secret, value=*
+DATABASE_URL: SECRET-LIKE, same as example (default), password embedded in URL, WEAK URL password (len<12 or equals user)
+EMBEDDING_BACKEND: non-secret, value=sentence_transformers
+EMBEDDING_MODEL: non-secret, value=BAAI/bge-m3
+KB_CHUNKS_PATH: non-secret, value=data/processed/kb_chunks_all.json
+LLM_MODEL: non-secret, value=claude-sonnet-5
+LLM_PROVIDER: non-secret, value=ollama
+MIN_BM25_RELEVANCE: non-secret, value=7.5
+OLLAMA_HOST: non-secret, value=http://localhost:11434
+OLLAMA_MODEL: non-secret, value=llama3.1:8b
+OPENAI_API_KEY: empty
+RATE_LIMIT_BACKEND: non-secret, value=memory
+RATE_LIMIT_MAX_REQUESTS: non-secret, value=30
+RATE_LIMIT_WINDOW_SECONDS: non-secret, value=60
+REDIS_URL: SECRET-LIKE, same as example (default)
+RERANKER_BACKEND: non-secret, value=cross_encoder
+RERANKER_MODEL: non-secret, value=BAAI/bge-reranker-v2-m3
+RETRIEVAL_CANDIDATE_K: non-secret, value=30
+RETRIEVAL_TOP_K: non-secret, value=5
+VECTOR_STORE_BACKEND: non-secret, value=local
+
+docker/docker-compose.yml: POSTGRES_USER/POSTGRES_PASSWORD hard-coded (default, weak) [value redacted]
+                           ports "5432:5432" and "8000:8000" (all interfaces)
+.gitignore content: only data/processed/embeddings_*_manifest.json and embeddings_*_vectors.npy
+.dockerignore: does not exist
+
+================================================================
+5. Code scans
+================================================================
+$ grep -rnE "eval\(|exec\(|shell=True|pickle|allow_pickle|yaml\.load\(" app scripts
+   -> only false positives (evaluate_retrieval(...)); no eval/exec/shell=True/pickle/yaml.load
+$ grep -rnEi "(api_key|password|secret)\s*=\s*['\"][^'\"]{6,}" (*.py, *.yml, *.html)
+   -> no matches
+$ grep print(/logger.(info|debug|warning) in app (excluding eval/ingestion/backups)
+   -> main.py startup messages (backend names only); generator.py Ollama timing line
+      (lang, token counts, durations; no content); mouza_lookup CLI prints.
+      No question or answer text logged.
+$ grep retrieval_top_k|retrieval_candidate_k|min_bm25_relevance outside config.py
+   -> no matches (settings defined but unused)
+
+================================================================
+6. Knowledge base
+================================================================
+$ python -I -c "<count chunks in data/processed/kb_chunks_all.json>"
+chunks 1862
+service_id counts: education_certificate_correction 1003, online_gd 558, driving_license 94,
+  land_development_tax 64, ereturn 60, nid_correction 26, epassport 22, nid_registration 18,
+  land_mutation_records 14, vehicle_ownership_tax 2, platform 1
+verification_status: provider_asserted 1838, needs_review 20, verified 3, unverified 1
+$ du -sh data -> 118M
+
+================================================================
+7. Installed packages (python -m pip list, filtered)
+================================================================
+anthropic 1.8.0, fastapi 0.141.1, httpx 0.28.1, numpy 2.5.3, openai 3.19.2, pgvector 0.5.0,
+pillow 12.3.0, psycopg2-binary 2.9.13, pydantic 2.13.5, pydantic-settings 2.15.0, pytest 9.1.1,
+python-dotenv 1.2.3, rank-bm25 0.2.2, redis 8.1.0, sentence-transformers 6.1.0, SQLAlchemy 2.0.54,
+starlette 1.7.0, torch 2.14.0, transformers 5.17.0, uvicorn 0.53.0
+Not installed: alembic, psycopg (v3), argon2-cffi, ruff, bandit, pip-audit, detect-secrets
+
+================================================================
+8. Frontend handoff
+================================================================
+$ ls docs/                    -> only BACKEND.md (no docs/frontend/)
+$ find Downloads, OneDrive/Desktop, Desktop, Documents (depth 4) for
+  frontend-for-backend*, API_CONTRACT.md, phase-0-audit.txt, BACKEND_PLAN.md -> none found
+
+================================================================
+9. Not run in Phase 0 (deliberately)
+================================================================
+- The unittest suite: two modules call build_context(), which rewrites the embedding cache
+  files in data/processed/. Phase 0 is read-only, so the suite runs first thing in Phase 1
+  as the recorded baseline.
+- The API, the RAG pipeline and the startup time and memory measurement.
+- git history check (not a repository).

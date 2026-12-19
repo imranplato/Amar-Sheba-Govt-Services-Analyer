@@ -1,0 +1,407 @@
+[
+  {
+    "question_bn": "আমি অনলাইনে রিটার্ন দাখিল করতে চাই। কীভাবে শুরু করব?",
+    "answer_bn": "অনলাইনে রিটার্ন দাখিলের জন্য e-Return সিস্টেমে রেজিস্ট্রেশন করতে হবে, যার জন্য জাতীয় পরিচয়পত্র ব্যবহার করে বায়োমেট্রিক পদ্ধতিতে নিবন্ধিত মোবাইল নম্বর ও একটি TIN প্রয়োজন। প্রথমবার রেজিস্ট্রেশনের পর সাইন-ইন করে প্রোফাইল আপডেট করে, ধাপে ধাপে আয়, বিনিয়োগ, ব্যয়, সম্পদ-দায় ও কর পরিশোধের তথ্য দিয়ে রিটার্ন দাখিল করা যায়।",
+    "question_en": "I want to file my return online. How do I start?",
+    "answer_en": "You must first register on the e-Return system, which requires your NID, a biometric-verified mobile number, and a TIN. After successful registration, sign in, update your profile, and fill in income, investment, expenditure, assets/liabilities, and tax payment details step by step to file the return. Enter all information accurately based on supporting documents.",
+    "level": "faq",
+    "category": "ereturn_faq__Registration_and_Getting_Started",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "e-Return সিস্টেমে রেজিস্ট্রেশনের জন্য কী প্রয়োজন?",
+    "answer_bn": "আপনার TIN ও জাতীয় পরিচয়পত্র ব্যবহারপূর্বক বায়োমেট্রিক পদ্ধতিতে নিবন্ধিত সিমকার্ড সম্বলিত মোবাইল ফোন নম্বর প্রয়োজন। মোবাইল নম্বরটি নিজের নামে নিবন্ধিত কিনা যাচাইয়ের জন্য *১৬০০১# ডায়াল করুন।",
+    "question_en": "What is required to register on the e-Return system?",
+    "answer_en": "You need a valid TIN and a mobile number whose SIM is biometrically registered under your name using your NID. Dial *16001# to check whether a mobile number is registered under your name.",
+    "level": "faq",
+    "category": "ereturn_faq__Registration_and_Getting_Started",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "e-Return সিস্টেমে রেজিস্ট্রেশনের পদ্ধতি কী?",
+    "answer_bn": "www.etaxnbr.gov.bd এ 'I am not registered yet' বাটনে ক্লিক করে TIN ও মোবাইল নম্বর দিয়ে Verify করলে মোবাইলে ৬ ডিজিটের OTP আসবে; তা দিয়ে পাসওয়ার্ড সেট করে Register বাটনে ক্লিক করলে রেজিস্ট্রেশন সম্পন্ন হবে।",
+    "question_en": "What is the registration procedure on the e-Return system?",
+    "answer_en": "On www.etaxnbr.gov.bd, click 'I am not registered yet', enter your TIN and mobile number, and click Verify. A 6-digit OTP will be sent to your mobile; enter it, set a password, and click Register to complete registration.",
+    "level": "faq",
+    "category": "ereturn_faq__Registration_and_Getting_Started",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "টিআইএন খোলার সময় যে মোবাইল নম্বর দিয়েছিলাম তা আর নেই, আমি কি e-Return সিস্টেমে রেজিস্ট্রেশন করতে পারব?",
+    "answer_bn": "হ্যাঁ, পারবেন। TIN খোলার সময়ের মোবাইল নম্বর গুরুত্বপূর্ণ নয়; যেকোনো বায়োমেট্রিক-ভেরিফায়েড মোবাইল নম্বর দিয়ে রেজিস্ট্রেশন করা যায়। রেজিস্ট্রেশনের পর প্রয়োজনে মোবাইল নম্বর পরিবর্তনও করা যায়।",
+    "question_en": "The mobile number I used when opening my TIN is no longer active. Can I still register on e-Return?",
+    "answer_en": "Yes. The mobile number used when opening the TIN does not matter — you can register with any biometric-verified mobile number under your NID. After registering, you can also change the mobile number later if needed.",
+    "level": "faq",
+    "category": "ereturn_faq__Registration_and_Getting_Started",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "e-Return সিস্টেমে সাইন-ইন করব কীভাবে?",
+    "answer_bn": "সাইন-ইন করতে TIN ও পাসওয়ার্ড প্রয়োজন। রেজিস্ট্রেশনের সময় নির্ধারিত পাসওয়ার্ড দিয়ে যেকোনো সময় সাইন-ইন করা যাবে, এবং প্রয়োজনে পাসওয়ার্ড পরিবর্তনও করা যায়।",
+    "question_en": "How do I sign in to the e-Return system?",
+    "answer_en": "Sign in requires your TIN and password. Use the password you set during registration to sign in anytime; you can also change the password later if needed.",
+    "level": "faq",
+    "category": "ereturn_faq__Sign_In_and_Password",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "পাসওয়ার্ড কিভাবে সেট করব? পাসওয়ার্ড ভুলে গেলে কীভাবে তা রিসেট করব?",
+    "answer_bn": "পাসওয়ার্ড কমপক্ষে ৮ ক্যারেক্টারের হতে হবে, যাতে অন্তত একটি lower case, upper case অক্ষর, একটি সংখ্যা (0-9) ও একটি special character (@, #, $, %, *, &, ! ইত্যাদি) থাকতে হবে। ভুলে গেলে Forgot Password-এ ক্লিক করলে মোবাইলে OTP আসবে, যা দিয়ে পাসওয়ার্ড রিসেট করা যায়।",
+    "question_en": "How do I set a password? How do I reset it if I forget it?",
+    "answer_en": "The password must be at least 8 characters and include at least one lowercase letter, one uppercase letter, one digit (0-9), and one special character (@, #, $, %, *, &, ! etc.). If forgotten, click 'Forgot Password' to receive an OTP on your mobile and reset it.",
+    "level": "faq",
+    "category": "ereturn_faq__Sign_In_and_Password",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "মোবাইল নম্বর আমার নামে নিবন্ধিত কিনা তা কিভাবে জানতে পারব?",
+    "answer_bn": "*১৬০০১# ডায়াল করে আপনার জাতীয় পরিচয়পত্র নম্বরের শেষ ৪ ডিজিট ইনপুট দিলে, ফিরতি মেসেজে মোবাইল কোম্পানি জানিয়ে দেবে আপনার নামে কয়টি নম্বর নিবন্ধিত।",
+    "question_en": "How can I check whether a mobile number is registered under my name?",
+    "answer_en": "Dial *16001# and enter the last 4 digits of your NID number. The mobile operator will reply via SMS stating how many mobile numbers are registered under your NID.",
+    "level": "faq",
+    "category": "ereturn_faq__Registration_and_Getting_Started",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "e-Return এর কোন সমস্যার ক্ষেত্রে সহায়তার জন্য কোথায় যোগাযোগ করব?",
+    "answer_bn": "জাতীয় রাজস্ব বোর্ডের কল সেন্টারে (০৯৬৪৩ ৭১৭১৭১) ছুটির দিন ব্যতীত সকাল ৯টা থেকে বিকাল ৫টা পর্যন্ত যোগাযোগ করা যায়। এছাড়া Etax service center পোর্টালে ইমেইল করা যায়, এবং প্রতিটি কর অঞ্চল কর সেবা মাসে e-Return সংক্রান্ত সহায়তা প্রদান করে।",
+    "question_en": "Where can I get help if I face a problem with e-Return?",
+    "answer_en": "You can contact the NBR call center at 09643 71 71 71, from 9:00 AM to 5:00 PM except holidays. You can also email through the Etax service center portal. Additionally, every tax zone offers e-Return support during the Tax Service Month.",
+    "level": "faq",
+    "category": "ereturn_faq__Support_and_Helpdesk",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "মোবাইল ফোনে কি e-Return তৈরী করা যাবে?",
+    "answer_bn": "e-Return সিস্টেমের অনেক ফিচার মোবাইল ডিভাইসে সমর্থিত নয়, তাই ল্যাপটপ বা ডেস্কটপ কম্পিউটার ব্যবহার করার পরামর্শ দেওয়া হয়।",
+    "question_en": "Can e-Return be filed using a mobile phone?",
+    "answer_en": "Many features of the e-Return system are not available on mobile devices, so it is recommended to use a laptop or desktop computer instead.",
+    "level": "faq",
+    "category": "ereturn_faq__Support_and_Helpdesk",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "অনলাইনে রিটার্ন দাখিলের পর সাপোর্টিং কাগজপত্র কোথায় জমা দিব বা কীভাবে attach করব?",
+    "answer_bn": "এ বছর অনলাইনে রিটার্ন দাখিলে কোনো ডকুমেন্ট আপলোডের প্রয়োজন নেই; প্রয়োজনীয় ফিল্ডে সঠিক তথ্য দিলেই হবে। Submit করার সাথে সাথে অ্যাসেসমেন্ট সম্পন্ন হয়ে যাবে এবং Acknowledgement slip ও Tax certificate তৈরি হবে, যা Tax record মেনু থেকে যেকোনো সময় প্রিন্ট করা যাবে।",
+    "question_en": "After filing online, where do I submit supporting documents or how do I attach them?",
+    "answer_en": "This year, no documents need to be uploaded when filing online — just enter accurate information in the required fields, keeping your documents on hand for reference. As soon as you submit, your assessment is completed and you receive an Acknowledgement slip; a Tax certificate is generated instantly. You can print the acknowledgement, certificate, and return copy anytime from the Tax Record menu.",
+    "level": "faq",
+    "category": "ereturn_faq__Submission_Process_and_Documents",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "অনলাইনে রিটার্ন দাখিলের পর পুনরায় কি সার্কেলে রিটার্ন বা কোন প্রমাণ দাখিল করতে হবে?",
+    "answer_bn": "না, পুনরায় সার্কেলে রিটার্ন দাখিলের প্রয়োজন নেই। অনলাইনে দাখিলের সাথে সাথেই কর নির্ধারণ (এসেসমেন্ট) সম্পন্ন হয়ে যায়।",
+    "question_en": "After filing online, do I need to separately submit a return or proof at the tax circle office?",
+    "answer_en": "No, there is no need to separately file at the circle office. Your tax assessment is completed automatically as soon as you submit the return online.",
+    "level": "faq",
+    "category": "ereturn_faq__Submission_Process_and_Documents",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "আমি রেজিস্ট্রেশন করেছি। সাইন-ইন করার পর কীভাবে রিটার্ন পূরণ শুরু করব?",
+    "answer_bn": "সাইন-ইন করার পর তিনটি মেনু দেখা যাবে: Home, Return submission, Tax record। Return submission-এ ক্লিক করলে Assessment information ও Heads of income দেখাবে। এরপর ধাপে ধাপে এগিয়ে যান; সফটওয়্যার গাইড করবে, প্রয়োজনে ইউজার ম্যানুয়াল অনুসরণ করুন বা অপশনের প্রশ্নবোধক চিহ্নে ক্লিক করে বিস্তারিত জানুন, তাতেও না বুঝলে কল সেন্টারে যোগাযোগ করুন।",
+    "question_en": "I have registered. After signing in, how do I start filling out the return?",
+    "answer_en": "After signing in, you will see three menus: Home, Return Submission, and Tax Record. Click 'Return Submission' to see Assessment Information and Heads of Income. Then proceed step by step — the software will guide you. If any term is unclear, follow the User Manual first; most options also have a question-mark icon with detailed explanations, and you can call the helpline if still unclear.",
+    "level": "faq",
+    "category": "ereturn_faq__Submission_Process_and_Documents",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "অনলাইনে রিটার্ন জমা দেবার প্রক্রিয়া কী?",
+    "answer_bn": "রিটার্ন জমার ৭টি ধাপ: i) Assessment (Assessment information, Heads of income, Additional information, IT-10B requirements); ii) Income (খাতভিত্তিক আয়ের তথ্য); iii) Rebate (রেয়াতযোগ্য বিনিয়োগ); iv) Expenditure (বাৎসরিক ব্যয়); v) Asset & liabilities (সম্পদ ও দায়); vi) Tax & payment (মোট আয়, করের হিসাব, কর পরিশোধের তথ্য আপডেট ও পরিশোধ); vii) Return view (সম্পূর্ণ রিটার্ন পর্যালোচনা, সেভ ও সাবমিট)।",
+    "question_en": "What is the process for submitting the return online?",
+    "answer_en": "There are 7 steps: i) Assessment — basic information such as assessment year, income year, applicable Heads of Income, additional information, and IT-10B wealth requirements; ii) Income — enter head-wise income details (employment, rent, agriculture, business, capital gains, financial assets, other sources); iii) Rebate — list rebate-eligible investments (life insurance, DPS, Sanchaypatra, GPF, etc.); iv) Expenditure — enter annual expenses; v) Assets & Liabilities — detailed asset and liability information (business capital, property, financial assets, motor vehicles, gold, jewelry, household items, cash, loans); vi) Tax & Payment — review total income, tax computation, and payable amount, then update source tax/advance tax/prior-year excess payment details and pay via mobile banking, internet banking, or debit/credit card; vii) Return View — review the complete return for errors, save progress, and finally submit. After submission you can download/print the acknowledgement, return, certificate, and challan anytime.",
+    "level": "faq",
+    "category": "ereturn_faq__Submission_Process_and_Documents",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "আমার উৎসে কর ও অগ্রিম কর প্রদান করা আছে। আমি কি অনলাইনে রিটার্ন দাখিল করতে পারব?",
+    "answer_bn": "হ্যাঁ, পারবেন। Tax & Payment সেকশনে উৎসে কর্তিত কর, অগ্রিম প্রদত্ত কর, পূর্ববর্তী বছরের অতিরিক্ত পরিশোধিত কর এবং রিটার্নের সাথে পরিশোধিত করের তথ্য দিয়ে কর পরিশোধের তথ্য আপডেট করে রিটার্ন দাখিল করা যাবে।",
+    "question_en": "I have already paid source tax and advance tax. Can I still file my return online?",
+    "answer_en": "Yes. In the Tax & Payment section, you can update your tax payment information by entering details of source tax already deducted, advance tax paid, excess tax paid in the previous year, and tax paid with the return, then file your return.",
+    "level": "faq",
+    "category": "ereturn_faq__Tax_Payment_and_Source_Tax_Credit",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "কর্তিত উৎসে কর ও অগ্রিম করের ক্রেডিট কীভাবে পাব?",
+    "answer_bn": "Tax & Payment সেকশনে Total Amount Payable-এর নিচে Update Tax Payment Status ক্লিক করলে e-Return Ledger আসবে। উৎসে করের জন্য Claim source tax, অগ্রিম করের জন্য Claim AIT, রিটার্নের সাথে পরিশোধিত করের জন্য Tax paid with return, এবং পূর্ববর্তী বছরের অতিরিক্ত কর সমন্বয়ের জন্য Adjustment of tax refund অপশন ব্যবহার করুন। Purpose of payment থেকে কর্তনের খাত সিলেক্ট করে চালান/সার্টিফিকেট নম্বর, তারিখ, ব্যাংক ও শাখার নাম দিয়ে Challan/Certificate amount ও নিজের Claimed amount টাইপ করুন। গাড়ির অগ্রিম করের ক্ষেত্রে AIT on Car-এ ব্যাংক স্লিপের Transaction ID পূরণ করতে হবে। প্রয়োজনীয় নথি হাতে রেখে সতর্কতার সাথে পূরণ করুন, অন্যথায় রিটার্ন অসম্পূর্ণ হয়ে যাবে। সবশেষে Tax Payment Status থেকে Go to Return ক্লিক করে মূল রিটার্নে ফিরুন।",
+    "question_en": "How do I claim credit for deducted source tax and advance tax?",
+    "answer_en": "In the Tax & Payment section, click 'Update Tax Payment Status' below Total Amount Payable to open the e-Return Ledger. Use 'Claim source tax' for source tax, 'Claim AIT' for advance tax, 'Tax paid with return' for tax paid along with the return, and 'Adjustment of tax refund' for excess tax carried over from a previous year. Select the deduction category under Purpose of Payment, then enter the challan/certificate number, date, bank name, and branch — or reference number and date for a certificate — followed by the Challan/Certificate Amount and your own Claimed Amount. For advance tax on a vehicle, use the bank slip's Transaction ID under 'AIT on Car'. Keep supporting documents on hand and fill in carefully, or the return will be inaccurate or incomplete. Finally, go to Tax Payment Status and click 'Go to Return' to return to the main return.",
+    "level": "faq",
+    "category": "ereturn_faq__Tax_Payment_and_Source_Tax_Credit",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "বেতন হতে উৎসে করের ক্রেডিট কীভাবে পাব?",
+    "answer_bn": "সরকারি কর্মচারী যাদের বেতন iBAS++ থেকে হয়, তারা e-Return Ledger-এ Salary (iBAS++) সিলেক্ট করে Search ক্লিক করলে কর্তিত করের পরিমাণ দেখা যাবে, যা সেভ করতে হবে। অন্যদের ক্ষেত্রে Salary (Others)-এ চালান/সার্টিফিকেট নম্বর, তারিখ, ব্যাংক ও শাখার নাম দিয়ে Challan/Certificate amount ও Claimed amount টাইপ করতে হবে।",
+    "question_en": "How do I claim credit for tax deducted at source from salary?",
+    "answer_en": "Government employees paid through iBAS++ should select 'Salary (iBAS++)' in the e-Return Ledger and click Search to view and save the verified deducted tax amount. Others should use 'Salary (Others)' and enter the challan/certificate number, date, bank, and branch, then type the Challan/Certificate Amount and Claimed Amount.",
+    "level": "faq",
+    "category": "ereturn_faq__Tax_Payment_and_Source_Tax_Credit",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "ব্যাংক, সঞ্চয়পত্র ও ডিভিডেন্ড এর উৎসে করের ক্রেডিট কীভাবে দাবী করব?",
+    "answer_bn": "e-Return Ledger-এ Claim source tax-এ Sanchaypatra/BankFI Interest/Other (Dividend-Section-117) থেকে Sync from Income সিলেক্ট করে প্রয়োজনীয় তথ্য দিয়ে Save করুন। মনে রাখবেন, e-Ledger-এ ঢোকার আগে Income পেজে সংশ্লিষ্ট খাতের আয়ের তথ্য পূরণ না করলে Sync from Income-এ কোনো তথ্য আসবে না।",
+    "question_en": "How do I claim source tax credit on bank interest, Sanchaypatra, and dividends?",
+    "answer_en": "In the e-Return Ledger, under Claim Source Tax, select 'Sanchaypatra/Bank-FI Interest/Other (Dividend-Section-117)' and use 'Sync from Income', then enter the required details and Save. Note: if you have not already entered the relevant income on the Income page, 'Sync from Income' will not show any data.",
+    "level": "faq",
+    "category": "ereturn_faq__Tax_Payment_and_Source_Tax_Credit",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "মিটিং ফি, ট্রেনিং ফি, সম্মানী হতে প্রাপ্ত আয় কোন ধরনের আয় হিসেবে প্রদর্শন করব?",
+    "answer_bn": "উৎসে কর কর্তন করা থাকলে Income from other source-এর Income type-এ 'Other source (with TDS)' নির্বাচন করুন। উৎসে কর কর্তন না থাকলে Income type-এ 'Any other income' নির্বাচন করুন।",
+    "question_en": "How should I report income from meeting fees, training fees, or honorariums?",
+    "answer_en": "If tax was deducted at source, select 'Other source (with TDS)' as the Income Type under Income from Other Source. If no tax was deducted, select 'Any other income' instead.",
+    "level": "faq",
+    "category": "ereturn_faq__Income_Reporting",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "৩০/০৬/২০১৯ তারিখের পূর্বের সঞ্চয়পত্রের উৎসে করের ক্রেডিট কীভাবে পাব?",
+    "answer_bn": "e-Return Ledger-এ Claim source tax-এ Sanchaypatra থেকে Sync from Income সিলেক্ট করলে Income পেজের Financial asset > Sanchaypatra-এ পূরণকৃত তথ্য প্রদর্শিত হবে। প্রয়োজনীয় তথ্য দিয়ে Save করুন। e-Ledger-এ প্রবেশের আগে সংশ্লিষ্ট আয়ের তথ্য পূরণ না করলে Sync from Income-এ কোনো তথ্য আসবে না।",
+    "question_en": "How do I claim source tax credit on Sanchaypatra purchased before 30/06/2019?",
+    "answer_en": "In the e-Return Ledger, under Claim Source Tax, select 'Sanchaypatra' and use 'Sync from Income' to display data already entered under Financial Assets > Sanchaypatra on the Income page. Enter the required details and Save. As with other cases, the income must already be entered before Sync from Income will pull any data.",
+    "level": "faq",
+    "category": "ereturn_faq__Tax_Payment_and_Source_Tax_Credit",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "যৌথ সঞ্চয়পত্রের মুনাফা ও উৎসে করের তথ্য কীভাবে প্রদর্শন করব?",
+    "answer_bn": "e-Return Ledger-এ Claim source tax-এ Sanchaypatra থেকে Sync from Income সিলেক্ট করলে Income পেজের Financial asset > Sanchaypatra-এ পূরণকৃত সকল তথ্য দেখাবে। TDS available-এর মধ্যে নিজের অংশের জন্য প্রযোজ্য অংক TDS claim (in case of joint holder your portion only)-এ পূরণ করতে হবে।",
+    "question_en": "How do I report profit and source tax on a jointly-held Sanchaypatra?",
+    "answer_en": "In the e-Return Ledger, select 'Sanchaypatra' under Claim Source Tax and use 'Sync from Income' to display the data entered under Financial Assets > Sanchaypatra. From the available TDS, enter only your own portion under 'TDS claim (in case of joint holder your portion only)'.",
+    "level": "faq",
+    "category": "ereturn_faq__Tax_Payment_and_Source_Tax_Credit",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "গাড়ির অগ্রিম করের ক্রেডিট কীভাবে দাবী করব?",
+    "answer_bn": "e-Return Ledger-এ Claim AIT থেকে AIT on Car-এ Unique Key (Transaction No.) টাইপ করে Search করে Save করতে হবে।",
+    "question_en": "How do I claim credit for advance tax paid on a vehicle?",
+    "answer_en": "In the e-Return Ledger, under Claim AIT, select 'AIT on Car', enter the Unique Key (Transaction No.) from the bank slip, click Search, and then Save.",
+    "level": "faq",
+    "category": "ereturn_faq__Tax_Payment_and_Source_Tax_Credit",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "e-Return সিস্টেমের মাধ্যমে কর পরিশোধ করা যায় কি?",
+    "answer_bn": "হ্যাঁ। প্রযোজ্য কর অপরিশোধিত থাকলে Tax & Payment সেকশনে Payable দেখাবে এবং Pay Now বাটন সক্রিয় থাকবে। Pay Now ক্লিক করে এ-চালান বা সোনালী ব্যাংক গেটওয়ে ব্যবহার করে মোবাইল ব্যাংকিং (বিকাশ, রকেট, নগদ ইত্যাদি), ইন্টারনেট ব্যাংকিং অথবা ডেবিট/ক্রেডিট কার্ডের মাধ্যমে কর পরিশোধ করা যায়।",
+    "question_en": "Can tax be paid directly through the e-Return system?",
+    "answer_en": "Yes. If any tax remains unpaid, the Tax & Payment section will show the payable amount with an active 'Pay Now' button. Clicking it lets you pay via A-Chalan or the Sonali Bank gateway, using mobile banking (bKash, Rocket, Nagad, etc.), internet banking, or a debit/credit card.",
+    "level": "faq",
+    "category": "ereturn_faq__Tax_Payment_and_Source_Tax_Credit",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "পূর্ববর্তী বছরের অতিরিক্ত পরিশোধিত কর কীভাবে প্রদর্শন করব?",
+    "answer_bn": "e-Return Ledger-এর বাম পাশের Adjustment of tax refund মেনু থেকে পূর্ববর্তী বছরের অতিরিক্ত পরিশোধিত করের সমন্বয় দেখানো যায়। তবে উপ কর কমিশনার যাচাই করার পরই এই সমন্বয় সম্পূর্ণরূপে কার্যকর হবে।",
+    "question_en": "How do I show excess tax paid in a previous year?",
+    "answer_en": "Use the 'Adjustment of tax refund' menu on the left side of the e-Return Ledger to show the adjustment of excess tax paid in a previous year. This adjustment becomes fully effective only after the Deputy Commissioner of Taxes verifies it.",
+    "level": "faq",
+    "category": "ereturn_faq__Tax_Payment_and_Source_Tax_Credit",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "আমি একজন মহিলা, কিন্তু পুরুষ হিসেবে আমার কর পরিগণনা হচ্ছে। এর কারণ কী এবং করণীয় কী?",
+    "answer_bn": "TIN রেজিস্ট্রেশনের সময় ভুলবশত Gender 'Male' নির্বাচিত হওয়ায় এই সমস্যা হয়। TIN সিস্টেমে Edit/Correct/Update অপশন থেকে এটি সংশোধন করে e-Return সিস্টেমে Profile থেকে Sync with TIN ব্যবহার করে আপডেট করুন। প্রয়োজনে কল সেন্টারের সহায়তা নিন।",
+    "question_en": "I am a woman, but my tax is being calculated as male. Why, and what should I do?",
+    "answer_en": "This happens because Gender was mistakenly set to 'Male' during TIN registration. Correct it via the Edit/Correct/Update option in the TIN system, then update your e-Return Profile using 'Sync with TIN'. Contact the call center for assistance if needed.",
+    "level": "faq",
+    "category": "ereturn_faq__Profile_and_TIN_Data_Correction",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "e-Return এ আয়কর রিটার্ন জমা প্রদানের সুবিধা কী?",
+    "answer_bn": "e-Return দিয়ে রিটার্ন জমা দিলে তাৎক্ষণিক সুবিধা: ঘরে বসে দাখিল, আয়কর অফিসে যাওয়ার প্রয়োজন নেই; TIN সার্টিফিকেট প্রিন্ট/ডাউনলোড; রিটার্ন ও ট্যাক্স সার্টিফিকেট প্রিন্ট/ডাউনলোড; জমার প্রমাণ হিসেবে Acknowledgement slip ডাউনলোড; পরিশোধিত করের চালান ডাউনলোড ও প্রিন্ট; এবং পূর্ববর্তী বছরের দাখিলকৃত রিটার্নের রেকর্ড প্রিন্ট করার সুবিধা।",
+    "question_en": "What are the benefits of filing an income tax return through e-Return?",
+    "answer_en": "Filing through e-Return gives immediate benefits: you can file from home without visiting the tax office; print/download your TIN certificate; print/download the return and tax certificate; download an Acknowledgement slip as proof of submission; download and print the paid-tax challan; and print records of returns filed in previous years.",
+    "level": "faq",
+    "category": "ereturn_faq__Submission_Process_and_Documents",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "২০২৫-২০২৬ কর বছরে কার জন্য e-Return দাখিল বাধ্যতামূলক?",
+    "answer_bn": "২০২৫-২০২৬ কর বছরে সকল স্বাভাবিক ব্যক্তি করদাতার জন্য অনলাইন রিটার্ন দাখিল বাধ্যতামূলক। তবে ৬৫ বছর বা তদূর্ধ্ব বয়সের করদাতা, শারীরিকভাবে অসমর্থ/বিশেষ চাহিদাসম্পন্ন করদাতা (সনদপত্র সাপেক্ষে), বিদেশে অবস্থানরত বাংলাদেশী করদাতা, মৃত করদাতার আইনগত প্রতিনিধি, এবং বাংলাদেশে কর্মরত বিদেশী নাগরিকরা এই শর্তের আওতামুক্ত (তবে ইচ্ছা করলে তারাও অনলাইনে দাখিল করতে পারবেন)। রেজিস্ট্রেশন সংক্রান্ত সমস্যায় অনলাইনে দাখিল করতে না পারলে ৩১ অক্টোবর ২০২৫ এর মধ্যে যৌক্তিক কারণসহ উপ কর কমিশনারের নিকট আবেদন করলে অনুমোদনক্রমে পেপার রিটার্ন দাখিল করা যাবে।",
+    "question_en": "For whom is e-Return filing mandatory for the 2025-2026 tax year?",
+    "answer_en": "For the 2025-2026 tax year, online return filing is mandatory for all natural-person taxpayers. Exempted categories are: taxpayers aged 65 or above; taxpayers with physical disabilities or special needs (subject to submitting a certificate); Bangladeshi taxpayers residing abroad; legal representatives of deceased taxpayers; and foreign nationals working in Bangladesh — though these groups may still file online voluntarily. If registration issues prevent online filing, a taxpayer may apply with valid reasons to the Deputy Commissioner of Taxes by 31 October 2025 and, upon approval, file a paper return instead.",
+    "level": "faq",
+    "category": "ereturn_faq__Eligibility_and_Mandatory_Filing",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "গতবছর অনলাইনে রিটার্ন দাখিলের সময় সম্পদ বিবরণীতে সম্পদের তথ্য পূরণ করেছি, এবারও কি পূরণ করতে হবে?",
+    "answer_bn": "না, Assets & Liabilities অংশে Autofill অপশনে ক্লিক করলেই পূর্ববর্তী বছরের তথ্য চলে আসবে। এরপর প্রয়োজন অনুযায়ী এডিট, ডিলিট, অ্যাড বা আপডেট করা যাবে।",
+    "question_en": "I filled in asset details in the wealth statement last year — do I need to enter them again this year?",
+    "answer_en": "No — clicking 'Autofill' in the Assets & Liabilities section will bring in last year's data automatically. You can then edit, delete, add, or update entries as needed.",
+    "level": "faq",
+    "category": "ereturn_faq__Assets_and_Liabilities",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "গতবার আমি অনলাইনে রিটার্ন তৈরী করে প্রিন্ট কপি অফিসে জমা দিয়েছি। কিন্তু এবার e-Return এ সেই তথ্য পাচ্ছি না। করণীয় কী?",
+    "answer_bn": "বিগত বছর আপনি e-Return সিস্টেমে রিটার্ন তৈরি করলেও তা অনলাইনে দাখিল করেননি, তাই সিস্টেমে সেই তথ্য সংরক্ষিত হয়নি। কেবল অনলাইনে সাবমিট করা রিটার্নই সিস্টেমে সংরক্ষিত থাকে।",
+    "question_en": "Last year I prepared a return online and submitted a printed copy to the office, but I don't see that data in e-Return now. What should I do?",
+    "answer_en": "You prepared the return in the e-Return system last year but did not submit it online, so the system did not save that data. Only returns that are actually submitted online are retained in the system.",
+    "level": "faq",
+    "category": "ereturn_faq__Submission_Process_and_Documents",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "Declared bank TDS is not found in declared income / Bank TDS claimed more than declared income — এ ধরনের সমস্যার ক্ষেত্রে করণীয় কী?",
+    "answer_bn": "Income section ও Tax and Payment-এর Update Tax Payment-এ ভিন্ন তথ্য ইনপুট দিলে এই সমস্যা হয়। উভয় সেকশনে একই প্রকৃত তথ্য ইনপুট দিলে সমস্যা থাকবে না। সহজ উপায় হলো e-Return Ledger-এ Bank TDS-এর ক্ষেত্রে Sync from Income ক্লিক করা, যা পূর্বে এন্ট্রিকৃত তথ্য দেখিয়ে সহজেই মিলিয়ে নিতে সাহায্য করে।",
+    "question_en": "What should I do if I get an error that declared bank TDS is not found in, or exceeds, the declared income?",
+    "answer_en": "This error occurs when different figures were entered in the Income section versus the Tax & Payment (Update Tax Payment) section. Entering the same actual figures in both sections avoids the problem. The easiest fix is to click 'Sync from Income' for Bank TDS in the e-Return Ledger, which pulls in the previously entered data so it stays consistent.",
+    "level": "faq",
+    "category": "ereturn_faq__Tax_Payment_and_Source_Tax_Credit",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "কর সেবা মাসে কি e-Return সংক্রান্ত সহায়তা পাওয়া যাবে?",
+    "answer_bn": "হ্যাঁ, বিভিন্ন কর অঞ্চল কর সেবা মাসে e-Return সংক্রান্ত সহায়তা প্রদান করে।",
+    "question_en": "Is e-Return support available during Tax Service Month?",
+    "answer_en": "Yes, various tax zones provide e-Return-related support during Tax Service Month.",
+    "level": "faq",
+    "category": "ereturn_faq__Support_and_Helpdesk",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "গাড়ির কর সমন্বয় হচ্ছে না। করণীয় কী?",
+    "answer_bn": "০১-০৭-২০২৪ থেকে ৩০-০৬-২০২৫ এর মধ্যে পরিশোধিত করের ব্যাংক স্লিপের Transaction ID ব্যবহার করলে সমন্বয় হবে। এই সময়সীমার বাইরে পরিশোধিত কর এ বছরের রিটার্নে সমন্বয় হবে না। সমস্যা হলে কল সেন্টারের সহায়তা নিন।",
+    "question_en": "The tax paid on my vehicle is not being adjusted. What should I do?",
+    "answer_en": "The adjustment will work only if you use the Transaction ID from the bank slip for tax paid between 01-07-2024 and 30-06-2025. Tax paid outside this period will not be adjusted in this year's return. Contact the call center if you continue to face issues.",
+    "level": "faq",
+    "category": "ereturn_faq__Tax_Payment_and_Source_Tax_Credit",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "গত বছরে আমি ২টি প্রতিষ্ঠানে কর্মরত ছিলাম। ২টি চাকরির আয় কীভাবে প্রদর্শন করব?",
+    "answer_bn": "Employment income section-এ 'Add Employment' থেকে একাধিক চাকরির তথ্য ও আয় ইনপুট দেওয়া যাবে।",
+    "question_en": "I worked at two organizations last year. How do I report income from both jobs?",
+    "answer_en": "Use 'Add Employment' in the Employment Income section to enter details and income for more than one job.",
+    "level": "faq",
+    "category": "ereturn_faq__Income_Reporting",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "আমার সম্পদ ৪ কোটির কম এবং ৮০০০ বর্গফুট এর বাড়ি নেই। আমার একটি মোটরসাইকেল ও একটি মোটর কার রয়েছে। আমার জন্য কি সারচার্জ প্রযোজ্য?",
+    "answer_bn": "না, প্রযোজ্য নয়।",
+    "question_en": "My net wealth is under 4 crore taka and I don't own an 8,000 sq. ft. house. I have a motorcycle and a car. Does surcharge apply to me?",
+    "answer_en": "No, surcharge does not apply in this case.",
+    "level": "faq",
+    "category": "ereturn_faq__Assets_and_Liabilities",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "সঞ্চয়পত্রের রেজিস্ট্রেশন দিয়ে উৎসে কর সার্চ করলে Data not found দেখায়। কারণ কী?",
+    "answer_bn": "রেজিস্ট্রেশন নম্বর বা তারিখ ভুল দিলে এমন হয়। এছাড়া ৩০/০৬/২০১৯ এর পূর্বে ক্রয়কৃত সঞ্চয়পত্রের ক্ষেত্রে তথ্য আসবে না। Income from Financial Assets পেজে সঠিকভাবে তথ্য ইনপুট দেওয়ার পর e-Return Ledger-এ Sanchaypatra-র জন্য Sync from Income ক্লিক করলে এই সমস্যা হবে না।",
+    "question_en": "Searching source tax using the Sanchaypatra registration number shows 'Data not found'. Why?",
+    "answer_en": "This usually happens due to an incorrect registration number or date. It also occurs for Sanchaypatra purchased before 30/06/2019, which won't show data. Enter the details correctly on the Income from Financial Assets page first, then use 'Sync from Income' for Sanchaypatra in the e-Return Ledger — this resolves the issue.",
+    "level": "faq",
+    "category": "ereturn_faq__Tax_Payment_and_Source_Tax_Credit",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "স্বর্ণ ও অন্যান্য সম্পদের কি বাজার মূল্য প্রদর্শন করব?",
+    "answer_bn": "না, পূর্ববর্তী বছরে প্রদর্শিত মূল্যই দেখাতে হবে; তবে নতুন কেনা সম্পদ হলে প্রকৃত ক্রয়মূল্য প্রদর্শন করতে হবে।",
+    "question_en": "Should I show the current market value of gold and other assets?",
+    "answer_en": "No — show the value already reported in the previous year's return. Only for newly acquired assets should you report the actual purchase price.",
+    "level": "faq",
+    "category": "ereturn_faq__Assets_and_Liabilities",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "আমি জাতীয় পরিচয়পত্রে নাম/জন্ম তারিখ সংশোধন করেছি। কিন্তু e-Return পূর্বের তথ্য প্রদর্শন করছে। এক্ষেত্রে করণীয় কী?",
+    "answer_bn": "TIN সিস্টেমে Revalidate অপশন থেকে তথ্য পরিবর্তন করে e-Return সিস্টেমে Profile থেকে Sync with TIN ব্যবহার করে আপডেট করুন। প্রয়োজনে কল সেন্টারের সহায়তা নিন।",
+    "question_en": "I corrected my name/date of birth on my NID, but e-Return still shows the old information. What should I do?",
+    "answer_en": "Update the information via the 'Revalidate' option in the TIN system, then sync your e-Return Profile using 'Sync with TIN'. Contact the call center for help if needed.",
+    "level": "faq",
+    "category": "ereturn_faq__Profile_and_TIN_Data_Correction",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "চিকিৎসক/আইনজীবী হিসেবে e-Return এ কোথায় আয় প্রদর্শন করব?",
+    "answer_bn": "এই আয় ব্যবসা আয় হিসেবে প্রদর্শিত হবে। নিয়মিত আয়ের জন্য Regular Business Income-এ তথ্য পূরণ করুন। প্রাপ্তি/আয় থেকে উৎসে কর কর্তন করা থাকলে Business Subject to Minimum Tax >> Profession/Consultancy/Other Services-এ তথ্য পূরণ করুন।",
+    "question_en": "As a doctor/lawyer, where should I report my income in e-Return?",
+    "answer_en": "This income should be reported as business income. Use 'Regular Business Income' for normal income. If tax has been deducted at source from your receipts, use 'Business Subject to Minimum Tax >> Profession/Consultancy/Other Services' instead.",
+    "level": "faq",
+    "category": "ereturn_faq__Income_Reporting",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "বিগত বছরের সকল সম্পদ কি এ বছর প্রদর্শন করতে হবে?",
+    "answer_bn": "বিগত বছরের যেসকল সম্পদ নগদায়ন বা হস্তান্তর হয়ে গেছে সেগুলো বাদ দিয়ে বাকি সকল সম্পদ এ বছর প্রদর্শন করতে হবে।",
+    "question_en": "Do I need to show all of last year's assets again this year?",
+    "answer_en": "You should report all assets from last year except those that have since been liquidated or transferred.",
+    "level": "faq",
+    "category": "ereturn_faq__Assets_and_Liabilities",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "e-Return এ আমি কর পরিশোধ করেছি, আমার একাউন্ট/বিকাশ হতে টাকা কেটে নিয়েছে। কিন্তু এখনও আয়কর অপরিশোধিত রয়েছে। কীভাবে রিটার্ন দাখিল করব?",
+    "answer_bn": "সেভ করে লগ-আউট করে পুনরায় লগ-ইন করে Tax and Payment পেজে যান। এরপরও অপরিশোধিত দেখালে কল সেন্টারের সহায়তা নিন।",
+    "question_en": "I paid tax through e-Return and the amount was deducted from my account/bKash, but the tax still shows as unpaid. How do I proceed?",
+    "answer_en": "Save your progress, log out, log back in, and check the Tax & Payment page again. If it still shows as unpaid, contact the call center for assistance.",
+    "level": "faq",
+    "category": "ereturn_faq__Tax_Payment_and_Source_Tax_Credit",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "অনলাইনে দাখিলকৃত রিটার্নে ভুল হয়ে থাকলে কীভাবে তা সংশোধন করব?",
+    "answer_bn": "দাখিলের ১৮০ দিনের মধ্যে অনলাইনে সংশোধিত রিটার্ন দাখিল করতে হবে। তবে সংশোধিত রিটার্ন একবারই দাখিল করা যাবে।",
+    "question_en": "How do I correct a mistake in a return already filed online?",
+    "answer_en": "You must file a revised return online within 180 days of the original filing. Note that a revised return can only be filed once.",
+    "level": "faq",
+    "category": "ereturn_faq__Return_Correction_and_Revision",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "আমি ৮ মাস ঢাকা উত্তর সিটি কর্পোরেশন ও ৪ মাস সাতক্ষীরায় চাকরি করেছি। আমি লোকেশনে কোন অপশন সিলেক্ট করব?",
+    "answer_bn": "আপনি ঢাকা উত্তর সিটি কর্পোরেশন সিলেক্ট করবেন।",
+    "question_en": "I worked 8 months in Dhaka North City Corporation and 4 months in Satkhira. Which location should I select?",
+    "answer_en": "You should select Dhaka North City Corporation (the location where you worked the longer period).",
+    "level": "faq",
+    "category": "ereturn_faq__Income_Reporting",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "এমপিও'ভুক্ত শিক্ষক-কর্মচারীদের বেতন কি সরকারি না বেসরকারি চাকরিরত হিসেবে বিবেচিত হবে?",
+    "answer_bn": "বেসরকারি হিসেবে বিবেচিত হবেন।",
+    "question_en": "Is the salary of MPO-listed teachers/staff treated as government or non-government employment?",
+    "answer_en": "It is treated as non-government (private) employment.",
+    "level": "faq",
+    "category": "ereturn_faq__Income_Reporting",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "অনলাইনে রিটার্ন দাখিল করলে আমার তথ্য কি নিরাপদ থাকবে?",
+    "answer_bn": "হ্যাঁ, আপনার তথ্য সম্পূর্ণ নিরাপদ থাকবে। জাতীয় রাজস্ব বোর্ড আইনগতভাবে তথ্যের গোপনীয়তা ও নিরাপত্তা নিশ্চিত করে।",
+    "question_en": "Is my information secure if I file my return online?",
+    "answer_en": "Yes, your information remains fully secure. The National Board of Revenue is legally bound to ensure the confidentiality and security of your data.",
+    "level": "faq",
+    "category": "ereturn_faq__Security_and_Privacy",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "অনলাইনে রিটার্ন দাখিল করলে রিটার্নের সার্টিফাইড কপি কি পাওয়া যায়?",
+    "answer_bn": "হ্যাঁ, পাওয়া যাবে। সংশ্লিষ্ট উপ কর কমিশনার (DCT) সার্টিফাইড কপি প্রদান করবেন।",
+    "question_en": "If I file my return online, can I get a certified copy of the return?",
+    "answer_en": "Yes, a certified copy is available. The concerned Deputy Commissioner of Taxes (DCT) will provide the certified copy.",
+    "level": "faq",
+    "category": "ereturn_faq__Submission_Process_and_Documents",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  },
+  {
+    "question_bn": "সময়ের পরে কি অনলাইন রিটার্ন দাখিল করা যাবে?",
+    "answer_bn": "হ্যাঁ, নির্ধারিত সময়ের পরও সাধারণ পদ্ধতিতে অনলাইন রিটার্ন দাখিল করা যাবে।",
+    "question_en": "Can an online return still be filed after the due date?",
+    "answer_en": "Yes, an online return can still be filed after the deadline through the normal filing procedure.",
+    "level": "faq",
+    "category": "ereturn_faq__Eligibility_and_Mandatory_Filing",
+    "source": "BD_eReturn_FAQ_Dataset__1_.xlsx"
+  }
+]

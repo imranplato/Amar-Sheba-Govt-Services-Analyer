@@ -1,0 +1,128 @@
+[
+  {
+    "question_bn": "'Overview: Access e-Return System' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. ওয়েব লিংকে প্রবেশ করুন: https://etaxnbr.gov.bd/#/landing-page — Entry point to the online tax system\n2. ল্যান্ডিং পেজে 'e-Return' টাইলে ক্লিক করুন\n3. ল্যান্ডিং পেজে প্রদর্শিত অপশনসমূহ পর্যালোচনা করুন — eTIN redirects to the eTIN system; eReturn holds all return functionality; Return Verify/PSR checks submission status; eTaxPayment redirects to eTDS; e-ReturnLedger is currently unavailable as a standalone option; eTaxService redirects to eTicketing support",
+    "question_en": "What do I need to do in the 'Overview: Access e-Return System' step?",
+    "answer_en": "1. Visit the web link: https://etaxnbr.gov.bd/#/landing-page\n2. Click on the 'e-Return' tile on the landing page\n3. Review the options shown on the landing page",
+    "level": "detail",
+    "category": "ereturn_process",
+    "source": "BD_eReturn_Process_Dataset__3_.xlsx"
+  },
+  {
+    "question_bn": "'Manual & Support' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. FAQ, ইউজার ম্যানুয়াল, ট্যাক্স সার্টিফিকেট ম্যানুয়াল এবং কন্টাক্ট আস বাটন পর্যালোচনা করুন — Recommended to read these resources before using e-Return\n2. সমস্যা হলে হটলাইন নম্বর ও ই-টিকেটিং সিস্টেমের জন্য কন্টাক্ট আস-এ ক্লিক করুন",
+    "question_en": "What do I need to do in the 'Manual & Support' step?",
+    "answer_en": "1. Review the FAQ, User Manual, Tax Certificate Manual, and Contact Us buttons\n2. Click 'Contact Us' for the hotline number and eTicketing system URL if facing any issue",
+    "level": "detail",
+    "category": "ereturn_process",
+    "source": "BD_eReturn_Process_Dataset__3_.xlsx"
+  },
+  {
+    "question_bn": "'Registration' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. নিবন্ধনের জন্য বৈধ TIN এবং বায়োমেট্রিক-ভেরিফায়েড সিম নম্বর থাকা আবশ্যক\n2. 'Register' লিংকে ক্লিক করে সাইন আপ পেজ খুলুন — Step-by-step video guides for registration are available on this page\n3. TIN, বায়োমেট্রিক-ভেরিফায়েড মোবাইল নম্বর ও ক্যাপচা লিখে Verify বাটনে ক্লিক করুন",
+    "question_en": "What do I need to do in the 'Registration' step?",
+    "answer_en": "1. A valid TIN and a biometric-verified SIM number are required to register\n2. Click the 'Register' link to open the Sign-up page\n3. Enter your TIN, biometric-verified mobile number, and captcha, then click 'Verify'",
+    "level": "detail",
+    "category": "ereturn_process",
+    "source": "BD_eReturn_Process_Dataset__3_.xlsx"
+  },
+  {
+    "question_bn": "'Account Verification & Password Setup' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. মোবাইল নম্বর NID-তে যাচাই করে মিললে একটি OTP পাঠানো হবে\n2. OTP লিখুন এবং নতুন পাসওয়ার্ড সেট ও নিশ্চিত করুন\n3. Submit বাটনে ক্লিক করুন; নিবন্ধন সম্পন্ন হলে সাইন ইন পেজে পুনর্নির্দেশিত হবেন",
+    "question_en": "What do I need to do in the 'Account Verification & Password Setup' step?",
+    "answer_en": "1. If your mobile number is verified against NID and matches, an OTP is sent\n2. Enter the OTP, then set and confirm a new password\n3. Click 'Submit'; on successful registration you are redirected to the Sign In page",
+    "level": "detail",
+    "category": "ereturn_process",
+    "source": "BD_eReturn_Process_Dataset__3_.xlsx"
+  },
+  {
+    "question_bn": "'Sign In' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. TIN ও পাসওয়ার্ড লিখুন — For already-registered users\n2. 'Sign In' বাটনে ক্লিক করুন",
+    "question_en": "What do I need to do in the 'Sign In' step?",
+    "answer_en": "1. Enter your TIN and password\n2. Click the 'Sign In' button",
+    "level": "detail",
+    "category": "ereturn_process",
+    "source": "BD_eReturn_Process_Dataset__3_.xlsx"
+  },
+  {
+    "question_bn": "'Forgot Password' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. সাইন ইন পেজ থেকে 'Forgot Password' লিংকে ক্লিক করুন\n2. নিবন্ধিত ফোন নম্বর লিখে 'Send OTP' বাটনে ক্লিক করুন\n3. OTP লিখুন এবং নতুন পাসওয়ার্ড সেট করুন",
+    "question_en": "What do I need to do in the 'Forgot Password' step?",
+    "answer_en": "1. Click the 'Forgot Password' link from the Sign In page\n2. Enter your registered phone number and click 'Send OTP'\n3. Enter the OTP and set a new password",
+    "level": "detail",
+    "category": "ereturn_process",
+    "source": "BD_eReturn_Process_Dataset__3_.xlsx"
+  },
+  {
+    "question_bn": "'Change Mobile Number' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. নতুন মোবাইল নম্বরও বায়োমেট্রিক-ভেরিফায়েড হতে হবে\n2. TIN ও নতুন মোবাইল নম্বর লিখে Verify বাটনে ক্লিক করুন\n3. নতুন নম্বরে পাঠানো OTP ও পাসওয়ার্ড লিখে পরিবর্তন সম্পন্ন করুন",
+    "question_en": "What do I need to do in the 'Change Mobile Number' step?",
+    "answer_en": "1. The new mobile number must also be biometric-verified\n2. Enter your TIN and New Mobile Number, then click 'Verify'\n3. Enter the OTP sent to the new number and your password to complete the change",
+    "level": "detail",
+    "category": "ereturn_process",
+    "source": "BD_eReturn_Process_Dataset__3_.xlsx"
+  },
+  {
+    "question_bn": "'Regular e-Return: Start Return' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. সাবমিশন মেনু থেকে 'Regular Return' বাটনে ক্লিক করে e-Return পেজ খুলুন\n2. অ্যাসেসমেন্ট সংক্রান্ত তথ্য যেমন Heads of Income ইত্যাদি প্রদান করুন\n3. খসড়া সংরক্ষণে 'Save Draft' অথবা পরবর্তী ধাপে যেতে 'Save & Continue' ক্লিক করুন\n4. প্রয়োজনীয় অতিরিক্ত তথ্য পূরণ করে 'Save & Continue' ক্লিক করুন",
+    "question_en": "What do I need to do in the 'Regular e-Return: Start Return' step?",
+    "answer_en": "1. Click 'Regular Return' under the Submission menu to open the e-Return page\n2. Enter assessment-related details such as Heads of Income, etc.\n3. Click 'Save Draft' to save as a draft, or 'Save & Continue' to proceed\n4. Fill up the additional required information and click 'Save & Continue'",
+    "level": "detail",
+    "category": "ereturn_process",
+    "source": "BD_eReturn_Process_Dataset__3_.xlsx"
+  },
+  {
+    "question_bn": "'Income Information and Other Tabs' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. আয়ের বিবরণ লিখে 'Save & Continue' ক্লিক করুন\n2. প্রয়োজনে আরও একটি Head of Income নির্বাচন করে বিবরণ পূরণ করুন এবং 'Save & Continue' ক্লিক করুন\n3. Rebate, Expenditure, Assets & Liabilities ট্যাব ব্যবহার করে বিনিয়োগ, ব্যক্তিগত/জীবনযাত্রার ব্যয় ও সম্পদ-দায়ের তথ্য পূরণ করুন",
+    "question_en": "What do I need to do in the 'Income Information and Other Tabs' step?",
+    "answer_en": "1. Enter your income details and click 'Save & Continue'\n2. Select another head of income if applicable, fill in details, and click 'Save & Continue'\n3. Use the Rebate, Expenditure, and Assets & Liabilities tabs to fill in investment for tax rebate, personal/lifestyle expenses, and assets & liabilities information",
+    "level": "detail",
+    "category": "ereturn_process",
+    "source": "BD_eReturn_Process_Dataset__3_.xlsx"
+  },
+  {
+    "question_bn": "'From Regular e-Return Page to e-Ledger' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. 'Tax & Payment' অপশনে ক্লিক করুন; সকল Heads of Income এখানে প্রদর্শিত হবে\n2. 'Update Tax Payment Status' বাটনে ক্লিক করুন; e-Return থেকে e-Ledger-এ পুনর্নির্দেশিত হবেন",
+    "question_en": "What do I need to do in the 'From Regular e-Return Page to e-Ledger' step?",
+    "answer_en": "1. Click the 'Tax & Payment' option; all heads of income are displayed on this page\n2. Click 'Update Tax Payment Status'; you will be redirected from e-Return to e-Ledger",
+    "level": "detail",
+    "category": "ereturn_process",
+    "source": "BD_eReturn_Process_Dataset__3_.xlsx"
+  },
+  {
+    "question_bn": "'e-Return Ledger' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. সকল ধরনের উৎসে কর ও অগ্রিম আয়কর (AIT) দাবি করা যায়; সিস্টেম শুধুমাত্র নির্দিষ্ট কিছু তথ্য যাচাই করতে পারে\n2. সংশ্লিষ্ট মেনুতে ক্লিক করে উৎসে কর/AIT দাবি করুন; বিবরণ নিজে পূরণ করুন অথবা যেখানে সম্ভব 'Sync from Income' দিয়ে স্বয়ংক্রিয়ভাবে তথ্য আনুন\n3. সারাংশের জন্য 'Tax Payment Status' এবং জমা সম্পন্ন করতে 'Go to e-Return' বাটনে ক্লিক করুন",
+    "question_en": "What do I need to do in the 'e-Return Ledger' step?",
+    "answer_en": "1. All kinds of source tax and AIT (advance income tax) can be claimed here; the system can automatically verify only Car AIT, iBAS++ source tax from salary, and Sanchaypatra — other claims are verified later by the tax official\n2. Click the relevant menu to claim related Source Tax/AIT; fill in details manually or use 'Sync from Income' to auto-pull data where available\n3. Click 'Tax Payment Status' for a summary, then click 'Go to e-Return' to return and complete your submission",
+    "level": "detail",
+    "category": "ereturn_process",
+    "source": "BD_eReturn_Process_Dataset__3_.xlsx"
+  },
+  {
+    "question_bn": "'Tax Payment' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. রিটার্ন পূরণের পর কোনো অর্থ পরিশোধযোগ্য হলে 'Pay Now' বাটনে ক্লিক করুন\n2. পেমেন্ট মাধ্যম নির্বাচন করুন: অনলাইন ব্যাংকিং, কার্ড অথবা মোবাইল ব্যাংকিং\n3. পেমেন্ট গেটওয়ে নির্বাচন করে 'Continue to Payment' ক্লিক করুন; পেমেন্ট শেষে স্বয়ংক্রিয়ভাবে e-Return-এ ফিরে যাবেন",
+    "question_en": "What do I need to do in the 'Tax Payment' step?",
+    "answer_en": "1. If any amount is payable after filling up the return, click the 'Pay Now' button\n2. Select a payment method: Online Banking, Cards, or Mobile Banking\n3. Select the payment gateway and click 'Continue to Payment'; after completion you are automatically redirected to e-Return",
+    "level": "detail",
+    "category": "ereturn_process",
+    "source": "BD_eReturn_Process_Dataset__3_.xlsx"
+  },
+  {
+    "question_bn": "'Return Submission' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. Tax & Payment পেজ থেকে স্ক্রল করে 'Proceed to Online Return' বাটনে ক্লিক করুন\n2. প্রিভিউ পেজ থেকে স্ক্রল করে 'Submit Return' বাটনে ক্লিক করুন; জমা নিশ্চিতকরণ বার্তা প্রদর্শিত হবে",
+    "question_en": "What do I need to do in the 'Return Submission' step?",
+    "answer_en": "1. From the Tax & Payment page, scroll down and click 'Proceed to Online Return'\n2. From the preview page, scroll down and click 'Submit Return'; a submission confirmation message is displayed",
+    "level": "detail",
+    "category": "ereturn_process",
+    "source": "BD_eReturn_Process_Dataset__3_.xlsx"
+  },
+  {
+    "question_bn": "'Tax Record and Documents' ধাপে আমাকে কী করতে হবে?",
+    "answer_bn": "1. জমা দেওয়ার পরপরই রিটার্ন সার্টিফিকেট প্রদর্শিত হবে\n2. Tax Record মেনু থেকে TIN সার্টিফিকেট, স্বীকৃতি রশিদ, এক্সপ্রেস সার্টিফিকেট, চালান ও রিটার্ন ডাউনলোড করুন",
+    "question_en": "What do I need to do in the 'Tax Record and Documents' step?",
+    "answer_en": "1. Your return certificate is shown instantly after submission\n2. Download the TIN Certificate, Acknowledgement Receipt, Express Certificate, Challan, and Return from the Tax Record menu",
+    "level": "detail",
+    "category": "ereturn_process",
+    "source": "BD_eReturn_Process_Dataset__3_.xlsx"
+  }
+]

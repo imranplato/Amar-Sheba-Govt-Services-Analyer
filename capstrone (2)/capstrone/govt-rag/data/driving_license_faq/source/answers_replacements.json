@@ -1,0 +1,18 @@
+{
+ "_note": "Answers the project owner explicitly supplied to REPLACE a question's active answer. Text verbatim. The replaced answer stays in answers_existing_16.json / answers_*.json.",
+ "98": {
+  "supplied": "2026-11-13",
+  "en": "To change your driving license examination date, log in to your BRTA Service Portal (BSP) account and check whether the relevant date-change or rescheduling option is available. If you cannot change the date online, contact your relevant BRTA Circle Office and request assistance.\n\nProvide your application number, learner driving license details, and currently scheduled examination date. The new date will depend on BRTA approval and examination slot availability.\n\nImportant: If you have failed the driving test and want to book a re-examination, BRTA allows applicants to apply through their BSP accounts and pay the applicable re-examination fee. This is a separate process from changing an already scheduled examination date.",
+  "bn": "ড্রাইভিং লাইসেন্সের পরীক্ষার তারিখ পরিবর্তন করতে হলে আপনার BRTA Service Portal (BSP) অ্যাকাউন্টে লগইন করে পরীক্ষার তারিখ পরিবর্তন বা পুনর্নির্ধারণের কোনো অপশন আছে কি না দেখুন। অনলাইনে অপশন না থাকলে সংশ্লিষ্ট BRTA সার্কেল অফিসে যোগাযোগ করে পরীক্ষার তারিখ পরিবর্তনের জন্য আবেদন করতে হবে।\n\nআবেদনের সময় আপনার আবেদন নম্বর, লার্নার ড্রাইভিং লাইসেন্সের তথ্য এবং পরীক্ষার বর্তমান তারিখ উল্লেখ করুন। BRTA কর্তৃপক্ষের অনুমোদন ও পরীক্ষার স্লটের প্রাপ্যতার ওপর নতুন তারিখ নির্ধারিত হবে।"
+ },
+ "1": {
+  "supplied": "2026-11-14",
+  "file_en": "q1_complete_process_en.md",
+  "file_bn": "q1_complete_process_bn.md",
+  "asked_as": [
+   "How to apply for driving License",
+   "i want create driving license",
+   "complete Process of Driving License"
+  ]
+ }
+}

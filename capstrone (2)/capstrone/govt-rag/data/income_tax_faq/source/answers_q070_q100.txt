@@ -1,0 +1,155 @@
+070
+Question (English): Which exemptions remain available even if I file after the deadline?
+Answer (English): These remain tax-free: government pension; gratuity from a government gratuity fund up to 2.5 crore Taka; contributions to and income from recognised provident, superannuation, pension and approved gratuity funds; income from provident funds under the Provident Fund Act 1925; voluntary retirement money under government-approved schemes; foreign income brought in through legal remittance channels; gifts from a spouse, parent or child shown in both returns; and exemptions in calculating salary income.
+প্রশ্ন (বাংলা): নির্দিষ্ট তারিখের পরে রিটার্ন দিলেও কোন কোন কর অব্যাহতি পাওয়া যায়?
+উত্তর (বাংলা): যা করমুক্ত থাকবে: সরকারি পেনশন; সরকারি আনুতোষিক তহবিল থেকে সর্বোচ্চ ২ কোটি ৫০ লক্ষ টাকা আনুতোষিক; স্বীকৃত ভবিষ্য তহবিল, বার্ধক্য তহবিল, পেনশন তহবিল ও অনুমোদিত আনুতোষিক তহবিলের চাঁদা ও আয়; ভবিষ্য তহবিল আইন ১৯২৫ প্রযোজ্য তহবিলের আয়; সরকার অনুমোদিত পরিকল্প অনুযায়ী স্বেচ্ছায় অবসরের অর্থ; বৈধ পথে আনা বিদেশে উপার্জিত আয়; উভয়ের রিটার্নে প্রদর্শিত স্বামী-স্ত্রী, মাতা-পিতা বা সন্তানের কাছ থেকে প্রাপ্ত দান; এবং চাকরির আয় পরিগণনায় কর অব্যাহতি।
+071
+Question (English): What is a tax refund?
+Answer (English): If the tax a taxpayer paid in a tax year is more than the tax payable, they can claim the excess back from the government. This is called a tax refund. The Deputy Commissioner of Taxes finalises it after processing the return, and it is either paid back or, at the taxpayer's request, adjusted against next year's tax.
+প্রশ্ন (বাংলা): কর প্রত্যর্পণ (রিফান্ড) কী?
+উত্তর (বাংলা): কোনো করবর্ষে করদাতার পরিশোধিত কর প্রদেয় করের চেয়ে বেশি হলে তিনি অতিরিক্ত কর রাষ্ট্রের কাছ থেকে ফেরত দাবি করতে পারেন। একে কর প্রত্যর্পণ বলে। উপ কর কমিশনার রিটার্ন প্রসেস করে তা চূড়ান্ত করেন, এবং তা করদাতাকে ফেরত দেওয়া হয় অথবা করদাতার চাহিদা অনুযায়ী পরবর্তী করবর্ষের করের সাথে সমন্বয় করা হয়।
+072
+Question (English): How do I pay income tax?
+Answer (English): Pay through the automated challan (A-Challan) or e-payment, using the code set for the tax zone you belong to. Tax deducted at source also counts where applicable. The balance tax shown in the return (after deducting tax at source and advance tax) must be paid by A-Challan, and a copy attached to the return.
+প্রশ্ন (বাংলা): আয়কর কীভাবে পরিশোধ করতে হয়?
+উত্তর (বাংলা): অটোমেটেড চালান (এ-চালান) বা ই-পেমেন্টের মাধ্যমে কর পরিশোধ করতে হয়, আপনার কর অঞ্চলের জন্য নির্ধারিত কোড ব্যবহার করে। প্রযোজ্য ক্ষেত্রে উৎসে কর্তিত করও গণ্য হয়। রিটার্নে প্রদর্শিত অবশিষ্ট কর (উৎসে কর ও অগ্রিম কর বাদ দিয়ে) এ-চালানে পরিশোধ করে তার কপি রিটার্নের সাথে জমা দিতে হয়।
+073
+Question (English): How do I get credit for tax deducted at source?
+Answer (English): Show the tax deducted at source in your return and submit the certificate from the deducting or collecting authority with it. The deducting authority must give each taxpayer an e-payment challan or A-Challan along with a certificate.
+প্রশ্ন (বাংলা): উৎসে কর্তিত করের ক্রেডিট কীভাবে পাব?
+উত্তর (বাংলা): উৎসে কর্তিত কর রিটার্নে প্রদর্শন করুন এবং কর কর্তনকারী বা সংগ্রহকারী কর্তৃপক্ষের সার্টিফিকেট রিটার্নের সাথে দাখিল করুন। কর কর্তনকারী কর্তৃপক্ষ প্রত্যেক করদাতাকে ই-পেমেন্ট চালান বা এ-চালানসহ প্রত্যয়নপত্র দেবেন।
+074
+Question (English): Can I file a revised return if I made a mistake?
+Answer (English): Yes. After filing a self-assessed return, if you find that tax was not calculated or paid correctly, or some information was wrong (income shown, exemption or credit claimed, or any other reason), you can file a revised return with a written statement of the reasons.
+প্রশ্ন (বাংলা): ভুল হলে কি সংশোধিত রিটার্ন দাখিল করা যায়?
+উত্তর (বাংলা): হ্যাঁ। স্বনির্ধারণী রিটার্ন দাখিলের পর যদি দেখেন প্রদেয় কর সঠিকভাবে পরিগণিত বা পরিশোধিত হয়নি, অথবা কোনো তথ্য সঠিক ছিল না (প্রদর্শিত আয়, দাবিকৃত কর অব্যাহতি বা ক্রেডিট, বা অন্য কোনো কারণে), তাহলে লিখিত বিবৃতিতে কারণ উল্লেখ করে সংশোধিত রিটার্ন দাখিল করতে পারবেন।
+075
+Question (English): When can a revised return not be filed?
+Answer (English): A revised return cannot be filed: (a) after 180 days from the date of filing the original return; (b) after a revised return has already been filed once; or (c) after the original return has been selected for audit under section 182.
+প্রশ্ন (বাংলা): কখন সংশোধিত রিটার্ন দাখিল করা যায় না?
+উত্তর (বাংলা): সংশোধিত রিটার্ন দাখিল করা যাবে না: (ক) মূল রিটার্ন দাখিলের তারিখ থেকে ১৮০ দিন পার হওয়ার পর; (খ) একবার সংশোধিত রিটার্ন দাখিলের পর; অথবা (গ) মূল রিটার্ন ধারা ১৮২-এর অধীনে অডিটের জন্য নির্বাচিত হওয়ার পর।
+076
+Question (English): What happens to newly shown tax-exempt income in a revised return?
+Answer (English): Tax-exempt or reduced-rate income shown for the first time in a revised return is treated as 'income from other sources' and taxed. This does not apply to government pension, gratuity up to 2.5 crore Taka, provident fund income, voluntary retirement money, legal foreign remittance, gifts from close relatives shown in both returns, or salary exemptions.
+প্রশ্ন (বাংলা): সংশোধিত রিটার্নে নতুন করে কর অব্যাহতিপ্রাপ্ত আয় দেখালে কী হয়?
+উত্তর (বাংলা): সংশোধিত রিটার্নে প্রথমবার প্রদর্শিত কর অব্যাহতিপ্রাপ্ত বা হ্রাসকৃত করহারের আয় ‘অন্যান্য উৎস হইতে আয়’ হিসেবে করযোগ্য হবে। তবে সরকারি পেনশন, সর্বোচ্চ ২ কোটি ৫০ লক্ষ টাকা আনুতোষিক, ভবিষ্য তহবিলের আয়, স্বেচ্ছায় অবসরের অর্থ, বৈধ ফরেন রেমিট্যান্স, উভয়ের রিটার্নে প্রদর্শিত নিকটাত্মীয়ের দান এবং চাকরির আয়ের অব্যাহতির ক্ষেত্রে এ বিধান প্রযোজ্য নয়।
+077
+Question (English): Is government pension taxable?
+Answer (English): No. Pension received from a government pension fund, including arrear pension, is tax-exempt.
+প্রশ্ন (বাংলা): সরকারি পেনশন কি করযোগ্য?
+উত্তর (বাংলা): না। সরকারি পেনশন তহবিল থেকে প্রাপ্ত পেনশন বা বকেয়া পেনশন করমুক্ত।
+078
+Question (English): How much gratuity is tax-free?
+Answer (English): Gratuity received from a government gratuity fund, or from an approved gratuity fund, is tax-free up to 2 crore 50 lakh Taka.
+প্রশ্ন (বাংলা): কত টাকা পর্যন্ত আনুতোষিক (গ্র্যাচুইটি) করমুক্ত?
+উত্তর (বাংলা): সরকারি আনুতোষিক তহবিল বা অনুমোদিত আনুতোষিক তহবিল থেকে প্রাপ্ত সর্বোচ্চ ২ কোটি ৫০ লক্ষ টাকা পর্যন্ত আনুতোষিক করমুক্ত।
+079
+Question (English): Is foreign income sent home as remittance taxable?
+Answer (English): No. Income earned abroad by a Bangladeshi individual and brought into Bangladesh under the foreign remittance laws is tax-exempt.
+প্রশ্ন (বাংলা): বিদেশ থেকে পাঠানো রেমিট্যান্স আয় কি করযোগ্য?
+উত্তর (বাংলা): না। বাংলাদেশি কোনো ব্যক্তি বিদেশে উপার্জিত আয় বৈদেশিক রেমিট্যান্স সম্পর্কিত বিদ্যমান আইন অনুসারে বাংলাদেশে আনলে তা করমুক্ত।
+080
+Question (English): Is interest from Pensioners' Savings Certificates tax-free?
+Answer (English): Yes, if the total investment in Pensioners' Savings Certificates at the end of the income year is not more than 5 lakh Taka.
+প্রশ্ন (বাংলা): পেনশনার সঞ্চয়পত্রের মুনাফা কি করমুক্ত?
+উত্তর (বাংলা): হ্যাঁ, যদি আয়বর্ষের শেষে পেনশনার সঞ্চয়পত্রে মোট বিনিয়োগ ৫ লক্ষ টাকার বেশি না হয়।
+081
+Question (English): Is income from Wage Earners' Development Bonds and dollar bonds tax-free?
+Answer (English): Yes. Income from Wage Earners' Development Bonds, US Dollar Premium Bonds, US Dollar Investment Bonds, Euro Premium and Investment Bonds, and Pound Sterling Premium and Investment Bonds is tax-free.
+প্রশ্ন (বাংলা): ওয়েজ আর্নার্স ডেভেলপমেন্ট বন্ড ও ডলার বন্ডের আয় কি করমুক্ত?
+উত্তর (বাংলা): হ্যাঁ। ওয়েজ আর্নার্স ডেভেলপমেন্ট বন্ড, ইউএস ডলার প্রিমিয়াম বন্ড, ইউএস ডলার ইনভেস্টমেন্ট বন্ড, ইউরো প্রিমিয়াম ও ইনভেস্টমেন্ট বন্ড এবং পাউন্ড স্টার্লিং প্রিমিয়াম ও ইনভেস্টমেন্ট বন্ড থেকে আয় করমুক্ত।
+082
+Question (English): Is income from IT freelancing and software services tax-free?
+Answer (English): Yes. From 1 July 2024 to 30 June 2027, income of resident individuals and non-resident Bangladeshis from listed IT businesses is tax-free, provided all income is received entirely through bank transfer. These include IT freelancing, software development and customisation, SaaS, mobile app development, AI and blockchain solutions, cyber security, data analytics, web development, digital graphics design, digital animation, data entry, e-learning and e-publication, call centres and digital archiving.
+প্রশ্ন (বাংলা): আইটি ফ্রিল্যান্সিং ও সফটওয়্যার সেবার আয় কি করমুক্ত?
+উত্তর (বাংলা): হ্যাঁ। ১ জুলাই ২০২৪ থেকে ৩০ জুন ২০২৭ পর্যন্ত নিবাসী ব্যক্তি ও অনিবাসী বাংলাদেশির তালিকাভুক্ত আইটি ব্যবসার আয় করমুক্ত, যদি সকল আয় শতভাগ ব্যাংক ট্রান্সফারের মাধ্যমে আসে। এর মধ্যে আছে আইটি ফ্রিল্যান্সিং, সফটওয়্যার ডেভেলপমেন্ট ও কাস্টমাইজেশন, সফটওয়্যার অ্যাজ এ সার্ভিস, মোবাইল অ্যাপ ডেভেলপমেন্ট, এআই ও ব্লকচেইন সলিউশন, সাইবার সিকিউরিটি, ডেটা অ্যানালিটিক্স, ওয়েব ডেভেলপমেন্ট, ডিজিটাল গ্রাফিক্স ডিজাইন, ডিজিটাল অ্যানিমেশন, ডেটা এন্ট্রি, ই-লার্নিং ও ই-পাবলিকেশন, কল সেন্টার ও ডিজিটাল আর্কাইভিং।
+083
+Question (English): Is income from small manufacturing businesses tax-free?
+Answer (English): Yes. Income from a small or medium manufacturing industry is tax-free if annual turnover is not more than 70 lakh Taka for a woman-owned industry, or 50 lakh Taka in other cases.
+প্রশ্ন (বাংলা): ছোট উৎপাদনমুখী শিল্পের আয় কি করমুক্ত?
+উত্তর (বাংলা): হ্যাঁ। পণ্য উৎপাদনে জড়িত ক্ষুদ্র বা মাঝারি শিল্পের আয় করমুক্ত, যদি বার্ষিক টার্নওভার নারী মালিকানাধীন শিল্পের ক্ষেত্রে ৭০ লক্ষ টাকা এবং অন্যান্য ক্ষেত্রে ৫০ লক্ষ টাকার বেশি না হয়।
+084
+Question (English): Is online return filing mandatory for tax year 2025-2026?
+Answer (English): Yes. Online filing is mandatory for all individual taxpayers in 2025-2026, except: senior taxpayers aged 65 or above; taxpayers with physical disabilities or special needs (with supporting documents); Bangladeshi taxpayers living abroad; legal representatives of deceased taxpayers; and foreign nationals working in Bangladesh. These people may still file online if they wish.
+প্রশ্ন (বাংলা): ২০২৫-২০২৬ করবর্ষে কি অনলাইনে রিটার্ন দাখিল বাধ্যতামূলক?
+উত্তর (বাংলা): হ্যাঁ। ২০২৫-২০২৬ করবর্ষে সকল ব্যক্তি করদাতার জন্য অনলাইনে রিটার্ন দাখিল বাধ্যতামূলক, তবে এর আওতামুক্ত: ৬৫ বছর বা তদূর্ধ্ব বয়সের প্রবীণ করদাতা; শারীরিকভাবে অসমর্থ বা বিশেষ চাহিদাসম্পন্ন করদাতা (সনদপত্র দাখিল সাপেক্ষে); বিদেশে অবস্থানরত বাংলাদেশি করদাতা; মৃত করদাতার পক্ষে আইনগত প্রতিনিধি; এবং বাংলাদেশে কর্মরত বিদেশি নাগরিক। তারা চাইলে অনলাইনে রিটার্ন দাখিল করতে পারবেন।
+085
+Question (English): What if I cannot file online because of e-Return registration problems?
+Answer (English): If you cannot file online because of registration problems on the e-Return system, apply with reasons to your Deputy Commissioner of Taxes by 31 October 2025. With approval from the Additional or Joint Commissioner of Taxes, you can then file a paper return.
+প্রশ্ন (বাংলা): ই-রিটার্ন নিবন্ধনে সমস্যার কারণে অনলাইনে দাখিল করতে না পারলে কী করব?
+উত্তর (বাংলা): ই-রিটার্ন সিস্টেমে নিবন্ধন সংক্রান্ত সমস্যার কারণে অনলাইনে দাখিল করতে না পারলে ৩১ অক্টোবর ২০২৫-এর মধ্যে যৌক্তিক কারণসহ সংশ্লিষ্ট উপ কর কমিশনারের কাছে আবেদন করুন। অতিরিক্ত বা যুগ্ম কর কমিশনারের অনুমোদনক্রমে পেপার রিটার্ন দাখিল করতে পারবেন।
+086
+Question (English): What do I need to register on the e-Return system?
+Answer (English): A TIN and a mobile phone number registered biometrically in your own name using your National ID (NID). To check whether a mobile number is registered in your name, dial *16001# and enter the last 4 digits of your NID.
+প্রশ্ন (বাংলা): ই-রিটার্ন সিস্টেমে নিবন্ধনের জন্য কী লাগে?
+উত্তর (বাংলা): একটি টিআইএন এবং জাতীয় পরিচয়পত্র (এনআইডি) ব্যবহার করে বায়োমেট্রিক পদ্ধতিতে নিজের নামে নিবন্ধিত মোবাইল ফোন নম্বর। মোবাইল নম্বরটি আপনার নামে নিবন্ধিত কিনা জানতে *১৬০০১# ডায়াল করে এনআইডি নম্বরের শেষ ৪ ডিজিট দিন।
+087
+Question (English): How do I register on the e-Return website?
+Answer (English): Go to www.etaxnbr.gov.bd and click 'I am not registered yet'. Enter your TIN and mobile number and click Verify. A 6-digit OTP will be sent to your mobile; enter it, set a password and click Register to finish.
+প্রশ্ন (বাংলা): ই-রিটার্ন ওয়েবসাইটে কীভাবে নিবন্ধন করব?
+উত্তর (বাংলা): www.etaxnbr.gov.bd ওয়েবসাইটে গিয়ে 'I am not registered yet' বাটনে ক্লিক করুন। টিআইএন ও মোবাইল নম্বর দিয়ে Verify বাটনে ক্লিক করুন। মোবাইলে ৬ ডিজিটের একটি ওটিপি আসবে; সেটি দিয়ে পাসওয়ার্ড সেট করে Register বাটনে ক্লিক করলে নিবন্ধন সম্পন্ন হবে।
+088
+Question (English): Can I register on e-Return if I no longer have the mobile number I used for my TIN?
+Answer (English): Yes. The number used when opening the TIN does not matter. You can register with any mobile number biometrically registered in your name with your NID, and you can change the mobile number after registering.
+প্রশ্ন (বাংলা): টিআইএন খোলার সময়ের মোবাইল নম্বর এখন না থাকলে কি ই-রিটার্নে নিবন্ধন করা যাবে?
+উত্তর (বাংলা): হ্যাঁ। টিআইএন খোলার সময় কোন নম্বর ব্যবহার করেছিলেন তা গুরুত্বপূর্ণ নয়। এনআইডি দিয়ে বায়োমেট্রিক পদ্ধতিতে নিজের নামে নিবন্ধিত যেকোনো মোবাইল নম্বর দিয়ে নিবন্ধন করা যায়, এবং নিবন্ধনের পর মোবাইল নম্বর পরিবর্তনের সুবিধাও আছে।
+089
+Question (English): What are the password rules for the e-Return system, and how do I reset it?
+Answer (English): The password must be at least 8 characters, with at least one lowercase letter, one uppercase letter, one digit (0-9) and one special character (such as @, #, $, %, *, &, !). If you forget it, click 'Forget password' and an OTP will be sent to your mobile so you can reset it.
+প্রশ্ন (বাংলা): ই-রিটার্নের পাসওয়ার্ডের নিয়ম কী এবং ভুলে গেলে কীভাবে রিসেট করব?
+উত্তর (বাংলা): পাসওয়ার্ড কমপক্ষে ৮ অক্ষরের হতে হবে, এবং এতে অন্তত একটি ছোট হাতের অক্ষর, একটি বড় হাতের অক্ষর, একটি সংখ্যা (০-৯) ও একটি বিশেষ চিহ্ন (যেমন @, #, $, %, *, &, !) থাকতে হবে। ভুলে গেলে 'Forget password'-এ ক্লিক করুন; মোবাইলে একটি ওটিপি আসবে, যা দিয়ে পাসওয়ার্ড রিসেট করা যাবে।
+090
+Question (English): What are the steps to submit a return online?
+Answer (English): There are 7 steps: (1) Assessment: assessment year, income year, heads of income, additional information and IT-10B requirements; (2) Income: details for each head of income; (3) Rebate: eligible investments like life insurance, DPS, savings certificates and GPF; (4) Expenditure: annual expenses; (5) Assets & liabilities; (6) Tax & payment: tax calculation, source tax, advance tax and payment; (7) Return view: review, save and submit.
+প্রশ্ন (বাংলা): অনলাইনে রিটার্ন জমা দেওয়ার ধাপগুলো কী?
+উত্তর (বাংলা): ৭টি ধাপ: (১) Assessment: করবর্ষ, আয়বর্ষ, আয়ের খাত, অতিরিক্ত তথ্য ও আইটি-১০বি সংক্রান্ত তথ্য; (২) Income: প্রতিটি খাতের আয়ের বিবরণ; (৩) Rebate: জীবন বীমা, ডিপিএস, সঞ্চয়পত্র, জিপিএফ-এর মতো রেয়াতযোগ্য বিনিয়োগ; (৪) Expenditure: বার্ষিক ব্যয়; (৫) Asset & liabilities: সম্পদ ও দায়; (৬) Tax & payment: কর পরিগণনা, উৎসে কর, অগ্রিম কর ও পরিশোধ; (৭) Return view: পর্যালোচনা, সেভ ও সাবমিট।
+091
+Question (English): Do I need to upload supporting documents when filing online?
+Answer (English): No. This year, no documents need to be uploaded with an online return. Keep your documents with you and enter the information correctly in the required fields. Your assessment is completed on submission, and you get an acknowledgement slip and tax certificate immediately.
+প্রশ্ন (বাংলা): অনলাইনে রিটার্ন দাখিলের সময় কি সাপোর্টিং কাগজপত্র আপলোড করতে হয়?
+উত্তর (বাংলা): না। এ বছর অনলাইন রিটার্নের সাথে কোনো ডকুমেন্ট আপলোড করতে হবে না। কাগজপত্র সাথে রেখে প্রয়োজনীয় ঘরে নির্ভুলভাবে তথ্য এন্ট্রি দিন। সাবমিট করার সাথে সাথে কর নির্ধারণ সম্পন্ন হয় এবং তাৎক্ষণিকভাবে প্রাপ্তি স্বীকারপত্র ও ট্যাক্স সার্টিফিকেট পাওয়া যায়।
+092
+Question (English): What are the benefits of filing tax returns through e-Return?
+Answer (English): You can file from home without visiting the tax office; print or download your TIN certificate, return and tax certificate; download the acknowledgement slip as proof of filing; download and print payment challans; and print records of returns filed in previous years through the system.
+প্রশ্ন (বাংলা): ই-রিটার্নে আয়কর রিটার্ন দাখিলের সুবিধা কী?
+উত্তর (বাংলা): ঘরে বসে আয়কর অফিসে না গিয়ে রিটার্ন দাখিল করা যায়; টিআইএন সার্টিফিকেট, রিটার্ন ও ট্যাক্স সার্টিফিকেট প্রিন্ট/ডাউনলোড করা যায়; দাখিলের প্রমাণ হিসেবে প্রাপ্তি স্বীকারপত্র ডাউনলোড করা যায়; পরিশোধিত করের চালান ডাউনলোড ও প্রিন্ট করা যায়; এবং এই সিস্টেমে আগের বছরগুলোতে দাখিলকৃত রিটার্নের রেকর্ড প্রিন্ট করা যায়।
+093
+Question (English): How do I pay tax through the e-Return system?
+Answer (English): In the Tax & Payment section you can pay the tax due through A-Challan or the Sonali Bank gateway, using mobile banking (bKash, Rocket, Nagad, etc.), internet banking, or debit and credit cards.
+প্রশ্ন (বাংলা): ই-রিটার্ন সিস্টেমে কীভাবে কর পরিশোধ করব?
+উত্তর (বাংলা): Tax & Payment সেকশন থেকে এ-চালান বা সোনালী ব্যাংক গেটওয়ে ব্যবহার করে মোবাইল ব্যাংকিং (বিকাশ, রকেট, নগদ ইত্যাদি), ইন্টারনেট ব্যাংকিং অথবা ডেবিট ও ক্রেডিট কার্ডের মাধ্যমে প্রদেয় কর পরিশোধ করা যায়।
+094
+Question (English): How do I claim tax deducted at source and advance tax in e-Return?
+Answer (English): In Tax & Payment, click 'Update Tax Payment Status' under Total Amount Payable to open the e-Return Ledger. Use Claim source tax for TDS, Claim AIT for advance tax, Tax paid with return for tax paid with the return, and Adjustment of tax refund for excess tax paid in previous years. Enter the challan or certificate number, date, bank and branch, the total amount and the amount claimed for yourself.
+প্রশ্ন (বাংলা): ই-রিটার্নে উৎসে কর ও অগ্রিম করের ক্রেডিট কীভাবে দাবি করব?
+উত্তর (বাংলা): Tax & Payment সেকশনে Total Amount Payable-এর নিচে 'Update Tax Payment Status' বাটনে ক্লিক করে e-Return Ledger খুলুন। উৎসে করের জন্য Claim source tax, অগ্রিম করের জন্য Claim AIT, রিটার্নের সাথে পরিশোধিত করের জন্য Tax paid with return, এবং আগের বছরের অতিরিক্ত পরিশোধিত করের জন্য Adjustment of tax refund ব্যবহার করুন। চালান বা সার্টিফিকেট নম্বর, তারিখ, ব্যাংক ও শাখার নাম, মোট অঙ্ক এবং নিজের জন্য দাবিকৃত অঙ্ক এন্ট্রি দিন।
+095
+Question (English): My car's advance tax is not being adjusted in e-Return. What should I do?
+Answer (English): Use the transaction ID from the bank slip for car tax paid between 01-07-2024 and 30-06-2025. Tax paid before 01-07-2024 or after 30-06-2025 will not be adjusted in this year's return. If the problem continues, contact the call centre.
+প্রশ্ন (বাংলা): ই-রিটার্নে গাড়ির অগ্রিম কর সমন্বয় হচ্ছে না। কী করব?
+উত্তর (বাংলা): ০১-০৭-২০২৪ থেকে ৩০-০৬-২০২৫ সময়ের মধ্যে পরিশোধিত গাড়ির করের ব্যাংক স্লিপে উল্লিখিত ট্রানজেকশন আইডি ব্যবহার করুন। ০১-০৭-২০২৪-এর আগে বা ৩০-০৬-২০২৫-এর পরে পরিশোধিত কর এ বছরের রিটার্নে সমন্বয় হবে না। সমস্যা থাকলে কল সেন্টারের সহায়তা নিন।
+096
+Question (English): I am a woman but e-Return calculates my tax as a man. What should I do?
+Answer (English): This happens because Gender was mistakenly set to Male during TIN registration. Change it using the Edit/Correct/Update option in the TIN system, then click 'Sync with TIN' under Profile in the e-Return system. Contact the call centre if needed.
+প্রশ্ন (বাংলা): আমি মহিলা, কিন্তু ই-রিটার্নে পুরুষ হিসেবে কর পরিগণনা হচ্ছে। কী করব?
+উত্তর (বাংলা): টিআইএন নিবন্ধনের সময় Gender ভুলবশত Male সিলেক্ট হওয়ায় এই সমস্যা হচ্ছে। টিআইএন সিস্টেমের Edit/Correct/Update অপশন থেকে এটি পরিবর্তন করে ই-রিটার্ন সিস্টেমের Profile থেকে 'Sync with TIN' অপশনে ক্লিক করে আপডেট করুন। প্রয়োজনে কল সেন্টারের সহায়তা নিন।
+097
+Question (English): Do I need to re-enter my assets every year in e-Return?
+Answer (English): No. Click the Autofill option in the assets and liabilities section and last year's information will appear; then edit, delete, add or update as needed. Show all assets except those that were cashed or transferred during the year.
+প্রশ্ন (বাংলা): ই-রিটার্নে কি প্রতি বছর সম্পদের তথ্য নতুন করে দিতে হয়?
+উত্তর (বাংলা): না। সম্পদ-দায় অংশে Autofill অপশনে ক্লিক করলে আগের বছরের তথ্য চলে আসবে; প্রয়োজনমতো এডিট, ডিলিট, অ্যাড বা আপডেট করুন। বছরের মধ্যে নগদায়ন বা হস্তান্তর হওয়া সম্পদ বাদে বাকি সকল সম্পদ প্রদর্শন করতে হবে।
+098
+Question (English): Should I show gold and other assets at market value?
+Answer (English): No. Show them at the value shown in the previous year's return. For newly acquired assets, show the actual purchase price.
+প্রশ্ন (বাংলা): স্বর্ণ ও অন্যান্য সম্পদ কি বাজার মূল্যে দেখাতে হবে?
+উত্তর (বাংলা): না। আগের বছরের রিটার্নে প্রদর্শিত মূল্যে দেখাতে হবে। নতুন কেনা সম্পদের ক্ষেত্রে প্রকৃত ক্রয়মূল্য দেখাতে হবে।
+099
+Question (English): Where do doctors and lawyers show their income in e-Return?
+Answer (English): As business income. Regular income goes under Regular Business Income. If tax was deducted at source from receipts, enter it under Business Subject to Minimum Tax >> Profession/Consultancy/Other Services.
+প্রশ্ন (বাংলা): চিকিৎসক বা আইনজীবী হিসেবে ই-রিটার্নে আয় কোথায় দেখাব?
+উত্তর (বাংলা): ব্যবসা আয় হিসেবে। নিয়মিত আয় Regular Business Income-এ দেখাতে হবে। প্রাপ্তি থেকে উৎসে কর কর্তন করা হলে Business Subject to Minimum Tax >> Profession/Consultancy/Other Services-এ আয়ের তথ্য দিতে হবে।
+100
+Question (English): Where can I get help with e-Return problems?
+Answer (English): Call the NBR call centre at 09643 717171 from 9:00 am to 5:00 pm, except on holidays, where tax officials answer e-Return questions. You can also email through the eTax service centre portal, and every tax zone provides e-Return help at tax service centres.
+প্রশ্ন (বাংলা): ই-রিটার্নের সমস্যায় কোথায় সহায়তা পাব?
+উত্তর (বাংলা): জাতীয় রাজস্ব বোর্ডের কল সেন্টারে ০৯৬৪৩ ৭১৭১৭১ নম্বরে ছুটির দিন ছাড়া সকাল ৯টা থেকে বিকাল ৫টা পর্যন্ত ফোন করলে আয়কর কর্মকর্তারা ই-রিটার্ন সংক্রান্ত প্রশ্নের উত্তর দেন। Etax service center পোর্টালে ইমেইল করেও সহায়তা চাওয়া যায়, এবং প্রতিটি কর অঞ্চল কর সেবা কেন্দ্রে ই-রিটার্ন সংক্রান্ত সহায়তা দিচ্ছে।

@@ -1,0 +1,409 @@
+{
+ "description": "Passport answers supplied by the project owner, verbatim.",
+ "num_answers": {
+  "bn": 100,
+  "en": 100
+ },
+ "answers": {
+  "1": {
+   "bn": "প্রধান পাঁচটি ধাপ হলো:\n1) বর্তমান বসবাসরত এলাকায় ই-পাসপোর্ট কার্যক্রম চালু আছে কিনা যাচাই করা\n2) অনলাইনে ই-পাসপোর্ট আবেদন ফরম পূরণ করা\n3) পাসপোর্ট ফি পরিশোধ করা\n4) ছবি ও ফিঙ্গারপ্রিন্টের জন্য পাসপোর্ট অফিসে যাওয়া\n5) পাসপোর্ট অফিস থেকে ই-পাসপোর্ট সংগ্রহ করা।",
+   "en": "The five main steps are:\n1) check whether e-Passport service is available in your current area of residence\n2) fill out the online e-Passport application form\n3) pay the passport fee\n4) visit the passport office for photo and fingerprint capture\n5) collect the e-Passport from the passport office."
+  },
+  "2": {
+   "bn": "না। ই-পাসপোর্টের আবেদনপত্র শুধুমাত্র অনলাইনে পূরণ করা যায়।",
+   "en": "No. The e-Passport application form can only be filled out online."
+  },
+  "3": {
+   "bn": "প্রথমে ই-পাসপোর্ট সেবা প্রাপ্যতা যাচাই করতে হয়: আপনি বাংলাদেশ থেকে আবেদন করছেন কিনা (হ্যাঁ/না) নির্বাচন করুন, তারপর বর্তমান ঠিকানার জেলা ও নিকটস্থ থানা নির্বাচন করুন। এরপর আপনার জন্য নির্ধারিত আঞ্চলিক পাসপোর্ট অফিস দেখানো হবে, সেখানেই নিবন্ধন করতে হবে।",
+   "en": "First you check e-Passport service availability: select whether you are applying from Bangladesh (Yes/No), then select the district and the nearest police station (thana) of your current address. The system then shows the Regional Passport Office assigned to you, where you must register."
+  },
+  "4": {
+   "bn": "এই হ্যাঁ/না উত্তরের মাধ্যমে নির্ধারিত হয় আবেদনটি দেশের অভ্যন্তরের পাসপোর্ট অফিসের প্রক্রিয়ায় যাবে নাকি বিদেশস্থ বাংলাদেশ মিশনের প্রক্রিয়ায় যাবে।",
+   "en": "Your Yes/No answer decides whether the application follows the domestic flow (a passport office in Bangladesh) or the overseas flow (a Bangladesh mission abroad)."
+  },
+  "5": {
+   "bn": "আবেদনের শুরুতে আপনি বর্তমান ঠিকানার যে জেলা ও থানা নির্বাচন করেন, তার ভিত্তিতেই আঞ্চলিক পাসপোর্ট অফিস নির্ধারিত হয়।",
+   "en": "The Regional Passport Office is determined by the district and police station (thana) of your current address that you select at the start of the application."
+  },
+  "6": {
+   "bn": "ইমেইল ঠিকানাটি ই-পাসপোর্ট অ্যাকাউন্ট তৈরি ও সক্রিয় করতে ব্যবহৃত হয়। এই ইমেইলেই অ্যাক্টিভেশন লিংক পাঠানো হয়।",
+   "en": "The email address is used to create and activate your e-Passport account. An activation link is sent to it."
+  },
+  "7": {
+   "bn": "ইমেইল ঠিকানা নিশ্চিত করতে হয়, পাসওয়ার্ড সেট করে পুনরায় লিখতে হয় এবং পূর্ণ নাম (NID/BRC অনুযায়ী), প্রদত্ত নাম (ঐচ্ছিক), পদবি (Surname), দেশ কোড ও মোবাইল নম্বর দিতে হয়।",
+   "en": "You confirm your email address, set and re-enter a password, and enter your full name (as per NID/BRC), given name (optional), surname, country code and mobile number."
+  },
+  "8": {
+   "bn": "পাসওয়ার্ড কমপক্ষে ৬ অক্ষরের হতে হবে এবং এতে অন্তত একটি ছোট হাতের অক্ষর, একটি বড় হাতের অক্ষর ও একটি সংখ্যা থাকতে হবে।",
+   "en": "The password must be at least 6 characters long and contain at least one lowercase letter, one uppercase letter and one number."
+  },
+  "9": {
+   "bn": "অ্যাকাউন্ট তৈরি করার পর আপনার ইমেইলে একটি অ্যাক্টিভেশন ইমেইল পাঠানো হবে। সেই ইমেইলের অ্যাক্টিভেশন লিংকে ক্লিক করে অ্যাকাউন্ট সক্রিয় করুন।",
+   "en": "After you create the account, an activation email is sent to your email address. Click the activation link in that email to activate the account."
+  },
+  "10": {
+   "bn": "স্প্যাম ফোল্ডার দেখুন। সেখানেও না থাকলে অ্যাক্টিভেশন ইমেইল পুনরায় পাঠানোর অপশনে ক্লিক করুন।",
+   "en": "Check your spam folder. If it is not there, use the option to resend the activation email."
+  },
+  "11": {
+   "bn": "ইমেইল ঠিকানা ও পাসওয়ার্ড লিখে 'Sign In' বাটনে ক্লিক করুন।",
+   "en": "Enter your email address and password, then click the 'Sign In' button."
+  },
+  "12": {
+   "bn": "সাধারণ (Ordinary) পাসপোর্ট অথবা অফিসিয়াল (Official) পাসপোর্ট নির্বাচন করা যায়।",
+   "en": "You can choose an Ordinary Passport or an Official Passport."
+  },
+  "13": {
+   "bn": "কূটনৈতিক পাসপোর্টের আবেদন পররাষ্ট্র মন্ত্রণালয়ের কনস্যুলার ও ওয়েলফেয়ার উইং অথবা ইমিগ্রেশন ও পাসপোর্ট অধিদপ্তরের প্রধান কার্যালয়ে দাখিল করতে হয়।",
+   "en": "Diplomatic passport applications must be submitted to the Consular and Welfare Wing of the Ministry of Foreign Affairs or to the Head Office of the Department of Immigration and Passports (DIP)."
+  },
+  "14": {
+   "bn": "নিজের জন্য আবেদন করছেন কিনা নিশ্চিত করে লিঙ্গ, পূর্ণ নাম, প্রদত্ত নাম ও পদবি (পূর্ববর্তী পাসপোর্ট বা NID/BRC অনুযায়ী), পেশা, ধর্ম, দেশ কোড, মোবাইল নম্বর, জন্মস্থানের দেশ, জন্মস্থানের জেলা, জন্মতারিখ এবং নাগরিকত্বের ধরন (যেমন: জন্মসূত্রে) দিতে হয়। তারপর 'Save and continue' বাটনে ক্লিক করতে হয়।",
+   "en": "You confirm whether you are applying for yourself, then give gender, full name, given name and surname (as per previous passport or NID/BRC), profession, religion, country code, mobile number, country of birth, district of birth, date of birth and type of citizenship (e.g., By Birth). Then click 'Save and continue'."
+  },
+  "15": {
+   "bn": "স্থায়ী ঠিকানার জন্য: জেলা, City/Village/House, Road/Block/Sector (ঐচ্ছিক), পোস্ট অফিস, পোস্টাল কোড ও থানা। এরপর বর্তমান ঠিকানা স্থায়ী ঠিকানার মতোই কিনা নির্বাচন করতে হয়; ভিন্ন হলে বর্তমান ঠিকানার দেশ, জেলা, City/Village/House, Road/Block/Sector (ঐচ্ছিক), পোস্ট অফিস, পোস্টাল কোড ও থানা দিতে হয়।",
+   "en": "For the permanent address: district, City/Village/House, Road/Block/Sector (optional), post office, postal code and police station. Then you say whether the present address is the same; if not, give country, district, City/Village/House, Road/Block/Sector (optional), post office, postal code and police station for the present address."
+  },
+  "16": {
+   "bn": "হ্যাঁ, তবে স্থায়ী ঠিকানার জেলা পরিবর্তন এসবি (স্পেশাল ব্রাঞ্চ) পুলিশ ক্লিয়ারেন্স/ভেরিফিকেশন সাপেক্ষে হয়।",
+   "en": "Yes, but a change of permanent address district is subject to SB (Special Branch) Police clearance/verification."
+  },
+  "17": {
+   "bn": "ঠিকানা এখতিয়ারের সাথে না মিললে আঞ্চলিক পাসপোর্ট অফিস আবেদনটি বাতিল করে দেয়। ভুল তথ্য দিলে পরিশোধিত ফি-ও নষ্ট হতে পারে, যা ফেরতযোগ্য নয়।",
+   "en": "The Regional Passport Office rejects the application if the address does not match its jurisdiction. Giving incorrect information may also cause you to lose your payment, which is non-refundable."
+  },
+  "18": {
+   "bn": "না। ঠিকানার ধাপের পর প্রযোজ্য আঞ্চলিক পাসপোর্ট অফিস বা বাংলাদেশ মিশন দেখানো হয়, এবং অন্য কোনো অফিস থেকে আবেদনটি এনরোল বা বাতিল করা যায় না।",
+   "en": "No. After the address step, the applicable Regional Passport Office or Bangladesh Mission is displayed, and the application cannot be enrolled or cancelled from a different office."
+  },
+  "19": {
+   "bn": "আপনার বর্তমান ঠিকানা সংশ্লিষ্ট বিভাগীয়/আঞ্চলিক পাসপোর্ট অফিস অথবা বিদেশস্থ মিশনে আবেদন দাখিল করতে হবে।",
+   "en": "You must submit the application to the divisional/regional passport office, or the foreign mission, that covers your current (present) address."
+  },
+  "20": {
+   "bn": "বিদেশস্থ বাংলাদেশ মিশন থেকে আবেদনের ক্ষেত্রে স্থায়ী ঠিকানার কলামে বাংলাদেশের একটি যোগাযোগের ঠিকানা উল্লেখ করতে হবে।",
+   "en": "If you apply from a Bangladesh mission abroad, you must give a contact address in Bangladesh in the permanent address column."
+  },
+  "21": {
+   "bn": "জাতীয় পরিচয়পত্র (NID) নম্বর দিতে হয় (যা NID সিস্টেমে যাচাই করা হয়), পূর্ববর্তী পাসপোর্টের অবস্থা (MRP, ePP বা নেই) নির্বাচন করতে হয়, Data Comparison টেবিল যাচাই করতে হয়, অন্য দেশের পাসপোর্ট আছে কিনা জানাতে হয় এবং 'Save and continue' ক্লিক করতে হয়।",
+   "en": "You enter your NID number (it is checked against the NID system), select your previous passport status (MRP, ePP or none), review the Data Comparison table, indicate whether you hold a passport of another country, and click 'Save and continue'."
+  },
+  "22": {
+   "bn": "NID নম্বর দেওয়ার পর তথ্যটি NID সিস্টেমে যাচাই করা হয়। এই বার্তার অর্থ হলো দেওয়া NID নম্বরের সাথে মিলে এমন তথ্য সিস্টেমে পাওয়া যায়নি।",
+   "en": "When you enter your NID number, the information is checked against the NID system. This message means the system could not find matching data for the NID entered."
+  },
+  "23": {
+   "bn": "পূর্ববর্তী পাসপোর্ট (MRP বা ePP) গোপন করলে আবেদন বাতিল হয়ে যাবে এবং ফি নষ্ট হবে; এই ফি ফেরতযোগ্য নয়।",
+   "en": "If you hide a previous passport (MRP or ePP), the application is rejected and the fee is lost; the fee is non-refundable."
+  },
+  "24": {
+   "bn": "এই টেবিলে আপনার দেওয়া তথ্য, NID/BRC-এর তথ্য এবং পূর্ববর্তী ePP/MRP-এর তথ্য পাশাপাশি দেখানো হয়, যাতে অমিল যাচাই করা যায়। অমিল থাকলেও আবেদন চালিয়ে যাওয়া যায়, তবে এনরোলমেন্টের সময় সঠিক প্রমাণপত্র দেখাতে হবে।",
+   "en": "It shows your entered data side by side with your NID/BRC data and your previous ePP/MRP data so you can check for mismatches. You may continue even if there are mismatches, but you must show authentic documents at enrolment."
+  },
+  "25": {
+   "bn": "পিতা ও মাতা উভয়ের জন্য: তথ্য অজানা কিনা, নাম (NID/BRC অনুযায়ী), পেশা, জাতীয়তা এবং NID নম্বর (ঐচ্ছিক)। এছাড়া আইনি অভিভাবক প্রযোজ্য কিনা তাও জানাতে হয়।",
+   "en": "For both father and mother: whether the information is unknown, the name (as per NID/BRC), profession, nationality and NID number (optional). You also state whether a legal guardian applies."
+  },
+  "26": {
+   "bn": "পিতা-মাতার তথ্য অংশে পিতা ও মাতার NID নম্বর ঐচ্ছিক। তবে আবেদনকারী অপ্রাপ্তবয়স্ক (১৮ বছরের কম) হলে এবং তার NID না থাকলে পিতা বা মাতার NID নম্বর অবশ্যই দিতে হবে।",
+   "en": "In the parental information section, the father's and mother's NID numbers are optional. However, if the applicant is a minor (under 18) without an NID, the father's or mother's NID number must be provided."
+  },
+  "27": {
+   "bn": "হ্যাঁ। ফরমে পিতা বা মাতার তথ্য 'অজানা (Unknown)' হিসেবে চিহ্নিত করার অপশন আছে।",
+   "en": "Yes. The form has an option to mark the father's or the mother's information as 'Unknown'."
+  },
+  "28": {
+   "bn": "স্বরাষ্ট্র মন্ত্রণালয় থেকে আইনি অভিভাবকত্ব সনদ থাকলেই কেবল আইনি অভিভাবক প্রযোজ্য। তখন অভিভাবকের নাম, পেশা, জাতীয়তা ও স্বরাষ্ট্র মন্ত্রণালয়ের আদেশ নম্বর লিখতে হয়।",
+   "en": "A legal guardian is applicable only if you have a Legal Guardianship Certificate from the Ministry of Home Affairs. You then enter the guardian's name, profession, nationality and the Ministry of Home Affairs order number."
+  },
+  "29": {
+   "bn": "স্বরাষ্ট্র মন্ত্রণালয়ের সুরক্ষা সেবা বিভাগ থেকে জারিকৃত আদেশ দাখিল করতে হয়।",
+   "en": "You must submit the order issued by the Security Services Division of the Ministry of Home Affairs."
+  },
+  "30": {
+   "bn": "বৈবাহিক অবস্থা নির্বাচন করতে হয়। স্বামী/স্ত্রীর তথ্য যোগ বা পরিবর্তন করতে বিবাহ সনদ, তালাকনামা বা প্রাসঙ্গিক কাগজপত্র লাগে।",
+   "en": "You select your marital status. Adding or changing spouse information requires a marriage certificate, divorce letter or other relevant documents."
+  },
+  "31": {
+   "bn": "জরুরি যোগাযোগকারীর সাথে সম্পর্ক, নাম (NID/BRC অনুযায়ী), দেশ, জেলা, City/Village/House, Road/Block/Sector (ঐচ্ছিক), পোস্ট অফিস, পোস্টাল কোড, থানা, ইমেইল (ঐচ্ছিক) এবং দেশ কোডসহ যোগাযোগ নম্বর।",
+   "en": "The emergency contact's relationship to you, name (as per NID/BRC), country, district, City/Village/House, Road/Block/Sector (optional), post office, postal code, police station, email (optional), and country code with contact number."
+  },
+  "32": {
+   "bn": "জরুরি যোগাযোগের তথ্য পাসপোর্ট বইয়ের একটি অতিরিক্ত পৃষ্ঠায় মুদ্রিত হয়।",
+   "en": "The emergency contact information is printed on an additional page of the passport booklet."
+  },
+  "33": {
+   "bn": "৪৮ পৃষ্ঠা অথবা ৬৪ পৃষ্ঠা — যেকোনো একটি নির্বাচন করা যায়।",
+   "en": "You can choose either 48 pages or 64 pages."
+  },
+  "34": {
+   "bn": "ই-পাসপোর্টের মেয়াদ ৫ বছর অথবা ১০ বছর হতে পারে।",
+   "en": "The e-Passport can be valid for 5 years or 10 years."
+  },
+  "35": {
+   "bn": "১৮ বছরের নিচে সকল আবেদনকারীর ই-পাসপোর্টের মেয়াদ ৫ বছর এবং ৪৮ পৃষ্ঠার হবে।",
+   "en": "For all applicants under 18, the e-Passport has a 5-year validity and 48 pages."
+  },
+  "36": {
+   "bn": "না। অনলাইনে জমা দেওয়ার পর তথ্য আর অনলাইনে সংশোধন করা যায় না। সংশোধনের জন্য পাসপোর্ট অফিসের এনরোলমেন্ট অফিসারের কাছে লিখিত আবেদন করতে হয়।",
+   "en": "No. Once the application is submitted online, the data cannot be corrected online. Corrections require a written letter to the enrolment officer at the passport office."
+  },
+  "37": {
+   "bn": "নিয়মিত (Regular), জরুরী (Express) এবং অতীব জরুরী (Super Express) ডেলিভারি। ধরন নির্বাচন করার পর ভ্যাটসহ চূড়ান্ত মূল্য দেখানো হয়।",
+   "en": "Regular delivery, Express (urgent) delivery and Super Express (super urgent) delivery. The final price including VAT is shown after you choose."
+  },
+  "38": {
+   "bn": "নিয়মিত বিতরণ বায়োমেট্রিক এনরোলমেন্টের ১৫ কর্মদিবস (২১ দিন)-এর মধ্যে হয়।",
+   "en": "Regular delivery is within 15 working days (21 days) of biometric enrolment."
+  },
+  "39": {
+   "bn": "জরুরী বিতরণ বায়োমেট্রিক এনরোলমেন্টের ৭ কর্মদিবস (১০ দিন)-এর মধ্যে হয়।",
+   "en": "Urgent delivery is within 7 working days (10 days) of biometric enrolment."
+  },
+  "40": {
+   "bn": "অতীব জরুরী বিতরণ বায়োমেট্রিক এনরোলমেন্টের ২ কর্মদিবসের মধ্যে হয়।",
+   "en": "Super urgent delivery is within 2 working days of biometric enrolment."
+  },
+  "41": {
+   "bn": "দেশের অভ্যন্তরে, ১৫% ভ্যাটসহ: নিয়মিত ৪,০২৫ টাকা, জরুরী ৬,৩২৫ টাকা এবং অতীব জরুরী ৮,৬২৫ টাকা।",
+   "en": "Inside Bangladesh, including 15% VAT: Regular 4,025 BDT, Urgent 6,325 BDT and Super Urgent 8,625 BDT."
+  },
+  "42": {
+   "bn": "দেশের অভ্যন্তরে, ১৫% ভ্যাটসহ: নিয়মিত ৫,৭৫০ টাকা, জরুরী ৮,০৫০ টাকা এবং অতীব জরুরী ১০,৩৫০ টাকা।",
+   "en": "Inside Bangladesh, including 15% VAT: Regular 5,750 BDT, Urgent 8,050 BDT and Super Urgent 10,350 BDT."
+  },
+  "43": {
+   "bn": "দেশের অভ্যন্তরে, ১৫% ভ্যাটসহ: নিয়মিত ৬,৩২৫ টাকা, জরুরী ৮,৬২৫ টাকা এবং অতীব জরুরী ১২,০৭৫ টাকা।",
+   "en": "Inside Bangladesh, including 15% VAT: Regular 6,325 BDT, Urgent 8,625 BDT and Super Urgent 12,075 BDT."
+  },
+  "44": {
+   "bn": "দেশের অভ্যন্তরে, ১৫% ভ্যাটসহ: নিয়মিত ৮,০৫০ টাকা, জরুরী ১০,৩৫০ টাকা এবং অতীব জরুরী ১৩,৮০০ টাকা।",
+   "en": "Inside Bangladesh, including 15% VAT: Regular 8,050 BDT, Urgent 10,350 BDT and Super Urgent 13,800 BDT."
+  },
+  "45": {
+   "bn": "আবেদনে ও দেশের অভ্যন্তরের ফি তালিকায় যে ফি দেখানো হয় তাতে ১৫% ভ্যাট অন্তর্ভুক্ত। মূল ফি'র উপর নির্ধারিত হারে ভ্যাট ও অন্যান্য চার্জ (যদি থাকে) অতিরিক্ত প্রদেয়।",
+   "en": "The fees shown in the application and in the domestic fee schedule include 15% VAT. Applicable VAT and other charges, if any, are payable on top of the base fee."
+  },
+  "46": {
+   "bn": "সাধারণ আবেদনকারী, ৪৮ পৃষ্ঠা: ৫ বছর নিয়মিত ১০০ ডলার বা জরুরী ১৫০ ডলার; ১০ বছর নিয়মিত ১২৫ ডলার বা জরুরী ১৭৫ ডলার।",
+   "en": "For a general applicant, 48 pages: 5-year Regular 100 USD or Urgent 150 USD; 10-year Regular 125 USD or Urgent 175 USD."
+  },
+  "47": {
+   "bn": "সাধারণ আবেদনকারী, ৬৪ পৃষ্ঠা: ৫ বছর নিয়মিত ১৫০ ডলার বা জরুরী ২০০ ডলার; ১০ বছর নিয়মিত ১৭৫ ডলার বা জরুরী ২২৫ ডলার।",
+   "en": "For a general applicant, 64 pages: 5-year Regular 150 USD or Urgent 200 USD; 10-year Regular 175 USD or Urgent 225 USD."
+  },
+  "48": {
+   "bn": "শ্রমিক ও ছাত্র, ৪৮ পৃষ্ঠা: ৫ বছর নিয়মিত ৩০ ডলার বা জরুরী ৪৫ ডলার; ১০ বছর নিয়মিত ৫০ ডলার বা জরুরী ৭৫ ডলার।",
+   "en": "For workers and students, 48 pages: 5-year Regular 30 USD or Urgent 45 USD; 10-year Regular 50 USD or Urgent 75 USD."
+  },
+  "49": {
+   "bn": "শ্রমিক ও ছাত্র, ৬৪ পৃষ্ঠা: ৫ বছর নিয়মিত ১৫০ ডলার বা জরুরী ২০০ ডলার; ১০ বছর নিয়মিত ১৭৫ ডলার বা জরুরী ২২৫ ডলার।",
+   "en": "For workers and students, 64 pages: 5-year Regular 150 USD or Urgent 200 USD; 10-year Regular 175 USD or Urgent 225 USD."
+  },
+  "50": {
+   "bn": "অনলাইনে A-Challan, DGePay অথবা ShurjoPay-এর মাধ্যমে ফি পরিশোধ করা যায়। এগুলোতে VISA, MasterCard, Amex, বিকাশ, নগদ, রকেট, উপায়, ডিমানি, ওকে ওয়ালেট ও বিভিন্ন ব্যাংকের অপশন আছে।",
+   "en": "You can pay online through A-Challan, DGePay or ShurjoPay. These support VISA, MasterCard, Amex, bKash, Nagad, Rocket, Upay, Dmoney, OK Wallet and various bank options."
+  },
+  "51": {
+   "bn": "হ্যাঁ। এ-চালানের মাধ্যমে যেকোনো সরকারি বা বেসরকারি ব্যাংকে অফলাইনে ফি পরিশোধ করা যায়।",
+   "en": "Yes. You can pay offline through A-Challan at any government or private bank."
+  },
+  "52": {
+   "bn": "হ্যাঁ। NOC বা PRL আদেশসহ সরকারি চাকরিজীবীরা নিয়মিত ফি'তে জরুরী সেবা এবং জরুরী ফি'তে অতীব জরুরী সেবা পান।",
+   "en": "Yes. Government employees with an NOC or PRL order get urgent-tier service at the regular fee, and super-urgent-tier service at the urgent fee."
+  },
+  "53": {
+   "bn": "এটি এমন একটি সেবা যেখানে নির্দিষ্ট শর্ত ও অতিরিক্ত ফি সাপেক্ষে ২ কর্মদিবসের মধ্যে পাসপোর্ট প্রদান করা হয়।",
+   "en": "It is a service that delivers the passport within 2 working days, subject to specific conditions and an additional fee."
+  },
+  "54": {
+   "bn": "বাংলাদেশের যেকোনো নাগরিক অতীব জরুরী পাসপোর্ট সেবার জন্য আবেদন করতে পারবেন।",
+   "en": "Any Bangladeshi citizen can apply for the super urgent passport service."
+  },
+  "55": {
+   "bn": "বাংলাদেশের যেকোনো বিভাগীয় বা আঞ্চলিক পাসপোর্ট অফিসে আবেদন করা যায়। বিদেশস্থ বাংলাদেশ মিশনে এই সেবা প্রযোজ্য নয়।",
+   "en": "You can apply at any divisional or regional passport office in Bangladesh. The service is not available at Bangladesh missions abroad."
+  },
+  "56": {
+   "bn": "অতীব জরুরী পাসপোর্ট শুধুমাত্র আগারগাঁও বিভাগীয় পাসপোর্ট ও ভিসা অফিস, ভবন ২ই-৭, শেরে বাংলা নগর, আগারগাঁও, ঢাকা-১২০৭ থেকে বিতরণ করা হয়। যোগাযোগ: +৮৮০-২-৮১২৩৭৮৮।",
+   "en": "Super urgent passports are delivered only from the Agargaon Divisional Passport & Visa Office, Building 2E-7, Sher-e-Bangla Nagar, Agargaon, Dhaka-1207. Contact: +880-2-8123788."
+  },
+  "57": {
+   "bn": "হ্যাঁ। অতি জরুরী (নতুন ইস্যু) আবেদনের ক্ষেত্রে নিজ উদ্যোগে পুলিশ ক্লিয়ারেন্স সনদ সংগ্রহ করে জমা দিতে হয়।",
+   "en": "Yes. For urgent (new issue) applications, you must obtain a police clearance certificate yourself and submit it."
+  },
+  "58": {
+   "bn": "পুলিশ ক্লিয়ারেন্স জমা দিলে অতীব জরুরী ২ কর্মদিবস, জরুরী ৭ কর্মদিবস এবং নিয়মিত ১৫ কর্মদিবসে ডেলিভারি হয়, যদি অন্যান্য সব তথ্য সঠিক থাকে।",
+   "en": "With police clearance submitted, delivery is 2 working days for super urgent, 7 working days for urgent and 15 working days for regular, as long as all other information is correct."
+  },
+  "59": {
+   "bn": "না। ই-পাসপোর্ট আবেদনের জন্য কোনো কাগজপত্র সত্যায়ন করার প্রয়োজন নেই।",
+   "en": "No. No documents need to be attested or notarized for an e-Passport application."
+  },
+  "60": {
+   "bn": "না। ফরমে কোনো ছবি সংযুক্ত বা সত্যায়ন করতে হয় না; এনরোলমেন্টের সময় পাসপোর্ট অফিসে ছবি তোলা হয়। ব্যতিক্রম শুধু ৬ বছরের নিচের আবেদনকারী, যাদের গ্রে ব্যাকগ্রাউন্ডের 3R সাইজ ল্যাব প্রিন্ট ছবি জমা দিতে হয়।",
+   "en": "No. No photo needs to be attached to or attested on the form; your photo is taken at the passport office during enrolment. The only exception is applicants under 6 years old, who must submit a 3R size lab-print photo with a grey background."
+  },
+  "61": {
+   "bn": "৬ বছরের নিচের আবেদনকারীর ক্ষেত্রে গ্রে ব্যাকগ্রাউন্ডের 3R সাইজ ল্যাব প্রিন্ট ছবি জমা দিতে হয়।",
+   "en": "For applicants under 6 years old, a 3R size lab-print photo with a grey background must be submitted."
+  },
+  "62": {
+   "bn": "ফরমটি জাতীয় পরিচয়পত্র (NID) অথবা অনলাইন জন্মনিবন্ধন সনদ (BRC, ইংরেজি সংস্করণ) অনুযায়ী পূরণ করতে হবে।",
+   "en": "The form must be filled according to your NID or your Online Birth Registration Certificate (BRC, English version)."
+  },
+  "63": {
+   "bn": "১৮ বছরের নিচে: জন্মনিবন্ধন সনদ (BRC)। ১৮ থেকে ২০ বছর: NID অথবা BRC। ২০ বছরের ঊর্ধ্বে: NID আবশ্যক, তবে বিদেশস্থ মিশন থেকে আবেদনের ক্ষেত্রে BRC গ্রহণযোগ্য।",
+   "en": "Under 18: Birth Registration Certificate (BRC). Age 18 to 20: NID or BRC. Above 20: NID is mandatory, although a BRC is accepted for applications made from foreign missions."
+  },
+  "64": {
+   "bn": "দেশের ভেতরে না — ২০ বছরের ঊর্ধ্বে NID আবশ্যক। শুধুমাত্র বিদেশস্থ বাংলাদেশ মিশন থেকে আবেদনের ক্ষেত্রে জন্মনিবন্ধন সনদ গ্রহণযোগ্য।",
+   "en": "Inside Bangladesh, no — an NID is mandatory for applicants above 20. A birth registration certificate is accepted only for applications made from Bangladesh missions abroad."
+  },
+  "65": {
+   "bn": "সন্তানের জন্মনিবন্ধন সনদ দিতে হবে এবং আবেদনে পিতা বা মাতার NID নম্বর অবশ্যই উল্লেখ করতে হবে।",
+   "en": "Provide the child's Birth Registration Certificate, and the father's or mother's NID number must be given in the application."
+  },
+  "66": {
+   "bn": "তারকা চিহ্নিত (*) সকল ঘর অবশ্যই পূরণ করতে হবে।",
+   "en": "All fields marked with an asterisk (*) are mandatory."
+  },
+  "67": {
+   "bn": "হ্যাঁ। প্রযোজ্য ক্ষেত্রে প্রাসঙ্গিক টেকনিক্যাল সনদ (যেমন: ডাক্তার, ইঞ্জিনিয়ার, ড্রাইভার) আপলোড করতে হয়।",
+   "en": "Yes. Relevant technical certificates (for example for doctors, engineers or drivers) must be uploaded where applicable."
+  },
+  "68": {
+   "bn": "প্রযোজ্য ক্ষেত্রে GO, NOC, প্রত্যয়নপত্র, PRL আদেশ বা পেনশন বই আপলোড করতে হয়। ইস্যুকারী কর্তৃপক্ষের নিজস্ব ওয়েবসাইটের কপি গ্রহণযোগ্য।",
+   "en": "Where applicable, upload the relevant GO, NOC, certification, PRL order or pension book. A copy from the issuing authority's own website is accepted."
+  },
+  "69": {
+   "bn": "প্রযোজ্য ক্ষেত্রে — যেমন স্বামী/স্ত্রীর তথ্য যোগ বা পরিবর্তন করলে — বিবাহ সনদ/নিকাহনামা বা তালাকনামা দাখিল করতে হয়।",
+   "en": "Where applicable — for example, when adding or changing spouse information — a marriage certificate/nikahnama or divorce deed must be submitted."
+  },
+  "70": {
+   "bn": "আবেদনের সময় মূল NID বা BRC এবং প্রযোজ্য সনদ/আদেশ দেখাতে/জমা দিতে হয়। রি-ইস্যুর ক্ষেত্রে মূল পাসপোর্টও দেখাতে হয়।",
+   "en": "You must show/submit your original NID or BRC and any applicable certificates or orders at the time of application. For a re-issue, you must also show your original passport."
+  },
+  "71": {
+   "bn": "পাসপোর্ট রি-ইস্যুর ক্ষেত্রে মূল পাসপোর্ট দেখাতে হয়, সাথে মূল NID/BRC ও প্রযোজ্য সনদপত্র।",
+   "en": "For a passport re-issue, you must show your original passport, along with your original NID/BRC and any applicable certificates."
+  },
+  "72": {
+   "bn": "দ্রুত নিকটস্থ থানায় জিডি (সাধারণ ডায়েরি) করুন। নতুন পাসপোর্টের আবেদনের সময় মূল জিডির কপি এবং পুরাতন পাসপোর্টের ফটোকপি জমা দিন।",
+   "en": "File a GD (General Diary) at the nearest police station promptly. When applying for a new passport, submit the original GD copy and a photocopy of the old passport."
+  },
+  "73": {
+   "bn": "বায়োমেট্রিক এনরোলমেন্টের জন্য পাসপোর্ট অফিসে যেতে হয়, সেখানে ছবি ও ফিঙ্গারপ্রিন্ট নেওয়া হয়। যাওয়ার আগে প্রয়োজনীয় কাগজপত্র প্রস্তুত আছে কিনা নিশ্চিত করুন। এনরোলমেন্টের পর একটি ডেলিভারি স্লিপ/রসিদ দেওয়া হয়।",
+   "en": "You visit the passport office for biometric enrolment, where your photo and fingerprints are taken. Make sure your required documents are ready before visiting. After enrolment you get a delivery slip/receipt."
+  },
+  "74": {
+   "bn": "হ্যাঁ। একজন অনুমোদিত প্রতিনিধি ডেলিভারি স্লিপ ও তার নিজের NID নিয়ে ই-পাসপোর্ট সংগ্রহ করতে পারেন।",
+   "en": "Yes. An authorized representative may collect the e-Passport by bringing the delivery slip and their own NID."
+  },
+  "75": {
+   "bn": "অনলাইন রেজিস্ট্রেশন আইডি (ফরম্যাট OIDXXXXXXXXXX) অথবা আবেদন আইডি (ফরম্যাট XXXX-XXXXXXXXXX) লিখুন, জন্মতারিখ (DD/MM/YYYY) নির্বাচন করুন এবং স্ট্যাটাস চেক করুন।",
+   "en": "Enter your Online Registration ID (format OIDXXXXXXXXXX) or Application ID (format XXXX-XXXXXXXXXX), select your date of birth (DD/MM/YYYY), and check the status."
+  },
+  "76": {
+   "bn": "না। পরিশোধিত ফি ফেরতযোগ্য নয়। ভুল তথ্য, অফিসের এখতিয়ারের বাইরের ঠিকানা বা পূর্ববর্তী পাসপোর্ট গোপন করার কারণে আবেদন বাতিল হলে টাকা নষ্ট হতে পারে।",
+   "en": "No. The payment is non-refundable. You may lose it if the application is rejected for incorrect information, an address outside the office's jurisdiction, or hiding a previous passport."
+  },
+  "77": {
+   "bn": "1) সংশোধনের যোগ্যতার নিয়ম জানা\n2) অঙ্গীকারনামা পূরণ করা\n3) সাপোর্টিং ডকুমেন্ট সংগ্রহ করা\n4) সংশোধন ফি সম্পর্কে জানা\n5) অনলাইনে আবেদন জমা দেওয়া\n6) ফি পরিশোধ করা\n7) পাসপোর্ট অফিসে জমা দিয়ে বায়োমেট্রিক এনরোলমেন্ট সম্পন্ন করা।",
+   "en": "1) Check the correction eligibility rules\n2) fill out the undertaking (Ongikarnama)\n3) gather supporting documents\n4) understand the correction fee\n5) submit the online application\n6) pay the fee\n7) submit at the passport office and complete biometric enrolment."
+  },
+  "78": {
+   "bn": "পাসপোর্টের তথ্য শুধুমাত্র এনআইডি কার্ডের তথ্যের সাথে মিল রেখেই সংশোধন করা যায় (কম বয়সীদের ক্ষেত্রে জন্মনিবন্ধন সনদ অনুযায়ী)।",
+   "en": "Passport information can only be corrected to match your NID card details (or your birth registration certificate for younger applicants)."
+  },
+  "79": {
+   "bn": "পাসপোর্টের নামের বানান এনআইডি কার্ডের সাথে না মিললেই কেবল নামের বানান সংশোধন করা যায়।",
+   "en": "Name spelling can be corrected only if the spelling in the passport does not currently match your NID card."
+  },
+  "80": {
+   "bn": "হ্যাঁ। পাসপোর্টের জন্ম তারিখ এনআইডি কার্ডের সাথে না মিললে এনআইডি অনুযায়ী জন্ম তারিখ সংশোধন করা যায়।",
+   "en": "Yes. If your passport's date of birth does not match your NID card, it can be corrected to match the NID."
+  },
+  "81": {
+   "bn": "এনআইডিতে থাকা বাংলা নামের যথাযথ ইংরেজি অনুবাদ পাসপোর্টে ব্যবহার করতে হবে।",
+   "en": "The passport must use the exact matching English translation of the Bangla names on the NID."
+  },
+  "82": {
+   "bn": "হ্যাঁ। প্রায় ১৮-২০ বছরের কম বয়সীদের ক্ষেত্রে এনআইডির পরিবর্তে জন্মনিবন্ধন সার্টিফিকেট অনুযায়ী সংশোধন করা যায়, যতক্ষণ তারা জন্মনিবন্ধন-ভিত্তিক পাসপোর্টের যোগ্য বয়সসীমার মধ্যে থাকে।",
+   "en": "Yes. Applicants under roughly 18–20 years old can have corrections based on the birth registration certificate instead of the NID, as long as they are still within the eligible age range for birth-registration-based passports."
+  },
+  "83": {
+   "bn": "এটি একটি ঘোষণাপত্র, যেখানে আপনার সঠিক ব্যক্তিগত তথ্য, বর্তমান পাসপোর্টের তথ্য, বর্তমানে কোন তথ্য ভুল আছে এবং সঠিক তথ্য কী হবে তা উল্লেখ করতে হয়। এটি অন্যান্য সাপোর্টিং কাগজপত্রের সাথে জমা দিতে হয়।",
+   "en": "It is a declaration form where you state your correct personal information, your current passport details, the current incorrect information and what it should be changed to. It is submitted with your other supporting documents."
+  },
+  "84": {
+   "bn": "গুগলে \"e-passport অঙ্গীকারনামা\" লিখে সার্চ করুন এবং আঞ্চলিক পাসপোর্ট অফিসের ওয়েবসাইট থেকে অঙ্গীকারনামা ফরমটি ডাউনলোড করুন।",
+   "en": "Search Google for \"e-passport অঙ্গীকারনামা\" and download the undertaking form from a regional passport office website."
+  },
+  "85": {
+   "bn": "সঠিক নাম, পিতার নাম, মাতার নাম, ঠিকানা, পেশা ও ধর্ম; এনআইডি থাকলে এনআইডি নম্বর (অপ্রাপ্তবয়স্কদের ক্ষেত্রে জন্মনিবন্ধন নম্বর); বর্তমান পাসপোর্ট নম্বর ও ইস্যুর তারিখ; বর্তমানে ভুল তথ্য ও সঠিক তথ্য; এবং শেষে নিজের নাম ও মোবাইল নম্বর।",
+   "en": "Your correct name, father's name, mother's name, address, occupation and religion; your NID number if you have one (birth registration number for minors); your current passport number and issue date; the incorrect information and the correct information; and finally your name and mobile number."
+  },
+  "86": {
+   "bn": "হ্যাঁ। অপ্রাপ্তবয়স্কদের ক্ষেত্রে অঙ্গীকারনামায় জন্মনিবন্ধন নম্বর উল্লেখ করতে হয়। এনআইডি থাকলে এনআইডি নম্বর উল্লেখ করতে হয়।",
+   "en": "Yes. For minors, include the birth registration number in the undertaking. If you have an NID, include the NID number instead."
+  },
+  "87": {
+   "bn": "এনআইডি কার্ডের কপি বাধ্যতামূলক, সাথে পূরণকৃত অঙ্গীকারনামা।",
+   "en": "A copy of your NID card is mandatory, along with the filled-out undertaking (Ongikarnama)."
+  },
+  "88": {
+   "bn": "এসএসসি সার্টিফিকেটের কপি জমা দিন; এর বানান এনআইডির নামের সাথে হুবহু মিলতে হবে। পিতা-মাতার এনআইডিতে নাম সঠিক থাকলে সেগুলোর কপি জমা দেওয়া ঐচ্ছিক, তবে পরামর্শযোগ্য।",
+   "en": "Submit a copy of your SSC certificate; its spelling must exactly match the names as on the NID. If your parents' NID cards already show the correct names, submitting copies of them is optional but recommended."
+  },
+  "89": {
+   "bn": "কাবিননামা বা বিবাহ সার্টিফিকেটের কপি জমা দিতে হয়। এটি কেবল বৈবাহিক অবস্থা পরিবর্তন হলে প্রযোজ্য।",
+   "en": "Submit a copy of the Kabin Nama or marriage certificate. This applies only if your marital status has changed."
+  },
+  "90": {
+   "bn": "নতুন পেশার প্রাসঙ্গিক প্রমাণপত্র, যেমন এনওসি, ভিজিটিং কার্ড বা আইডি কার্ড জমা দিতে হয়।",
+   "en": "Submit relevant proof of the new occupation, such as an NOC, visiting card or ID card."
+  },
+  "91": {
+   "bn": "অপ্রাপ্তবয়স্কের জন্মনিবন্ধন সার্টিফিকেটের কপি জমা দিতে হয়।",
+   "en": "A copy of the minor's birth registration certificate must be submitted."
+  },
+  "92": {
+   "bn": "পাসপোর্ট সংশোধনের ফি নতুন পাসপোর্ট তৈরির ফি'র সমান; সংশোধনের জন্য কোনো অতিরিক্ত ফি নেই।",
+   "en": "The correction fee is the same as the fee for a new passport; there is no extra charge for correction."
+  },
+  "93": {
+   "bn": "না। পুরাতন পাসপোর্টের বছরের ভিত্তিতে অতিরিক্ত ফি লাগার প্রচলিত ধারণাটি সঠিক নয়। যারা অন্যরকম দাবি করে, এমন দালাল বা এজেন্ট থেকে সাবধান থাকুন।",
+   "en": "No. The common claim that older passports require an extra fee to correct is inaccurate. Be careful of brokers or agents who claim otherwise."
+  },
+  "94": {
+   "bn": "নতুন ই-পাসপোর্ট আবেদনের একই ধাপগুলো অনুসরণ করে অনলাইনে আবেদন সম্পন্ন করুন।",
+   "en": "Complete the online application by following the same steps as a new e-Passport application."
+  },
+  "95": {
+   "bn": "সংশোধনের আবেদনে অনলাইন ইপে-এর বদলে অফলাইন এ চালান পদ্ধতিতে পেমেন্ট করার পরামর্শ দেওয়া হয়।",
+   "en": "Offline payment through A Chalan is recommended over online ePay for correction applications."
+  },
+  "96": {
+   "bn": "অফলাইন এ চালানে পেমেন্ট করলে আবেদন বাতিল হলেও চালানের কপি পরবর্তী আবেদনে ব্যবহার করা যায়। অনলাইন ইপে-তে পেমেন্ট করলে আবেদন বাতিল হলে সেই টাকা আর ব্যবহার করা যায় না।",
+   "en": "With offline A Chalan payment, if the application is cancelled the chalan copy can be reused on a future application. With online ePay, the paid amount cannot be reused if the application is cancelled."
+  },
+  "97": {
+   "bn": "হ্যাঁ। এ চালান পেমেন্ট ব্যাংকে গিয়ে অথবা ঘরে বসেও করা যায়।",
+   "en": "Yes. A Chalan payment can be made either at a bank branch or from home."
+  },
+  "98": {
+   "bn": "আবেদনপত্র, সংশোধনের সাপোর্টিং ডকুমেন্ট এবং পূরণকৃত অঙ্গীকারনামা নিয়ে যাবেন।",
+   "en": "Bring your application, the correction-supporting documents and the filled-out undertaking (Ongikarnama)."
+  },
+  "99": {
+   "bn": "হ্যাঁ। নতুন পাসপোর্ট আবেদনের মতোই পাসপোর্ট অফিসে বায়োমেট্রিক এনরোলমেন্ট সম্পন্ন করতে হয়।",
+   "en": "Yes. You complete biometric enrolment at the passport office the same way as for a new passport application."
+  },
+  "100": {
+   "bn": "না। পাসপোর্টের সংশোধন অবশ্যই এনআইডি কার্ডের সাথে মিলতে হবে। এনআইডিতেই ভুল থাকলে পাসপোর্টকে এনআইডি থেকে ভিন্নভাবে সংশোধন করা যায় না।",
+   "en": "No. Passport corrections must match your NID card. If your NID itself is wrong, the passport cannot be corrected to differ from it."
+  }
+ }
+}
