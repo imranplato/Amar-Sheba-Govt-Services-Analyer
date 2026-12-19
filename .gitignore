@@ -1,0 +1,104 @@
+# Secrets: never commit  //backend/.gitignore
+.env
+.env.*
+!.env.example
+
+# Build output
+*.exe
+/amar_sheba
+/bin/
+
+# Uploaded files (private, never in git)
+/data/
+
+
+# govt-rag / Amar Sheba backend
+# Written in Phase 0 (D2), before `git init`. Rule: secrets, local tools,
+# generated artefacts, private data and user uploads never enter the repository.
+
+# ---- Secrets and local configuration ----
+.env
+.env.*
+!.env.example
+*.env
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+id_rsa*
+.pgpass
+pgpass.conf
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# ---- Test, lint and coverage caches ----
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+.hypothesis/
+
+# ---- Local tools (Mailpit binary, etc.) ----
+tools/
+
+# ---- Runtime data: uploads, logs, database dumps, backups ----
+var/
+uploads/
+storage/
+logs/
+*.log
+backups/
+*.dump
+*.sql.gz
+*.backup
+
+# ---- Generated RAG artefacts (rebuilt at startup / by scripts) ----
+data/processed/embeddings_*_manifest.json
+data/processed/embeddings_*_vectors.npy
+# Rebuilt by scripts/build_mouza_lookup.py
+data/processed/mouza_lookup.sqlite
+
+# ---- Backup copies of data and source files ----
+data/processed/*backup*.json
+data/processed/*.pre_*.json
+*.backup_*.py
+*.pre_*backup*.py
+*.bak
+*.orig
+
+# ---- Large one-off dumps in the repository root ----
+/cert_records_dump*.txt
+/cert_summary.txt
+/*_for_summary.json
+
+# ---- Archive of old fix/diagnosis scripts (D12, created in Phase 1) ----
+archive/
+
+# ---- Editors, OS, assistant-local settings ----
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+.claude/settings.local.json
+
+//frontend/.gitignore
+node_modules
+dist
+.env
+.env.local
+*.log
+.DS_Store
