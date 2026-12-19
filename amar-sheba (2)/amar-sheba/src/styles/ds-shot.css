@@ -1,0 +1,365 @@
+/* Amar Sheba design system: portal screenshots and their highlights.
+
+   Used by the guide walkthrough, by its enlarged view (a dialog, which is rendered outside the
+   guide page, so nothing here is scoped to .ds-gd) and by the annotator preview. Every
+   selector starts with .ds-shot or .ds-mk; no element selectors. Declares no custom
+   properties of its own except the two per-image inputs --shot-r (width / height) and
+   --shot-w (width in pixels), which the component sets inline. Reads only the DS tokens.
+
+   Colours: the highlight is a brass line over a dark halo, so it reads on a white portal page
+   and on a dark one. Label chips and number badges have SOLID backgrounds, so their contrast
+   never depends on the screenshot underneath. Bangla text keeps the 14px floor through the
+   --text-* tokens. Motion: one fade of the highlights (160ms), removed under
+   prefers-reduced-motion. Nothing loops. */
+
+/* ================= the image box ================= */
+.ds-shot {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: var(--shot-r);
+  overflow: hidden;
+  background: rgb(241 237 224 / 0.06);
+}
+.ds-shot-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* ================= the highlights ================= */
+.ds-mk {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  animation: ds-mk-in 160ms var(--ease-standard) both;
+}
+.ds-mk-svg {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+.ds-mk-dim {
+  fill: rgb(7 19 14 / 0.35);
+  fill-rule: evenodd;
+}
+.ds-mk-halo,
+.ds-mk-ring {
+  fill: none;
+  vector-effect: non-scaling-stroke;
+}
+.ds-mk-halo {
+  stroke: rgb(7 19 14 / 0.9);
+  stroke-width: 7px;
+}
+.ds-mk-ring {
+  stroke: var(--color-action);
+  stroke-width: 3.5px;
+}
+.ds-mk-badge {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border: var(--border-strong) solid rgb(7 19 14 / 0.9);
+  border-radius: 50%;
+  background: var(--color-action);
+  color: var(--color-text-on-action);
+  font-family: var(--font-sans);
+  font-weight: var(--weight-strong);
+  font-size: max(14px, var(--text-small));
+  line-height: 1;
+  font-variant-numeric: lining-nums;
+}
+.ds-mk-chip {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  width: max-content;
+  padding: 4px 10px 4px 8px;
+  border: 1.5px solid var(--color-action);
+  border-radius: var(--radius-md);
+  background: var(--color-hero);
+  color: var(--color-text-on-hero);
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.35);
+  font-family: var(--font-sans);
+  font-weight: var(--weight-strong);
+  font-size: max(14px, var(--text-small));
+  line-height: var(--leading-label);
+}
+/* the number on a chip, the same number as the badge on its mark (only when there are several marks) */
+.ds-mk-num {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--color-action);
+  color: var(--color-text-on-action);
+  font-size: max(14px, var(--text-small));
+  line-height: 1;
+  font-variant-numeric: lining-nums;
+}
+.ds-mk-chip svg {
+  flex: none;
+  color: var(--color-action);
+}
+.ds-mk-text {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* ================= the enlarged view (inside the shared Dialog) ================= */
+.dlg.ds-shot-dlg {
+  width: min(1240px, 100%);
+}
+.ds-shot-dlg .dlg-body {
+  padding: var(--space-3) var(--space-4) var(--space-4);
+}
+/* A block (not a centring grid): content wider than the area must overflow to the RIGHT, where
+   it can be scrolled to. Centred overflow would cut off the left edge, out of reach. */
+.ds-shot-scroll {
+  display: block;
+  max-height: calc(100dvh - 12rem);
+  overflow: auto;
+  border: var(--border-hair) solid var(--color-line);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-2);
+}
+.ds-shot-scroll:focus-visible {
+  outline: var(--border-strong) solid var(--color-focus);
+  outline-offset: 2px;
+}
+/* as large as the window allows, never taller than it; at least 320px wide */
+.ds-shot.is-large {
+  width: min(100%, max(320px, calc((100dvh - 14rem) * var(--shot-r))));
+  margin-inline: auto;
+}
+.ds-shot-dlg .ds-shot-dlg-note {
+  margin: var(--space-3) 0 0;
+  max-width: 70ch;
+  font-size: var(--text-small);
+  line-height: var(--leading-small);
+}
+/* On a phone the screenshot is shown at a readable width and the area scrolls (both ways),
+   which is how its small portal text is read. */
+@media (max-width: 640px) {
+  .ds-shot.is-large {
+    width: max(100%, min(calc(var(--shot-w) * 1px), 720px));
+  }
+}
+
+@keyframes ds-mk-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ds-mk {
+    animation: none;
+  }
+}
+
+/* ================= generated step illustrations (StepScene) =================
+
+   A calm wireframe for a step that has no real screenshot. Self-contained: it paints its own
+   background from the hero tokens, so it looks the same in the walkthrough frame and in the
+   enlarged view (a dialog, whose surface follows the theme). Only DS tokens are read, mixed
+   with color-mix(), never a colour of a portal. Text is HTML, sized in px with a 14px floor
+   (an SVG <text> would scale with the drawing); the drawing's strokes do not scale. Motion: the
+   highlight reuses .ds-mk's single 160ms fade, removed under prefers-reduced-motion. */
+.ds-sc {
+  --sc-fs: clamp(14px, 2.2cqw, 19px);
+  --sc-ink: var(--color-text-on-hero);
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  container-type: size;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--color-text-on-hero) 6%, var(--color-hero));
+  color: var(--sc-ink);
+}
+.ds-sc-svg {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+.ds-sc-line,
+.ds-sc-soft,
+.ds-sc-fill,
+.ds-sc-accent {
+  vector-effect: non-scaling-stroke;
+}
+.ds-sc-line {
+  fill: none;
+  stroke: color-mix(in srgb, var(--color-text-on-hero) 52%, transparent);
+  stroke-width: 1.5px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.ds-sc-input {
+  fill: color-mix(in srgb, var(--color-text-on-hero) 5%, transparent);
+}
+.ds-sc-btn {
+  fill: color-mix(in srgb, var(--color-text-on-hero) 15%, transparent);
+}
+.ds-sc-notice {
+  fill: color-mix(in srgb, var(--color-text-on-hero) 9%, transparent);
+}
+.ds-sc-dash {
+  stroke-dasharray: 5 4;
+}
+.ds-sc-soft {
+  fill: color-mix(in srgb, var(--color-text-on-hero) 20%, transparent);
+}
+.ds-sc-fill {
+  fill: color-mix(in srgb, var(--color-text-on-hero) 36%, transparent);
+}
+.ds-sc-accent {
+  fill: color-mix(in srgb, var(--color-text-on-hero) 60%, transparent);
+}
+.ds-sc-bar-top {
+  fill: color-mix(in srgb, var(--color-text-on-hero) 10%, transparent);
+}
+.ds-sc-dot {
+  fill: color-mix(in srgb, var(--color-text-on-hero) 42%, transparent);
+}
+.ds-sc-url {
+  fill: color-mix(in srgb, var(--color-text-on-hero) 12%, transparent);
+}
+
+/* the words: HTML in percent of the box; one line, cut with an ellipsis rather than overflowing
+   (the full sentence is always in the caption) */
+.ds-sc-words,
+.ds-sc-addr,
+.ds-sc-chipslot {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+.ds-sc-words {
+  padding-inline: 2px;
+  font-family: var(--font-sans);
+  font-weight: var(--weight-strong);
+  font-size: var(--sc-fs);
+  line-height: 1.2;
+  color: var(--sc-ink);
+}
+.ds-sc-words.is-center {
+  justify-content: center;
+  text-align: center;
+}
+.ds-sc-words.is-inbox {
+  padding-inline: 8px;
+}
+.ds-sc-words > span,
+.ds-sc-addr > span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ds-sc-addr {
+  padding-inline: 4px;
+  letter-spacing: -0.03em; /* the longest portal address must fit a 252px enlarged view without an ellipsis */
+  font-family: var(--font-mono);
+  font-size: max(14px, min(var(--sc-fs), 16px));
+  line-height: 1.2;
+  color: var(--color-text-on-hero);
+}
+.ds-sc-chipslot {
+  min-width: 0;
+}
+.ds-sc .ds-mk-chip.ds-sc-chip {
+  position: static;
+  max-width: 100%;
+  min-width: 0;
+  padding: 2px 8px 2px 6px;
+  border-width: 1px;
+  font-size: var(--sc-fs);
+  line-height: 1.2;
+}
+/* never an ellipsis: a chip that does not fit one line wraps to two (its row is taller then) */
+.ds-sc-chip .ds-mk-text {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* the permanent label: it says what this picture is, wherever it is shown */
+.ds-sc-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin: var(--space-2) 0 0;
+  font-size: max(14px, var(--text-small));
+  line-height: var(--leading-small);
+  color: var(--color-text-muted);
+}
+.ds-sc-note svg {
+  flex: none;
+  margin-top: 0.2em;
+}
+.ds-sc-note--frame {
+  margin: 0;
+  padding: var(--space-2) var(--space-3);
+  border-top: var(--border-hair) solid rgb(241 237 224 / 0.16);
+  color: var(--color-text-on-hero-muted);
+}
+.ds-sc-note-text {
+  flex: 1;
+  min-width: 0;
+}
+/* the enlarge cue, in the label strip or the address-bar row (never over the picture) */
+.ds-gd-chrome .ds-sc-zoom {
+  margin: -3px 0 -3px auto;
+}
+.ds-sc-zoom {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  margin: -4px -4px -4px 0;
+  padding: 0;
+  border: var(--border-hair) solid rgb(241 237 224 / 0.55);
+  border-radius: 50%;
+  background: rgb(7 19 14 / 0.8);
+  color: var(--color-text-on-hero);
+  cursor: zoom-in;
+}
+/* a placeholder with the same height, on steps that have no illustration, so the frame never resizes */
+.ds-sc-note--frame.is-off {
+  visibility: hidden;
+}
+
+/* in the enlarged view: as large as the window allows, at least 320px wide */
+.ds-sc.is-large {
+  width: min(100%, 880px, max(320px, calc((100dvh - 15rem) * var(--shot-r, 1.6))));
+  margin-inline: auto;
+}
+.ds-shot-dlg .ds-sc-note {
+  max-width: 70ch;
+  margin-top: var(--space-3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ds-sc-hl {
+    animation: none;
+  }
+}

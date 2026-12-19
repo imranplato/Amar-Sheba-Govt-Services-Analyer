@@ -1,0 +1,65 @@
+/* Shared controls: the disabled segmented-control state, the icon button and the legacy text/outline/primary button rules still used outside the design-system buttons. Header and footer live in ds-chrome.css. */
+.seg button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.icon-btn {
+  width: 36px;
+  height: 36px;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 10px;
+  border: 1px solid var(--color-line);
+  background: var(--color-surface-1);
+  cursor: pointer;
+  color: var(--color-text);
+  flex-shrink: 0;
+}
+.icon-btn:hover {
+  background: var(--color-surface-2);
+}
+
+/* hero: moved to ds-home.css in Phase 3 */
+
+/* buttons, shared across pages */
+.btn-primary,
+.btn-outline,
+.btn-text {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+.btn-primary {
+  background: var(--color-action);
+  color: var(--color-text-on-action);
+}
+.btn-primary:hover {
+  background: var(--color-action-hover);
+}
+/* Light theme: a plain (non-ds-btn) primary button keeps its deep-green fill. */
+:where(:root[data-theme="light"]) .btn-primary:not(.ds-btn) {
+  background: var(--color-brand);
+  color: var(--color-text-on-brand);
+}
+:where(:root[data-theme="light"]) .btn-primary:not(.ds-btn):hover {
+  background: color-mix(in srgb, var(--color-brand) 80%, black);
+}
+.btn-outline {
+  background: var(--color-surface-1);
+  border-color: var(--color-line);
+  color: var(--color-text);
+}
+.btn-outline:hover:not(:disabled) {
+  border-color: var(--color-emphasis);
+  color: var(--color-emphasis);
+}
+.btn-outline:disabled,
+.btn-text:disabled {
+  opacity: 0.45;
+  cursor: default;
+}

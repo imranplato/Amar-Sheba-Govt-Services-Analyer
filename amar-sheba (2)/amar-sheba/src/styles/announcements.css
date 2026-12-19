@@ -1,0 +1,148 @@
+/* Public announcements (legacy remainder after the Phase 11 cleanup): the rules the design-system stylesheets (ds-announcements.css, ds-admin.css) still rely on, such as the shared chips, attachments and PDF blocks. Colours are design-system tokens. */
+.ann-chip:hover {
+  border-color: var(--color-emphasis);
+}
+.ann-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-end;
+}
+.ann-ctl {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+.ann-ctl select,
+.ann-ctl input {
+  font: inherit;
+  font-weight: 400;
+  color: var(--color-text);
+  background: var(--color-surface-1);
+  border: 1px solid var(--color-line);
+  border-radius: 10px;
+  padding: 9px 12px;
+  min-height: 42px;
+  min-width: 160px;
+}
+.ann-search {
+  flex: 1 1 220px;
+}
+.ann-count {
+  margin: 14px 0 10px;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  min-height: 1.4em;
+}
+.ann-more {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* card */
+.ann-card {
+  background: var(--color-surface-1);
+  color: var(--color-text);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-lg);
+  padding: 16px 18px;
+  box-shadow: var(--shadow-2);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+.ann-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+a.ann-tag:hover {
+  border-color: var(--color-emphasis);
+}
+.ann-sample::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-action-ink);
+  margin-right: 6px;
+}
+.ann-title a:hover {
+  color: var(--color-emphasis);
+  text-decoration: underline;
+}
+.ann-meta {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 14px;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+.ann-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  margin-top: 4px;
+}
+
+/* status chips (also used by the admin screens) */
+.ann-chip.draft {
+  background: var(--color-error-bg);
+  border-color: var(--color-error);
+  color: var(--color-error);
+}
+
+/* detail */
+.ann-draft-banner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--color-error);
+  background: var(--color-error-bg);
+  color: var(--color-error);
+  font-weight: 600;
+}
+.ann-panel h2 {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+.ann-panel p {
+  margin: 8px 0 0;
+  overflow-wrap: anywhere;
+}
+.ann-sample-note {
+  display: flex;
+  align-items: center;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+.ann-nopdf {
+  color: var(--color-text-muted);
+}
+
+/* "Latest notices" block on a guide page */
+.latest-notices li {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 0;
+  border-top: 1px dashed var(--color-line);
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 640px) {
+  .ann-controls .ann-ctl {
+    flex: 1 1 100%;
+  }
+}

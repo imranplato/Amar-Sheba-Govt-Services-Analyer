@@ -1,0 +1,8 @@
+/* Legacy remainder (Phase 11 cleanup): the profile page itself is styled by ds-account.css; only the status message used by Profile and the admin screens lives here. Colours are design-system tokens. */
+.save-msg {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+.save-msg.bad {
+  color: var(--color-error);
+}

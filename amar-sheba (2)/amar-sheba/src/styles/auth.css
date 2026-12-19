@@ -1,0 +1,206 @@
+/* Accounts: header menus, login/register, form fields, dialog, RequireLogin.
+   Phase 10: colours, radii and fonts come from the design-system tokens. */
+
+/* ---- header: popovers and menus moved to ds-chrome.css in Phase 2b; the avatar rules stay because the profile page uses .avatar-lg ---- */
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 0;
+  background: var(--color-brand);
+  color: var(--color-text-on-brand);
+  font-family: var(--font-sans);
+  font-weight: var(--weight-strong);
+  font-size: 1rem;
+  cursor: pointer;
+  display: inline-grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+.avatar:hover {
+  background: var(--color-brand);
+  box-shadow: 0 0 0 3px var(--color-brand-soft);
+}
+.avatar-lg:hover {
+  background: var(--color-brand);
+  box-shadow: none;
+}
+
+/* ---- auth pages ---- */
+.auth-submit:disabled,
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.demo-hint > div {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.demo-hint .btn-outline {
+  flex-shrink: 0;
+  padding: 7px 12px;
+}
+
+/* ---- form fields ---- */
+.field label,
+.lang-pref legend {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+.field input {
+  width: 100%;
+  font: inherit;
+  color: var(--color-text);
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-line);
+  border-radius: 10px;
+  padding: 11px 12px;
+  min-height: 44px;
+}
+.field input:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 1px;
+}
+.pw-toggle:hover {
+  color: var(--color-text);
+}
+.form-err {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--color-error-bg);
+  color: var(--color-error);
+  border: 1px solid var(--color-error);
+  font-weight: 500;
+}
+
+/* ---- RequireLogin card ---- */
+.req-login {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  background: var(--color-surface-1);
+  color: var(--color-text);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  box-shadow: var(--shadow-2);
+}
+.req-ic {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  background: var(--color-brand-soft);
+  color: var(--color-emphasis);
+}
+.req-txt h2 {
+  font-size: 1.1rem;
+}
+.req-txt p {
+  margin: 4px 0 12px;
+  color: var(--color-text-muted);
+}
+.req-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* ---- dialog ---- */
+.dlg-back {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background: rgba(8, 16, 12, 0.62);
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+.dlg {
+  width: min(480px, 100%);
+  max-height: calc(100dvh - 32px);
+  overflow: auto;
+  background: var(--color-surface-1);
+  color: var(--color-text);
+  border: 1px solid var(--color-line);
+  border-radius: 18px;
+  box-shadow: 0 30px 70px -20px rgba(0, 0, 0, 0.55);
+  display: flex;
+  flex-direction: column;
+}
+.dlg:focus {
+  outline: none;
+}
+.dlg-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 18px 0;
+}
+.dlg-head h2 {
+  font-size: 1.2rem;
+}
+.dlg-body {
+  padding: 12px 18px;
+}
+.dlg-body p {
+  margin: 0 0 10px;
+  color: var(--color-text-muted);
+}
+.dlg-foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 4px 18px 18px;
+}
+
+/* destructive buttons, shared */
+.btn-danger {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-weight: 600;
+  cursor: pointer;
+  background: none;
+  color: var(--color-error);
+  border: 1px solid var(--color-error);
+}
+.btn-danger:hover:not(:disabled) {
+  background: var(--color-error-bg);
+}
+.btn-danger.solid {
+  background: var(--color-error);
+  color: var(--color-surface-1);
+}
+.btn-danger.solid:hover:not(:disabled) {
+  background: var(--color-error);
+  filter: brightness(1.08);
+}
+.btn-danger:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+@media (max-width: 640px) {
+  .req-login {
+    flex-direction: column;
+  }
+}
+
+/* anchors styled as buttons */
+
+/* anchors styled as buttons stay un-underlined (the shared link rule underlines every anchor otherwise) */
+a.btn-primary,
+a.btn-outline,
+a.btn-text {
+  text-decoration: none;
+}

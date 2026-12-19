@@ -1,0 +1,495 @@
+/* Bangladesh background art: <ArtBanner> (src/components/art).
+   Imported LAST in main.jsx so its few overrides win over the page styles at equal specificity.
+
+   Theme: the app's own switch, [data-theme] on <html> (set in App.jsx). The scene, the overlay colour and the
+   text colour all change by CSS variables here; there are no second components.
+
+   Text: only text that sits directly on the art flips colour. Inside a banner the text tokens
+   (--color-text, --color-text-muted, --color-text-on-hero*) are re-pointed at --art-ink / --art-ink-2:
+   cream on dark, deep green (#12291d) on light. The dark-ink tokens used on chips, avatar circles, buttons
+   and the assistant tab (--color-text-on-brand / -action / -accent) are not touched.
+   Contrast never depends on the picture: the overlay is dense where the text is. */
+
+/* ---------- banner frame ---------- */
+.art {
+  --dim: 0.85;
+  --art-ink: #f1ede0;
+  --art-ink-2: #dfe5da;
+  --art-ink-rgb: 241 237 224;
+  --art-ov-rgb: 6 19 13;
+  --art-fallback: var(--color-hero);
+  /* the scene for this theme (the inline style on the banner carries both themes' values) */
+  --img: var(--art-img-dark, none);
+  --size: var(--art-size-dark, cover);
+  --pos: var(--art-pos-dark, 50% 50%);
+  --rep: var(--art-rep-dark, no-repeat);
+  --fit-h: var(--art-fit-h-dark);
+  --fit-y: var(--art-fit-y-dark);
+  --fit-ar: var(--art-fit-ar-dark);
+  /* overlay shape: opacity at 0% / mid / 100%, scaled by --dim */
+  --a0: 1;
+  --a1: 0.72; /* held to 66% of the width: the lede of a guide runs about 60% across a wide banner */
+  --a2: 0.12;
+  --p1: 66%;
+  --ov-dir: 90deg;
+
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  min-height: var(--art-min, 240px);
+  background-color: var(--art-fallback);
+  color: var(--art-ink);
+  /* text tokens, re-pointed for text that sits on the art */
+  --color-text: var(--art-ink);
+  --color-text-muted: var(--art-ink-2);
+  --color-text-on-hero: var(--art-ink);
+  --color-text-on-hero-muted: var(--art-ink-2);
+}
+:root[data-theme="light"] .art {
+  --art-ink: #12291d;
+  --art-ink-2: #2a4636;
+  --art-ink-rgb: 18 41 29;
+  --art-ov-rgb: 247 243 228;
+  --art-fallback: #cfe4dd;
+  --img: var(--art-img-light, none);
+  --size: var(--art-size-light, cover);
+  --pos: var(--art-pos-light, 50% 50%);
+  --rep: var(--art-rep-light, no-repeat);
+  --fit-h: var(--art-fit-h-light);
+  --fit-y: var(--art-fit-y-light);
+  --fit-ar: var(--art-fit-ar-light);
+  /* the mint focus ring made for the dark green hero would vanish on cream */
+  --color-focus-on-hero: #124f3a;
+}
+@media (min-width: 1100px) {
+  .art {
+    --pos: var(--art-pos-lg-dark, var(--art-pos-dark, 50% 50%));
+  }
+  :root[data-theme="light"] .art {
+    --pos: var(--art-pos-lg-light, var(--art-pos-light, 50% 50%));
+  }
+}
+
+/* ---------- layer 1: the scene ---------- */
+/* At least 860px wide (centred, the rest is clipped) so a tall scene is never stretched blurry on a phone. */
+.art__img {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: max(100%, 860px);
+  transform: translateX(-50%);
+  z-index: 0;
+  background-image: var(--img);
+  background-size: var(--size);
+  background-position: var(--pos);
+  background-repeat: var(--rep);
+  pointer-events: none;
+}
+
+/* Fit mode (the light Smriti Soudho): sized by the banner's HEIGHT, so the whole landmark is always inside it.
+   Three pieces, bottom to top: the image's right edge stretched over the whole banner, its left edge stretched
+   over the left half, then the real image in the middle with soft sides. */
+:is(:root:not([data-theme="light"]) .art[data-fit-dark], :root[data-theme="light"] .art[data-fit-light]) .art__img {
+  left: 0;
+  width: 100%;
+  transform: none;
+  background-size: 1600% var(--fit-h);
+  background-position: 100% calc(var(--fit-y) * 100%);
+  background-repeat: no-repeat;
+}
+:is(:root:not([data-theme="light"]) .art[data-fit-dark], :root[data-theme="light"] .art[data-fit-light]) .art__img::before,
+:is(:root:not([data-theme="light"]) .art[data-fit-dark], :root[data-theme="light"] .art[data-fit-light]) .art__img::after {
+  content: "";
+  position: absolute;
+  background-image: var(--img);
+  background-repeat: no-repeat;
+}
+:is(:root:not([data-theme="light"]) .art[data-fit-dark], :root[data-theme="light"] .art[data-fit-light]) .art__img::before {
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 50%;
+  background-size: 3200% var(--fit-h);
+  background-position: 0 calc(var(--fit-y) * 100%);
+}
+:is(:root:not([data-theme="light"]) .art[data-fit-dark], :root[data-theme="light"] .art[data-fit-light]) .art__img::after {
+  height: var(--fit-h);
+  aspect-ratio: var(--fit-ar);
+  top: calc((100% - var(--fit-h)) * var(--fit-y));
+  left: 50%;
+  transform: translateX(-50%);
+  background-size: 100% 100%;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+}
+
+/* ---------- layer 2: the overlay ---------- */
+.art__ov {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(var(--ov-dir), rgb(var(--art-ov-rgb) / calc(var(--a0) * var(--dim))) 0%, rgb(var(--art-ov-rgb) / calc(var(--a1) * var(--dim))) var(--p1), rgb(var(--art-ov-rgb) / calc(var(--a2) * var(--dim))) 100%);
+}
+/* fb: the standard fade (1 -> .6 -> .12). soft: flatter and stronger across the whole width, for long lines.
+   clr: a light touch, the art shows through. none: no overlay. */
+.art--soft {
+  --a0: 0.92;
+  --a1: 0.8;
+  --a2: 0.55;
+}
+.art--clr {
+  --a0: 0.7;
+  --a1: 0.3;
+  --a2: 0;
+}
+.art--none .art__ov {
+  display: none;
+}
+/* vivid: the art stays at full brightness; the overlay is only a scrim behind the text on the left and is
+   clear on the right. It sets its own stops (not scaled by --dim) and no filter / opacity is ever put on the
+   image layer. Used by the Income Tax embroidery. Readability on the busy artwork comes from the scrim plus a
+   soft text-shadow, not from darkening the picture. */
+.art--vivid {
+  --v0: 0.85;
+  --v1: 0.55;
+  --v2: 0.1;
+  --v3: 0;
+}
+:root[data-theme="light"] .art--vivid {
+  --v0: 0.92;
+  --v1: 0.6;
+  --v2: 0.08;
+  --v3: 0;
+}
+.art--vivid .art__ov {
+  background: linear-gradient(90deg, rgb(var(--art-ov-rgb) / var(--v0)) 0%, rgb(var(--art-ov-rgb) / var(--v1)) 40%, rgb(var(--art-ov-rgb) / var(--v2)) 75%, rgb(var(--art-ov-rgb) / var(--v3)) 100%);
+}
+.art--vivid .art__in {
+  text-shadow: 0 1px 12px rgb(6 19 13 / 0.6);
+}
+:root[data-theme="light"] .art--vivid .art__in {
+  text-shadow: 0 1px 12px rgb(247 243 228 / 0.85); /* a cream halo: a dark one would smudge deep-green text */
+}
+.art--vivid .art__in .ds-btn {
+  text-shadow: none;
+}
+.art--vivid .art__in :is(.ds-gd-intro, .ds-anl-sub) {
+  color: var(--art-ink); /* full-strength ink, not the muted one, over the busy artwork */
+}
+/* The text stays inside the scrim: the lede is kept to the left ~45% of a wide banner instead of the image being
+   darkened to reach it. (Dark stitching and black outlines under text are what break contrast, not the average.) */
+.art--vivid .art__in :is(.ds-gd-intro, .ds-anl-sub) {
+  max-width: min(62ch, 28rem);
+}
+:root[data-theme="light"] .art--vivid .art__in :is(.ds-gd-intro, .ds-anl-sub) {
+  max-width: min(62ch, 24rem); /* dark outlines under cream need the denser end of the scrim */
+}
+/* phones and tablets: a stronger scrim on the left where the text is, and a lighter one on the right than
+   any other banner (the text spans the width here, so the right edge cannot be fully clear and stay AA) */
+@media (max-width: 1023px) {
+  .art--vivid {
+    --v0: 0.95;
+    --v1: 0.82;
+    --v2: 0.62;
+    --v3: 0.5;
+  }
+  :root[data-theme="light"] .art--vivid {
+    --v0: 0.97;
+    --v1: 0.88;
+    --v2: 0.76;
+    --v3: 0.7;
+  }
+  .art--vivid .art__in :is(.ds-gd-intro, .ds-anl-sub),
+  :root[data-theme="light"] .art--vivid .art__in :is(.ds-gd-intro, .ds-anl-sub) {
+    max-width: 62ch;
+  }
+  .art--vivid .art__ov {
+    background: linear-gradient(90deg, rgb(var(--art-ov-rgb) / var(--v0)) 0%, rgb(var(--art-ov-rgb) / var(--v1)) 45%, rgb(var(--art-ov-rgb) / var(--v2)) 80%, rgb(var(--art-ov-rgb) / var(--v3)) 100%);
+  }
+}
+/* On a phone or tablet the text runs most of the width, so the fade must not thin out toward the right edge. */
+@media (max-width: 1023px) {
+  .art--fb,
+  .art--clr {
+    --a0: 1;
+    --a1: 0.82;
+    --a2: 0.68;
+  }
+  .art--soft {
+    --a1: 0.86;
+    --a2: 0.74;
+  }
+}
+/* The footer: top to bottom, clear at the top, dense where the text sits. */
+.art--down {
+  --ov-dir: 180deg;
+  --a0: 0.2;
+  --a1: 0.74;
+  --a2: 0.96;
+  --p1: 38%;
+}
+
+/* a plain banner with no picture: solid dark green / pale green */
+.art--solid {
+  background-color: var(--art-fallback);
+}
+
+/* ---------- layer 3: the content ---------- */
+.art__in {
+  position: relative;
+  z-index: 2;
+  max-width: 1120px; /* the same measure as the header and .wrap, so the text lines up with the page */
+  margin: 0 auto;
+  padding: 56px 20px;
+}
+.art__in--bare {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+@media (max-width: 640px) {
+  .art__in {
+    padding: 32px 16px 44px; /* room under the last control for the demo chip */
+  }
+}
+/* the page heads that now live in a banner lose their own page margins */
+.art .art__in .ds-gd-head,
+.art .art__in .ds-anl-head,
+.art .art__in .ds-prf-head {
+  margin: 0;
+}
+.art .art__in .ds-gd-intro {
+  margin-bottom: var(--space-4);
+}
+.art .art__in .ds-gd-start {
+  margin-top: 0;
+}
+.art .art__in .ds-back {
+  margin-bottom: var(--space-2);
+}
+.art .art__in .crumbs {
+  margin-bottom: var(--space-4);
+}
+.art .art__in .ds-prf-head {
+  padding: 0;
+}
+
+/* the demo chip */
+.art__chip {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  z-index: 3;
+  padding: 2px 10px;
+  border-radius: var(--radius-pill);
+  background: rgb(var(--art-ov-rgb) / 0.9);
+  border: 1px solid rgb(var(--art-ink-rgb) / 0.3);
+  color: var(--art-ink);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 1.6;
+  pointer-events: none;
+}
+/* the assistant's edge tab is fixed to the right edge on wide screens: keep the chip clear of it */
+@media (min-width: 641px) {
+  .art__chip {
+    right: 56px;
+  }
+}
+
+/* ---------- Home hero ---------- */
+.art.ds-hero {
+  background-color: var(--art-fallback);
+}
+.art.ds-hero .ds-hero-accent {
+  color: var(--color-action);
+}
+:root[data-theme="light"] .art.ds-hero .ds-hero-accent {
+  color: var(--color-action-ink); /* brass on cream: the darker brass passes */
+}
+:root[data-theme="light"] .art.ds-hero .ds-hero-ring {
+  border-color: rgb(18 41 29 / 0.2);
+}
+:root[data-theme="light"] .art.ds-hero .chip-hero {
+  border-color: rgb(18 41 29 / 0.5);
+  background: rgb(255 253 247 / 0.6);
+}
+:root[data-theme="light"] .art.ds-hero .chip-hero:hover {
+  background: rgb(255 253 247 / 0.9);
+  border-color: rgb(18 41 29 / 0.8);
+}
+
+/* The Home header is transparent over the hero (ds-chrome.css, hero colours). On the light hero those colours
+   flip to deep green; its popovers keep their own solid surface (they read --color-text, not these). */
+:root[data-theme="light"] .ds-hdr.is-top {
+  --color-text-on-hero: #12291d;
+  --color-text-on-hero-muted: #2a4636;
+  --color-focus-on-hero: #124f3a;
+}
+:root[data-theme="light"] .ds-hdr.is-top .ds-hdr-nav a:hover,
+:root[data-theme="light"] .ds-hdr.is-top .ds-hdr-nav .linkish:hover {
+  background: rgb(18 41 29 / 0.1);
+}
+:root[data-theme="light"] .ds-hdr.is-top .ds-hdr-ind {
+  background: var(--color-brand);
+}
+:root[data-theme="light"] .ds-hdr.is-top .ctrls > .seg {
+  background: rgb(255 253 247 / 0.55);
+  border-color: rgb(18 41 29 / 0.45);
+}
+:root[data-theme="light"] .ds-hdr.is-top .ctrls > .seg button.on {
+  background: rgb(18 41 29 / 0.16);
+}
+:root[data-theme="light"] .ds-hdr.is-top .ctrls > .icon-btn,
+:root[data-theme="light"] .ds-hdr.is-top .ctrls .mobile-menu > .icon-btn,
+:root[data-theme="light"] .ds-hdr.is-top .ctrls .hsearch-toggle {
+  background: rgb(255 253 247 / 0.55);
+  border-color: rgb(18 41 29 / 0.45);
+}
+:root[data-theme="light"] .ds-hdr.is-top .ctrls > .icon-btn:hover,
+:root[data-theme="light"] .ds-hdr.is-top .ctrls .mobile-menu > .icon-btn:hover,
+:root[data-theme="light"] .ds-hdr.is-top .ctrls .hsearch-toggle:hover {
+  background: rgb(255 253 247 / 0.9);
+}
+:root[data-theme="light"] .ds-hdr.is-top .auth-desktop a.hdr-login:hover {
+  background: rgb(18 41 29 / 0.08);
+}
+:root[data-theme="light"] .ds-hdr.is-top .auth-desktop a.hdr-register {
+  border-color: rgb(18 41 29 / 0.5);
+}
+:root[data-theme="light"] .ds-hdr.is-top .auth-desktop a.hdr-register:hover {
+  background: rgb(255 253 247 / 0.7);
+}
+:root[data-theme="light"] .ds-hdr.is-top .auth-desktop .avatar {
+  background: var(--color-brand);
+  color: var(--color-text-on-brand);
+}
+:root[data-theme="light"] .ds-hdr.is-top .hsearch-form {
+  background: rgb(255 253 247 / 0.7);
+  border-color: rgb(18 41 29 / 0.45);
+}
+
+/* ---------- footer ---------- */
+.art.ds-foot {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background-color: var(--art-fallback);
+}
+.art.ds-foot .ds-foot-nav a:hover {
+  border-bottom-color: var(--art-ink);
+}
+:root[data-theme="light"] .art.ds-foot p.ds-foot-small {
+  border-top-color: rgb(18 41 29 / 0.25);
+}
+:root[data-theme="light"] .art.ds-foot {
+  border-top-color: var(--color-action-ink);
+}
+.art.ds-foot .ds-foot-nav a:focus-visible {
+  outline-color: var(--color-focus-on-hero);
+}
+
+/* ---------- Login / Register: the art panel beside the form ---------- */
+/* panel: a top-to-bottom overlay, nearly clear at the top, dense under the text. */
+.art--panel {
+  --dim: 1;
+  --ov-dir: 180deg;
+  --a0: 0.15;
+  --a1: 0.515;
+  --a2: 0.88;
+  --p1: 50%;
+}
+:root[data-theme="light"] .art--panel {
+  --a0: 0;
+  --a1: 0.465;
+  --a2: 0.93;
+}
+/* a panel is sized by its own width: the 860px minimum used by full-width banners would double the scale here */
+.art--panel .art__img {
+  left: 0;
+  width: 100%;
+  transform: none;
+}
+/* Box layout (Login): the image is as wide as the panel with its top edge at --box-top, pulled up by --box-mt
+   (a % of the width), so the monument sits near the top and the text below it. Under the image: the ground colour. */
+.art[data-box] {
+  --art-fallback: var(--art-fill-dark, var(--color-hero));
+}
+:root[data-theme="light"] .art[data-box] {
+  --art-fallback: var(--art-fill-light, #cfe4dd);
+}
+.art[data-box] .art__img {
+  top: var(--box-top);
+  bottom: auto;
+  left: 0;
+  width: 100%;
+  margin-top: var(--box-mt);
+  transform: none;
+  aspect-ratio: 930 / 2012;
+  background-size: 100% 100%;
+  background-position: 0 0;
+}
+.ds-auth .ds-auth-brand.art {
+  padding: 0;
+  background-color: var(--art-fallback);
+  color: var(--art-ink);
+}
+.ds-auth .ds-auth-brand.art::after {
+  display: none; /* the decorative ring made for the plain green panel */
+}
+.ds-auth .ds-auth-brand .art__in {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  max-width: none;
+  margin: 0;
+  padding: var(--space-7);
+}
+@media (max-width: 899px) {
+  .ds-auth .ds-auth-brand .art__in {
+    padding: var(--space-6);
+  }
+}
+/* Phones: the panel becomes a strip (about 150px) above the form with the logo and the headline over it. The promise line
+   is kept for screen readers only. */
+@media (max-width: 699px) {
+  .ds-auth .ds-auth-brand.art {
+    min-height: 160px;
+  }
+  .ds-auth .ds-auth-brand .art__in {
+    padding: var(--space-4);
+    gap: var(--space-2);
+  }
+  .art[data-box] .art__img {
+    top: var(--box-top-sm);
+  }
+  .ds-auth .ds-auth-brand .ds-auth-h1 {
+    font-size: var(--text-h2);
+  }
+  .ds-auth .ds-auth-brand .ds-auth-sub {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  .art--panel {
+    --a0: 0.1;
+    --a1: 0.4;
+    --a2: 0.78;
+  }
+  :root[data-theme="light"] .art--panel {
+    --a0: 0;
+    --a1: 0.42;
+    --a2: 0.88;
+  }
+}
+
+/* ---------- light theme: the page ground is a pale green; cards stay cream (see ds-tokens.css) ---------- */
